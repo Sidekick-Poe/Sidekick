@@ -187,7 +187,6 @@ Use `SidekickApplicationType.SupportsKeybinds()` and `SupportsAuthentication()` 
 - The solution targets **.NET 10.0**.
 - Run `dotnet build Sidekick.slnx` to verify the full solution builds.
 - Run `dotnet test` on individual test projects to verify tests pass.
-- The `Sidekick.Avalonia` project has a known Blazor static web assets build error unrelated to code changes — verify by building `Sidekick.Common.Platform` and `Sidekick.Web` instead.
 
 ## Avalonia Desktop Shell
 
