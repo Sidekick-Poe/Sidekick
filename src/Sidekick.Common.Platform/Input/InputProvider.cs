@@ -7,6 +7,7 @@ using Microsoft.Extensions.Options;
 using SharpHook;
 using SharpHook.Data;
 using SharpHook.Logging;
+using SharpHook.Simulation;
 using Sidekick.Common.Platform.EventArgs;
 using Sidekick.Common.Settings.Input;
 namespace Sidekick.Common.Platform.Input;
@@ -19,7 +20,7 @@ public class InputProvider
     IHotkeyBlocker hotkeyBlocker,
     IOptions<SidekickConfiguration> configuration) : IInputProvider, IDisposable
 {
-    private readonly EventSimulator simulator = new();
+    private IEventSimulator simulator = EventSimulator.Create("Sidekick");
 
     private static readonly Dictionary<KeyCode, string> KeyMappings = new()
     {
@@ -253,9 +254,6 @@ public class InputProvider
         },
         {
             KeyCode.VcSpace, "Space"
-        },
-        {
-            KeyCode.Vc102, "<>"
         },
         {
             KeyCode.VcMisc, "Misc"
@@ -857,6 +855,7 @@ public class InputProvider
 
     public void Dispose()
     {
+        simulator.Dispose();
         Dispose(true);
         GC.SuppressFinalize(this);
     }
