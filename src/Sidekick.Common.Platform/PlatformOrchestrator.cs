@@ -104,7 +104,9 @@ public static class PlatformOrchestrator
         }
         else if (OperatingSystem.IsLinux())
         {
-            services.AddSidekickInitializableService<IProcessProvider, Linux.LinuxProcessProvider>();
+            services.AddSidekickInitializableService<IProcessProvider, LinuxProcessProvider>();
+            services.TryAddSingleton<LinuxProcessProvider>(serviceProvider =>
+                (LinuxProcessProvider)serviceProvider.GetRequiredService<IProcessProvider>());
         }
     }
 
@@ -125,8 +127,8 @@ public static class PlatformOrchestrator
     {
         if (!OperatingSystem.IsLinux()) return;
 
-        services.AddSingleton<IDependency, Linux.Dependencies.XselDependency>();
-        services.AddSingleton<IDependency, Linux.Dependencies.WebKitGtkDependency>();
+        services.AddSingleton<IDependency, XselDependency>();
+        services.AddSingleton<IDependency, WebKitGtkDependency>();
         services.AddSingleton<LinuxDependencyChecker>();
     }
 }

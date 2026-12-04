@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+appdir="${APPDIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)}"
+export APPDIR="$appdir"
+export PATH="$APPDIR/usr/bin:$PATH"
+export LD_LIBRARY_PATH="$APPDIR/usr/lib:$APPDIR/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export WEBKIT_EXEC_PATH="$APPDIR/usr/libexec/webkit2gtk-4.1"
+
+gio_module_paths=()
+for module_dir in "$APPDIR/usr/lib/gio/modules" "$APPDIR/usr/lib/x86_64-linux-gnu/gio/modules"; do
+    if [[ -d "$module_dir" ]]; then
+        gio_module_paths+=("$module_dir")
+    fi
+done
+
+if [[ -n "${GIO_EXTRA_MODULES:-}" ]]; then
+    gio_module_paths+=("$GIO_EXTRA_MODULES")
+fi
+
+if ((${#gio_module_paths[@]} > 0)); then
+    GIO_EXTRA_MODULES="$(IFS=:; printf '%s' "${gio_module_paths[*]}")"
+    export GIO_EXTRA_MODULES
+fi
+
+cd "$APPDIR"
+exec "$APPDIR/usr/bin/Sidekick" "$@"

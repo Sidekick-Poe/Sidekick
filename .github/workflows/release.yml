@@ -163,6 +163,16 @@ jobs:
           dotnet publish src/Sidekick.Avalonia/Sidekick.Avalonia.csproj -c Release -r linux-x64 -o ./Publish --self-contained true
           dotnet publish src/Sidekick.Web/Sidekick.Web.csproj -c Release -r linux-x64 -o ./Publish-Web --self-contained true
 
+      - name: AppImage - Build (Linux)
+        shell: bash
+        run: |
+          docker build --file scripts/appimage/Dockerfile --tag sidekick-appimage-builder:22.04 .
+          docker run --rm \
+            --volume "$GITHUB_WORKSPACE:/work" \
+            --workdir /work \
+            sidekick-appimage-builder:22.04 \
+            ./scripts/build-appimage.sh
+
       - name: Velopack (Linux)
         shell: bash
         env:
@@ -207,3 +217,9 @@ jobs:
           gh release download "v$version" --pattern "releases.linux-web-x64.json" --clobber
           mv "releases.linux-web-x64.json" "releases.linux-web-stable.json"
           gh release upload "v$version" "releases.linux-web-stable.json" --clobber
+
+      - name: AppImage - Upload to GitHub release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "v${{ needs.setup.outputs.version }}" artifacts/appimage/Sidekick-linux-x64.AppImage --clobber
