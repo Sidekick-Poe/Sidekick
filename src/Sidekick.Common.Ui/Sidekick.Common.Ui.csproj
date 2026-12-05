@@ -23,7 +23,12 @@
     </ItemGroup>
 
     <Target Name="NpmBuild" BeforeTargets="ResolveProjectStaticWebAssets">
-        <Exec Command="npm run build" WorkingDirectory="$(MSBuildProjectDirectory)" />
+        <Exec Command="bash &quot;$(MSBuildProjectDirectory)/Scripts/build-assets-linux.sh&quot;"
+              Condition="$([MSBuild]::IsOSPlatform('Linux'))"
+              WorkingDirectory="$(MSBuildProjectDirectory)" />
+        <Exec Command="npm run build"
+              Condition="!$([MSBuild]::IsOSPlatform('Linux'))"
+              WorkingDirectory="$(MSBuildProjectDirectory)" />
 
         <!-- The files are created after MSBuild lists the wwwroot content, so a clean build would leave them out. -->
         <ItemGroup>

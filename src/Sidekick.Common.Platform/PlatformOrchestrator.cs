@@ -53,9 +53,10 @@ public static class PlatformOrchestrator
     {
         if (!IsLinux) return;
 
-        // WebKitGTK's DMA-BUF renderer leaves every window blank on some drivers (NVIDIA among them).
-        // A value the user set themselves is kept.
-        Linux.X11.Libc.setenv("WEBKIT_DISABLE_DMABUF_RENDERER", "1", 0);
+        // Force WebKitGTK and Mesa to avoid GPU-backed rendering paths that can fail on some Linux drivers.
+        Linux.X11.Libc.setenv("WEBKIT_DISABLE_DMABUF_RENDERER", "1", 1);
+        Linux.X11.Libc.setenv("WEBKIT_DISABLE_COMPOSITING_MODE", "1", 1);
+        Linux.X11.Libc.setenv("LIBGL_ALWAYS_SOFTWARE", "1", 1);
 
         WaylandSession.Initialize();
     }
@@ -104,7 +105,9 @@ public static class PlatformOrchestrator
         }
         else if (OperatingSystem.IsLinux())
         {
-            services.AddSidekickInitializableService<IProcessProvider, Linux.LinuxProcessProvider>();
+            services.AddSidekickInitializableService<IProcessProvider, LinuxProcessProvider>();
+            services.TryAddSingleton<LinuxProcessProvider>(serviceProvider =>
+                (LinuxProcessProvider)serviceProvider.GetRequiredService<IProcessProvider>());
         }
     }
 
@@ -125,8 +128,8 @@ public static class PlatformOrchestrator
     {
         if (!OperatingSystem.IsLinux()) return;
 
-        services.AddSingleton<IDependency, Linux.Dependencies.XselDependency>();
-        services.AddSingleton<IDependency, Linux.Dependencies.WebKitGtkDependency>();
+        services.AddSingleton<IDependency, XselDependency>();
+        services.AddSingleton<IDependency, WebKitGtkDependency>();
         services.AddSingleton<LinuxDependencyChecker>();
     }
 }
