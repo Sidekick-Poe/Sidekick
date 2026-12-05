@@ -2,10 +2,9 @@
 set -euo pipefail
 
 repo_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
-appimage="$repo_root/artifacts/appimage/Sidekick-linux-x64.AppImage"
 
 if [[ "$(uname -s)" != "Linux" ]]; then
-    printf 'The AppImage run profile is available on Linux only.\n' >&2
+    printf 'The Velopack AppImage run profile is available on Linux only.\n' >&2
     exit 1
 fi
 
@@ -27,6 +26,29 @@ if [[ -z "$dotnet_command" && -x "$HOME/.dotnet/dotnet" ]] && dotnet_10_availabl
 fi
 if [[ -z "$dotnet_command" ]]; then
     printf 'Missing .NET 10 SDK. Run ./scripts/setup-dotnet-linux.sh or set DOTNET_ROOT to an installation containing SDK 10.\n' >&2
+    exit 1
+fi
+
+dotnet_directory="$(dirname -- "$dotnet_command")"
+if [[ -z "${DOTNET_ROOT:-}" && "$dotnet_command" == "$HOME/.dotnet/dotnet" ]]; then
+    export DOTNET_ROOT="$HOME/.dotnet"
+fi
+export PATH="$dotnet_directory:$HOME/.dotnet/tools:$PATH"
+
+vpk_command="$(command -v vpk || true)"
+if [[ -z "$vpk_command" && -x "$HOME/.dotnet/tools/vpk" ]]; then
+    vpk_command="$HOME/.dotnet/tools/vpk"
+fi
+if [[ -z "$vpk_command" ]]; then
+    "$dotnet_command" tool install --global vpk
+    if [[ -x "$HOME/.dotnet/tools/vpk" ]]; then
+        vpk_command="$HOME/.dotnet/tools/vpk"
+    else
+        vpk_command="$(command -v vpk || true)"
+    fi
+fi
+if [[ -z "$vpk_command" ]]; then
+    printf 'Could not locate the Velopack CLI after installing it. Ensure the global .NET tools directory is available.\n' >&2
     exit 1
 fi
 
@@ -74,6 +96,12 @@ fi
     --output "$repo_root/Publish" \
     --self-contained true
 
+mkdir -p "$repo_root/artifacts/appimage"
+workspace="$(mktemp -d "$repo_root/artifacts/appimage/.velopack.XXXXXX")"
+trap 'rm -rf -- "$workspace"' EXIT
+appdir="$workspace/Sidekick.AppDir"
+appdir_relative="${appdir#"$repo_root"/}"
+
 "$container_engine" build \
     --file "$repo_root/scripts/appimage/Dockerfile" \
     --tag sidekick-appimage-builder:22.04 \
@@ -88,6 +116,24 @@ fi
     --volume "$repo_root:/work" \
     --workdir /work \
     sidekick-appimage-builder:22.04 \
-    ./scripts/build-appimage.sh
+    ./scripts/build-appimage.sh --appdir-output "$appdir_relative" --skip-appimage
 
-exec "$appimage" "$@"
+release_dir="$workspace/Releases"
+"$vpk_command" --yes pack \
+    --packId Sidekick \
+    --packVersion 1.0.0-local \
+    --packDir "$appdir" \
+    --channel local \
+    --mainExe Sidekick \
+    --outputDir "$release_dir"
+
+shopt -s nullglob
+appimages=("$release_dir"/*.AppImage)
+shopt -u nullglob
+if ((${#appimages[@]} != 1)); then
+    printf 'Expected one Velopack AppImage in %s, found %s.\n' "$release_dir" "${#appimages[@]}" >&2
+    exit 1
+fi
+
+chmod +x "${appimages[0]}"
+"${appimages[0]}" "$@"

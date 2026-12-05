@@ -5,9 +5,11 @@ script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 repo_root="$(cd -- "$script_dir/.." && pwd)"
 publish_dir="$repo_root/Publish"
 output_file="$repo_root/artifacts/appimage/Sidekick-linux-x64.AppImage"
+appdir_output=""
+build_appimage=true
 
 usage() {
-    printf 'Usage: %s [--publish-dir DIR] [--output FILE]\n' "${0##*/}"
+    printf 'Usage: %s [--publish-dir DIR] [--output FILE] [--appdir-output DIR] [--skip-appimage]\n' "${0##*/}"
 }
 
 while (($# > 0)); do
@@ -21,6 +23,15 @@ while (($# > 0)); do
             if (($# < 2)); then usage >&2; exit 2; fi
             output_file="$2"
             shift 2
+            ;;
+        --appdir-output)
+            if (($# < 2)); then usage >&2; exit 2; fi
+            appdir_output="$2"
+            shift 2
+            ;;
+        --skip-appimage)
+            build_appimage=false
+            shift
             ;;
         --help|-h)
             usage
@@ -36,6 +47,20 @@ done
 
 if [[ "$publish_dir" != /* ]]; then publish_dir="$repo_root/$publish_dir"; fi
 if [[ "$output_file" != /* ]]; then output_file="$repo_root/$output_file"; fi
+if [[ -n "$appdir_output" && "$appdir_output" != /* ]]; then appdir_output="$repo_root/$appdir_output"; fi
+
+if [[ -n "$appdir_output" && "$appdir_output" != *.AppDir ]]; then
+    printf 'The AppDir output path must end in .AppDir: %s\n' "$appdir_output" >&2
+    exit 2
+fi
+if [[ "$build_appimage" == false && -z "$appdir_output" ]]; then
+    printf '%s\n' '--skip-appimage requires --appdir-output.' >&2
+    exit 2
+fi
+if [[ -n "$appdir_output" && -e "$appdir_output" ]]; then
+    printf 'AppDir output already exists: %s\n' "$appdir_output" >&2
+    exit 1
+fi
 
 if [[ ! -x "$publish_dir/Sidekick" ]]; then
     printf 'Linux publish output not found at %s. Publish Sidekick.Avalonia for linux-x64 first.\n' "$publish_dir" >&2
@@ -89,7 +114,9 @@ for library_name in libwebkit2gtk-4.1.so.0 libjavascriptcoregtk-4.1.so.0; do
     webkit_libraries+=("$library_path")
 done
 
-mkdir -p "$(dirname -- "$output_file")"
+if [[ "$build_appimage" == true ]]; then
+    mkdir -p "$(dirname -- "$output_file")"
+fi
 # Keep linuxdeploy's mutable AppDir off the host bind mount so its GTK plugin
 # can stage package-owned files without requiring host-side ownership changes.
 workspace="$(mktemp -d "${TMPDIR:-/tmp}/sidekick-appimage.XXXXXX")"
@@ -112,6 +139,16 @@ done
 if ! find "$appdir/usr/libexec/webkit2gtk-4.1" -path '*/injected-bundle/*.so' \( -type f -o -type l \) -print -quit | grep --quiet .; then
     printf 'The WebKitGTK package did not provide an injected bundle shared library.\n' >&2
     exit 1
+fi
+
+injected_bundle="$appdir/usr/libexec/webkit2gtk-4.1/injected-bundle/libwebkit2gtkinjectedbundle.so"
+injected_bundle_link="$appdir/usr/libexec/webkit2gtk-4.1/libwebkit2gtkinjectedbundle.so"
+if [[ ! -f "$injected_bundle" ]]; then
+    printf 'The WebKitGTK package did not provide the expected injected bundle: %s\n' "$injected_bundle" >&2
+    exit 1
+fi
+if [[ ! -e "$injected_bundle_link" && ! -L "$injected_bundle_link" ]]; then
+    ln -s 'injected-bundle/libwebkit2gtkinjectedbundle.so' "$injected_bundle_link"
 fi
 
 desktop_file="$repo_root/scripts/appimage/sidekick.desktop"
@@ -198,6 +235,24 @@ if grep --binary-files=text --fixed-strings --quiet '/usr/lib/x86_64-linux-gnu/w
     exit 1
 fi
 
+if find "$appdir/usr" \( -type f -o -type l \) \
+    \( -name 'libc.so.6' -o -name 'ld-linux-x86-64.so.2' -o -name 'libm.so.6' -o -name 'libpthread.so.0' -o -name 'libdl.so.2' -o -name 'librt.so.1' \) \
+    -print -quit | grep --quiet .; then
+    printf 'linuxdeploy copied glibc into the AppDir; refusing to create a non-portable AppImage.\n' >&2
+    exit 1
+fi
+
+if [[ -n "$appdir_output" ]]; then
+    mkdir -p "$(dirname -- "$appdir_output")"
+    cp -a --no-preserve=ownership,timestamps "$appdir" "$appdir_output"
+    chmod +x "$appdir_output/AppRun"
+    printf 'Created AppDir %s\n' "$appdir_output"
+fi
+
+if [[ "$build_appimage" == false ]]; then
+    exit 0
+fi
+
 (
     cd "$workspace"
     PATH="$workspace:$PATH" \
@@ -205,13 +260,6 @@ fi
         OUTPUT="$output_name" \
         "$linuxdeploy" --appdir "$appdir" --output appimage
 )
-
-if find "$appdir/usr" \( -type f -o -type l \) \
-    \( -name 'libc.so.6' -o -name 'ld-linux-x86-64.so.2' -o -name 'libm.so.6' -o -name 'libpthread.so.0' -o -name 'libdl.so.2' -o -name 'librt.so.1' \) \
-    -print -quit | grep --quiet .; then
-    printf 'linuxdeploy copied glibc into the AppDir; refusing to create a non-portable AppImage.\n' >&2
-    exit 1
-fi
 
 if [[ ! -s "$workspace/$output_name" ]]; then
     printf 'linuxdeploy did not create the expected AppImage: %s\n' "$workspace/$output_name" >&2

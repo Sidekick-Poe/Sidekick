@@ -10,7 +10,7 @@ A Path of Exile and Path of Exile 2 companion tool. Price check items, check for
 
 ## Running Sidekick AppImage on Linux
 
-The x86-64 AppImage bundles Sidekick's self-contained .NET runtime, `xsel`, and WebKitGTK.
+The x86-64 AppImage bundles Sidekick's self-contained .NET runtime, `xsel`, and WebKitGTK with its subprocesses and runtime resources.
 
 ### Download and run
 
@@ -52,9 +52,9 @@ After cloning the repository, run the matching setup script once from its root:
 - SteamOS: `./scripts/setup-steamos.sh`
 - Debian/Ubuntu, Fedora/RHEL, or Arch Linux: `./scripts/setup-linux.sh`
 
-Each script prints its setup steps. SteamOS prepares Homebrew and Colima in persistent user-writable storage; the general Linux script installs rootless Podman through the distro package manager if needed. Both install .NET 10 and the pinned Node.js runtime under your user account when missing. A package-manager step may request your administrator password.
+Each script prints its setup steps. SteamOS prepares Homebrew and Colima in persistent user-writable storage; the general Linux script installs rootless Podman through the distro package manager if needed. Both install .NET 10 and the pinned Node.js runtime under your user account when missing. The run script installs the Velopack CLI as a user-level .NET tool if it is unavailable. A package-manager step may request your administrator password.
 
-Then run `./scripts/run-appimage.sh`, or select **Build and Run AppImage** in Rider. The script publishes the self-contained Linux app, builds the Ubuntu 22.04 packaging image, generates the AppImage, and launches it at `artifacts/appimage/Sidekick-linux-x64.AppImage`. Rider's regular **Debug** configuration continues to launch the host-built app.
+Then run `./scripts/run-appimage.sh`, or select **Build and Run AppImage** in Rider. The script publishes the self-contained Linux app, builds the Ubuntu 22.04 dependency bundle, uses `vpk pack` to create a local-channel Velopack AppImage, and launches it. The release workflow packages the same AppDir into the existing `linux-x64` Velopack channel, preserving automatic updates. Rider's regular **Debug** configuration continues to launch the host-built app.
 
 Closing the desktop window only hides it in the system tray. Exit Sidekick from the tray icon before building again, otherwise the build fails because its files are in use.
 
