@@ -4,26 +4,27 @@
 @using Sidekick.Modules.Wealth.Provider
 @using Sidekick.Common.Settings
 
-@if (Series.Count <= 1) { return; }
-
-<div class="h-8.5 w-16">
-    <ApexChart @ref="Chart"
-               TItem="DataPoint"
-               Options="DataConstants.GetOptions()"
-               Height="@("34px")"
-               Width="@("100%")">
-        @foreach (var serie in Series)
-        {
-            <ApexPointSeries @key="serie.Name"
-                             TItem="DataPoint"
-                             Items="serie.Points"
-                             Name="@serie.Name"
-                             SeriesType="SeriesType.Line"
-                             XValue="@(e => e.DateString)"
-                             YValue="@(e => e.Value)"/>
-        }
-    </ApexChart>
-</div>
+@if (Series.Sum(x => x.Points.Count) > 1)
+{
+    <div class="h-8.5 w-20">
+        <ApexChart @ref="Chart"
+                   TItem="DataPoint"
+                   Options="DataConstants.GetOptions()"
+                   Height="@("34px")"
+                   Width="@("100%")">
+            @foreach (var serie in Series)
+            {
+                <ApexPointSeries @key="serie.Name"
+                                 TItem="DataPoint"
+                                 Items="serie.Points"
+                                 Name="@serie.Name"
+                                 SeriesType="SeriesType.Line"
+                                 XValue="@(e => e.DateString)"
+                                 YValue="@(e => e.Value)"/>
+            }
+        </ApexChart>
+    </div>
+}
 
 @inject DbContextOptions<SidekickDbContext> DbContextOptions
 @inject ISettingsService SettingsService
