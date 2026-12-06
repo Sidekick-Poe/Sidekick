@@ -60,7 +60,7 @@ public class StashService
 
         if (tab.Items == null && tab.Children == null)
         {
-            var uri = string.IsNullOrEmpty(tab.Parent) ? $"stash/{leagueProvider.Current.Id}/{tab.Id}" : $"stash/{leagueProvider.Current}/{tab.Parent}/{tab.Id}";
+            var uri = string.IsNullOrEmpty(tab.Parent) ? $"stash/{leagueProvider.Current.Id}/{tab.Id}" : $"stash/{leagueProvider.Current.Id}/{tab.Parent}/{tab.Id}";
 
             var wrapper = await client.Fetch<StashTabResult>(uri);
             if (wrapper?.Stash.Items != null)

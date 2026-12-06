@@ -8,26 +8,29 @@
 
 <div class="@(Series.Count == 0 ? "hidden" : "") relative">
     <FormFieldset Legend="@Resources.Total_Value">
-        <div class="h-32 relative -m-3">
-            <ApexChart @ref="Chart"
-                       TItem="DataPoint"
-                       Options="DataConstants.GetOptions()"
-                       Height="@("128px")"
-                       Width="@("100%")">
-                @foreach (var serie in Series)
-                {
-                    <ApexPointSeries @key="serie.Name"
-                                     TItem="DataPoint"
-                                     Items="serie.Points"
-                                     Name="@serie.Name"
-                                     SeriesType="SeriesType.Line"
-                                     XValue="@(e => e.DateString)"
-                                     YValue="@(e => e.Value)"/>
-                }
-            </ApexChart>
-        </div>
+        @if (Series.Sum(x => x.Points.Count) > 1)
+        {
+            <div class="h-32 relative -m-3">
+                <ApexChart @ref="Chart"
+                           TItem="DataPoint"
+                           Options="DataConstants.GetOptions()"
+                           Height="@("128px")"
+                           Width="@("100%")">
+                    @foreach (var serie in Series)
+                    {
+                        <ApexPointSeries @key="serie.Name"
+                                         TItem="DataPoint"
+                                         Items="serie.Points"
+                                         Name="@serie.Name"
+                                         SeriesType="SeriesType.Line"
+                                         XValue="@(e => e.DateString)"
+                                         YValue="@(e => e.Value)"/>
+                    }
+                </ApexChart>
+            </div>
+        }
 
-        <div class="absolute top-4 right-4">
+        <div class="absolute top-0.5 right-4 bg-stone-900 px-2">
             <PriceDisplay Value="Series.LastOrDefault()?.Points.LastOrDefault()?.Value ?? 0"/>
         </div>
     </FormFieldset>
@@ -51,7 +54,7 @@
     protected override async Task OnInitializedAsync()
     {
         WealthProvider.OnStashChanged += WealthStashChanged;
-        WealthProvider.OnFilterChanged += Update;
+        WealthProvider.OnSelectedStashesChanged += Update;
         await LoadData();
         await base.OnInitializedAsync();
     }
@@ -100,7 +103,7 @@
     public void Dispose()
     {
         WealthProvider.OnStashChanged -= WealthStashChanged;
-        WealthProvider.OnFilterChanged -= Update;
+        WealthProvider.OnSelectedStashesChanged -= Update;
     }
 
 }

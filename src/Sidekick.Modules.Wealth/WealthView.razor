@@ -13,6 +13,12 @@
 @using Sidekick.Modules.Wealth.Localization
 
 <LayoutMenu>
+    <LeftContent>
+        <div class="flex flex-col items-center justify-center gap-2 w-full">
+            <AuthenticationButton/>
+            <WealthTabs/>
+        </div>
+    </LeftContent>
     <ChildContent>
         @if (Game == GameType.Poe2)
         {
@@ -30,36 +36,14 @@
             <div class="flex items-start gap-2 mb-3">
                 <Heading1>@Resources.Wealth_Tracker</Heading1>
                 <div class="self-center ml-auto">
-                    <div class="flex flex-nowrap items-center justify-center">
-                        <AuthenticationButton/>
-                        <Icon Svg="@Lucide.ArrowRight" Class="text-stone-700"/>
-                        <WealthTabSelection/>
-                        <Icon Svg="@Lucide.ArrowRight" Class="text-stone-700"/>
-                        <WealthRefresh/>
-                        <div class="ml-3">
-                            <WealthSettings/>
-                        </div>
-                    </div>
                 </div>
             </div>
 
-            <div class="grid grid-cols-2 gap-3 mb-3">
-                <div>
-                    <WealthOverTime/>
-                </div>
-                <div>
-                    <StashesOverTime/>
-                </div>
+            <div class="mb-3">
+                <WealthOverTime/>
             </div>
 
-            <div class="flex flex-nowrap gap-3">
-                <div class="min-w-64 w-64 max-w-64">
-                    <WealthTabs/>
-                </div>
-                <div class="flex-1">
-                    <WealthItems/>
-                </div>
-            </div>
+            <WealthItems/>
         </AppContainer>
     </ChildContent>
 

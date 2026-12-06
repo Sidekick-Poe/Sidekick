@@ -25,8 +25,6 @@ internal class WealthProvider
     DbContextOptions<SidekickDbContext> dbContextOptions
 )
 {
-    public event Action? OnFilterChanged;
-
     public event Action? OnSelectedStashesChanged;
 
     public event Action<string>? OnStashChanged;
@@ -37,25 +35,25 @@ internal class WealthProvider
 
     public List<string> PendingStashIds { get; } = [];
 
-    public void Start()
-    {
-        if (Status == WealthRunStatus.Running) return;
-        _ = Run();
-    }
-
-    public void FiltersChanged()
-    {
-        OnFilterChanged?.Invoke();
-    }
-
     public void SelectedStashesChanged()
     {
         OnSelectedStashesChanged?.Invoke();
     }
 
-    private async Task Run()
+    public void PriceSelectedTabs()
     {
-        logger.LogInformation("[WealthProvider] Starting wealth run.");
+        if (Status == WealthRunStatus.Running) return;
+        _ = PriceSelectedTabs_Exec();
+    }
+
+    public void PriceSpecificTab(string id)
+    {
+        _ = PriceSpecificTab_Exec(id);
+    }
+
+    private async Task PriceSelectedTabs_Exec()
+    {
+        logger.LogInformation("[WealthProvider] Pricing selected tabs.");
         Status = WealthRunStatus.Running;
         PendingStashIds.Clear();
         OnStatusChanged?.Invoke();
@@ -72,7 +70,9 @@ internal class WealthProvider
             var game = await settingsService.GetGameAsync();
 
             await using var database = new SidekickDbContext(dbContextOptions);
-            var tabs = await database.WealthStashes.Where(x => x.League == leagueId).ToListAsync();
+            var tabs = await database.WealthStashes
+                .Where(x => x.League == leagueId && x.Selected)
+                .ToListAsync();
 
             PendingStashIds.AddRange(tabs.Select(x => x.Id));
             foreach (var stash in PendingStashIds)
@@ -81,21 +81,9 @@ internal class WealthProvider
             }
 
             var date = DateTimeOffset.Now;
-
             foreach (var tab in tabs)
             {
-                var stash = await stashService.GetStashDetails(tab.Id);
-                if (stash == null) continue;
-
-                logger.LogInformation($"[WealthProvider] Parsing {stash.Name}");
-                await ParseStash(database, game, leagueId, stash);
-
-                logger.LogInformation($"[WealthProvider] Taking stash snapshot {stash.Name}");
-                await TakeStashSnapshot(database, leagueId, stash, date);
-
-                logger.LogInformation($"[WealthProvider] Stash completed {stash.Name}");
-                PendingStashIds.Remove(stash.Id);
-                OnStashChanged?.Invoke(stash.Id);
+                await PriceTab(database, game, leagueId, tab, date);
             }
 
             logger.LogInformation("[WealthProvider] Taking full snapshot");
@@ -103,6 +91,69 @@ internal class WealthProvider
 
             Status = WealthRunStatus.Completed;
             OnStatusChanged?.Invoke();
+        }
+        catch (Exception e)
+        {
+            logger.LogError(e, "[WealthProvider] Run failed.");
+            Status = WealthRunStatus.Failed;
+            OnStatusChanged?.Invoke();
+        }
+    }
+
+    private async Task PriceSpecificTab_Exec(string tabId)
+    {
+        logger.LogInformation("[WealthProvider] Pricing specific tab.");
+        try
+        {
+            var leagueId = await settingsService.GetStringAsync(SettingKeys.LeagueId);
+            if (leagueId == null)
+            {
+                logger.LogError("[WealthProvider] The league id is not set.");
+                return;
+            }
+
+            var game = await settingsService.GetGameAsync();
+
+            await using var database = new SidekickDbContext(dbContextOptions);
+            var tabs = await database.WealthStashes
+                .Where(x => x.League == leagueId && x.Selected)
+                .Where(x => x.Id == tabId)
+                .ToListAsync();
+
+            PendingStashIds.RemoveAll(x => x == tabId);
+            PendingStashIds.Add(tabId);
+            OnStashChanged?.Invoke(tabId);
+
+            var date = DateTimeOffset.Now;
+            foreach (var tab in tabs)
+            {
+                await PriceTab(database, game, leagueId, tab, date);
+            }
+        }
+        catch (Exception e)
+        {
+            logger.LogError(e, "[WealthProvider] Run failed.");
+            Status = WealthRunStatus.Failed;
+            OnStatusChanged?.Invoke();
+        }
+    }
+
+    private async Task PriceTab(SidekickDbContext database, GameType game, string leagueId, WealthStash tab, DateTimeOffset date)
+    {
+        try
+        {
+            var stash = await stashService.GetStashDetails(tab.Id);
+            if (stash == null) return;
+
+            logger.LogInformation($"[WealthProvider] Parsing {stash.Name}");
+            await ParseStash(database, game, leagueId, stash);
+
+            logger.LogInformation($"[WealthProvider] Taking stash snapshot {stash.Name}");
+            await TakeStashSnapshot(database, leagueId, stash, date);
+
+            logger.LogInformation($"[WealthProvider] Stash completed {stash.Name}");
+            PendingStashIds.Remove(stash.Id);
+            OnStashChanged?.Invoke(stash.Id);
         }
         catch (Exception e)
         {
@@ -273,7 +324,49 @@ internal class WealthProvider
         await database.SaveChangesAsync();
     }
 
-    public async Task Clear()
+
+    public async Task FetchTabsFromApi()
+    {
+        await using var database = new SidekickDbContext(dbContextOptions);
+        var leagueId = await settingsService.GetStringAsync(SettingKeys.LeagueId);
+        if (leagueId == null) return;
+
+        var apiTabs = await stashService.GetStashTabList();
+        var stashTabs = await database.WealthStashes
+            .AsQueryable()
+            .Where(x => x.League == leagueId)
+            .ToListAsync();
+
+        foreach (var stashTab in stashTabs.ToList())
+        {
+            if (apiTabs.Any(x => x.Id == stashTab.Id)) continue;
+            database.WealthStashes.Remove(stashTab);
+        }
+
+        await database.SaveChangesAsync();
+
+        foreach (var apiTab in apiTabs)
+        {
+            if (stashTabs.All(x => x.Id != apiTab.Id))
+            {
+                database.WealthStashes.Add(new WealthStash()
+                {
+                    Id = apiTab.Id,
+                    Name = apiTab.Name,
+                    League = leagueId,
+                    Type = apiTab.Type.ToString(),
+                    Total = 0,
+                    LastUpdate = DateTimeOffset.Now,
+                    Selected = false,
+                });
+            }
+        }
+
+        await database.SaveChangesAsync();
+        OnSelectedStashesChanged?.Invoke();
+    }
+
+    public async Task ClearAllData()
     {
         var leagueId = await settingsService.GetStringAsync(SettingKeys.LeagueId);
         if (leagueId == null)
@@ -307,7 +400,6 @@ internal class WealthProvider
         await database.SaveChangesAsync();
 
         OnStatusChanged?.Invoke();
-        OnFilterChanged?.Invoke();
         OnSelectedStashesChanged?.Invoke();
     }
 }

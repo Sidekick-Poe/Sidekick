@@ -2,15 +2,14 @@
 @using Sidekick.Modules.Wealth.Localization
 @using Sidekick.Modules.Wealth.Provider
 
-<div class="flex justify-end">
+<div class="flex items-center gap-2">
     <ConfirmationModal Message="@Resources.Clear_All_Data_Confirmation"
                        OnConfirm="Clear">
         <ActivatorContent>
-            <ButtonSecondary>
-                @Resources.Clear_All_Data
-            </ButtonSecondary>
+            <ButtonSecondary>@Resources.Clear_All_Data</ButtonSecondary>
         </ActivatorContent>
     </ConfirmationModal>
+    <Tooltip Text="@Resources.Clear_All_Data_Help"/>
 </div>
 
 @inject IStringLocalizer<WealthResources> Resources
@@ -20,7 +19,7 @@
 
     private async Task Clear()
     {
-        await WealthProvider.Clear();
+        await WealthProvider.ClearAllData();
     }
 
 }

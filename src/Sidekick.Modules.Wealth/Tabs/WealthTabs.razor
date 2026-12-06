@@ -1,35 +1,58 @@
 ﻿@using Microsoft.EntityFrameworkCore
+@using Sidekick.Apis.Poe.Account.Authentication
 @using Sidekick.Common.Database
 @using Sidekick.Common.Database.Tables
 @using Sidekick.Modules.Wealth.Provider
 @using Sidekick.Modules.Wealth.Localization
+@using Sidekick.Modules.Wealth.Authentication
 @using Sidekick.Common.Settings
 
-@if (StashTabs.Count == 0)
-{
-    return;
-}
+<div class="p-2 bg-stone-950 rounded-md w-full">
+        <Heading3 Class="mb-2">@Resources.Stash_Tabs</Heading3>
 
-<FormFieldset Legend="@Resources.Stash_Tabs">
+    <HideIfUnauthenticated>
+        <div class="flex items-center flex-nowrap justify-between gap-1">
+            @if (StashTabs.Count == 0)
+            {
+                <ButtonPrimary OnClick="FetchFromApi">@Resources.Fetch_Tabs</ButtonPrimary>
+            }
+            else
+            {
+                <WealthPriceSelectedTabs/>
+            }
+            <WealthSettings/>
+        </div>
+    </HideIfUnauthenticated>
+
+    <LayoutDivider/>
+
     @if (Loading)
     {
         <ProgressBar Indeterminate="true"/>
-        return;
     }
-
-    <div class="flex flex-col items-stretch gap-1 -mt-1">
-        @foreach (var stashTab in StashTabs)
-        {
-            <WealthTab @key="@stashTab.Id"
-                       StashTab="stashTab"/>
-        }
-    </div>
-</FormFieldset>
+    else if (StashTabs.Count == 0)
+    {
+        <AlertInfo Flat>
+            <TextCaption>@Resources.Stash_Help</TextCaption>
+        </AlertInfo>
+    }
+    else
+    {
+        <div class="flex flex-col items-stretch gap-1 -mt-1">
+            @foreach (var stashTab in StashTabs)
+            {
+                <WealthTab @key="@stashTab.Id"
+                           StashTab="stashTab"/>
+            }
+        </div>
+    }
+</div>
 
 @inject IStringLocalizer<WealthResources> Resources
 @inject DbContextOptions<SidekickDbContext> DbContextOptions
 @inject ISettingsService SettingsService
 @inject WealthProvider WealthProvider
+@inject IAuthenticationService AuthenticationService
 @implements IDisposable
 
 @code {
@@ -46,23 +69,32 @@
         await base.OnInitializedAsync();
     }
 
-    private async Task RetrieveStashes()
+    private async Task FetchFromApi()
     {
+        var state = await AuthenticationService.GetCurrentState();
+        if (state != AuthenticationState.Authenticated) return;
+
         Loading = true;
         StateHasChanged();
 
-        var leagueId = await SettingsService.GetStringAsync(SettingKeys.LeagueId);
-        await using var database = new SidekickDbContext(DbContextOptions);
-        StashTabs = await database.WealthStashes.Where(x => x.League == leagueId).ToListAsync();
-        StashTabs = StashTabs.OrderByDescending(x => x.Total).ToList();
+        await WealthProvider.FetchTabsFromApi();
+        await RetrieveStashes();
 
         Loading = false;
         StateHasChanged();
     }
 
+    private async Task RetrieveStashes()
+    {
+        var leagueId = await SettingsService.GetStringAsync(SettingKeys.LeagueId);
+        await using var database = new SidekickDbContext(DbContextOptions);
+        StashTabs = await database.WealthStashes.Where(x => x.League == leagueId).ToListAsync();
+        StashTabs = StashTabs.OrderByDescending(x => x.Total).ToList();
+    }
+
     private void UpdateStashes()
     {
-        InvokeAsync(async()=>
+        InvokeAsync(async () =>
         {
             await RetrieveStashes();
             StateHasChanged();

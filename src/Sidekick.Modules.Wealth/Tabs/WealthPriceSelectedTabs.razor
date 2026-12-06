@@ -1,0 +1,78 @@
+﻿@using Microsoft.EntityFrameworkCore
+@using Sidekick.Common.Database
+@using Sidekick.Common.Database.Tables
+@using Sidekick.Common.Settings
+@using Sidekick.Modules.Wealth.Provider
+@using Sidekick.Modules.Wealth.Localization
+
+@if (WealthProvider.Status == WealthRunStatus.Running)
+{
+    <ButtonCustom Class="border border-blue-500 bg-transparent"
+                  Disabled="true">
+        <div class="text-blue-400">@Resources.Running</div>
+    </ButtonCustom>
+}
+else if (WealthProvider.Status == WealthRunStatus.Failed)
+{
+    <ButtonCustom Class="border border-red-500 bg-transparent"
+                  OnClick="WealthProvider.PriceSelectedTabs">
+        <div class="text-red-400">@Resources.Failed</div>
+    </ButtonCustom>
+}
+else if (StashTabs.Count == 0)
+{
+    <ButtonCustom Class="border border-red-500 bg-transparent hover:enabled:bg-red-900">
+        <div class="bg-red-400 rounded-full size-2"></div>
+        <div class="text-red-400">@Resources.No_Tabs_Selected</div>
+    </ButtonCustom>
+}
+else
+{
+    <ButtonPrimary OnClick="WealthProvider.PriceSelectedTabs">@Resources.Price_Selected_Tabs</ButtonPrimary>
+}
+
+@inject IStringLocalizer<WealthResources> Resources
+@inject WealthProvider WealthProvider
+@inject DbContextOptions<SidekickDbContext> DbContextOptions
+@inject ISettingsService SettingsService
+@implements IDisposable
+
+@code {
+
+    private List<WealthStash> StashTabs { get; set; } = [];
+
+    protected override async Task OnInitializedAsync()
+    {
+        WealthProvider.OnStatusChanged += OnStatusChanged;
+        WealthProvider.OnSelectedStashesChanged += OnStatusChanged;
+
+        await UpdateStashTabs();
+        await base.OnInitializedAsync();
+    }
+
+    private async Task UpdateStashTabs()
+    {
+        var leagueId = await SettingsService.GetStringAsync(SettingKeys.LeagueId);
+        await using var dbContext = new SidekickDbContext(DbContextOptions);
+        StashTabs = await dbContext.WealthStashes
+            .AsQueryable()
+            .Where(x => x.League == leagueId && x.Selected)
+            .ToListAsync();
+    }
+
+    private void OnStatusChanged()
+    {
+        InvokeAsync(async () =>
+        {
+            await UpdateStashTabs();
+            StateHasChanged();
+        });
+    }
+
+    public void Dispose()
+    {
+        WealthProvider.OnStatusChanged -= OnStatusChanged;
+        WealthProvider.OnSelectedStashesChanged -= OnStatusChanged;
+    }
+
+}

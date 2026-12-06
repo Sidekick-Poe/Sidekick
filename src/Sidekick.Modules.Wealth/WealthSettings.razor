@@ -1,5 +1,6 @@
 ﻿@using Sidekick.Common.Ui.Popovers
 @using Sidekick.Modules.Wealth.Localization
+@using Sidekick.Modules.Wealth.Provider
 @using Sidekick.Modules.Wealth.Settings
 
 <Popover Placement="TooltipPlacement.Bottom"
@@ -12,12 +13,22 @@
                       Dense="true">
             <ItemTotalMinimumEditor/>
         </FormFieldset>
-
+        <div class="flex items-center gap-2">
+            <ButtonSecondary OnClick="WealthProvider.FetchTabsFromApi">@Resources.Fetch_Tabs</ButtonSecondary>
+            <Tooltip Text="@Resources.Fetch_Tabs_Help"/>
+        </div>
+        <div class="flex items-center gap-2">
+            <ButtonSecondary OnClick="WealthProvider.PriceSelectedTabs">@Resources.Price_Selected_Tabs
+            </ButtonSecondary>
+            <Tooltip
+                Text="@Resources.Price_Selected_Tabs_Help"/>
+        </div>
         <ClearAllData/>
     </ChildContent>
 </Popover>
 
 @inject IStringLocalizer<WealthResources> Resources
+@inject WealthProvider WealthProvider
 
 @code {
     public const int WealthItemTotalMinimum = 1;
