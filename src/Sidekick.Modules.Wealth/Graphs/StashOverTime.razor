@@ -1,0 +1,91 @@
+﻿@using Sidekick.Common.Database
+@using ApexCharts
+@using Microsoft.EntityFrameworkCore
+@using Sidekick.Modules.Wealth.Provider
+@using Sidekick.Common.Settings
+
+@if (Series.Count <= 1) { return;}
+
+<div class="h-8.5 w-16">
+    <ApexChart @ref="Chart"
+               TItem="DataPoint"
+               Options="DataConstants.GetOptions()"
+               Height="@("34px")"
+               Width="@("100%")">
+        <ApexPointSeries TItem="DataPoint"
+                         Items="Series"
+                         SeriesType="SeriesType.Line"
+                         XValue="@(e => e.DateString)"
+                         YValue="@(e => e.Value)"/>
+    </ApexChart>
+</div>
+
+@inject DbContextOptions<SidekickDbContext> DbContextOptions
+@inject ISettingsService SettingsService
+@inject WealthProvider WealthProvider
+@implements IDisposable
+
+@code {
+
+    [CascadingParameter]
+    public WealthView View { get; set; } = null!;
+
+    [Parameter]
+    public required string StashId { get; set; }
+
+    private List<DataPoint> Series { get; } = [];
+
+    private ApexChart<DataPoint>? Chart { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        WealthProvider.OnStashChanged += WealthStashChanged;
+        await LoadData();
+        await base.OnInitializedAsync();
+    }
+
+    private void WealthStashChanged(string? id) => Update();
+
+    private void Update()
+    {
+        _ = InvokeAsync(async () =>
+        {
+            await LoadData();
+            StateHasChanged();
+            if (Chart != null) await Chart.RenderAsync();
+        });
+    }
+
+    private async Task LoadData()
+    {
+        Series.Clear();
+
+        var leagueId = await SettingsService.GetStringAsync(SettingKeys.LeagueId);
+        await using var database = new SidekickDbContext(DbContextOptions);
+        var stash = await database.WealthStashes
+            .Where(x => x.League == leagueId)
+            .Where(x => x.Id == StashId)
+            .Where(x => x.Selected)
+            .FirstOrDefaultAsync();
+        if (stash == null) return;
+
+        var stashSnapshots = await database.WealthStashSnapshots
+            .Where(x => x.StashId == StashId)
+            .ToListAsync();
+
+        foreach (var snapshot in stashSnapshots.GroupBy(x => $"{x.Date.Year}-{x.Date.Month:00}-{x.Date.Day:00} {x.Date.Hour:00}:{x.Date.Minute:00}"))
+        {
+            Series.Add(new DataPoint()
+            {
+                DateString = snapshot.Key,
+                Value = snapshot.Max(row => row.Total)
+            });
+        }
+    }
+
+    public void Dispose()
+    {
+        WealthProvider.OnStashChanged -= WealthStashChanged;
+    }
+
+}

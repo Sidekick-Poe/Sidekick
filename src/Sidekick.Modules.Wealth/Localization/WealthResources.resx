@@ -33,9 +33,6 @@
     <data name="Clear_All_Data_Confirmation" xml:space="preserve">
         <value>This will delete all data from the wealth tracker. Are you sure?</value>
     </data>
-    <data name="Performance_Warning" xml:space="preserve">
-        <value>High tab count may impact performance. Unique items and cluster jewels are not supported.</value>
-    </data>
     <data name="Stash_Tabs" xml:space="preserve">
         <value>Stash Tabs</value>
     </data>
@@ -48,8 +45,8 @@
     <data name="Failed" xml:space="preserve">
         <value>Failed</value>
     </data>
-    <data name="Refresh" xml:space="preserve">
-        <value>Refresh</value>
+    <data name="Price_Selected_Tabs" xml:space="preserve">
+        <value>Refresh Value</value>
     </data>
     <data name="Wealth_Tracker" xml:space="preserve">
         <value>Wealth Tracker</value>
@@ -60,13 +57,28 @@
     <data name="Not_Supported" xml:space="preserve">
         <value>Wealth Tracker is not supported in this version of Sidekick.</value>
     </data>
-    <data name="Tabs_Selected" xml:space="preserve">
-        <value>{0} Tabs Selected</value>
-    </data>
     <data name="No_Tabs_Selected" xml:space="preserve">
         <value>No Tabs Selected</value>
     </data>
-    <data name="Tabs_Selection" xml:space="preserve">
-        <value>Tabs Selection</value>
+    <data name="Fetch_Tabs" xml:space="preserve">
+        <value>Fetch Tabs</value>
+    </data>
+    <data name="Stash_Help" xml:space="preserve">
+        <value>Authenticate above and then hit 'Fetch Tabs' button.</value>
+    </data>
+    <data name="Authenticate_Help" xml:space="preserve">
+        <value>Start by authenticating to use the wealth tracker.</value>
+    </data>
+    <data name="Fetch_Tabs_Help" xml:space="preserve">
+        <value>Fetches your tab list from your account on GGG servers.</value>
+    </data>
+    <data name="Price_Selected_Tabs_Help" xml:space="preserve">
+        <value>Refreshes the value of all selected tabs. High tab count may impact performance. Unique items and cluster jewels are not supported.</value>
+    </data>
+    <data name="Clear_All_Data_Help" xml:space="preserve">
+        <value>Deletes all the current league data so you can start fresh.</value>
+    </data>
+    <data name="Refresh" xml:space="preserve">
+        <value>Refresh</value>
     </data>
 </root>

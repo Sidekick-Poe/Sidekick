@@ -46,7 +46,7 @@
     protected override async Task OnInitializedAsync()
     {
         WealthProvider.OnStashChanged += WealthStashChanged;
-        WealthProvider.OnFilterChanged += Update;
+        WealthProvider.OnSelectedStashesChanged += Update;
         await LoadData();
         await base.OnInitializedAsync();
     }
@@ -116,7 +116,7 @@
     public void Dispose()
     {
         WealthProvider.OnStashChanged -= WealthStashChanged;
-        WealthProvider.OnFilterChanged -= Update;
+        WealthProvider.OnSelectedStashesChanged -= Update;
     }
 
 }

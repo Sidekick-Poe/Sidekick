@@ -3,32 +3,58 @@
 @using Sidekick.Common.Database
 @using Sidekick.Common.Database.Tables
 @using Sidekick.Game.Enums
+@using Sidekick.Modules.Wealth.Components
+@using Sidekick.Modules.Wealth.Graphs
+@using Sidekick.Modules.Wealth.Localization
 @using Sidekick.Modules.Wealth.Provider
 
-<FormCheckbox @key="StashTab.Id"
-              Value="StashTab.Selected"
-              ValueChanged="(v) => Toggle(StashTab, v)">
-    <div class="flex flex-nowrap items-center gap-1 w-full">
-        <div class="size-5 -ml-1">
-            @{
-                var imageUrl = Enum.TryParse<StashType>(StashTab.Type, out var typeEnum) ? typeEnum.FindAttribute<StashTypeImageAttribute>()?.Path : null;
-            }
-            @if (!string.IsNullOrEmpty(imageUrl) && typeEnum.ToString() != imageUrl)
-            {
-                <img alt="icon" src="@imageUrl" class="size-5"/>
-            }
-        </div>
-        <div class="truncate">@StashTab.Name</div>
+<div class="@(StashTab.Selected ? "border-stone-700 border-1 rounded-sm -mx-1 p-1" : "border-transparent border-1")">
+    <div class="flex flex-nowrap items-center gap-2 w-full">
+        <FormCheckbox @key="StashTab.Id"
+                      Value="StashTab.Selected"
+                      ValueChanged="(v) => Toggle(StashTab, v)">
+            <div class="flex flex-nowrap items-center gap-1 w-full ml-1">
+                <div class="size-5 -ml-1">
+                    @{
+                        var imageUrl = Enum.TryParse<StashType>(StashTab.Type, out var typeEnum) ? typeEnum.FindAttribute<StashTypeImageAttribute>()?.Path : null;
+                    }
+                    @if (!string.IsNullOrEmpty(imageUrl) && typeEnum.ToString() != imageUrl)
+                    {
+                        <img alt="icon" src="@Assets[imageUrl]" class="size-5"/>
+                    }
+                </div>
+                <div class="truncate">@StashTab.Name</div>
+            </div>
+        </FormCheckbox>
+
         @if (WealthProvider.PendingStashIds.Contains(StashTab.Id))
         {
             <ProgressSpinner/>
         }
-        <div class="ml-auto text-yellow-600">@StashTab.Total.ToString("N0")</div>
+
+        @if (StashTab.Selected)
+        {
+            <div class="ml-auto">
+                <ButtonSecondary Class="!p-0 text-sm underline"
+                                 OnClick="() => WealthProvider.PriceSpecificTab(StashTab.Id)">@Resources.Refresh</ButtonSecondary>
+            </div>
+        }
     </div>
-</FormCheckbox>
+
+    @if (StashTab.Selected)
+    {
+        <div class="flex items-center gap-2">
+            <StashOverTime StashId="@StashTab.Id"/>
+            <div class="ml-auto">
+                <PriceDisplay Value="@StashTab.Total"/>
+            </div>
+        </div>
+    }
+</div>
 
 @inject DbContextOptions<SidekickDbContext> DbContextOptions
 @inject WealthProvider WealthProvider
+@inject IStringLocalizer<WealthResources> Resources
 @implements IDisposable
 
 @code {
@@ -54,7 +80,7 @@
             await database.SaveChangesAsync();
         }
 
-        WealthProvider.FiltersChanged();
+        WealthProvider.SelectedStashesChanged();
     }
 
     private void WealthOnStashChanged(string? id)
