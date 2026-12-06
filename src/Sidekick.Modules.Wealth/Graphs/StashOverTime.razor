@@ -4,7 +4,7 @@
 @using Sidekick.Modules.Wealth.Provider
 @using Sidekick.Common.Settings
 
-@if (Series.Count <= 1) { return;}
+@if (Series.Count <= 1) { return; }
 
 <div class="h-8.5 w-16">
     <ApexChart @ref="Chart"
@@ -12,11 +12,16 @@
                Options="DataConstants.GetOptions()"
                Height="@("34px")"
                Width="@("100%")">
-        <ApexPointSeries TItem="DataPoint"
-                         Items="Series"
-                         SeriesType="SeriesType.Line"
-                         XValue="@(e => e.DateString)"
-                         YValue="@(e => e.Value)"/>
+        @foreach (var serie in Series)
+        {
+            <ApexPointSeries @key="serie.Name"
+                             TItem="DataPoint"
+                             Items="serie.Points"
+                             Name="@serie.Name"
+                             SeriesType="SeriesType.Line"
+                             XValue="@(e => e.DateString)"
+                             YValue="@(e => e.Value)"/>
+        }
     </ApexChart>
 </div>
 
@@ -33,7 +38,7 @@
     [Parameter]
     public required string StashId { get; set; }
 
-    private List<DataPoint> Series { get; } = [];
+    private List<DataSerie> Series { get; } = [];
 
     private ApexChart<DataPoint>? Chart { get; set; }
 
@@ -72,15 +77,19 @@
         var stashSnapshots = await database.WealthStashSnapshots
             .Where(x => x.StashId == StashId)
             .ToListAsync();
+        if (stashSnapshots.Count == 0) return;
 
-        foreach (var snapshot in stashSnapshots.GroupBy(x => $"{x.Date.Year}-{x.Date.Month:00}-{x.Date.Day:00} {x.Date.Hour:00}:{x.Date.Minute:00}"))
+        Series.Add(new DataSerie()
         {
-            Series.Add(new DataPoint()
-            {
-                DateString = snapshot.Key,
-                Value = snapshot.Max(row => row.Total)
-            });
-        }
+            Name = stash.Name,
+            Points = stashSnapshots.GroupBy(x => $"{x.Date.Year}-{x.Date.Month:00}-{x.Date.Day:00} {x.Date.Hour:00}:{x.Date.Minute:00}")
+                .Select(x => new DataPoint()
+                {
+                    DateString = x.Key,
+                    Value = x.Sum(row => row.Total)
+                })
+                .ToList(),
+        });
     }
 
     public void Dispose()
