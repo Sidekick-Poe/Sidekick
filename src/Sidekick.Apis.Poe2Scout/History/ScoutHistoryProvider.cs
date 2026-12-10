@@ -32,7 +32,7 @@ public class ScoutHistoryProvider(
         if (item.Definition.ScoutItems == null) return [];
 
         // Poe2Scout does not support every league (for example, a new league before Poe2Scout adds it).
-        if (string.IsNullOrEmpty(leagueProvider.Current.ScoutValue))
+        if (string.IsNullOrEmpty(leagueProvider.Current.ScoutLeague?.ShortName))
         {
             logger.LogDebug("The league {League} is not supported by Poe2Scout.", leagueProvider.Current.Id);
             return [];
@@ -82,7 +82,7 @@ public class ScoutHistoryProvider(
             var realm = GetRealm(item);
 
             using var httpClient = GetHttpClient();
-            var json = await httpClient.GetStringAsync($"{ApiBaseUrl}{realm}/Leagues/{leagueProvider.Current.ScoutValue}/Items/{scoutItem.ItemId}/History?logCount=24&referenceCurrency={currency.ApiId}");
+            var json = await httpClient.GetStringAsync($"{ApiBaseUrl}{realm}/Leagues/{leagueProvider.Current.ScoutLeague?.ShortName}/Items/{scoutItem.ItemId}/History?logCount=24&referenceCurrency={currency.ApiId}");
             var result = JsonSerializer.Deserialize<ApiHistoryResult>(json, JsonSerializerOptions);
             if (result == null) return [];
 
