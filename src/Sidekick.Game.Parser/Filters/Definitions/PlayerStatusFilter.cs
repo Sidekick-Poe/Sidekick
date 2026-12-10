@@ -26,9 +26,9 @@ public class PlayerStatusFilterFactory(
             return Task.FromResult<TradeFilter?>(new PlayerStatusFilter()
             {
                 Text = resources.Player_Status,
-                Options = statusFilters.Option.Options
+                Options = statusFilters.Options?
                     .Select(x => new OptionFilter.OptionFilterItem(x.Id, x.Text))
-                    .ToList(),
+                    .ToList() ?? [],
             });
     }
 }
