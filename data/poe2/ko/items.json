@@ -1144,9 +1144,7 @@
       "Metadata/Items/Gem/SupportGemGarukhansResolve"
     ],
     "ninjaExchange": [],
-    "exchangeId": "garukhans-resolve",
     "name": "\uAC00\uB8E8\uCE78\uC758 \uD22C\uC9C0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dhcnVraGFuIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/392773e9fd/Garukhan.png",
     "tradeItems": [
       {
         "type": "\uAC00\uB8E8\uCE78\uC758 \uD22C\uC9C0",
@@ -1263,7 +1261,12 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC00\uC18D\uB41C \uC131\uC7A5",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\uAC00\uC18D\uB41C \uC131\uC7A5",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\uAC00\uC18D\uB41C\\ \uC131\uC7A5(?!\\p{L})"
   },
   {
@@ -1272,12 +1275,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC00\uC18D\uB41C \uC131\uC7A5 II",
-    "tradeItems": [
-      {
-        "type": "\uAC00\uC18D\uB41C \uC131\uC7A5 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC00\uC18D\uB41C\\ \uC131\uC7A5\\ II(?!\\p{L})"
   },
   {
@@ -1410,9 +1408,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyCrownofThorns"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-crown-of-thorns",
     "name": "\uAC00\uC2DC \uC655\uAD00\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uAC00\uC2DC \uC655\uAD00\uC758 \uC720\uC0B0",
@@ -1464,9 +1460,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBramblejack"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-bramblejack",
     "name": "\uAC00\uC2DC\uB098\uBB34 \uAC11\uC637\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uAC00\uC2DC\uB098\uBB34 \uAC11\uC637\uC758 \uC720\uC0B0",
@@ -1508,9 +1502,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBriarpatch"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-briarpatch",
     "name": "\uAC00\uC2DC\uBC2D\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uAC00\uC2DC\uBC2D\uC758 \uC720\uC0B0",
@@ -1538,9 +1530,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBristleboar"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-bristleboar",
     "name": "\uAC00\uC2DC\uD138\uBA67\uB3FC\uC9C0\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uAC00\uC2DC\uD138\uBA67\uB3FC\uC9C0\uC758 \uC720\uC0B0",
@@ -1664,6 +1654,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uAC00\uC9C0\\ \uBED7\uC740\\ \uCC3D(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uAC00\uCC28 \uC5C6\uB294 \uAE30\uC808",
+    "tradeItems": [
+      {
+        "type": "\uAC00\uCC28 \uC5C6\uB294 \uAE30\uC808",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uAC00\uCC28\\ \uC5C6\uB294\\ \uAE30\uC808(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2005,13 +2006,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC10\uC804 \uC804\uB3C4",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uAC10\uC804\\ \uC804\uB3C4(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uAC10\uC804 \uC804\uB3C4 I",
     "tradeItems": [
       {
-        "type": "\uAC10\uC804 \uC804\uB3C4",
+        "type": "\uAC10\uC804 \uC804\uB3C4 I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uAC10\uC804\\ \uC804\uB3C4(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uAC10\uC804\\ \uC804\uB3C4\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2033,12 +2040,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC10\uC804 \uD30C\uC5F4 \uD0C4\uD658",
-    "tradeItems": [
-      {
-        "type": "\uAC10\uC804 \uD30C\uC5F4 \uD0C4\uD658",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC10\uC804\\ \uD30C\uC5F4\\ \uD0C4\uD658(?!\\p{L})"
   },
   {
@@ -2049,6 +2051,17 @@
     "name": "\uAC10\uC804 \uD30C\uC5F4 \uD0C4\uD658 \uC7A5\uC804",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC10\uC804\\ \uD30C\uC5F4\\ \uD0C4\uD658\\ \uC7A5\uC804(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uAC10\uC804 \uD30C\uC5F4 \uD30C\uD3B8",
+    "tradeItems": [
+      {
+        "type": "\uAC10\uC804 \uD30C\uC5F4 \uD30C\uD3B8",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uAC10\uC804\\ \uD30C\uC5F4\\ \uD30C\uD3B8(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2329,12 +2342,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC15\uCCA0\uCF54 \uC7A5\uD654",
-    "tradeItems": [
-      {
-        "type": "\uAC15\uCCA0\uCF54 \uC7A5\uD654",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC15\uCCA0\uCF54\\ \uC7A5\uD654(?!\\p{L})"
   },
   {
@@ -2438,12 +2446,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC15\uD654\uB41C \uC804\uAE30\uBD88\uAF43 I",
-    "tradeItems": [
-      {
-        "type": "\uAC15\uD654\uB41C \uC804\uAE30\uBD88\uAF43 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC15\uD654\uB41C\\ \uC804\uAE30\uBD88\uAF43\\ I(?!\\p{L})"
   },
   {
@@ -2452,12 +2455,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC15\uD654\uB41C \uC804\uAE30\uBD88\uAF43 II",
-    "tradeItems": [
-      {
-        "type": "\uAC15\uD654\uB41C \uC804\uAE30\uBD88\uAF43 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC15\uD654\uB41C\\ \uC804\uAE30\uBD88\uAF43\\ II(?!\\p{L})"
   },
   {
@@ -2839,17 +2837,23 @@
     "typePattern": "(?\u003C!\\p{L})\uAC70\uCE5C\\ \uC22B\uB3CC(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0",
+    "tradeItems": [
+      {
+        "type": "\uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uAC70\uCE68\uC5C6\uB294\\ \uCE58\uBA85\uD0C0(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemInevitableCritical"
     ],
     "ninjaExchange": [],
     "name": "\uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0 I",
-    "tradeItems": [
-      {
-        "type": "\uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC70\uCE68\uC5C6\uB294\\ \uCE58\uBA85\uD0C0\\ I(?!\\p{L})"
   },
   {
@@ -2858,12 +2862,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0 II",
-    "tradeItems": [
-      {
-        "type": "\uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC70\uCE68\uC5C6\uB294\\ \uCE58\uBA85\uD0C0\\ II(?!\\p{L})"
   },
   {
@@ -2913,12 +2912,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAC80 \uCC3D",
-    "tradeItems": [
-      {
-        "type": "\uAC80 \uCC3D",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAC80\\ \uCC3D(?!\\p{L})"
   },
   {
@@ -3022,9 +3016,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBlackbraid"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-blackbraid",
     "name": "\uAC80\uC740\uB048\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uAC80\uC740\uB048\uC758 \uC720\uC0B0",
@@ -3283,17 +3275,34 @@
     "typePattern": "(?\u003C!\\p{L})\uACA9\uBC1C\\ \uBC18\uC9C0(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uACA9\uBC1C \uD3ED\uBC1C",
+    "tradeItems": [
+      {
+        "type": "\uACA9\uBC1C \uD3ED\uBC1C",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACA9\uBC1C\\ \uD3ED\uBC1C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uACA9\uBCC0",
+    "tradeItems": [
+      {
+        "type": "\uACA9\uBCC0",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACA9\uBCC0(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemUpheaval"
     ],
     "ninjaExchange": [],
     "name": "\uACA9\uBCC0 I",
-    "tradeItems": [
-      {
-        "type": "\uACA9\uBCC0 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACA9\uBCC0\\ I(?!\\p{L})"
   },
   {
@@ -3302,12 +3311,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uACA9\uBCC0 II",
-    "tradeItems": [
-      {
-        "type": "\uACA9\uBCC0 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACA9\uBCC0\\ II(?!\\p{L})"
   },
   {
@@ -3360,6 +3364,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uACA9\uBD84\uC758\\ \uBD80\uC801(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uACA9\uC2EC\uD55C \uACE0\uD1B5",
+    "tradeItems": [
+      {
+        "type": "\uACA9\uC2EC\uD55C \uACE0\uD1B5",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACA9\uC2EC\uD55C\\ \uACE0\uD1B5(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -3970,12 +3985,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uACC4\uBABD\uC758 \uB85C\uBE0C",
-    "tradeItems": [
-      {
-        "type": "\uACC4\uBABD\uC758 \uB85C\uBE0C",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACC4\uBABD\uC758\\ \uB85C\uBE0C(?!\\p{L})"
   },
   {
@@ -4072,6 +4082,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uACC4\uCE35\uD654\uB41C\\ \uD0C0\uC9C0(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uACC4\uD68D\uC801\uC778 \uD0C4\uC57D \uBCF4\uC874",
+    "tradeItems": [
+      {
+        "type": "\uACC4\uD68D\uC801\uC778 \uD0C4\uC57D \uBCF4\uC874",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACC4\uD68D\uC801\uC778\\ \uD0C4\uC57D\\ \uBCF4\uC874(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -4200,12 +4221,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uACE0\uB300 \uB300\uCE7C\uB0A0",
-    "tradeItems": [
-      {
-        "type": "\uACE0\uB300 \uB300\uCE7C\uB0A0",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACE0\uB300\\ \uB300\uCE7C\uB0A0(?!\\p{L})"
   },
   {
@@ -4811,9 +4827,7 @@
       "Metadata/Items/Gem/SupportGemSeraphsHeart"
     ],
     "ninjaExchange": [],
-    "exchangeId": "seraphs-heart",
     "name": "\uACE0\uC704 \uCC9C\uC0AC\uC758 \uC2EC\uC7A5",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NlcmFwaHNIZWFydCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b24b182f0b/SeraphsHeart.png",
     "tradeItems": [
       {
         "type": "\uACE0\uC704 \uCC9C\uC0AC\uC758 \uC2EC\uC7A5",
@@ -4823,17 +4837,23 @@
     "typePattern": "(?\u003C!\\p{L})\uACE0\uC704\\ \uCC9C\uC0AC\uC758\\ \uC2EC\uC7A5(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uACE0\uC815",
+    "tradeItems": [
+      {
+        "type": "\uACE0\uC815",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACE0\uC815(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemPin"
     ],
     "ninjaExchange": [],
     "name": "\uACE0\uC815 I",
-    "tradeItems": [
-      {
-        "type": "\uACE0\uC815 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACE0\uC815\\ I(?!\\p{L})"
   },
   {
@@ -5035,12 +5055,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uACE0\uD1B5 \uACA9\uD654 III",
-    "tradeItems": [
-      {
-        "type": "\uACE0\uD1B5 \uACA9\uD654 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACE0\uD1B5\\ \uACA9\uD654\\ III(?!\\p{L})"
   },
   {
@@ -5100,15 +5115,8 @@
       "Metadata/Items/SoulCores/RuneOfTheAncients16"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rune-of-acrobatics",
     "name": "\uACE1\uC608\uC758 \uB8EC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRWFybHlNeXRoaWNSdW5lMyIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/88b5625697/EarlyMythicRune3.png",
-    "tradeItems": [
-      {
-        "type": "\uACE1\uC608\uC758 \uB8EC",
-        "cat": "currency"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACE1\uC608\uC758\\ \uB8EC(?!\\p{L})"
   },
   {
@@ -5200,6 +5208,17 @@
     "name": "\uACF5\uACBD\uBC1B\uB294 \uC678\uD22C",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACF5\uACBD\uBC1B\uB294\\ \uC678\uD22C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uACF5\uACF5\uC5F0\uD55C \uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0",
+    "tradeItems": [
+      {
+        "type": "\uACF5\uACF5\uC5F0\uD55C \uAC70\uCE68\uC5C6\uB294 \uCE58\uBA85\uD0C0",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACF5\uACF5\uC5F0\uD55C\\ \uAC70\uCE68\uC5C6\uB294\\ \uCE58\uBA85\uD0C0(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -5455,6 +5474,17 @@
     "typePattern": "(?\u003C!\\p{L})\uACFC\uAC70\uC758\\ \uC870\uAC01(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uACFC\uC2DC\uC6A9 \uC7A5\uAC80",
+    "tradeItems": [
+      {
+        "type": "\uACFC\uC2DC\uC6A9 \uC7A5\uAC80",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACFC\uC2DC\uC6A9\\ \uC7A5\uAC80(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemOverabundance"
     ],
@@ -5492,17 +5522,23 @@
     "typePattern": "(?\u003C!\\p{L})\uACFC\uC789\\ III(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uACFC\uC99D\uD3ED",
+    "tradeItems": [
+      {
+        "type": "\uACFC\uC99D\uD3ED",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uACFC\uC99D\uD3ED(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemOvercharge"
     ],
     "ninjaExchange": [],
     "name": "\uACFC\uCDA9\uC804",
-    "tradeItems": [
-      {
-        "type": "\uACFC\uCDA9\uC804",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uACFC\uCDA9\uC804(?!\\p{L})"
   },
   {
@@ -5526,9 +5562,7 @@
       "Metadata/Items/Gem/SupportGemGuatelitzi"
     ],
     "ninjaExchange": [],
-    "exchangeId": "guatelitzis-ablation",
     "name": "\uACFC\uD154\uB9AC\uCE58\uC758 \uC0AD\uB9C8",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0d1YXRlbGl0emkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8ea2f0077d/Guatelitzi.png",
     "tradeItems": [
       {
         "type": "\uACFC\uD154\uB9AC\uCE58\uC758 \uC0AD\uB9C8",
@@ -6225,9 +6259,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyLegionstride"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-legionstride",
     "name": "\uAD70\uB2E8\uC758 \uBCF4\uC870\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uAD70\uB2E8\uC758 \uBCF4\uC870\uC758 \uC720\uC0B0",
@@ -6364,12 +6396,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAD74\uC808 III",
-    "tradeItems": [
-      {
-        "type": "\uAD74\uC808 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAD74\uC808\\ III(?!\\p{L})"
   },
   {
@@ -6527,9 +6554,7 @@
       "Metadata/Items/Gem/SupportGemBreachlordsAmalgam"
     ],
     "ninjaExchange": [],
-    "exchangeId": "breachlords-amalgam",
     "name": "\uADE0\uC5F4 \uAD70\uC8FC\uC758 \uC735\uD569\uCCB4",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzQW1hbGdhbSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/bdbefcb65b/BreachlordsAmalgam.png",
     "tradeItems": [
       {
         "type": "\uADE0\uC5F4 \uAD70\uC8FC\uC758 \uC735\uD569\uCCB4",
@@ -6543,9 +6568,7 @@
       "Metadata/Items/Gem/SupportGemBreachlordsRift"
     ],
     "ninjaExchange": [],
-    "exchangeId": "breachlords-rift",
     "name": "\uADE0\uC5F4 \uAD70\uC8FC\uC758 \uD2C8\uC0C8",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzUmVtb3JzZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6a18a03016/BreachlordsRemorse.png",
     "tradeItems": [
       {
         "type": "\uADE0\uC5F4 \uAD70\uC8FC\uC758 \uD2C8\uC0C8",
@@ -6644,9 +6667,7 @@
       "Metadata/Items/Gem/SupportGemHerDeclaration"
     ],
     "ninjaExchange": [],
-    "exchangeId": "her-declaration",
     "name": "\uADF8\uB140\uC758 \uC120\uC5B8",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNEZWNsYXJhdGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b3b8f71aec/MothersDeclaration.png",
     "tradeItems": [
       {
         "type": "\uADF8\uB140\uC758 \uC120\uC5B8",
@@ -6838,6 +6859,17 @@
     "name": "\uADF9\uC7A5 \uBCC0\uC7A5 \uB3C4\uAD6C",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uADF9\uC7A5\\ \uBCC0\uC7A5\\ \uB3C4\uAD6C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uADF9\uC9C0 \uC804\uAE30\uBD88\uAF43",
+    "tradeItems": [
+      {
+        "type": "\uADF9\uC9C0 \uC804\uAE30\uBD88\uAF43",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uADF9\uC9C0\\ \uC804\uAE30\uBD88\uAF43(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -7486,6 +7518,17 @@
     "typePattern": "(?\u003C!\\p{L})\uAE30\uC220\uC790\uC758\\ \uD30C\uD3B8(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uAE30\uC2B5 \uACF5\uACA9",
+    "tradeItems": [
+      {
+        "type": "\uAE30\uC2B5 \uACF5\uACA9",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uAE30\uC2B5\\ \uACF5\uACA9(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Rings/FourRingB3"
     ],
@@ -7604,12 +7647,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uAE30\uC808 III",
-    "tradeItems": [
-      {
-        "type": "\uAE30\uC808 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uAE30\uC808\\ III(?!\\p{L})"
   },
   {
@@ -7841,6 +7879,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uAE34\uC694\uD55C\\ \uC2DC\uAE30(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
+    "tradeItems": [
+      {
+        "type": "\uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uAE43\uD138\\ \uB2EC\uB9B0\\ \uBAA8\uC790(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -8123,9 +8172,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheVileKnight"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-vile-knight",
     "name": "\uB054\uCC0D\uD55C \uAE30\uC0AC\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB054\uCC0D\uD55C \uAE30\uC0AC\uC758 \uC720\uC0B0",
@@ -8754,13 +8801,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uB0B4\uAD6C\uB3C4",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uB0B4\uAD6C\uB3C4(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB0B4\uAD6C\uB3C4 I",
     "tradeItems": [
       {
-        "type": "\uB0B4\uAD6C\uB3C4",
+        "type": "\uB0B4\uAD6C\uB3C4 I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uB0B4\uAD6C\uB3C4(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uB0B4\uAD6C\uB3C4\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -8768,12 +8821,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB0C9\uAE30 \uAD00\uD1B5",
-    "tradeItems": [
-      {
-        "type": "\uB0C9\uAE30 \uAD00\uD1B5",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB0C9\uAE30\\ \uAD00\uD1B5(?!\\p{L})"
   },
   {
@@ -8877,12 +8925,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB113\uC740\uB0A0 \uB300\uAC80",
-    "tradeItems": [
-      {
-        "type": "\uB113\uC740\uB0A0 \uB300\uAC80",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB113\uC740\uB0A0\\ \uB300\uAC80(?!\\p{L})"
   },
   {
@@ -9325,6 +9368,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB204\uBE44\\ \uC870\uB07C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB208\uBD80\uC2E0 \uD6A8\uB825",
+    "tradeItems": [
+      {
+        "type": "\uB208\uBD80\uC2E0 \uD6A8\uB825",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB208\uBD80\uC2E0\\ \uD6A8\uB825(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemEncumbrance"
     ],
@@ -9414,9 +9468,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyWulfsbane"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-wulfsbane",
     "name": "\uB291\uB300\uC758 \uCC9C\uC801\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB291\uB300\uC758 \uCC9C\uC801\uC758 \uC720\uC0B0",
@@ -9467,9 +9519,7 @@
       "Metadata/Items/Gem/SupportGemDaressosPassion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "daressos-passion",
     "name": "\uB2E4\uB808\uC18C\uC758 \uC5F4\uC815",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEYXJlc3NvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/31805870df/LineageDaresso.png",
     "tradeItems": [
       {
         "type": "\uB2E4\uB808\uC18C\uC758 \uC5F4\uC815",
@@ -9520,9 +9570,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDionadair"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-dionadair",
     "name": "\uB2E4\uC774\uC624\uB098\uB370\uC5B4\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB2E4\uC774\uC624\uB098\uB370\uC5B4\uC758 \uC720\uC0B0",
@@ -9747,6 +9795,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB2E8\uC9C0\\ \uC720\uBB3C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB2E8\uCE35 \uC9C0\uB300",
+    "tradeItems": [
+      {
+        "type": "\uB2E8\uCE35 \uC9C0\uB300",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB2E8\uCE35\\ \uC9C0\uB300(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -10336,9 +10395,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBushwhack"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-bushwhack",
     "name": "\uB364\uBD88 \uB9E4\uBCF5\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB364\uBD88 \uB9E4\uBCF5\uC758 \uC720\uC0B0",
@@ -10807,9 +10864,7 @@
       "Metadata/Items/Gem/SupportGemPietysMercy"
     ],
     "ninjaExchange": [],
-    "exchangeId": "dominus-grasp",
     "name": "\uB3C4\uBBF8\uB204\uC2A4\uC758 \uC7A5\uC545",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZXJjeSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38123ca95d/LineageMercy.png",
     "tradeItems": [
       {
         "type": "\uB3C4\uBBF8\uB204\uC2A4\uC758 \uC7A5\uC545",
@@ -10963,9 +11018,7 @@
       "Metadata/Items/Gem/SupportGemDoedresUndoing"
     ],
     "ninjaExchange": [],
-    "exchangeId": "doedres-undoing",
     "name": "\uB3C4\uC774\uB4DC\uB9AC\uC758 \uD30C\uBA78",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEb2VkcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/83dad35313/LineageDoedre.png",
     "tradeItems": [
       {
         "type": "\uB3C4\uC774\uB4DC\uB9AC\uC758 \uD30C\uBA78",
@@ -11151,12 +11204,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB3CC \uB300\uAC80",
-    "tradeItems": [
-      {
-        "type": "\uB3CC \uB300\uAC80",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB3CC\\ \uB300\uAC80(?!\\p{L})"
   },
   {
@@ -11256,6 +11304,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB3CC\uAC1C\uBC14\uB78C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
+    "tradeItems": [
+      {
+        "type": "\uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB3CC\uAE30\\ \uD314\uBCF4\uD638\uAD6C(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "snap"
     ],
@@ -11341,12 +11400,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB3D9\uACB0\uAC08\uB798",
-    "tradeItems": [
-      {
-        "type": "\uB3D9\uACB0\uAC08\uB798",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB3D9\uACB0\uAC08\uB798(?!\\p{L})"
   },
   {
@@ -11442,9 +11496,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyHoghunt"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-hoghunt",
     "name": "\uB3FC\uC9C0\uC0AC\uB0E5\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB3FC\uC9C0\uC0AC\uB0E5\uC758 \uC720\uC0B0",
@@ -11509,9 +11561,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDunkelhalt"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-dunkelhalt",
     "name": "\uB465\uCF08\uD560\uD2B8\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB465\uCF08\uD560\uD2B8\uC758 \uC720\uC0B0",
@@ -11643,9 +11693,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTwistedEmpyrean"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-twisted-empyrean",
     "name": "\uB4A4\uD2C0\uB9B0 \uCC9C\uACF5\uC778\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB4A4\uD2C0\uB9B0 \uCC9C\uACF5\uC778\uC758 \uC720\uC0B0",
@@ -11726,9 +11774,7 @@
       "Metadata/Items/Gem/SupportGemDiallasDesire"
     ],
     "ninjaExchange": [],
-    "exchangeId": "diallas-desire",
     "name": "\uB514\uC54C\uB77C\uC758 \uAC08\uB9DD",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0RpYWxsYSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1b959c86b4/Dialla.png",
     "tradeItems": [
       {
         "type": "\uB514\uC54C\uB77C\uC758 \uAC08\uB9DD",
@@ -11764,6 +11810,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB54B\uC740\\ \uC218\uAC11(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+    "tradeItems": [
+      {
+        "type": "\uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB5A0\uB3CC\uC774\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -11888,9 +11945,7 @@
       "Metadata/Items/Gem/SupportGemRakiatasFlow"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rakiatas-flow",
     "name": "\uB77C\uD0A4\uC544\uD0C0\uC758 \uD750\uB984",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Jha2lhdGEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20a70b7bd3/Rakiata.png",
     "tradeItems": [
       {
         "type": "\uB77C\uD0A4\uC544\uD0C0\uC758 \uD750\uB984",
@@ -11904,9 +11959,7 @@
       "Metadata/Items/Gem/SupportGemCombatReload"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rathas-assault",
     "name": "\uB77C\uD0C0\uC758 \uACF5\uACA9",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F6YWRpYW4iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a77457eef2/Azadian.png",
     "tradeItems": [
       {
         "type": "\uB77C\uD0C0\uC758 \uACF5\uACA9",
@@ -11992,9 +12045,7 @@
       "Metadata/Items/Gem/SupportGemRomirasRequital"
     ],
     "ninjaExchange": [],
-    "exchangeId": "romiras-requital",
     "name": "\uB85C\uBBF8\uB77C\uC758 \uBCF4\uB2F5",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VSb21pcmEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/62c07d95f0/LineageRomira.png",
     "tradeItems": [
       {
         "type": "\uB85C\uBBF8\uB77C\uC758 \uBCF4\uB2F5",
@@ -12036,16 +12087,20 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyRondeldeEzo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-rondel-de-ezo",
     "name": "\uB860\uB378 \uB370 \uC5D0\uC18C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uB860\uB378\\ \uB370\\ \uC5D0\uC18C\uC758\\ \uC720\uC0B0(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB860\uB378 \uB4DC \uC5D0\uC870\uC758 \uC720\uC0B0",
     "tradeItems": [
       {
-        "type": "\uB860\uB378 \uB370 \uC5D0\uC18C\uC758 \uC720\uC0B0",
+        "type": "\uB860\uB378 \uB4DC \uC5D0\uC870\uC758 \uC720\uC0B0",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uB860\uB378\\ \uB370\\ \uC5D0\uC18C\uC758\\ \uC720\uC0B0(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uB860\uB378\\ \uB4DC\\ \uC5D0\uC870\uC758\\ \uC720\uC0B0(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -12206,6 +12261,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB8EC\\ \uC1E0\uC2A4\uB791(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB8EC \uC544\uBC84\uC9C0\uC758 \uB208\uC758 \uC720\uC0B0",
+    "tradeItems": [
+      {
+        "type": "\uB8EC \uC544\uBC84\uC9C0\uC758 \uB208\uC758 \uC720\uC0B0",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\\ \uC544\uBC84\uC9C0\uC758\\ \uB208\uC758\\ \uC720\uC0B0(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt3Verisium9"
     ],
@@ -12268,9 +12334,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyRuneseekersCall"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-runeseekers-call",
     "name": "\uB8EC \uD0D0\uAD6C\uC790\uC758 \uC18C\uBA85\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uB8EC \uD0D0\uAD6C\uC790\uC758 \uC18C\uBA85\uC758 \uC720\uC0B0",
@@ -12588,12 +12652,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uBCBC\uB9BC \uAC15\uCCA0\uCF54 \uC7A5\uD654",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uBCBC\uB9BC \uAC15\uCCA0\uCF54 \uC7A5\uD654",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uAC15\uCCA0\uCF54\\ \uC7A5\uD654(?!\\p{L})"
   },
   {
@@ -14114,6 +14173,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uB3CC\\ \uD749\uAC11(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uBCBC\uB9BC \uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uBCBC\uB9BC \uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uB3CC\uAE30\\ \uD314\uBCF4\uD638\uAD6C(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Verisium"
     ],
@@ -14196,6 +14266,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uB4DC\uB8E8\uC774\uB4DC\\ \uC9D1\uC911\uAD6C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uBCBC\uB9BC \uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uBCBC\uB9BC \uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uB5A0\uB3CC\uC774\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -14834,12 +14915,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uBCBC\uB9BC \uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uBCBC\uB9BC \uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uBC29\uB791\uC790\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
   },
   {
@@ -15019,6 +15095,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uBC88\uCA4D\uC774\uB294\\ \uC7A5\uD654(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uBCBC\uB9BC \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uBCBC\uB9BC \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uBC8C\uCC44\uBAA9\\ \uB300\uACE4\uBD09(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -16202,12 +16289,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uBCBC\uB9BC \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uBCBC\uB9BC \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uBCBC\uB9BC\\ \uC4F0\uB7EC\uC9C4\\ \uB300\uACE4\uBD09(?!\\p{L})"
   },
   {
@@ -19140,12 +19222,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uC219\uB828 \uAC00\uC2DC \uD314\uBCF4\uD638\uAD6C",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uC219\uB828 \uAC00\uC2DC \uD314\uBCF4\uD638\uAD6C",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uAC00\uC2DC\\ \uD314\uBCF4\uD638\uAD6C(?!\\p{L})"
   },
   {
@@ -19331,12 +19408,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uC219\uB828 \uACC4\uBABD\uC758 \uB85C\uBE0C",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uC219\uB828 \uACC4\uBABD\uC758 \uB85C\uBE0C",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uACC4\uBABD\uC758\\ \uB85C\uBE0C(?!\\p{L})"
   },
   {
@@ -19553,6 +19625,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uAE34\\ \uC721\uCC99\uBD09(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uAE43\uD138\\ \uB2EC\uB9B0\\ \uBAA8\uC790(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -19925,6 +20008,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uB3CC\\ \uAC01\uBC18(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uB3CC\uAE30\\ \uD314\uBCF4\uD638\uAD6C(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetDexInt3VerisiumUnique1"
     ],
@@ -19953,6 +20047,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uB450\uD53C\uC218\uC9D1\uAC00\uC758\\ \uC7AC\uD0B7(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uB5A0\uB3CC\uC774\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStr4VerisiumUnique1"
     ],
@@ -19960,6 +20065,17 @@
     "name": "\uB8EC\uC219\uB828 \uB808\uC774\uB354 \uD310\uAE08 \uAC11\uC637",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uB808\uC774\uB354\\ \uD310\uAE08\\ \uAC11\uC637(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uB808\uC774\uC2A4 \uB450\uAC74",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uB808\uC774\uC2A4 \uB450\uAC74",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uB808\uC774\uC2A4\\ \uB450\uAC74(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -20210,12 +20326,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uC219\uB828 \uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uC219\uB828 \uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uBC29\uB791\uC790\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
   },
   {
@@ -20287,6 +20398,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uBC84\uBA54\uC77C\\ \uAD00(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uBC8C\uCC44\uBAA9\\ \uB300\uACE4\uBD09(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -20455,6 +20577,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uBD80\uC871\\ \uAC00\uBA74(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uBE44\uC804 \uC758\uBCF5",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uBE44\uC804 \uC758\uBCF5",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uBE44\uC804\\ \uC758\uBCF5(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -20870,12 +21003,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uC219\uB828 \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uC219\uB828 \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uC4F0\uB7EC\uC9C4\\ \uB300\uACE4\uBD09(?!\\p{L})"
   },
   {
@@ -21299,12 +21427,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uBAA8\uC790(?!\\p{L})"
   },
   {
@@ -21313,12 +21436,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uC870\uB07C(?!\\p{L})"
   },
   {
@@ -21879,6 +21997,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uCD08\uC2B9\uB2EC\\ \uD0C0\uC9C0(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uCE58\uC7A5\uB41C \uC678\uD22C",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uCE58\uC7A5\uB41C \uC678\uD22C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uCE58\uC7A5\uB41C\\ \uC678\uD22C(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyInt6VerisiumUnique1"
     ],
@@ -22016,12 +22145,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB8EC\uC219\uB828 \uD310\uAE08 \uC758\uBCF5",
-    "tradeItems": [
-      {
-        "type": "\uB8EC\uC219\uB828 \uD310\uAE08 \uC758\uBCF5",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uD310\uAE08\\ \uC758\uBCF5(?!\\p{L})"
   },
   {
@@ -22065,6 +22189,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uD3A0\uD2B8\\ \uBAA8\uC790(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uD559\uC790\uC758 \uC758\uBCF5",
+    "tradeItems": [
+      {
+        "type": "\uB8EC\uC219\uB828 \uD559\uC790\uC758 \uC758\uBCF5",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uD559\uC790\uC758\\ \uC758\uBCF5(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -22275,9 +22410,7 @@
       "Metadata/Items/Gem/SupportGemRigwaldsFerocity"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rigwalds-ferocity",
     "name": "\uB9AC\uADF8\uC6D4\uB4DC\uC758 \uD749\uD3EC\uD568",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1JpZ3dhbGQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a053a2b077/Rigwald.png",
     "tradeItems": [
       {
         "type": "\uB9AC\uADF8\uC6D4\uB4DC\uC758 \uD749\uD3EC\uD568",
@@ -22783,7 +22916,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel2"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-2",
     "name": "\uB9C8\uC11D\uD559 \uC720\uB3D9\uCCB4 (2\uB808\uBCA8)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB9C8\uC11D\uD559\\ \uC720\uB3D9\uCCB4\\ \\(2\uB808\uBCA8\\)(?!\\p{L})"
@@ -22793,7 +22925,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel3"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-3",
     "name": "\uB9C8\uC11D\uD559 \uC720\uB3D9\uCCB4 (3\uB808\uBCA8)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB9C8\uC11D\uD559\\ \uC720\uB3D9\uCCB4\\ \\(3\uB808\uBCA8\\)(?!\\p{L})"
@@ -22803,7 +22934,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel4"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-4",
     "name": "\uB9C8\uC11D\uD559 \uC720\uB3D9\uCCB4 (4\uB808\uBCA8)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB9C8\uC11D\uD559\\ \uC720\uB3D9\uCCB4\\ \\(4\uB808\uBCA8\\)(?!\\p{L})"
@@ -22813,7 +22943,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel5"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-5",
     "name": "\uB9C8\uC11D\uD559 \uC720\uB3D9\uCCB4 (5\uB808\uBCA8)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB9C8\uC11D\uD559\\ \uC720\uB3D9\uCCB4\\ \\(5\uB808\uBCA8\\)(?!\\p{L})"
@@ -22823,7 +22952,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel6"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-6",
     "name": "\uB9C8\uC11D\uD559 \uC720\uB3D9\uCCB4 (6\uB808\uBCA8)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB9C8\uC11D\uD559\\ \uC720\uB3D9\uCCB4\\ \\(6\uB808\uBCA8\\)(?!\\p{L})"
@@ -22833,7 +22961,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel7"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-7",
     "name": "\uB9C8\uC11D\uD559 \uC720\uB3D9\uCCB4 (7\uB808\uBCA8)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB9C8\uC11D\uD559\\ \uC720\uB3D9\uCCB4\\ \\(7\uB808\uBCA8\\)(?!\\p{L})"
@@ -23025,6 +23152,17 @@
     "typePattern": "(?\u003C!\\p{L})\uB9CC\uB144\uC124\\ \uC9C0\uD321\uC774(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uB9CC\uC5F0\uD55C \uBD88\uACBD",
+    "tradeItems": [
+      {
+        "type": "\uB9CC\uC5F0\uD55C \uBD88\uACBD",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uB9CC\uC5F0\uD55C\\ \uBD88\uACBD(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand1"
     ],
@@ -23152,12 +23290,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uB9E4\uBCF5",
-    "tradeItems": [
-      {
-        "type": "\uB9E4\uBCF5",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uB9E4\uBCF5(?!\\p{L})"
   },
   {
@@ -23376,9 +23509,7 @@
       "Metadata/Items/Gem/SupportGemMedvedsFelling"
     ],
     "ninjaExchange": [],
-    "exchangeId": "medveds-felling",
     "name": "\uBA54\uB4DC\uBCA0\uB4DC\uC758 \uC0B4\uC0C1",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01lZHZlZHNGZWxsaW5nIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4c502b452/MedvedsFelling.png",
     "tradeItems": [
       {
         "type": "\uBA54\uB4DC\uBCA0\uB4DC\uC758 \uC0B4\uC0C1",
@@ -23425,12 +23556,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uBA54\uC11C",
-    "tradeItems": [
-      {
-        "type": "\uBA54\uC11C",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBA54\uC11C(?!\\p{L})"
   },
   {
@@ -23828,9 +23954,7 @@
       "Metadata/Items/Gem/SupportGemMorganasTempest"
     ],
     "ninjaExchange": [],
-    "exchangeId": "morganas-tempest",
     "name": "\uBAA8\uB974\uAC00\uB098\uC758 \uD3ED\uD48D",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcmdhbmFzVGVtcGVzdCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/55ddb1bfc8/MorganasTempest.png",
     "tradeItems": [
       {
         "type": "\uBAA8\uB974\uAC00\uB098\uC758 \uD3ED\uD48D",
@@ -23844,9 +23968,7 @@
       "Metadata/Items/Gem/SupportGemMorrigansInsight"
     ],
     "ninjaExchange": [],
-    "exchangeId": "m\u00F3rrigans-insight",
     "name": "\uBAA8\uB9AC\uAC74\uC758 \uD1B5\uCC30",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcnJpZ2Fuc1JlZnVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38291028f0/MorrigansRefuge.png",
     "tradeItems": [
       {
         "type": "\uBAA8\uB9AC\uAC74\uC758 \uD1B5\uCC30",
@@ -23977,6 +24099,17 @@
     "typePattern": "(?\u003C!\\p{L})\uBAA9\uC804\\ II(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uBAAC\uD0C4\uD14C",
+    "tradeItems": [
+      {
+        "type": "\uBAAC\uD0C4\uD14C",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBAAC\uD0C4\uD14C(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "gathering_storm"
     ],
@@ -24089,9 +24222,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyMj\u00F6lner"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-mj\u00F6lner",
     "name": "\uBB20\uB2C8\uB974\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBB20\uB2C8\uB974\uC758 \uC720\uC0B0",
@@ -24127,6 +24258,28 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uBB34\uAC70\uC6B4\\ \uC655\uAD00(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uBB34\uAC70\uC6B4 \uD22C\uC0AC\uCCB4 I",
+    "tradeItems": [
+      {
+        "type": "\uBB34\uAC70\uC6B4 \uD22C\uC0AC\uCCB4 I",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBB34\uAC70\uC6B4\\ \uD22C\uC0AC\uCCB4\\ I(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uBB34\uAC70\uC6B4 \uD22C\uC0AC\uCCB4 II",
+    "tradeItems": [
+      {
+        "type": "\uBB34\uAC70\uC6B4 \uD22C\uC0AC\uCCB4 II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBB34\uAC70\uC6B4\\ \uD22C\uC0AC\uCCB4\\ II(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -24376,9 +24529,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheKnight-errant"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-knight-errant",
     "name": "\uBB34\uC0AC \uC218\uD589 \uAE30\uC0AC\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBB34\uC0AC \uC218\uD589 \uAE30\uC0AC\uC758 \uC720\uC0B0",
@@ -24701,6 +24852,17 @@
     "name": "\uBB34\uC791\uC704 \uD65C",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBB34\uC791\uC704\\ \uD65C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uBB34\uC7A5 \uC7A5\uAC80",
+    "tradeItems": [
+      {
+        "type": "\uBB34\uC7A5 \uC7A5\uAC80",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBB34\uC7A5\\ \uC7A5\uAC80(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -25698,9 +25860,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheSmilingKnight"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-smiling-knight",
     "name": "\uBBF8\uC18C \uC9D3\uB294 \uAE30\uC0AC\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBBF8\uC18C \uC9D3\uB294 \uAE30\uC0AC\uC758 \uC720\uC0B0",
@@ -25853,9 +26013,7 @@
       "Metadata/Items/Gem/SupportGemVarashtasBlessing"
     ],
     "ninjaExchange": [],
-    "exchangeId": "varashtas-blessing",
     "name": "\uBC14\uB77C\uC2DC\uD0C0\uC758 \uCD95\uBCF5",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEamlubiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/62882cee00/LineageDjinn.png",
     "tradeItems": [
       {
         "type": "\uBC14\uB77C\uC2DC\uD0C0\uC758 \uCD95\uBCF5",
@@ -25973,6 +26131,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uBC14\uB9AC\uC0C8\uC778\uC758\\ \uC6B0\uC0C1(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uBC14\uC2A4\uD0C0\uB4DC",
+    "tradeItems": [
+      {
+        "type": "\uBC14\uC2A4\uD0C0\uB4DC",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBC14\uC2A4\uD0C0\uB4DC(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -26517,9 +26686,7 @@
       "Metadata/Items/Gems/SupportGemVilentasPropulsion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "vilentas-propulsion",
     "name": "\uBC14\uC77C\uB80C\uD0C0\uC758 \uCD94\uC9C4",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VWaWxlbnRhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/abda900f3c/LineageVilenta.png",
     "tradeItems": [
       {
         "type": "\uBC14\uC77C\uB80C\uD0C0\uC758 \uCD94\uC9C4",
@@ -26533,9 +26700,7 @@
       "Metadata/Items/Gems/SupportGemBhatairsVengeance"
     ],
     "ninjaExchange": [],
-    "exchangeId": "bhatairs-vengeance",
     "name": "\uBC14\uD0C0\uC774\uB974\uC758 \uBCF5\uC218",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NoYXR0ZXJlZEZhbmciLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ed794a9e4b/ShatteredFang.png",
     "tradeItems": [
       {
         "type": "\uBC14\uD0C0\uC774\uB974\uC758 \uBCF5\uC218",
@@ -26900,9 +27065,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyWanderlust"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-wanderlust",
     "name": "\uBC29\uB791\uBCBD\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBC29\uB791\uBCBD\uC758 \uC720\uC0B0",
@@ -27089,17 +27252,23 @@
     "typePattern": "(?\u003C!\\p{L})\uBC29\uC5B4\uAD6C\\ \uCCA0\uAC70\uC790\\ II(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uBC29\uC5B4\uAD6C \uD30C\uAD34",
+    "tradeItems": [
+      {
+        "type": "\uBC29\uC5B4\uAD6C \uD30C\uAD34",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBC29\uC5B4\uAD6C\\ \uD30C\uAD34(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemSplinter"
     ],
     "ninjaExchange": [],
     "name": "\uBC29\uC5B4\uAD6C \uD30C\uAD34 I",
-    "tradeItems": [
-      {
-        "type": "\uBC29\uC5B4\uAD6C \uD30C\uAD34 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBC29\uC5B4\uAD6C\\ \uD30C\uAD34\\ I(?!\\p{L})"
   },
   {
@@ -27538,12 +27707,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uBC88\uAC1C \uAD00\uD1B5",
-    "tradeItems": [
-      {
-        "type": "\uBC88\uAC1C \uAD00\uD1B5",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBC88\uAC1C\\ \uAD00\uD1B5(?!\\p{L})"
   },
   {
@@ -27733,6 +27897,17 @@
     "typePattern": "(?\u003C!\\p{L})\uBC88\uCA4D\uC774\uB294\\ \uCCA0\uD1F4(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
+    "tradeItems": [
+      {
+        "type": "\uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBC8C\uCC44\uBAA9\\ \uB300\uACE4\uBD09(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemConcentratedEffect"
     ],
@@ -27908,7 +28083,6 @@
       "Metadata/Items/Currency/CurrencyVerisiumMetalBreach1"
     ],
     "ninjaExchange": [],
-    "exchangeId": "mutated-verisium",
     "name": "\uBCC0\uC885 \uBCA0\uB9AC\uC2DC\uC6C0",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBCC0\uC885\\ \uBCA0\uB9AC\uC2DC\uC6C0(?!\\p{L})"
@@ -27963,6 +28137,17 @@
     "name": "\uBCC0\uD654\uC758 \uD30C\uD3B8",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBCC0\uD654\uC758\\ \uD30C\uD3B8(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uBCC0\uD654\uD558\uB294 \uBE60\uB978 \uC2DC\uC804",
+    "tradeItems": [
+      {
+        "type": "\uBCC0\uD654\uD558\uB294 \uBE60\uB978 \uC2DC\uC804",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBCC0\uD654\uD558\uB294\\ \uBE60\uB978\\ \uC2DC\uC804(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -28136,9 +28321,7 @@
       "Metadata/Items/Gem/SupportGemVoranasSiege"
     ],
     "ninjaExchange": [],
-    "exchangeId": "voranas-siege",
     "name": "\uBCF4\uB77C\uB098\uC758 \uACF5\uC131",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZvcmFuYXNTaWVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c3df9f3c9a/VoranasSiege.png",
     "tradeItems": [
       {
         "type": "\uBCF4\uB77C\uB098\uC758 \uACF5\uC131",
@@ -28380,9 +28563,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheSentry"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-sentry",
     "name": "\uBCF4\uCD08\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBCF4\uCD08\uC758 \uC720\uC0B0",
@@ -28646,9 +28827,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAshrend"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-ashrend",
     "name": "\uBD80\uC11C\uC9C4 \uC7BF\uB354\uBBF8\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBD80\uC11C\uC9C4 \uC7BF\uB354\uBBF8\uC758 \uC720\uC0B0",
@@ -28834,6 +29013,17 @@
     "typePattern": "(?\u003C!\\p{L})\uBD80\uC871\\ \uD65C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uBD80\uC871\uC7A5 \uAC80",
+    "tradeItems": [
+      {
+        "type": "\uBD80\uC871\uC7A5 \uAC80",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBD80\uC871\uC7A5\\ \uAC80(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "corpse_cloud",
       "corpse_cloud_triggered"
@@ -28969,9 +29159,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyNorthpaw"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-northpaw",
     "name": "\uBD81\uBC29\uBC1C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBD81\uBC29\uBC1C\uC758 \uC720\uC0B0",
@@ -29267,17 +29455,23 @@
     "typePattern": "(?\u003C!\\p{L})\uBD88\uAC00\uCD09(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uBD88\uACBD",
+    "tradeItems": [
+      {
+        "type": "\uBD88\uACBD",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBD88\uACBD(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemProfanity"
     ],
     "ninjaExchange": [],
     "name": "\uBD88\uACBD I",
-    "tradeItems": [
-      {
-        "type": "\uBD88\uACBD I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBD88\uACBD\\ I(?!\\p{L})"
   },
   {
@@ -29286,13 +29480,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uBD88\uACBD II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uBD88\uACBD\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uBD88\uAE38\uD55C \uC131\uC7A5",
     "tradeItems": [
       {
-        "type": "\uBD88\uACBD II",
+        "type": "\uBD88\uAE38\uD55C \uC131\uC7A5",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uBD88\uACBD\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uBD88\uAE38\uD55C\\ \uC131\uC7A5(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -29325,13 +29525,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uBD88\uB09C \uC9D1 \uBD80\uCC44\uC9C8",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uBD88\uB09C\\ \uC9D1\\ \uBD80\uCC44\uC9C8(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uBD88\uB09C \uC9D1 \uBD80\uCC44\uC9C8 I",
     "tradeItems": [
       {
-        "type": "\uBD88\uB09C \uC9D1 \uBD80\uCC44\uC9C8",
+        "type": "\uBD88\uB09C \uC9D1 \uBD80\uCC44\uC9C8 I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uBD88\uB09C\\ \uC9D1\\ \uBD80\uCC44\uC9C8(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uBD88\uB09C\\ \uC9D1\\ \uBD80\uCC44\uC9C8\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -29530,9 +29736,7 @@
       "Metadata/Items/Gems/SupportGemBrutusBrain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "brutus-brain",
     "name": "\uBE0C\uB8E8\uD22C\uC2A4\uC758 \uB450\uB1CC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZWF0c2hpZWxkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/115edf7e2f/LineageMeatshield.png",
     "tradeItems": [
       {
         "type": "\uBE0C\uB8E8\uD22C\uC2A4\uC758 \uB450\uB1CC",
@@ -29546,9 +29750,7 @@
       "Metadata/Items/Gem/SupportGemVruunsAftermath"
     ],
     "ninjaExchange": [],
-    "exchangeId": "vruuns-aftermath",
     "name": "\uBE0C\uB8EC\uC758 \uC5EC\uD30C",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc0FmdGVybWF0aCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/209e0d5270/VruunsAftermath.png",
     "tradeItems": [
       {
         "type": "\uBE0C\uB8EC\uC758 \uC5EC\uD30C",
@@ -29562,9 +29764,7 @@
       "Metadata/Items/Gem/SupportGemVruunsInevitability"
     ],
     "ninjaExchange": [],
-    "exchangeId": "vruuns-inevitability",
     "name": "\uBE0C\uB8EC\uC758 \uD544\uC5F0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc1NwaWtlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/13d2115682/VruunsSpike.png",
     "tradeItems": [
       {
         "type": "\uBE0C\uB8EC\uC758 \uD544\uC5F0",
@@ -29574,13 +29774,22 @@
     "typePattern": "(?\u003C!\\p{L})\uBE0C\uB8EC\uC758\\ \uD544\uC5F0(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uBE0C\uB9B0\uB374\uC758 \uBFD4\uC758 \uC720\uC0B0",
+    "tradeItems": [
+      {
+        "type": "\uBE0C\uB9B0\uB374\uC758 \uBFD4\uC758 \uC720\uC0B0",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uBE0C\uB9B0\uB374\uC758\\ \uBFD4\uC758\\ \uC720\uC0B0(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBrynhandsMark"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-brynhands-mark",
     "name": "\uBE0C\uB9B0\uD578\uB4DC\uC758 \uC9D5\uD45C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uBE0C\uB9B0\uD578\uB4DC\uC758 \uC9D5\uD45C\uC758 \uC720\uC0B0",
@@ -29725,12 +29934,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uBE44\uC804 \uB0A0\uBD99\uC774",
-    "tradeItems": [
-      {
-        "type": "\uBE44\uC804 \uB0A0\uBD99\uC774",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBE44\uC804\\ \uB0A0\uBD99\uC774(?!\\p{L})"
   },
   {
@@ -29753,7 +29957,12 @@
     ],
     "ninjaExchange": [],
     "name": "\uBE44\uC804 \uC758\uBCF5",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\uBE44\uC804 \uC758\uBCF5",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\uBE44\uC804\\ \uC758\uBCF5(?!\\p{L})"
   },
   {
@@ -29895,15 +30104,8 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyHornsofBynden"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-horns-of-bynden",
     "name": "\uBE48\uB374\uC758 \uBFD4\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-    "tradeItems": [
-      {
-        "type": "\uBE48\uB374\uC758 \uBFD4\uC758 \uC720\uC0B0",
-        "cat": "currency"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBE48\uB374\uC758\\ \uBFD4\uC758\\ \uC720\uC0B0(?!\\p{L})"
   },
   {
@@ -30114,12 +30316,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uBE60\uB978 \uACF5\uACA9 III",
-    "tradeItems": [
-      {
-        "type": "\uBE60\uB978 \uACF5\uACA9 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBE60\uB978\\ \uACF5\uACA9\\ III(?!\\p{L})"
   },
   {
@@ -30170,12 +30367,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uBE60\uB978 \uC2DC\uC804 III",
-    "tradeItems": [
-      {
-        "type": "\uBE60\uB978 \uC2DC\uC804 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uBE60\uB978\\ \uC2DC\uC804\\ III(?!\\p{L})"
   },
   {
@@ -31179,13 +31371,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uC0B4\uC544 \uC788\uB294 \uBC88\uAC1C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uC0B4\uC544\\ \uC788\uB294\\ \uBC88\uAC1C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC0B4\uC544 \uC788\uB294 \uBC88\uAC1C I",
     "tradeItems": [
       {
-        "type": "\uC0B4\uC544 \uC788\uB294 \uBC88\uAC1C",
+        "type": "\uC0B4\uC544 \uC788\uB294 \uBC88\uAC1C I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uC0B4\uC544\\ \uC788\uB294\\ \uBC88\uAC1C(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC0B4\uC544\\ \uC788\uB294\\ \uBC88\uAC1C\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -31234,6 +31432,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC0B4\uC544\uC788\uB294\\ \uD3ED\uD0C4(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC0B4\uC721 \uCE7C\uB0A0",
+    "tradeItems": [
+      {
+        "type": "\uC0B4\uC721 \uCE7C\uB0A0",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC0B4\uC721\\ \uCE7C\uB0A0(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemBitingFrost"
     ],
@@ -31267,13 +31476,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uC0B4\uC778\uC758 \uC804\uC728",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uC0B4\uC778\uC758\\ \uC804\uC728(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC0B4\uC778\uC758 \uC804\uC728 I",
     "tradeItems": [
       {
-        "type": "\uC0B4\uC778\uC758 \uC804\uC728",
+        "type": "\uC0B4\uC778\uC758 \uC804\uC728 I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uC0B4\uC778\uC758\\ \uC804\uC728(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC0B4\uC778\uC758\\ \uC804\uC728\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -32111,17 +32326,23 @@
     "typePattern": "(?\u003C!\\p{L})\uC0C1\uD615\\ \uBB38\uC790\\ \uD654\uC11D(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC0C8 \uD0C4\uCC3D",
+    "tradeItems": [
+      {
+        "type": "\uC0C8 \uD0C4\uCC3D",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC0C8\\ \uD0C4\uCC3D(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemFreshClip"
     ],
     "ninjaExchange": [],
     "name": "\uC0C8 \uD0C4\uCC3D I",
-    "tradeItems": [
-      {
-        "type": "\uC0C8 \uD0C4\uCC3D I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC0C8\\ \uD0C4\uCC3D\\ I(?!\\p{L})"
   },
   {
@@ -32130,12 +32351,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC0C8 \uD0C4\uCC3D II",
-    "tradeItems": [
-      {
-        "type": "\uC0C8 \uD0C4\uCC3D II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC0C8\\ \uD0C4\uCC3D\\ II(?!\\p{L})"
   },
   {
@@ -32409,9 +32625,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyLifesprig"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-lifesprig",
     "name": "\uC0DD\uBA85\uC758 \uAC00\uC9C0\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC0DD\uBA85\uC758 \uAC00\uC9C0\uC758 \uC720\uC0B0",
@@ -32753,6 +32967,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC120\uB300\uC758\\ \uC804\uC0AC\\ \uD1A0\uD15C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC120\uB300\uC758 \uD06C\uB808\uC13C\uB3C4",
+    "tradeItems": [
+      {
+        "type": "\uC120\uB300\uC758 \uD06C\uB808\uC13C\uB3C4",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC120\uB300\uC758\\ \uD06C\uB808\uC13C\uB3C4(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetInt8Endgame"
     ],
@@ -33079,6 +33304,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC131\uC2A4\uB7EC\uC6B4\\ \uC9D1\uC911\uAD6C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC131\uC5ED \uCE7C\uB0A0",
+    "tradeItems": [
+      {
+        "type": "\uC131\uC5ED \uCE7C\uB0A0",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC131\uC5ED\\ \uCE7C\uB0A0(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyExtractOil"
     ],
@@ -33174,9 +33410,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacySerlesGrit"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-serles-grit",
     "name": "\uC138\uB97C\uC758 \uADFC\uC131\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC138\uB97C\uC758 \uADFC\uC131\uC758 \uC720\uC0B0",
@@ -34270,6 +34504,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC21C\uC218\uC758\\ \uC804\uB839(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC21C\uC218\uD55C \uC794\uC778\uC131",
+    "tradeItems": [
+      {
+        "type": "\uC21C\uC218\uD55C \uC794\uC778\uC131",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC21C\uC218\uD55C\\ \uC794\uC778\uC131(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4Cruel"
     ],
@@ -34378,9 +34623,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacySvalinn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-svalinn",
     "name": "\uC2A4\uBC1C\uB9B0\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC2A4\uBC1C\uB9B0\uC758 \uC720\uC0B0",
@@ -34408,9 +34651,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyStarkonjasHead"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-starkonjas-head",
     "name": "\uC2A4\uD0C0\uCF58\uC790\uC758 \uBA38\uB9AC\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC2A4\uD0C0\uCF58\uC790\uC758 \uBA38\uB9AC\uC758 \uC720\uC0B0",
@@ -34424,9 +34665,7 @@
       "Metadata/Items/Gem/SupportGemStyrnsMountain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "styrns-mountain",
     "name": "\uC2A4\uD2F0\uB978\uC758 \uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2564cea11c/KnightsLegacy.png",
     "tradeItems": [
       {
         "type": "\uC2A4\uD2F0\uB978\uC758 \uC0B0",
@@ -34440,7 +34679,6 @@
       "Metadata/Items/Gem/SupportGemKnightsAnthem"
     ],
     "ninjaExchange": [],
-    "exchangeId": "styrns-anthem",
     "name": "\uC2A4\uD2F0\uB978\uC758 \uCC2C\uAC00",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC2A4\uD2F0\uB978\uC758\\ \uCC2C\uAC00(?!\\p{L})"
@@ -34450,9 +34688,7 @@
       "Metadata/Items/Gem/SupportGemStyrnsFerocity"
     ],
     "ninjaExchange": [],
-    "exchangeId": "styrns-ferocity",
     "name": "\uC2A4\uD2F0\uB978\uC758 \uD749\uD3EC\uD568",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNGZXJvY2l0eSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e015819246/KnightsFerocity.png",
     "tradeItems": [
       {
         "type": "\uC2A4\uD2F0\uB978\uC758 \uD749\uD3EC\uD568",
@@ -34633,9 +34869,7 @@
       "Metadata/Items/Gem/SupportGemWildshardsThree"
     ],
     "ninjaExchange": [],
-    "exchangeId": "siones-temper",
     "name": "\uC2DC\uC628\uC758 \uC131\uBBF8",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dpbGRzaGFyZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6d700adf17/Wildshards.png",
     "tradeItems": [
       {
         "type": "\uC2DC\uC628\uC758 \uC131\uBBF8",
@@ -34658,7 +34892,6 @@
       "Metadata/Items/Currency/CurrencyVerisiumMetalKalguur1"
     ],
     "ninjaExchange": [],
-    "exchangeId": "founders-verisium",
     "name": "\uC2DC\uC870\uC758 \uBCA0\uB9AC\uC2DC\uC6C0",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC2DC\uC870\uC758\\ \uBCA0\uB9AC\uC2DC\uC6C0(?!\\p{L})"
@@ -34855,12 +35088,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC2E0\uAE30\uB8E8 \uAD81\uC218",
-    "tradeItems": [
-      {
-        "type": "\uC2E0\uAE30\uB8E8 \uAD81\uC218",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC2E0\uAE30\uB8E8\\ \uAD81\uC218(?!\\p{L})"
   },
   {
@@ -35168,6 +35396,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC2E0\uC18D\uD55C\\ \uC0AC\uACA9\\ \uC7A5\uC804(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC2E0\uC18D\uD55C \uD0C4\uCC3D",
+    "tradeItems": [
+      {
+        "type": "\uC2E0\uC18D\uD55C \uD0C4\uCC3D",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC2E0\uC18D\uD55C\\ \uD0C4\uCC3D(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemDeliberation"
     ],
@@ -35201,12 +35440,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC2E4\uBA85 I",
-    "tradeItems": [
-      {
-        "type": "\uC2E4\uBA85 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC2E4\uBA85\\ I(?!\\p{L})"
   },
   {
@@ -35215,12 +35449,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC2E4\uBA85 II",
-    "tradeItems": [
-      {
-        "type": "\uC2E4\uBA85 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC2E4\uBA85\\ II(?!\\p{L})"
   },
   {
@@ -35233,17 +35462,23 @@
     "typePattern": "(?\u003C!\\p{L})\uC2E4\uBC84\\ \uCF54\uC778(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC2E4\uC804 \uB9C8\uBC95",
+    "tradeItems": [
+      {
+        "type": "\uC2E4\uC804 \uB9C8\uBC95",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC2E4\uC804\\ \uB9C8\uBC95(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemPracticalMagic"
     ],
     "ninjaExchange": [],
     "name": "\uC2E4\uC804 \uB9C8\uBC95 I",
-    "tradeItems": [
-      {
-        "type": "\uC2E4\uC804 \uB9C8\uBC95 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC2E4\uC804\\ \uB9C8\uBC95\\ I(?!\\p{L})"
   },
   {
@@ -35780,13 +36015,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uC4F0\uB7EC\uC9C4\\ \uB300\uACE4\uBD09(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC52C\uC758 \uD55C\uD0C4",
     "tradeItems": [
       {
-        "type": "\uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
-        "cat": "weapon"
+        "type": "\uC52C\uC758 \uD55C\uD0C4",
+        "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uC4F0\uB7EC\uC9C4\\ \uB300\uACE4\uBD09(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC52C\uC758\\ \uD55C\uD0C4(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -35831,9 +36072,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAdoniasEgo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-adonias-ego",
     "name": "\uC544\uB3C4\uB2C8\uC544\uC758 \uC790\uC544\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC544\uB3C4\uB2C8\uC544\uC758 \uC790\uC544\uC758 \uC720\uC0B0",
@@ -35847,9 +36086,7 @@
       "Metadata/Items/Gem/SupportGemArakaalisLust"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arakaalis-lust",
     "name": "\uC544\uB77C\uCE7C\uB9AC\uC758 \uC695\uB9DD",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmFrYWFsaSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/be37cb2c77/LineageArakaali.png",
     "tradeItems": [
       {
         "type": "\uC544\uB77C\uCE7C\uB9AC\uC758 \uC695\uB9DD",
@@ -35962,12 +36199,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC544\uB8E1 \uC721\uCC99\uBD09",
-    "tradeItems": [
-      {
-        "type": "\uC544\uB8E1 \uC721\uCC99\uBD09",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC544\uB8E1\\ \uC721\uCC99\uBD09(?!\\p{L})"
   },
   {
@@ -35975,9 +36207,7 @@
       "Metadata/Items/Gem/SupportGemAmmoConservationFour"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arjuns-medal",
     "name": "\uC544\uB974\uC900\uC758 \uBA54\uB2EC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FtbW9Db25zZXJ2YXRpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8220863d61/AmmoConservation.png",
     "tradeItems": [
       {
         "type": "\uC544\uB974\uC900\uC758 \uBA54\uB2EC",
@@ -36014,9 +36244,7 @@
       "Metadata/Items/Gem/SupportGemAmanamusTithe"
     ],
     "ninjaExchange": [],
-    "exchangeId": "amanamus-tithe",
     "name": "\uC544\uB9C8\uB098\uBB34\uC758 \uC2ED\uC77C\uC870",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBbWFuYW11Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/715766340e/LineageAmanamu.png",
     "tradeItems": [
       {
         "type": "\uC544\uB9C8\uB098\uBB34\uC758 \uC2ED\uC77C\uC870",
@@ -36046,9 +36274,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAmorMandragora"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-amor-mandragora",
     "name": "\uC544\uBAA8\uB974 \uB9CC\uB4DC\uB77C\uACE0\uB77C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC544\uBAA8\uB974 \uB9CC\uB4DC\uB77C\uACE0\uB77C\uC758 \uC720\uC0B0",
@@ -36096,9 +36322,7 @@
       "Metadata/Items/Gems/SupportGemEinharsBeastrite"
     ],
     "ninjaExchange": [],
-    "exchangeId": "einhars-beastrite",
     "name": "\uC544\uC778\uD558\uB974\uC758 \uC57C\uC218\uC758\uC2DD",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFaW5oYXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/aec9088873/LineageEinhar.png",
     "tradeItems": [
       {
         "type": "\uC544\uC778\uD558\uB974\uC758 \uC57C\uC218\uC758\uC2DD",
@@ -36112,9 +36336,7 @@
       "Metadata/Items/Gems/SupportGemAilithLineage"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ailiths-chimes",
     "name": "\uC544\uC77C\uB9AC\uD2B8\uC758 \uC885",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vbmFzdGljIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/795375ce2d/Monastic.png",
     "tradeItems": [
       {
         "type": "\uC544\uC77C\uB9AC\uD2B8\uC758 \uC885",
@@ -36245,9 +36467,7 @@
       "Metadata/Items/Gems/SupportGemAtaluiBloodletting"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ataluis-bloodletting",
     "name": "\uC544\uD0C8\uB8E8\uC774\uC758 \uC0AC\uD608",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VMaWZldGFwIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4d9a20ab28/LineageLifetap.png",
     "tradeItems": [
       {
         "type": "\uC544\uD0C8\uB8E8\uC774\uC758 \uC0AC\uD608",
@@ -36347,9 +36567,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacySpitefulFloret"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-spiteful-floret",
     "name": "\uC545\uC758\uC5D0 \uCC2C \uC18C\uD654\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC545\uC758\uC5D0 \uCC2C \uC18C\uD654\uC758 \uC720\uC0B0",
@@ -36377,9 +36595,7 @@
       "Metadata/Items/Gems/SupportGemAhnsCitadel"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ahns-citadel",
     "name": "\uC548\uC758 \uC131\uCC44",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBaG5DaGlzZWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5e34f72a34/LineageAhnChisel.png",
     "tradeItems": [
       {
         "type": "\uC548\uC758 \uC131\uCC44",
@@ -36539,9 +36755,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAlkemEira"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-alkem-eira",
     "name": "\uC54C\uCF10 \uC5D0\uC774\uB77C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC54C\uCF10 \uC5D0\uC774\uB77C\uC758 \uC720\uC0B0",
@@ -36556,13 +36770,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uC554\uBE0C\uB85C\uC2DC\uC544",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uC554\uBE0C\uB85C\uC2DC\uC544(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC554\uBE0C\uB85C\uC2DC\uC544 I",
     "tradeItems": [
       {
-        "type": "\uC554\uBE0C\uB85C\uC2DC\uC544",
+        "type": "\uC554\uBE0C\uB85C\uC2DC\uC544 I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uC554\uBE0C\uB85C\uC2DC\uC544(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC554\uBE0C\uB85C\uC2DC\uC544\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -36705,9 +36925,7 @@
       "Metadata/Items/Gem/SupportGemAtzirisAllure"
     ],
     "ninjaExchange": [],
-    "exchangeId": "atziris-allure",
     "name": "\uC557\uC9C0\uB9AC\uC758 \uB9E4\uD639",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBdHppcmkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/422053dc32/LineageAtziri.png",
     "tradeItems": [
       {
         "type": "\uC557\uC9C0\uB9AC\uC758 \uB9E4\uD639",
@@ -36739,9 +36957,7 @@
       "Metadata/Items/Gem/SupportGemAtzirisCommunion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "atziris-communion",
     "name": "\uC557\uC9C0\uB9AC\uC758 \uC131\uCC2C\uC2DD",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUNvbW11bmlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/10509800d7/AtziriCommunion.png",
     "tradeItems": [
       {
         "type": "\uC557\uC9C0\uB9AC\uC758 \uC131\uCC2C\uC2DD",
@@ -36771,9 +36987,7 @@
       "Metadata/Items/Gem/SupportGemAtzirisImpatience"
     ],
     "ninjaExchange": [],
-    "exchangeId": "atziris-impatience",
     "name": "\uC557\uC9C0\uB9AC\uC758 \uC870\uBC14\uC2EC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUltcGF0aWVuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9598c10260/AtziriImpatience.png",
     "tradeItems": [
       {
         "type": "\uC557\uC9C0\uB9AC\uC758 \uC870\uBC14\uC2EC",
@@ -37066,6 +37280,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC57D\uC810\\ \uC774\uC6A9(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC57D\uC810 \uCC3E\uAE30",
+    "tradeItems": [
+      {
+        "type": "\uC57D\uC810 \uCC3E\uAE30",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC57D\uC810\\ \uCC3E\uAE30(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemHerbalism"
     ],
@@ -37159,9 +37384,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyCandlemaker"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-candlemaker",
     "name": "\uC591\uCD08 \uC81C\uC791\uC790\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC591\uCD08 \uC81C\uC791\uC790\uC758 \uC720\uC0B0",
@@ -37250,12 +37473,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC5B4\uB460\uC758 \uCE7C\uB0A0",
-    "tradeItems": [
-      {
-        "type": "\uC5B4\uB460\uC758 \uCE7C\uB0A0",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC5B4\uB460\uC758\\ \uCE7C\uB0A0(?!\\p{L})"
   },
   {
@@ -37264,12 +37482,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC5B5\uC81C\uC790",
-    "tradeItems": [
-      {
-        "type": "\uC5B5\uC81C\uC790",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC5B5\uC81C\uC790(?!\\p{L})"
   },
   {
@@ -37749,9 +37962,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEdyrnsTusks"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-edyrns-tusks",
     "name": "\uC5D0\uB514\uB978\uC758 \uC5C4\uB2C8\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC5D0\uB514\uB978\uC758 \uC5C4\uB2C8\uC758 \uC720\uC0B0",
@@ -37781,9 +37992,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEriansCobble"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-erians-cobble",
     "name": "\uC5D0\uB9AC\uC548\uC758 \uC218\uC120\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC5D0\uB9AC\uC548\uC758 \uC218\uC120\uC758 \uC720\uC0B0",
@@ -37844,9 +38053,7 @@
       "Metadata/Items/Gem/SupportGemEshsRadiance"
     ],
     "ninjaExchange": [],
-    "exchangeId": "eshs-radiance",
     "name": "\uC5D0\uC26C\uC758 \uAD11\uD718",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFc2giLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2bdbf8be07/LineageEsh.png",
     "tradeItems": [
       {
         "type": "\uC5D0\uC26C\uC758 \uAD11\uD718",
@@ -37869,9 +38076,7 @@
       "Metadata/Items/Gem/SupportGemEshsProwess"
     ],
     "ninjaExchange": [],
-    "exchangeId": "eshs-prowess",
     "name": "\uC5D0\uC26C\uC758 \uAE30\uB7C9",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0VzaHNQcm93ZXNzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5deb667226/EshsProwess.png",
     "tradeItems": [
       {
         "type": "\uC5D0\uC26C\uC758 \uAE30\uB7C9",
@@ -37992,9 +38197,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEzomytePeak"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-ezomyte-peak",
     "name": "\uC5D0\uC870\uBBF8\uC5B4\uC758 \uBA74\uAC11\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC5D0\uC870\uBBF8\uC5B4\uC758 \uBA74\uAC11\uC758 \uC720\uC0B0",
@@ -38128,9 +38331,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyFoxshade"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-foxshade",
     "name": "\uC5EC\uC6B0 \uADF8\uB9BC\uC790\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC5EC\uC6B0 \uADF8\uB9BC\uC790\uC758 \uC720\uC0B0",
@@ -38659,6 +38860,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC601\uAC10\\ \uB8EC(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC601\uAC81\uC758 \uC721\uCC99\uBD09",
+    "tradeItems": [
+      {
+        "type": "\uC601\uAC81\uC758 \uC721\uCC99\uBD09",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC601\uAC81\uC758\\ \uC721\uCC99\uBD09(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStr13"
     ],
@@ -38821,12 +39033,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC601\uC6D0\uD55C \uD654\uC5FC III",
-    "tradeItems": [
-      {
-        "type": "\uC601\uC6D0\uD55C \uD654\uC5FC III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC601\uC6D0\uD55C\\ \uD654\uC5FC\\ III(?!\\p{L})"
   },
   {
@@ -38953,12 +39160,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC608\uB9AC\uD55C \uB300\uAC80",
-    "tradeItems": [
-      {
-        "type": "\uC608\uB9AC\uD55C \uB300\uAC80",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC608\uB9AC\uD55C\\ \uB300\uAC80(?!\\p{L})"
   },
   {
@@ -38985,13 +39187,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uC608\uBCF5 \uC7A5\uAC80",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uC608\uBCF5\\ \uC7A5\uAC80(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC608\uC18D",
     "tradeItems": [
       {
-        "type": "\uC608\uBCF5 \uC7A5\uAC80",
-        "cat": "weapon"
+        "type": "\uC608\uC18D",
+        "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uC608\uBCF5\\ \uC7A5\uAC80(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC608\uC18D(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -39166,9 +39374,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyObernsBastion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-oberns-bastion",
     "name": "\uC624\uBCA0\uB978\uC758 \uBCF4\uB8E8\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC624\uBCA0\uB978\uC758 \uBCF4\uB8E8\uC758 \uC720\uC0B0",
@@ -39198,9 +39404,7 @@
       "Metadata/Items/Gems/SupportGemOisinsOath"
     ],
     "ninjaExchange": [],
-    "exchangeId": "oisins-oath",
     "name": "\uC624\uC774\uC2E0\uC758 \uC11C\uC57D",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dhbGtlcm9mdGhlV2lsZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/50c27082f9/WalkeroftheWilds.png",
     "tradeItems": [
       {
         "type": "\uC624\uC774\uC2E0\uC758 \uC11C\uC57D",
@@ -39289,9 +39493,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyOlrovasara"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-olrovasara",
     "name": "\uC62C\uB85C\uBC14\uC0AC\uB77C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC62C\uB85C\uBC14\uC0AC\uB77C\uC758 \uC720\uC0B0",
@@ -39321,9 +39523,7 @@
       "Metadata/Items/Gems/SupportOlrothsConviction"
     ],
     "ninjaExchange": [],
-    "exchangeId": "olroths-conviction",
     "name": "\uC62C\uB85C\uC2A4\uC758 \uC2E0\uB150",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNDb252aWN0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1c1940061e/OlrothsConviction.png",
     "tradeItems": [
       {
         "type": "\uC62C\uB85C\uC2A4\uC758 \uC2E0\uB150",
@@ -39353,9 +39553,7 @@
       "Metadata/Items/Gems/SupportGemOlrothsHubris"
     ],
     "ninjaExchange": [],
-    "exchangeId": "olroths-hubris",
     "name": "\uC62C\uB85C\uC2A4\uC758 \uC624\uB9CC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNIdWJyaXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/60d750261f/OlrothsHubris.png",
     "tradeItems": [
       {
         "type": "\uC62C\uB85C\uC2A4\uC758 \uC624\uB9CC",
@@ -40244,9 +40442,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyKingsguard"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-kingsguard",
     "name": "\uC655\uC758 \uBCF4\uD638\uAD6C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC655\uC758 \uBCF4\uD638\uAD6C\uC758 \uC720\uC0B0",
@@ -40274,9 +40470,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBrainRattler"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-brain-rattler",
     "name": "\uC694\uB3D9\uCE58\uB294 \uB450\uB1CC\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC694\uB3D9\uCE58\uB294 \uB450\uB1CC\uC758 \uC720\uC0B0",
@@ -40399,17 +40593,23 @@
     "typePattern": "(?\u003C!\\p{L})\uC694\uC9C0\uBD80\uB3D9\\ II(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC694\uCCA0 \uC9C0\uB300",
+    "tradeItems": [
+      {
+        "type": "\uC694\uCCA0 \uC9C0\uB300",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC694\uCCA0\\ \uC9C0\uB300(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemJaggedGround"
     ],
     "ninjaExchange": [],
     "name": "\uC694\uCCA0 \uC9C0\uB300 I",
-    "tradeItems": [
-      {
-        "type": "\uC694\uCCA0 \uC9C0\uB300 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC694\uCCA0\\ \uC9C0\uB300\\ I(?!\\p{L})"
   },
   {
@@ -40418,12 +40618,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC694\uCCA0 \uC9C0\uB300 II",
-    "tradeItems": [
-      {
-        "type": "\uC694\uCCA0 \uC9C0\uB300 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC694\uCCA0\\ \uC9C0\uB300\\ II(?!\\p{L})"
   },
   {
@@ -40627,9 +40822,7 @@
       "Metadata/Items/Gems/SupportGemUruksSmelting"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uruks-smelting",
     "name": "\uC6B0\uB8E8\uD06C\uC758 \uC81C\uB828",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcm1vdXJCcmVhayIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/821e3c1334/LineageArmourBreak.png",
     "tradeItems": [
       {
         "type": "\uC6B0\uB8E8\uD06C\uC758 \uC81C\uB828",
@@ -41042,9 +41235,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsConstellation"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-constellation",
     "name": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uBCC4\uC790\uB9AC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1VodHJlZHNDb25zdGVsbGF0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/feb7bc09b0/UhtredsConstellation.png",
     "tradeItems": [
       {
         "type": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uBCC4\uC790\uB9AC",
@@ -41106,9 +41297,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsRite"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-rite",
     "name": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uC758\uB840",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1V0aHJlZHNDaGFsaWNlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/484fb5bdbb/UthredsChalice.png",
     "tradeItems": [
       {
         "type": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uC758\uB840",
@@ -41122,9 +41311,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsAugury"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-augury",
     "name": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uC810\uC220",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRHcmVhdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/207f49bf94/LineageUhtredGreater.png",
     "tradeItems": [
       {
         "type": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uC810\uC220",
@@ -41138,9 +41325,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsOmen"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-omen",
     "name": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uC9D5\uC870",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRTdGFuZGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e603483a5/LineageUhtredStandard.png",
     "tradeItems": [
       {
         "type": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uC9D5\uC870",
@@ -41154,9 +41339,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsExodus"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-exodus",
     "name": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uD0C8\uCD9C",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRMZXNzZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b286006915/LineageUhtredLesser.png",
     "tradeItems": [
       {
         "type": "\uC6B0\uD2B8\uB808\uB4DC\uC758 \uD0C8\uCD9C",
@@ -41272,9 +41455,7 @@
       "Metadata/Items/Gem/SupportGemUulNetolsEmbrace"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uul-netols-embrace",
     "name": "\uC6B8\uB124\uD1A8\uC758 \uD3EC\uC639",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVdWxOZXRvbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/751151f142/LineageUulNetol.png",
     "tradeItems": [
       {
         "type": "\uC6B8\uB124\uD1A8\uC758 \uD3EC\uC639",
@@ -41418,6 +41599,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC6D0\uAE30\\ \uD68C\uBCF5\uC758\\ \uC9D5\uC870(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC6D0\uC18C \uAD00\uD1B5",
+    "tradeItems": [
+      {
+        "type": "\uC6D0\uC18C \uAD00\uD1B5",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC6D0\uC18C\\ \uAD00\uD1B5(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "elemental_invocation",
       "Metadata/Items/Gem/SkillGemElementalInvocation"
@@ -41481,12 +41673,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC6D0\uC18C \uBCD1\uAE30 III",
-    "tradeItems": [
-      {
-        "type": "\uC6D0\uC18C \uBCD1\uAE30 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC6D0\uC18C\\ \uBCD1\uAE30\\ III(?!\\p{L})"
   },
   {
@@ -41639,9 +41826,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyElevore"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-elevore",
     "name": "\uC6D0\uC18C\uD3EC\uC2DD\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC6D0\uC18C\uD3EC\uC2DD\uC758 \uC720\uC0B0",
@@ -41758,13 +41943,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uC6D0\uD638 \uC7A5\uAC80",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uC6D0\uD638\\ \uC7A5\uAC80(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC6D0\uD638 \uCE7C\uB0A0",
     "tradeItems": [
       {
-        "type": "\uC6D0\uD638 \uC7A5\uAC80",
+        "type": "\uC6D0\uD638 \uCE7C\uB0A0",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uC6D0\uD638\\ \uC7A5\uAC80(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC6D0\uD638\\ \uCE7C\uB0A0(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -42544,6 +42735,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC758\uBB38\uC758\\ \uB9AC\uADF8\uC2A4\uD1A4(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC758\uC2DD \uAC80",
+    "tradeItems": [
+      {
+        "type": "\uC758\uC2DD \uAC80",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC758\uC2DD\\ \uAC80(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/TowerAugment/RitualAugment"
     ],
@@ -42755,6 +42957,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC774\uB0D0\uC758\\ \uC5F4\uC1E0(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC774\uB178\uC13C\uC2A4\uC758 \uC57C\uC2EC",
+    "tradeItems": [
+      {
+        "type": "\uC774\uB178\uC13C\uC2A4\uC758 \uC57C\uC2EC",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC774\uB178\uC13C\uC2A4\uC758\\ \uC57C\uC2EC(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Heist/HeistFinalObjective35"
     ],
@@ -42935,9 +43148,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDuality"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-duality",
     "name": "\uC774\uC911\uC131\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC774\uC911\uC131\uC758 \uC720\uC0B0",
@@ -42979,9 +43190,7 @@
       "Metadata/Items/Gem/SupportGemFlukeTwo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ixchels-torment",
     "name": "\uC775\uC2A4\uCCBC\uC758 \uACE0\uD1B5",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWFsbWFzdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/231195f1b3/Trialmaster.png",
     "tradeItems": [
       {
         "type": "\uC775\uC2A4\uCCBC\uC758 \uACE0\uD1B5",
@@ -43256,9 +43465,7 @@
       "Metadata/Items/Gems/SupportGemZarokhsRevolt"
     ],
     "ninjaExchange": [],
-    "exchangeId": "zarokhs-revolt",
     "name": "\uC790\uB85C\uD06C\uC758 \uBD09\uAE30",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raHNSZXZvbHQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a611b32c57/ZarokhsRevolt.png",
     "tradeItems": [
       {
         "type": "\uC790\uB85C\uD06C\uC758 \uBD09\uAE30",
@@ -43343,9 +43550,7 @@
       "Metadata/Items/Gem/SupportGemZarokhsRefrain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "zarokhs-refrain",
     "name": "\uC790\uB85C\uD06C\uC758 \uC808\uC81C",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/78c9566961/Zarokh.png",
     "tradeItems": [
       {
         "type": "\uC790\uB85C\uD06C\uC758 \uC808\uC81C",
@@ -43559,17 +43764,23 @@
     "typePattern": "(?\u003C!\\p{L})\uC794\uAC00\uC9C0\\ \uC9D1\uC911\uAD6C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC794\uB958\uBB3C \uD6A8\uB825",
+    "tradeItems": [
+      {
+        "type": "\uC794\uB958\uBB3C \uD6A8\uB825",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC794\uB958\uBB3C\\ \uD6A8\uB825(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemInterlude"
     ],
     "ninjaExchange": [],
     "name": "\uC794\uB958\uBB3C \uD6A8\uB825 I",
-    "tradeItems": [
-      {
-        "type": "\uC794\uB958\uBB3C \uD6A8\uB825 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC794\uB958\uBB3C\\ \uD6A8\uB825\\ I(?!\\p{L})"
   },
   {
@@ -43578,12 +43789,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC794\uB958\uBB3C \uD6A8\uB825 II",
-    "tradeItems": [
-      {
-        "type": "\uC794\uB958\uBB3C \uD6A8\uB825 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC794\uB958\uBB3C\\ \uD6A8\uB825\\ II(?!\\p{L})"
   },
   {
@@ -43599,6 +43805,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uC794\uB958\uBB3C\\ \uD6A8\uB825\\ III(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC794\uB958\uD558\uB294 \uACF5\uBA85",
+    "tradeItems": [
+      {
+        "type": "\uC794\uB958\uD558\uB294 \uACF5\uBA85",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC794\uB958\uD558\uB294\\ \uACF5\uBA85(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -43705,12 +43922,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
-    "tradeItems": [
-      {
-        "type": "\uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uBAA8\uC790(?!\\p{L})"
   },
   {
@@ -43719,12 +43931,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
-    "tradeItems": [
-      {
-        "type": "\uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uC870\uB07C(?!\\p{L})"
   },
   {
@@ -43889,12 +44096,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC7AC\uBE60\uB978 \uC131\uC7A5",
-    "tradeItems": [
-      {
-        "type": "\uC7AC\uBE60\uB978 \uC131\uC7A5",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC7AC\uBE60\uB978\\ \uC131\uC7A5(?!\\p{L})"
   },
   {
@@ -44090,9 +44292,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyCursecarver"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-cursecarver",
     "name": "\uC800\uC8FC\uB09C\uC790\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC800\uC8FC\uB09C\uC790\uC758 \uC720\uC0B0",
@@ -44817,9 +45017,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyKeeperoftheArc"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-keeper-of-the-arc",
     "name": "\uC804\uD638\uC758 \uBCF4\uAD00\uC790\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC804\uD638\uC758 \uBCF4\uAD00\uC790\uC758 \uC720\uC0B0",
@@ -45381,6 +45579,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC815\uC2E0\\ \uB8EC(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC815\uC2E0\uC5C6\uC774 \uBE60\uB978 \uACF5\uACA9",
+    "tradeItems": [
+      {
+        "type": "\uC815\uC2E0\uC5C6\uC774 \uBE60\uB978 \uACF5\uACA9",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC815\uC2E0\uC5C6\uC774\\ \uBE60\uB978\\ \uACF5\uACA9(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyEssenceMana"
     ],
@@ -45842,9 +46051,7 @@
       "Metadata/Items/Gem/SupportGemZerphisLegacy"
     ],
     "ninjaExchange": [],
-    "exchangeId": "zerphis-infamy",
     "name": "\uC81C\uB974\uD53C\uC758 \uC545\uBA85",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1plcnBoaXNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3b039ea679/ZerphisLegacy.png",
     "tradeItems": [
       {
         "type": "\uC81C\uB974\uD53C\uC758 \uC545\uBA85",
@@ -46244,9 +46451,7 @@
       "Metadata/Items/Gem/SupportGemXophsPyre"
     ],
     "ninjaExchange": [],
-    "exchangeId": "xophs-pyre",
     "name": "\uC870\uD504\uC758 \uC7A5\uC791",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYb3BoIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09f4b817dc/LineageXoph.png",
     "tradeItems": [
       {
         "type": "\uC870\uD504\uC758 \uC7A5\uC791",
@@ -46691,6 +46896,17 @@
     "typePattern": "(?\u003C!\\p{L})\uC8FC\uC6B4\\ \uD310\uAE08(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uC8FC\uC778\uC758 \uB73B",
+    "tradeItems": [
+      {
+        "type": "\uC8FC\uC778\uC758 \uB73B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC8FC\uC778\uC758\\ \uB73B(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemInfusion"
     ],
@@ -46820,9 +47036,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDeathblow"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-deathblow",
     "name": "\uC8FD\uC74C\uC758 \uC77C\uACA9\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC8FD\uC74C\uC758 \uC77C\uACA9\uC758 \uC720\uC0B0",
@@ -46836,9 +47050,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDeidbell"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-deidbell",
     "name": "\uC8FD\uC74C\uC758 \uC885\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC8FD\uC74C\uC758 \uC885\uC758 \uC720\uC0B0",
@@ -46853,13 +47065,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uC8FD\uC74C\uC758 \uC9D5\uD45C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uC8FD\uC74C\uC758\\ \uC9D5\uD45C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC8FD\uC74C\uC758 \uC9D5\uD45C I",
     "tradeItems": [
       {
-        "type": "\uC8FD\uC74C\uC758 \uC9D5\uD45C",
+        "type": "\uC8FD\uC74C\uC758 \uC9D5\uD45C I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uC8FD\uC74C\uC758\\ \uC9D5\uD45C(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC8FD\uC74C\uC758\\ \uC9D5\uD45C\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -47026,9 +47244,7 @@
       "Metadata/Items/Gem/SupportGemArbitersReach"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arbiters-reach",
     "name": "\uC911\uC7AC\uC790\uC758 \uC5ED\uB7C9",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNXYXJkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3da74f1c62/MothersWard.png",
     "tradeItems": [
       {
         "type": "\uC911\uC7AC\uC790\uC758 \uC5ED\uB7C9",
@@ -47042,9 +47258,7 @@
       "Metadata/Items/Gem/SupportGemArbitersIgnition"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arbiters-ignition",
     "name": "\uC911\uC7AC\uC790\uC758 \uC810\uD654",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmJpdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52bc86c140/LineageArbiter.png",
     "tradeItems": [
       {
         "type": "\uC911\uC7AC\uC790\uC758 \uC810\uD654",
@@ -47112,6 +47326,17 @@
     "name": "\uC99D\uC624\uC758 \uBAA9\uC790 \uD06C\uD0C0\uC26C\uC758 \uC0C1 \uC18C\uD658",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC99D\uC624\uC758\\ \uBAA9\uC790\\ \uD06C\uD0C0\uC26C\uC758\\ \uC0C1\\ \uC18C\uD658(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC9C0\uAC01 \uACA9\uBCC0",
+    "tradeItems": [
+      {
+        "type": "\uC9C0\uAC01 \uACA9\uBCC0",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC9C0\uAC01\\ \uACA9\uBCC0(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -47193,9 +47418,7 @@
       "Metadata/Items/Gem/SupportGemXibaquasRending"
     ],
     "ninjaExchange": [],
-    "exchangeId": "xibaquas-rending",
     "name": "\uC9C0\uBC14\uCF70\uC758 \uBD84\uB9AC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYaWJhcXVhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4e4642563/LineageXibaqua.png",
     "tradeItems": [
       {
         "type": "\uC9C0\uBC14\uCF70\uC758 \uBD84\uB9AC",
@@ -47372,12 +47595,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uC9C0\uC2DC III",
-    "tradeItems": [
-      {
-        "type": "\uC9C0\uC2DC III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uC9C0\uC2DC\\ III(?!\\p{L})"
   },
   {
@@ -47402,6 +47620,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uC9C0\uC5F0\\ \uBC18\uC751(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uC9C0\uC625\uBD88",
+    "tradeItems": [
+      {
+        "type": "\uC9C0\uC625\uBD88",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uC9C0\uC625\uBD88(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -48410,9 +48639,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTrampletoe"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-trampletoe",
     "name": "\uC9D3\uBC1C\uAC00\uB77D\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uC9D3\uBC1C\uAC00\uB77D\uC758 \uC720\uC0B0",
@@ -48774,6 +49001,17 @@
     "typePattern": "(?\u003C!\\p{L})\uCC28\uC624\uB974\uB294\\ \uC721\uCC99\uBD09(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uCC28\uC6D0 \uB2A5\uB825",
+    "tradeItems": [
+      {
+        "type": "\uCC28\uC6D0 \uB2A5\uB825",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCC28\uC6D0\\ \uB2A5\uB825(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/MapFragments/CurrencyBreachFragmentChaos5"
     ],
@@ -48938,13 +49176,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uCC29\uCDE8\uC758 \uC9D5\uD45C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uCC29\uCDE8\uC758\\ \uC9D5\uD45C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uCC29\uCDE8\uC758 \uC9D5\uD45C I",
     "tradeItems": [
       {
-        "type": "\uCC29\uCDE8\uC758 \uC9D5\uD45C",
+        "type": "\uCC29\uCDE8\uC758 \uC9D5\uD45C I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uCC29\uCDE8\uC758\\ \uC9D5\uD45C(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uCC29\uCDE8\uC758\\ \uC9D5\uD45C\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -49007,9 +49251,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyOaksworn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-oaksworn",
     "name": "\uCC38\uB098\uBB34\uB9F9\uC138\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uCC38\uB098\uBB34\uB9F9\uC138\uC758 \uC720\uC0B0",
@@ -49051,9 +49293,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTrenchtimbre"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-trenchtimbre",
     "name": "\uCC38\uD638\uBAA9\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uCC38\uD638\uBAA9\uC758 \uC720\uC0B0",
@@ -49373,12 +49613,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uCCA0 \uB300\uAC80",
-    "tradeItems": [
-      {
-        "type": "\uCCA0 \uB300\uAC80",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uCCA0\\ \uB300\uAC80(?!\\p{L})"
   },
   {
@@ -49472,9 +49707,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyIronbound"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-ironbound",
     "name": "\uCCA0\uACB0\uC18D\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uCCA0\uACB0\uC18D\uC758 \uC720\uC0B0",
@@ -49728,9 +49961,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyChernobogsPillar"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-chernobogs-pillar",
     "name": "\uCCB4\uB974\uB178\uBCF4\uADF8\uC758 \uAE30\uB465\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uCCB4\uB974\uB178\uBCF4\uADF8\uC758 \uAE30\uB465\uC758 \uC720\uC0B0",
@@ -49773,12 +50004,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uCD08\uAC70\uB300 \uB300\uAC80",
-    "tradeItems": [
-      {
-        "type": "\uCD08\uAC70\uB300 \uB300\uAC80",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uCD08\uAC70\uB300\\ \uB300\uAC80(?!\\p{L})"
   },
   {
@@ -50278,12 +50504,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uCD95\uBCF5\uBC1B\uC740 \uD074\uB808\uC774\uBAA8\uC5B4",
-    "tradeItems": [
-      {
-        "type": "\uCD95\uBCF5\uBC1B\uC740 \uD074\uB808\uC774\uBAA8\uC5B4",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uCD95\uBCF5\uBC1B\uC740\\ \uD074\uB808\uC774\uBAA8\uC5B4(?!\\p{L})"
   },
   {
@@ -50574,17 +50795,23 @@
     "typePattern": "(?\u003C!\\p{L})\uCDA9\uACA9\\ \uCC29\uCDE8(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uCDA9\uACA9 \uD0C4\uD658",
+    "tradeItems": [
+      {
+        "type": "\uCDA9\uACA9 \uD0C4\uD658",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCDA9\uACA9\\ \uD0C4\uD658(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "galvanic_shards"
     ],
     "ninjaExchange": [],
     "name": "\uCDA9\uACA9 \uD30C\uD3B8",
-    "tradeItems": [
-      {
-        "type": "\uCDA9\uACA9 \uD30C\uD3B8",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uCDA9\uACA9\\ \uD30C\uD3B8(?!\\p{L})"
   },
   {
@@ -50724,6 +50951,17 @@
     "typePattern": "(?\u003C!\\p{L})\uCDA9\uC804\\ \uC0AC\uACA9\\ II(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uCDA9\uC804 \uC5B5\uC81C\uC790",
+    "tradeItems": [
+      {
+        "type": "\uCDA9\uC804 \uC5B5\uC81C\uC790",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCDA9\uC804\\ \uC5B5\uC81C\uC790(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "charge_regulation"
     ],
@@ -50777,6 +51015,28 @@
     "name": "\uCDA9\uC804\uB41C \uB098\uCE68\uBC18",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uCDA9\uC804\uB41C\\ \uB098\uCE68\uBC18(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uCDA9\uC804\uB41C \uB0A0\uBD99\uC774",
+    "tradeItems": [
+      {
+        "type": "\uCDA9\uC804\uB41C \uB0A0\uBD99\uC774",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCDA9\uC804\uB41C\\ \uB0A0\uBD99\uC774(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uCDA9\uC804\uB41C \uC804\uAE30\uBD88\uAF43",
+    "tradeItems": [
+      {
+        "type": "\uCDA9\uC804\uB41C \uC804\uAE30\uBD88\uAF43",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCDA9\uC804\uB41C\\ \uC804\uAE30\uBD88\uAF43(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -50980,6 +51240,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uCE58\uC7A5\uB41C\\ \uC2F8\uAC1C(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uCE58\uC7A5\uB41C \uC678\uD22C",
+    "tradeItems": [
+      {
+        "type": "\uCE58\uC7A5\uB41C \uC678\uD22C",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCE58\uC7A5\uB41C\\ \uC678\uD22C(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -51218,9 +51489,7 @@
       "Metadata/Items/Gem/SupportGemKaomsMadness"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kaoms-madness",
     "name": "\uCE74\uC634\uC758 \uAD11\uAE30",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYW9tIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/82eacd9fdc/LineageKaom.png",
     "tradeItems": [
       {
         "type": "\uCE74\uC634\uC758 \uAD11\uAE30",
@@ -51234,9 +51503,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyWingsofCaelyn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-wings-of-caelyn",
     "name": "\uCE74\uC77C\uB9B0\uC758 \uB0A0\uAC1C\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uCE74\uC77C\uB9B0\uC758 \uB0A0\uAC1C\uC758 \uC720\uC0B0",
@@ -51264,9 +51531,7 @@
       "Metadata/Items/Gem/SupportGemKhatalsRejuvenation"
     ],
     "ninjaExchange": [],
-    "exchangeId": "khatals-rejuvenation",
     "name": "\uCE74\uD0C8\uC758 \uD68C\uCD98",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLaGF0YWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/e67d6a908e/LineageKhatal.png",
     "tradeItems": [
       {
         "type": "\uCE74\uD0C8\uC758 \uD68C\uCD98",
@@ -51425,6 +51690,17 @@
     "typePattern": "(?\u003C!\\p{L})\uCE7C\uB0A0\\ \uC721\uCC99\uBD09(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uCE7C\uB0A0 \uCC3D",
+    "tradeItems": [
+      {
+        "type": "\uCE7C\uB0A0 \uCC3D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCE7C\uB0A0\\ \uCC3D(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw6"
     ],
@@ -51501,9 +51777,7 @@
       "Metadata/Items/Gem/SupportGemKalisasCrescendo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kalisas-crescendo",
     "name": "\uCE7C\uB9AC\uC0AC\uC758 \uD06C\uB808\uC13C\uB3C4",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYWxpc2FDaG9ydXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1d60b0db2f/LineageKalisaChorus.png",
     "tradeItems": [
       {
         "type": "\uCE7C\uB9AC\uC0AC\uC758 \uD06C\uB808\uC13C\uB3C4",
@@ -51533,9 +51807,7 @@
       "Metadata/Items/Gem/SupportGemCathasBrilliance"
     ],
     "ninjaExchange": [],
-    "exchangeId": "cathas-brilliance",
     "name": "\uCE90\uC0AC\uC758 \uAD11\uCC44",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0NhdGhhc0JyaWxsaWFuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/101f7491fe/CathasBrilliance.png",
     "tradeItems": [
       {
         "type": "\uCE90\uC0AC\uC758 \uAD11\uCC44",
@@ -51691,6 +51963,17 @@
     "typePattern": "(?\u003C!\\p{L})\uCF54\uD399\uC758\\ \uD76C\uC0DD\uC758\\ \uC624\uBE0C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uCF54\uD53C\uC2A4",
+    "tradeItems": [
+      {
+        "type": "\uCF54\uD53C\uC2A4",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uCF54\uD53C\uC2A4(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/SoulCores/RuneWarpingMarksmanInfluence"
     ],
@@ -51711,9 +51994,7 @@
       "Metadata/Items/Gem/SupportGemKurgalsLeash"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kurgals-leash",
     "name": "\uCFE0\uB974\uAC08\uC758 \uAC00\uC8FD\uB048",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FieXNzS3VyZ2FsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3fbc251a84/AbyssKurgal.png",
     "tradeItems": [
       {
         "type": "\uCFE0\uB974\uAC08\uC758 \uAC00\uC8FD\uB048",
@@ -51743,9 +52024,7 @@
       "Metadata/Items/Gem/SupportGemKulemaksDominion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kulemaks-dominion",
     "name": "\uCFE8\uB808\uB9C9\uC758 \uC9C0\uBC30",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLdWxlbWFrU3BpcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7f63599d16/LineageKulemakSpire.png",
     "tradeItems": [
       {
         "type": "\uCFE8\uB808\uB9C9\uC758 \uC9C0\uBC30",
@@ -51893,12 +52172,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD06C\uB808\uC13C\uB3C4 III",
-    "tradeItems": [
-      {
-        "type": "\uD06C\uB808\uC13C\uB3C4 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD06C\uB808\uC13C\uB3C4\\ III(?!\\p{L})"
   },
   {
@@ -51995,12 +52269,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD06C\uB9AC\uC2A4 \uB2E8\uB3C4",
-    "tradeItems": [
-      {
-        "type": "\uD06C\uB9AC\uC2A4 \uB2E8\uB3C4",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD06C\uB9AC\uC2A4\\ \uB2E8\uB3C4(?!\\p{L})"
   },
   {
@@ -52048,6 +52317,17 @@
     "typePattern": "(?\u003C!\\p{L})\uD070\uB098\uBB34\\ II(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD074\uB808\uC774\uBAA8\uC5B4",
+    "tradeItems": [
+      {
+        "type": "\uD074\uB808\uC774\uBAA8\uC5B4",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD074\uB808\uC774\uBAA8\uC5B4(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "player_melee_claw",
       "player_melee_claw_claw"
@@ -52071,9 +52351,7 @@
       "Metadata/Items/Gem/SupportGemGreatwood"
     ],
     "ninjaExchange": [],
-    "exchangeId": "cirels-cultivation",
     "name": "\uD0A4\uB810\uC758 \uD568\uC591",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dyZWF0d29vZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9d2739c22d/Greatwood.png",
     "tradeItems": [
       {
         "type": "\uD0A4\uB810\uC758 \uD568\uC591",
@@ -52178,7 +52456,6 @@
       "Metadata/Items/Currency/CurrencyVerisiumMetalVaal1"
     ],
     "ninjaExchange": [],
-    "exchangeId": "corrupted-verisium",
     "name": "\uD0C0\uB77D\uD55C \uBCA0\uB9AC\uC2DC\uC6C0",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD0C0\uB77D\uD55C\\ \uBCA0\uB9AC\uC2DC\uC6C0(?!\\p{L})"
@@ -52220,9 +52497,7 @@
       "Metadata/Items/Gem/SupportGemTasaliosRhythm"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tasalios-rhythm",
     "name": "\uD0C0\uC0B4\uB9AC\uC624\uC758 \uB9AC\uB4EC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYXNhbGlvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/19f9a64786/LineageTasalio.png",
     "tradeItems": [
       {
         "type": "\uD0C0\uC0B4\uB9AC\uC624\uC758 \uB9AC\uB4EC",
@@ -52305,9 +52580,7 @@
       "Metadata/Items/Gem/SupportGemTacatisIre"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tacatis-ire",
     "name": "\uD0C0\uCE74\uD2F0\uC758 \uC9C4\uB178",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYWNhdGkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d5ded1baa6/LineageTacati.png",
     "tradeItems": [
       {
         "type": "\uD0C0\uCE74\uD2F0\uC758 \uC9C4\uB178",
@@ -52349,9 +52622,7 @@
       "Metadata/Items/Gem/SupportGemHardyTotemsThree"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tawhoas-tending",
     "name": "\uD0C0\uD638\uC544\uC758 \uBCF4\uC0B4\uD54C",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1a29oYW1hIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8b469f3f5e/Tukohama.png",
     "tradeItems": [
       {
         "type": "\uD0C0\uD638\uC544\uC758 \uBCF4\uC0B4\uD54C",
@@ -52377,6 +52648,17 @@
     "name": "\uD0C1\uC790 \uB3CC\uC9C4",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD0C1\uC790\\ \uB3CC\uC9C4(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uD0C4\uB3C4\uD559",
+    "tradeItems": [
+      {
+        "type": "\uD0C4\uB3C4\uD559",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD0C4\uB3C4\uD559(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -52412,12 +52694,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD0C4\uC57D \uBCF4\uC874 III",
-    "tradeItems": [
-      {
-        "type": "\uD0C4\uC57D \uBCF4\uC874 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD0C4\uC57D\\ \uBCF4\uC874\\ III(?!\\p{L})"
   },
   {
@@ -52576,9 +52853,7 @@
       "Metadata/Items/Gem/SupportGemTangmazusThurible"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tangmazus-thurible",
     "name": "\uD0D5\uB9C8\uC8FC\uC758 \uD5A5\uB85C",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RhbmdtYXp1c1RodXJpYmxlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ae244c7e9f/TangmazusThurible.png",
     "tradeItems": [
       {
         "type": "\uD0D5\uB9C8\uC8FC\uC758 \uD5A5\uB85C",
@@ -52773,12 +53048,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD14C\uB450\uB9AC \uB300\uCE7C\uB0A0",
-    "tradeItems": [
-      {
-        "type": "\uD14C\uB450\uB9AC \uB300\uCE7C\uB0A0",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD14C\uB450\uB9AC\\ \uB300\uCE7C\uB0A0(?!\\p{L})"
   },
   {
@@ -52923,9 +53193,7 @@
       "Metadata/Items/Gem/SupportGemTecrodsRevenge"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tecrods-revenge",
     "name": "\uD14C\uD06C\uB85C\uB4DC\uC758 \uBCF5\uC218",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUZWNyb2QiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/783b026592/LineageTecrod.png",
     "tradeItems": [
       {
         "type": "\uD14C\uD06C\uB85C\uB4DC\uC758 \uBCF5\uC218",
@@ -53084,6 +53352,17 @@
     "typePattern": "(?\u003C!\\p{L})\uD1A0\uD3EC\uD0C4\uD14C\uC758\\ \uC644\uD654\uC758\\ \uC601\uD63C\\ \uD575(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD1B1\uB0A0",
+    "tradeItems": [
+      {
+        "type": "\uD1B1\uB0A0",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD1B1\uB0A0(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDexInt6"
     ],
@@ -53222,6 +53501,17 @@
     "typePattern": "(?\u003C!\\p{L})\uD22C\uBC15\uD55C\\ \uD749\uAC11(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD22C\uC0AC\uB41C \uC2E0\uAE30\uB8E8",
+    "tradeItems": [
+      {
+        "type": "\uD22C\uC0AC\uB41C \uC2E0\uAE30\uB8E8",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uB41C\\ \uC2E0\uAE30\uB8E8(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "wind_palm_projectile"
     ],
@@ -53231,17 +53521,23 @@
     "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uCCB4(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D",
+    "tradeItems": [
+      {
+        "type": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uCCB4\\ \uAC00\uC18D(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemAcceleration"
     ],
     "ninjaExchange": [],
     "name": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D I",
-    "tradeItems": [
-      {
-        "type": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uCCB4\\ \uAC00\uC18D\\ I(?!\\p{L})"
   },
   {
@@ -53250,12 +53546,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D II",
-    "tradeItems": [
-      {
-        "type": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uCCB4\\ \uAC00\uC18D\\ II(?!\\p{L})"
   },
   {
@@ -53264,12 +53555,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D III",
-    "tradeItems": [
-      {
-        "type": "\uD22C\uC0AC\uCCB4 \uAC00\uC18D III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uCCB4\\ \uAC00\uC18D\\ III(?!\\p{L})"
   },
   {
@@ -53278,12 +53564,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD22C\uC0AC\uCCB4 \uAC10\uC18D I",
-    "tradeItems": [
-      {
-        "type": "\uD22C\uC0AC\uCCB4 \uAC10\uC18D I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uCCB4\\ \uAC10\uC18D\\ I(?!\\p{L})"
   },
   {
@@ -53292,12 +53573,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD22C\uC0AC\uCCB4 \uAC10\uC18D II",
-    "tradeItems": [
-      {
-        "type": "\uD22C\uC0AC\uCCB4 \uAC10\uC18D II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD22C\uC0AC\uCCB4\\ \uAC10\uC18D\\ II(?!\\p{L})"
   },
   {
@@ -53358,9 +53634,7 @@
       "Metadata/Items/Gem/SupportGemTulsStillness"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tuls-stillness",
     "name": "\uD234\uC758 \uACE0\uC694",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUdWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cff647542b/LineageTul.png",
     "tradeItems": [
       {
         "type": "\uD234\uC758 \uACE0\uC694",
@@ -53399,9 +53673,7 @@
       "Metadata/Items/Gem/SupportGemTulsAvalanche"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tuls-avalanche",
     "name": "\uD234\uC758 \uC0B0\uC0AC\uD0DC",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1bHNQcm9nZW55Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c0458a3aa3/TulsProgeny.png",
     "tradeItems": [
       {
         "type": "\uD234\uC758 \uC0B0\uC0AC\uD0DC",
@@ -53867,13 +54139,19 @@
     ],
     "ninjaExchange": [],
     "name": "\uD30C\uBB38 \uB300\uAC80",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\uD30C\uBB38\\ \uB300\uAC80(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uD30C\uBB38 \uC7A5\uAC80",
     "tradeItems": [
       {
-        "type": "\uD30C\uBB38 \uB300\uAC80",
+        "type": "\uD30C\uBB38 \uC7A5\uAC80",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\uD30C\uBB38\\ \uB300\uAC80(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uD30C\uBB38\\ \uC7A5\uAC80(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -53963,9 +54241,7 @@
       "Metadata/Items/Gems/SupportGemCorruptingCryThree"
     ],
     "ninjaExchange": [],
-    "exchangeId": "paquates-pact",
     "name": "\uD30C\uCF70\uD14C\uC758 \uB9F9\uC57D",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1BhcXVhdGUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/48c3b0fca2/Paquate.png",
     "tradeItems": [
       {
         "type": "\uD30C\uCF70\uD14C\uC758 \uB9F9\uC57D",
@@ -54140,12 +54416,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD310\uAE08 \uC758\uBCF5",
-    "tradeItems": [
-      {
-        "type": "\uD310\uAE08 \uC758\uBCF5",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD310\uAE08\\ \uC758\uBCF5(?!\\p{L})"
   },
   {
@@ -54390,9 +54661,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyFacebreaker"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-facebreaker",
     "name": "\uD398\uC774\uC2A4\uBE0C\uB808\uC774\uCEE4\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD398\uC774\uC2A4\uBE0C\uB808\uC774\uCEE4\uC758 \uC720\uC0B0",
@@ -54595,12 +54864,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD3EC\uC545\uD568 III",
-    "tradeItems": [
-      {
-        "type": "\uD3EC\uC545\uD568 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD3EC\uC545\uD568\\ III(?!\\p{L})"
   },
   {
@@ -54739,12 +55003,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD3ED\uBC1C \uD22C\uC0AC\uCCB4 II",
-    "tradeItems": [
-      {
-        "type": "\uD3ED\uBC1C \uD22C\uC0AC\uCCB4 II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD3ED\uBC1C\\ \uD22C\uC0AC\uCCB4\\ II(?!\\p{L})"
   },
   {
@@ -54836,9 +55095,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTyrannysGrip"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-tyrannys-grip",
     "name": "\uD3ED\uC815\uC758 \uC190\uC544\uADC0\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD3ED\uC815\uC758 \uC190\uC544\uADC0\uC758 \uC720\uC0B0",
@@ -55079,9 +55336,7 @@
       "Metadata/Items/Gem/SupportGemPrototypeSeventeen"
     ],
     "ninjaExchange": [],
-    "exchangeId": "prototype-seventeen",
     "name": "\uD504\uB85C\uD1A0\uD0C0\uC785 17\uD638",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Byb3RvdHlwZVNldmVudGVlbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/85059c19da/PrototypeSeventeen.png",
     "tradeItems": [
       {
         "type": "\uD504\uB85C\uD1A0\uD0C0\uC785 17\uD638",
@@ -55218,9 +55473,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheBloodThorn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-blood-thorn",
     "name": "\uD53C\uC758 \uAC00\uC2DC\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD53C\uC758 \uAC00\uC2DC\uC758 \uC720\uC0B0",
@@ -55505,17 +55758,23 @@
     "typePattern": "(?\u003C!\\p{L})\uD558\uB298\uC758\\ \uB05D\\ \uC870\uB7EC\uC2A4\uC758\\ \uD3EC\uD68D\uD55C\\ \uC601\uD63C(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD558\uC0AC\uD488",
+    "tradeItems": [
+      {
+        "type": "\uD558\uC0AC\uD488",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD558\uC0AC\uD488(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemBounty"
     ],
     "ninjaExchange": [],
     "name": "\uD558\uC0AC\uD488 I",
-    "tradeItems": [
-      {
-        "type": "\uD558\uC0AC\uD488 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD558\uC0AC\uD488\\ I(?!\\p{L})"
   },
   {
@@ -55553,9 +55812,7 @@
       "Metadata/Items/Gem/SupportGemHayoxisFulmination"
     ],
     "ninjaExchange": [],
-    "exchangeId": "hayoxis-fulmination",
     "name": "\uD558\uC695\uC2DC\uC758 \uB1CC\uC804",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0hheW94aSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e0817c923c/Hayoxi.png",
     "tradeItems": [
       {
         "type": "\uD558\uC695\uC2DC\uC758 \uB1CC\uC804",
@@ -56179,6 +56436,17 @@
     "typePattern": "(?\u003C!\\p{L})\uD558\uD230\uACE0\\ \uC758\uBCF5(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD559\uC790\uC758 \uC758\uBCF5",
+    "tradeItems": [
+      {
+        "type": "\uD559\uC790\uC758 \uC758\uBCF5",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD559\uC790\uC758\\ \uC758\uBCF5(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "new_new_arctic_armour"
     ],
@@ -56505,9 +56773,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheUnleashed"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-unleashed",
     "name": "\uD574\uBC29\uB41C \uC790\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD574\uBC29\uB41C \uC790\uC758 \uC720\uC0B0",
@@ -56515,6 +56781,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uD574\uBC29\uB41C\\ \uC790\uC758\\ \uC720\uC0B0(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uD574\uBC29\uC758 \uB8EC",
+    "tradeItems": [
+      {
+        "type": "\uD574\uBC29\uC758 \uB8EC",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD574\uBC29\uC758\\ \uB8EC(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -56975,9 +57252,7 @@
       "Metadata/Items/Gem/SupportGemTrickstersShard"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tricksters-shard",
     "name": "\uD611\uC7A1\uAFBC\uC758 \uD30C\uD3B8",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWNrc3RlcnNTaGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/ad689de215/TrickstersShard.png",
     "tradeItems": [
       {
         "type": "\uD611\uC7A1\uAFBC\uC758 \uD30C\uD3B8",
@@ -57063,15 +57338,8 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEyesOfTheRunefather"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-a-worthy-foe",
     "name": "\uD638\uC801\uC218\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-    "tradeItems": [
-      {
-        "type": "\uD638\uC801\uC218\uC758 \uC720\uC0B0",
-        "cat": "currency"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD638\uC801\uC218\uC758\\ \uC720\uC0B0(?!\\p{L})"
   },
   {
@@ -57244,6 +57512,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\uD63C\uB780\uC758\\ \uC758\uBCF5(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\uD63C\uB839 \uD06C\uB9AC\uC2A4",
+    "tradeItems": [
+      {
+        "type": "\uD63C\uB839 \uD06C\uB9AC\uC2A4",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD63C\uB839\\ \uD06C\uB9AC\uC2A4(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -57573,9 +57852,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyQuillRain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-quill-rain",
     "name": "\uD654\uC0B4 \uBE44\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD654\uC0B4 \uBE44\uC758 \uC720\uC0B0",
@@ -57635,12 +57912,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD654\uC5FC \uAD00\uD1B5 I",
-    "tradeItems": [
-      {
-        "type": "\uD654\uC5FC \uAD00\uD1B5 I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD654\uC5FC\\ \uAD00\uD1B5\\ I(?!\\p{L})"
   },
   {
@@ -57805,12 +58077,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD654\uC5FC\uAD00\uD1B5",
-    "tradeItems": [
-      {
-        "type": "\uD654\uC5FC\uAD00\uD1B5",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD654\uC5FC\uAD00\uD1B5(?!\\p{L})"
   },
   {
@@ -58044,9 +58311,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBriskwrap"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-briskwrap",
     "name": "\uD65C\uB825\uC758 \uAC89\uC637\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD65C\uB825\uC758 \uAC89\uC637\uC758 \uC720\uC0B0",
@@ -58434,6 +58699,17 @@
     "typePattern": "(?\u003C!\\p{L})\uD669\uD63C\\ \uC131\uC720\uBB3C\\ \uBCF4\uAD00\uC2E4\\ \uC5F4\uC1E0(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD669\uD63C \uC7A5\uAC80",
+    "tradeItems": [
+      {
+        "type": "\uD669\uD63C \uC7A5\uAC80",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD669\uD63C\\ \uC7A5\uAC80(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetInt10"
     ],
@@ -58447,9 +58723,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDuskVigil"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-dusk-vigil",
     "name": "\uD669\uD63C\uC758 \uBD88\uCE68\uBC88\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD669\uD63C\uC758 \uBD88\uCE68\uBC88\uC758 \uC720\uC0B0",
@@ -58496,9 +58770,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyGreymake"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-greymake",
     "name": "\uD68C\uC0C9\uC791\uD488\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD68C\uC0C9\uC791\uD488\uC758 \uC720\uC0B0",
@@ -58714,9 +58986,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyHrimnorsHymn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-hrimnors-hymn",
     "name": "\uD750\uB9BC\uB178\uB974\uC758 \uCC2C\uAC00\uC758 \uC720\uC0B0",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "\uD750\uB9BC\uB178\uB974\uC758 \uCC2C\uAC00\uC758 \uC720\uC0B0",
@@ -58759,12 +59029,7 @@
     ],
     "ninjaExchange": [],
     "name": "\uD751\uC694\uC11D \uB300\uAC80",
-    "tradeItems": [
-      {
-        "type": "\uD751\uC694\uC11D \uB300\uAC80",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD751\uC694\uC11D\\ \uB300\uAC80(?!\\p{L})"
   },
   {
@@ -58842,17 +59107,23 @@
     "typePattern": "(?\u003C!\\p{L})\uD758\uB824\uBCF4\uB0B4\uB294\\ \uB2E8\uAC80(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\uD761\uD608 \uC7A5\uAC80",
+    "tradeItems": [
+      {
+        "type": "\uD761\uD608 \uC7A5\uAC80",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\uD761\uD608\\ \uC7A5\uAC80(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3"
     ],
     "ninjaExchange": [],
     "name": "\uD761\uD608 \uCE7C\uB0A0",
-    "tradeItems": [
-      {
-        "type": "\uD761\uD608 \uCE7C\uB0A0",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\uD761\uD608\\ \uCE7C\uB0A0(?!\\p{L})"
   },
   {
@@ -60472,16 +60743,18 @@
     "image": "Art/2DItems/Armours/Gloves/Uniques/Killjoy.png",
     "tradeItems": [
       {
-        "text": "\uAE68\uC9C4 \uD765 \uB8EC\uC219\uB828 \uB9AC\uB128 \uC2F8\uAC1C",
+        "text": "\uAE68\uC9C4 \uD765 \uB8EC\uC219\uB828 \uB9AC\uB128 \uC2F8\uAC1C (\uC720\uC0B0)",
         "name": "\uAE68\uC9C4 \uD765",
         "type": "\uB8EC\uC219\uB828 \uB9AC\uB128 \uC2F8\uAC1C",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "\uAE68\uC9C4 \uD765 \uB9AC\uB128 \uC2F8\uAC1C",
+        "text": "\uAE68\uC9C4 \uD765 \uB9AC\uB128 \uC2F8\uAC1C (\uC720\uC0B0)",
         "name": "\uAE68\uC9C4 \uD765",
         "type": "\uB9AC\uB128 \uC2F8\uAC1C",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^\uAE68\uC9C4\\ \uD765$",
@@ -60698,6 +60971,38 @@
     "typePattern": "(?\u003C!\\p{L})\uACE0\uC815\uBABB\\ \uBBF8\uD2B8|\uB8EC\uC219\uB828\\ \uACE0\uC815\uBABB\\ \uBBF8\uD2B8(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB098\uADF8\uB124 \uC7AC\uD0B7",
+    "tradeItems": [
+      {
+        "text": "\uB098\uC624\uB9C8\uC758 \uB9F9\uC138 \uB098\uADF8\uB124 \uC7AC\uD0B7",
+        "name": "\uB098\uC624\uB9C8\uC758 \uB9F9\uC138",
+        "type": "\uB098\uADF8\uB124 \uC7AC\uD0B7",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uB098\uC624\uB9C8\uC758\\ \uB9F9\uC138$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uB098\uADF8\uB124 \uC7AC\uD0B7",
+    "tradeItems": [
+      {
+        "text": "\uB098\uC624\uB9C8\uC758 \uB9F9\uC138 \uB8EC\uC219\uB828 \uB098\uADF8\uB124 \uC7AC\uD0B7",
+        "name": "\uB098\uC624\uB9C8\uC758 \uB9F9\uC138",
+        "type": "\uB8EC\uC219\uB828 \uB098\uADF8\uB124 \uC7AC\uD0B7",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uB098\uC624\uB9C8\uC758\\ \uB9F9\uC138$"
+  },
+  {
     "uniqueIds": [
       "FourUniqueQuarterstaff6__"
     ],
@@ -60831,6 +61136,22 @@
     ],
     "namePattern": "^\uB179\uC544\uB0B4\uB9AC\uB294\\ \uC18C\uC6A9\uB3CC\uC774$",
     "typePattern": "(?\u003C!\\p{L})\uADF9\uD55C\uC758\\ \uB9C8\uB098\\ \uD50C\uB77C\uC2A4\uD06C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Belts/FourBelt5"
+    ],
+    "ninjaExchange": [],
+    "name": "\uD310\uAE08 \uD5C8\uB9AC\uB760",
+    "tradeItems": [
+      {
+        "text": "\uB179\uC544\uB0B4\uB9B0 \uC2E0\uC870 \uD310\uAE08 \uD5C8\uB9AC\uB760",
+        "name": "\uB179\uC544\uB0B4\uB9B0 \uC2E0\uC870",
+        "type": "\uD310\uAE08 \uD5C8\uB9AC\uB760",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\uB179\uC544\uB0B4\uB9B0\\ \uC2E0\uC870$"
   },
   {
     "uniqueIds": [
@@ -61457,36 +61778,30 @@
     "uniqueIds": [
       "FourUniqueTwoHandMace1"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b"
-    ],
     "ninjaExchange": [],
     "name": "\uB3FC\uC9C0\uC0AC\uB0E5",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Hoghunt.png",
     "tradeItems": [
       {
-        "text": "\uB3FC\uC9C0\uC0AC\uB0E5 \uB8EC\uBCBC\uB9BC \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
+        "text": "\uB3FC\uC9C0\uC0AC\uB0E5 \uB8EC\uBCBC\uB9BC \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
         "name": "\uB3FC\uC9C0\uC0AC\uB0E5",
-        "type": "\uB8EC\uBCBC\uB9BC \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
+        "type": "\uB8EC\uBCBC\uB9BC \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
         "cat": "weapon"
       },
       {
-        "text": "\uB3FC\uC9C0\uC0AC\uB0E5 \uB8EC\uC219\uB828 \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
+        "text": "\uB3FC\uC9C0\uC0AC\uB0E5 \uB8EC\uC219\uB828 \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
         "name": "\uB3FC\uC9C0\uC0AC\uB0E5",
-        "type": "\uB8EC\uC219\uB828 \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
+        "type": "\uB8EC\uC219\uB828 \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
         "cat": "weapon"
       },
       {
-        "text": "\uB3FC\uC9C0\uC0AC\uB0E5 \uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
+        "text": "\uB3FC\uC9C0\uC0AC\uB0E5 \uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
         "name": "\uB3FC\uC9C0\uC0AC\uB0E5",
-        "type": "\uC4F0\uB7EC\uC9C4 \uB300\uACE4\uBD09",
+        "type": "\uBC8C\uCC44\uBAA9 \uB300\uACE4\uBD09",
         "cat": "weapon"
       }
     ],
-    "namePattern": "^\uB3FC\uC9C0\uC0AC\uB0E5$",
-    "typePattern": "(?\u003C!\\p{L})\uC4F0\uB7EC\uC9C4\\ \uB300\uACE4\uBD09|\uB8EC\uBCBC\uB9BC\\ \uC4F0\uB7EC\uC9C4\\ \uB300\uACE4\uBD09|\uB8EC\uC219\uB828\\ \uC4F0\uB7EC\uC9C4\\ \uB300\uACE4\uBD09(?!\\p{L})"
+    "namePattern": "^\uB3FC\uC9C0\uC0AC\uB0E5$"
   },
   {
     "uniqueIds": [
@@ -61557,16 +61872,18 @@
     "image": "Art/2DItems/Armours/Boots/Uniques/ChainsOfDeshret.png",
     "tradeItems": [
       {
-        "text": "\uB531\uC815\uBC8C\uB808 \uC774\uBE68 \uB8EC\uC219\uB828 \uBCA8\uB8E8\uC5B4 \uC2E0\uBC1C",
+        "text": "\uB531\uC815\uBC8C\uB808 \uC774\uBE68 \uB8EC\uC219\uB828 \uBCA8\uB8E8\uC5B4 \uC2E0\uBC1C (\uC720\uC0B0)",
         "name": "\uB531\uC815\uBC8C\uB808 \uC774\uBE68",
         "type": "\uB8EC\uC219\uB828 \uBCA8\uB8E8\uC5B4 \uC2E0\uBC1C",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "\uB531\uC815\uBC8C\uB808 \uC774\uBE68 \uBCA8\uB8E8\uC5B4 \uC2E0\uBC1C",
+        "text": "\uB531\uC815\uBC8C\uB808 \uC774\uBE68 \uBCA8\uB8E8\uC5B4 \uC2E0\uBC1C (\uC720\uC0B0)",
         "name": "\uB531\uC815\uBC8C\uB808 \uC774\uBE68",
         "type": "\uBCA8\uB8E8\uC5B4 \uC2E0\uBC1C",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^\uB531\uC815\uBC8C\uB808\\ \uC774\uBE68$",
@@ -61772,29 +62089,43 @@
     "uniqueIds": [
       "FourUniqueShieldDex3"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Shields/FourShieldDex3",
-      "Metadata/Items/Armours/Shields/FourShieldDex3VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uB860\uB378 \uB370 \uC5D0\uC18C",
     "image": "Art/2DItems/Offhand/Shields/Uniques/RondelDeEzo.png",
+    "tradeItems": [],
+    "namePattern": "^\uB860\uB378\\ \uB370\\ \uC5D0\uC18C$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Shields/FourShieldDex3"
+    ],
+    "ninjaExchange": [],
+    "name": "\uD310\uAE08 \uBC84\uD074\uB7EC",
     "tradeItems": [
       {
-        "text": "\uB860\uB378 \uB370 \uC5D0\uC18C \uB8EC\uC219\uB828 \uD310\uAE08 \uBC84\uD074\uB7EC",
-        "name": "\uB860\uB378 \uB370 \uC5D0\uC18C",
-        "type": "\uB8EC\uC219\uB828 \uD310\uAE08 \uBC84\uD074\uB7EC",
-        "cat": "armour"
-      },
-      {
-        "text": "\uB860\uB378 \uB370 \uC5D0\uC18C \uD310\uAE08 \uBC84\uD074\uB7EC",
-        "name": "\uB860\uB378 \uB370 \uC5D0\uC18C",
+        "text": "\uB860\uB378 \uB4DC \uC5D0\uC870 \uD310\uAE08 \uBC84\uD074\uB7EC",
+        "name": "\uB860\uB378 \uB4DC \uC5D0\uC870",
         "type": "\uD310\uAE08 \uBC84\uD074\uB7EC",
         "cat": "armour"
       }
     ],
-    "namePattern": "^\uB860\uB378\\ \uB370\\ \uC5D0\uC18C$",
-    "typePattern": "(?\u003C!\\p{L})\uD310\uAE08\\ \uBC84\uD074\uB7EC|\uB8EC\uC219\uB828\\ \uD310\uAE08\\ \uBC84\uD074\uB7EC(?!\\p{L})"
+    "namePattern": "^\uB860\uB378\\ \uB4DC\\ \uC5D0\uC870$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Shields/FourShieldDex3VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uD310\uAE08 \uBC84\uD074\uB7EC",
+    "tradeItems": [
+      {
+        "text": "\uB860\uB378 \uB4DC \uC5D0\uC870 \uB8EC\uC219\uB828 \uD310\uAE08 \uBC84\uD074\uB7EC",
+        "name": "\uB860\uB378 \uB4DC \uC5D0\uC870",
+        "type": "\uB8EC\uC219\uB828 \uD310\uAE08 \uBC84\uD074\uB7EC",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uB860\uB378\\ \uB4DC\\ \uC5D0\uC870$"
   },
   {
     "uniqueIds": [
@@ -62086,6 +62417,38 @@
     ],
     "namePattern": "^\uBA54\uAE30\uB178\uB4DC\uC758\\ \uD5C8\uB9AC\uB760$",
     "typePattern": "(?\u003C!\\p{L})\uC0DD\uAC00\uC8FD\\ \uD5C8\uB9AC\uB760(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5"
+    ],
+    "ninjaExchange": [],
+    "name": "\uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
+    "tradeItems": [
+      {
+        "text": "\uBA74\uC8C4\uC758 \uB9F9\uC57D \uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
+        "name": "\uBA74\uC8C4\uC758 \uB9F9\uC57D",
+        "type": "\uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uBA74\uC8C4\uC758\\ \uB9F9\uC57D$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
+    "tradeItems": [
+      {
+        "text": "\uBA74\uC8C4\uC758 \uB9F9\uC57D \uB8EC\uC219\uB828 \uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
+        "name": "\uBA74\uC8C4\uC758 \uB9F9\uC57D",
+        "type": "\uB8EC\uC219\uB828 \uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uBA74\uC8C4\uC758\\ \uB9F9\uC57D$"
   },
   {
     "uniqueIds": [
@@ -62385,22 +62748,18 @@
     "uniqueIds": [
       "FourUniqueDelirium4__"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13"
-    ],
     "ninjaExchange": [],
     "name": "\uBB34\uB108\uC9C0\uB294 \uC9C0\uD3C9\uC120",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/CollapsingHorizon.png",
     "tradeItems": [
       {
-        "text": "\uBB34\uB108\uC9C0\uB294 \uC9C0\uD3C9\uC120 \uC544\uB8E1 \uC721\uCC99\uBD09",
+        "text": "\uBB34\uB108\uC9C0\uB294 \uC9C0\uD3C9\uC120 \uC601\uAC81\uC758 \uC721\uCC99\uBD09",
         "name": "\uBB34\uB108\uC9C0\uB294 \uC9C0\uD3C9\uC120",
-        "type": "\uC544\uB8E1 \uC721\uCC99\uBD09",
+        "type": "\uC601\uAC81\uC758 \uC721\uCC99\uBD09",
         "cat": "weapon"
       }
     ],
-    "namePattern": "^\uBB34\uB108\uC9C0\uB294\\ \uC9C0\uD3C9\uC120$",
-    "typePattern": "(?\u003C!\\p{L})\uC544\uB8E1\\ \uC721\uCC99\uBD09(?!\\p{L})"
+    "namePattern": "^\uBB34\uB108\uC9C0\uB294\\ \uC9C0\uD3C9\uC120$"
   },
   {
     "uniqueIds": [
@@ -62565,22 +62924,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2"
-    ],
-    "ninjaExchange": [],
-    "name": "\uB178\uD30C \uB2E8\uB3C4",
-    "tradeItems": [
-      {
-        "text": "\uBBF8\uC644\uC131 \uB178\uD30C \uB2E8\uB3C4",
-        "name": "\uBBF8\uC644\uC131",
-        "type": "\uB178\uD30C \uB2E8\uB3C4",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^\uBBF8\uC644\uC131$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5"
     ],
     "ninjaExchange": [],
@@ -62644,16 +62987,13 @@
     "namePattern": "^\uBBF8\uC644\uC131$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4"
-    ],
     "ninjaExchange": [],
-    "name": "\uB113\uC740\uB0A0 \uB300\uAC80",
+    "name": "\uBBF8\uC644\uC131",
     "tradeItems": [
       {
-        "text": "\uBBF8\uC644\uC131 \uB113\uC740\uB0A0 \uB300\uAC80",
+        "text": "\uBBF8\uC644\uC131 \uD30C\uBB38 \uC7A5\uAC80",
         "name": "\uBBF8\uC644\uC131",
-        "type": "\uB113\uC740\uB0A0 \uB300\uAC80",
+        "type": "\uD30C\uBB38 \uC7A5\uAC80",
         "cat": "weapon"
       }
     ],
@@ -62708,16 +63048,13 @@
     "namePattern": "^\uBBF8\uC644\uC131$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5"
-    ],
     "ninjaExchange": [],
-    "name": "\uD30C\uBB38 \uB300\uAC80",
+    "name": "\uBBF8\uC644\uC131",
     "tradeItems": [
       {
-        "text": "\uBBF8\uC644\uC131 \uD30C\uBB38 \uB300\uAC80",
+        "text": "\uBBF8\uC644\uC131 \uC758\uC2DD \uAC80",
         "name": "\uBBF8\uC644\uC131",
-        "type": "\uD30C\uBB38 \uB300\uAC80",
+        "type": "\uC758\uC2DD \uAC80",
         "cat": "weapon"
       }
     ],
@@ -62756,16 +63093,13 @@
     "namePattern": "^\uBBF8\uC644\uC131$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2"
-    ],
     "ninjaExchange": [],
-    "name": "\uCCA0 \uB300\uAC80",
+    "name": "\uBBF8\uC644\uC131",
     "tradeItems": [
       {
-        "text": "\uBBF8\uC644\uC131 \uCCA0 \uB300\uAC80",
+        "text": "\uBBF8\uC644\uC131 \uBC14\uC2A4\uD0C0\uB4DC",
         "name": "\uBBF8\uC644\uC131",
-        "type": "\uCCA0 \uB300\uAC80",
+        "type": "\uBC14\uC2A4\uD0C0\uB4DC",
         "cat": "weapon"
       }
     ],
@@ -62916,16 +63250,13 @@
     "namePattern": "^\uBBF8\uC644\uC131$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3"
-    ],
     "ninjaExchange": [],
-    "name": "\uCD95\uBCF5\uBC1B\uC740 \uD074\uB808\uC774\uBAA8\uC5B4",
+    "name": "\uBBF8\uC644\uC131",
     "tradeItems": [
       {
-        "text": "\uBBF8\uC644\uC131 \uCD95\uBCF5\uBC1B\uC740 \uD074\uB808\uC774\uBAA8\uC5B4",
+        "text": "\uBBF8\uC644\uC131 \uD761\uD608 \uC7A5\uAC80",
         "name": "\uBBF8\uC644\uC131",
-        "type": "\uCD95\uBCF5\uBC1B\uC740 \uD074\uB808\uC774\uBAA8\uC5B4",
+        "type": "\uD761\uD608 \uC7A5\uAC80",
         "cat": "weapon"
       }
     ],
@@ -62964,16 +63295,13 @@
     "namePattern": "^\uBBF8\uC644\uC131$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3"
-    ],
     "ninjaExchange": [],
-    "name": "\uD761\uD608 \uCE7C\uB0A0",
+    "name": "\uBBF8\uC644\uC131",
     "tradeItems": [
       {
-        "text": "\uBBF8\uC644\uC131 \uD761\uD608 \uCE7C\uB0A0",
+        "text": "\uBBF8\uC644\uC131 \uC131\uC5ED \uCE7C\uB0A0",
         "name": "\uBBF8\uC644\uC131",
-        "type": "\uD761\uD608 \uCE7C\uB0A0",
+        "type": "\uC131\uC5ED \uCE7C\uB0A0",
         "cat": "weapon"
       }
     ],
@@ -63007,6 +63335,23 @@
         "name": "\uBBF8\uC644\uC131",
         "type": "\uC5F0\uC7A5 \uAC00\uB85C\uB0A0\uB3C4\uB07C",
         "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\uBBF8\uC644\uC131$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB178\uD30C \uB2E8\uB3C4",
+    "tradeItems": [
+      {
+        "text": "\uBBF8\uC644\uC131 \uB178\uD30C \uB2E8\uB3C4 (\uC720\uC0B0)",
+        "name": "\uBBF8\uC644\uC131",
+        "type": "\uB178\uD30C \uB2E8\uB3C4",
+        "cat": "weapon",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^\uBBF8\uC644\uC131$"
@@ -63350,29 +63695,24 @@
     "uniqueIds": [
       "FourUniqueGlovesDex5_"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Gloves/FourGlovesDex5",
-      "Metadata/Items/Armours/Gloves/FourGlovesDex5VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uBC40 \uC774\uBE68",
     "image": "Art/2DItems/Armours/Gloves/Uniques/Snakebite.png",
     "tradeItems": [
       {
-        "text": "\uBC40 \uC774\uBE68 \uAC00\uC2DC \uD314\uBCF4\uD638\uAD6C",
+        "text": "\uBC40 \uC774\uBE68 \uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
         "name": "\uBC40 \uC774\uBE68",
-        "type": "\uAC00\uC2DC \uD314\uBCF4\uD638\uAD6C",
+        "type": "\uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
         "cat": "armour"
       },
       {
-        "text": "\uBC40 \uC774\uBE68 \uB8EC\uC219\uB828 \uAC00\uC2DC \uD314\uBCF4\uD638\uAD6C",
+        "text": "\uBC40 \uC774\uBE68 \uB8EC\uC219\uB828 \uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
         "name": "\uBC40 \uC774\uBE68",
-        "type": "\uB8EC\uC219\uB828 \uAC00\uC2DC \uD314\uBCF4\uD638\uAD6C",
+        "type": "\uB8EC\uC219\uB828 \uB3CC\uAE30 \uD314\uBCF4\uD638\uAD6C",
         "cat": "armour"
       }
     ],
-    "namePattern": "^\uBC40\\ \uC774\uBE68$",
-    "typePattern": "(?\u003C!\\p{L})\uAC00\uC2DC\\ \uD314\uBCF4\uD638\uAD6C|\uB8EC\uC219\uB828\\ \uAC00\uC2DC\\ \uD314\uBCF4\uD638\uAD6C(?!\\p{L})"
+    "namePattern": "^\uBC40\\ \uC774\uBE68$"
   },
   {
     "uniqueIds": [
@@ -63886,10 +64226,11 @@
     "image": "Art/2DItems/Belts/Uniques/UmbilicusImmortalis.png",
     "tradeItems": [
       {
-        "text": "\uBD88\uBA78\uC758 \uD0EF\uC904 \uB9AC\uB128 \uD5C8\uB9AC\uB760",
+        "text": "\uBD88\uBA78\uC758 \uD0EF\uC904 \uB9AC\uB128 \uD5C8\uB9AC\uB760 (\uC720\uC0B0)",
         "name": "\uBD88\uBA78\uC758 \uD0EF\uC904",
         "type": "\uB9AC\uB128 \uD5C8\uB9AC\uB760",
-        "cat": "accessory"
+        "cat": "accessory",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^\uBD88\uBA78\uC758\\ \uD0EF\uC904$",
@@ -64108,6 +64449,38 @@
     "typePattern": "(?\u003C!\\p{L})\uBAA8\uB2DD\uC2A4\uD0C0|\uB8EC\uBCBC\uB9BC\\ \uBAA8\uB2DD\uC2A4\uD0C0(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Helmets/FourHelmetStr1"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB179\uC2A8 \uB300\uD5EC\uB984",
+    "tradeItems": [
+      {
+        "text": "\uBE0C\uB9B0\uB374\uC758 \uBFD4 \uB179\uC2A8 \uB300\uD5EC\uB984",
+        "name": "\uBE0C\uB9B0\uB374\uC758 \uBFD4",
+        "type": "\uB179\uC2A8 \uB300\uD5EC\uB984",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uBE0C\uB9B0\uB374\uC758\\ \uBFD4$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Helmets/FourHelmetStr1VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uB179\uC2A8 \uB300\uD5EC\uB984",
+    "tradeItems": [
+      {
+        "text": "\uBE0C\uB9B0\uB374\uC758 \uBFD4 \uB8EC\uC219\uB828 \uB179\uC2A8 \uB300\uD5EC\uB984",
+        "name": "\uBE0C\uB9B0\uB374\uC758 \uBFD4",
+        "type": "\uB8EC\uC219\uB828 \uB179\uC2A8 \uB300\uD5EC\uB984",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uBE0C\uB9B0\uB374\uC758\\ \uBFD4$"
+  },
+  {
     "uniqueIds": [
       "FourUniqueOneHandMace1"
     ],
@@ -64167,29 +64540,24 @@
     "uniqueIds": [
       "FourUniqueBodyInt12"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt12VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uBE44\uC2A4 \uBAA8\uD2F0\uC2A4",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/VisMortis.png",
     "tradeItems": [
       {
-        "text": "\uBE44\uC2A4 \uBAA8\uD2F0\uC2A4 \uB8EC\uC219\uB828 \uD310\uAE08 \uC758\uBCF5",
+        "text": "\uBE44\uC2A4 \uBAA8\uD2F0\uC2A4 \uB8EC\uC219\uB828 \uD559\uC790\uC758 \uC758\uBCF5",
         "name": "\uBE44\uC2A4 \uBAA8\uD2F0\uC2A4",
-        "type": "\uB8EC\uC219\uB828 \uD310\uAE08 \uC758\uBCF5",
+        "type": "\uB8EC\uC219\uB828 \uD559\uC790\uC758 \uC758\uBCF5",
         "cat": "armour"
       },
       {
-        "text": "\uBE44\uC2A4 \uBAA8\uD2F0\uC2A4 \uD310\uAE08 \uC758\uBCF5",
+        "text": "\uBE44\uC2A4 \uBAA8\uD2F0\uC2A4 \uD559\uC790\uC758 \uC758\uBCF5",
         "name": "\uBE44\uC2A4 \uBAA8\uD2F0\uC2A4",
-        "type": "\uD310\uAE08 \uC758\uBCF5",
+        "type": "\uD559\uC790\uC758 \uC758\uBCF5",
         "cat": "armour"
       }
     ],
-    "namePattern": "^\uBE44\uC2A4\\ \uBAA8\uD2F0\uC2A4$",
-    "typePattern": "(?\u003C!\\p{L})\uD310\uAE08\\ \uC758\uBCF5|\uB8EC\uC219\uB828\\ \uD310\uAE08\\ \uC758\uBCF5(?!\\p{L})"
+    "namePattern": "^\uBE44\uC2A4\\ \uBAA8\uD2F0\uC2A4$"
   },
   {
     "uniqueIds": [
@@ -64251,29 +64619,11 @@
     "uniqueIds": [
       "FourUniqueHelmetStr1a"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Helmets/FourHelmetStr1",
-      "Metadata/Items/Armours/Helmets/FourHelmetStr1VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uBE48\uB374\uC758 \uBFD4",
     "image": "Art/2DItems/Armours/Helmets/Uniques/HornsOfBrynden.png",
-    "tradeItems": [
-      {
-        "text": "\uBE48\uB374\uC758 \uBFD4 \uB179\uC2A8 \uB300\uD5EC\uB984",
-        "name": "\uBE48\uB374\uC758 \uBFD4",
-        "type": "\uB179\uC2A8 \uB300\uD5EC\uB984",
-        "cat": "armour"
-      },
-      {
-        "text": "\uBE48\uB374\uC758 \uBFD4 \uB8EC\uC219\uB828 \uB179\uC2A8 \uB300\uD5EC\uB984",
-        "name": "\uBE48\uB374\uC758 \uBFD4",
-        "type": "\uB8EC\uC219\uB828 \uB179\uC2A8 \uB300\uD5EC\uB984",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^\uBE48\uB374\uC758\\ \uBFD4$",
-    "typePattern": "(?\u003C!\\p{L})\uB179\uC2A8\\ \uB300\uD5EC\uB984|\uB8EC\uC219\uB828\\ \uB179\uC2A8\\ \uB300\uD5EC\uB984(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^\uBE48\uB374\uC758\\ \uBFD4$"
   },
   {
     "uniqueIds": [
@@ -64486,6 +64836,38 @@
     ],
     "namePattern": "^\uC0B4\uAE08\uBC15\uC0B4$",
     "typePattern": "(?\u003C!\\p{L})\uB8E8\uBE44\\ \uBC18\uC9C0(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr7"
+    ],
+    "ninjaExchange": [],
+    "name": "\uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
+    "tradeItems": [
+      {
+        "text": "\uC0B4\uC744 \uC5D0\uB294 \uAC15\uD48D \uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
+        "name": "\uC0B4\uC744 \uC5D0\uB294 \uAC15\uD48D",
+        "type": "\uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uC0B4\uC744\\ \uC5D0\uB294\\ \uAC15\uD48D$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr7VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "\uB8EC\uC219\uB828 \uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
+    "tradeItems": [
+      {
+        "text": "\uC0B4\uC744 \uC5D0\uB294 \uAC15\uD48D \uB8EC\uC219\uB828 \uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
+        "name": "\uC0B4\uC744 \uC5D0\uB294 \uAC15\uD48D",
+        "type": "\uB8EC\uC219\uB828 \uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\uC0B4\uC744\\ \uC5D0\uB294\\ \uAC15\uD48D$"
   },
   {
     "uniqueIds": [
@@ -64898,28 +65280,27 @@
       "FourUniqueBodyInt14"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt14",
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt14VerisiumUnique1"
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt15"
     ],
     "ninjaExchange": [],
     "name": "\uC22D\uBC30\uC758 \uBE44\uB2E8",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/SilksOfVeneration.png",
     "tradeItems": [
       {
-        "text": "\uC22D\uBC30\uC758 \uBE44\uB2E8 \uACC4\uBABD\uC758 \uB85C\uBE0C",
+        "text": "\uC22D\uBC30\uC758 \uBE44\uB2E8 \uB8EC\uC219\uB828 \uBE44\uC804 \uC758\uBCF5",
         "name": "\uC22D\uBC30\uC758 \uBE44\uB2E8",
-        "type": "\uACC4\uBABD\uC758 \uB85C\uBE0C",
+        "type": "\uB8EC\uC219\uB828 \uBE44\uC804 \uC758\uBCF5",
         "cat": "armour"
       },
       {
-        "text": "\uC22D\uBC30\uC758 \uBE44\uB2E8 \uB8EC\uC219\uB828 \uACC4\uBABD\uC758 \uB85C\uBE0C",
+        "text": "\uC22D\uBC30\uC758 \uBE44\uB2E8 \uBE44\uC804 \uC758\uBCF5",
         "name": "\uC22D\uBC30\uC758 \uBE44\uB2E8",
-        "type": "\uB8EC\uC219\uB828 \uACC4\uBABD\uC758 \uB85C\uBE0C",
+        "type": "\uBE44\uC804 \uC758\uBCF5",
         "cat": "armour"
       }
     ],
     "namePattern": "^\uC22D\uBC30\uC758\\ \uBE44\uB2E8$",
-    "typePattern": "(?\u003C!\\p{L})\uACC4\uBABD\uC758\\ \uB85C\uBE0C|\uB8EC\uC219\uB828\\ \uACC4\uBABD\uC758\\ \uB85C\uBE0C(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uBE44\uC804\\ \uC758\uBCF5(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -65308,14 +65689,15 @@
         "cat": "armour"
       },
       {
-        "text": "\uC2E4\uC6A9\uC8FC\uC758 \uD0D0\uD5D8\uAC00 \uBC29\uC5B4\uAD6C",
+        "text": "\uC2E4\uC6A9\uC8FC\uC758 \uD0D0\uD5D8\uAC00 \uBC29\uC5B4\uAD6C (\uC720\uC0B0)",
         "name": "\uC2E4\uC6A9\uC8FC\uC758",
         "type": "\uD0D0\uD5D8\uAC00 \uBC29\uC5B4\uAD6C",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^\uC2E4\uC6A9\uC8FC\uC758$",
-    "typePattern": "(?\u003C!\\p{L})\uD0D0\uD5D8\uAC00\\ \uBC29\uC5B4\uAD6C|\uB8EC\uC219\uB828\\ \uD0D0\uD5D8\uAC00\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uB8EC\uC219\uB828\\ \uD0D0\uD5D8\uAC00\\ \uBC29\uC5B4\uAD6C|\uD0D0\uD5D8\uAC00\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -65357,10 +65739,11 @@
     "image": "Art/2DItems/Belts/Uniques/MidnightBraid.png",
     "tradeItems": [
       {
-        "text": "\uC2EC\uC57C\uC758 \uB048 \uC0DD\uAC00\uC8FD \uD5C8\uB9AC\uB760",
+        "text": "\uC2EC\uC57C\uC758 \uB048 \uC0DD\uAC00\uC8FD \uD5C8\uB9AC\uB760 (\uC720\uC0B0)",
         "name": "\uC2EC\uC57C\uC758 \uB048",
         "type": "\uC0DD\uAC00\uC8FD \uD5C8\uB9AC\uB760",
-        "cat": "accessory"
+        "cat": "accessory",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^\uC2EC\uC57C\uC758\\ \uB048$",
@@ -65601,29 +65984,11 @@
     "uniqueIds": [
       "FourUniqueGlovesStrDex5"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5",
-      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uC544\uC774\uB9AC\uC2A4\uBCA0\uC778\uC758 \uB0A0\uAC1C",
     "image": "Art/2DItems/Armours/Gloves/Uniques/AerisvanesWings.png",
-    "tradeItems": [
-      {
-        "text": "\uC544\uC774\uB9AC\uC2A4\uBCA0\uC778\uC758 \uB0A0\uAC1C \uB8EC\uC219\uB828 \uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
-        "name": "\uC544\uC774\uB9AC\uC2A4\uBCA0\uC778\uC758 \uB0A0\uAC1C",
-        "type": "\uB8EC\uC219\uB828 \uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
-        "cat": "armour"
-      },
-      {
-        "text": "\uC544\uC774\uB9AC\uC2A4\uBCA0\uC778\uC758 \uB0A0\uAC1C \uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
-        "name": "\uC544\uC774\uB9AC\uC2A4\uBCA0\uC778\uC758 \uB0A0\uAC1C",
-        "type": "\uC724\uC774 \uB098\uB294 \uAC74\uD2C0\uB9BF",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^\uC544\uC774\uB9AC\uC2A4\uBCA0\uC778\uC758\\ \uB0A0\uAC1C$",
-    "typePattern": "(?\u003C!\\p{L})\uC724\uC774\\ \uB098\uB294\\ \uAC74\uD2C0\uB9BF|\uB8EC\uC219\uB828\\ \uC724\uC774\\ \uB098\uB294\\ \uAC74\uD2C0\uB9BF(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^\uC544\uC774\uB9AC\uC2A4\uBCA0\uC778\uC758\\ \uB0A0\uAC1C$"
   },
   {
     "uniqueIds": [
@@ -66835,29 +67200,11 @@
     "uniqueIds": [
       "FourUniqueBodyStr7"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyStr7",
-      "Metadata/Items/Armours/BodyArmours/FourBodyStr7VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uC655\uC758 \uBCF4\uD638\uAD6C",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/Kingsguard.png",
-    "tradeItems": [
-      {
-        "text": "\uC655\uC758 \uBCF4\uD638\uAD6C \uB8EC\uC219\uB828 \uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
-        "name": "\uC655\uC758 \uBCF4\uD638\uAD6C",
-        "type": "\uB8EC\uC219\uB828 \uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
-        "cat": "armour"
-      },
-      {
-        "text": "\uC655\uC758 \uBCF4\uD638\uAD6C \uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
-        "name": "\uC655\uC758 \uBCF4\uD638\uAD6C",
-        "type": "\uC804\uC2E0 \uD310\uAE08 \uAC11\uC637",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^\uC655\uC758\\ \uBCF4\uD638\uAD6C$",
-    "typePattern": "(?\u003C!\\p{L})\uC804\uC2E0\\ \uD310\uAE08\\ \uAC11\uC637|\uB8EC\uC219\uB828\\ \uC804\uC2E0\\ \uD310\uAE08\\ \uAC11\uC637(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^\uC655\uC758\\ \uBCF4\uD638\uAD6C$"
   },
   {
     "uniqueIds": [
@@ -66892,7 +67239,7 @@
       }
     ],
     "namePattern": "^\uC694\uB3D9\uCE58\uB294\\ \uB450\uB1CC$",
-    "typePattern": "(?\u003C!\\p{L})\uC9D5\\ \uBC15\uD78C\\ \uB300\uACE4\uBD09|\uB8EC\uC219\uB828\\ \uC9D5\\ \uBC15\uD78C\\ \uB300\uACE4\uBD09|\uB8EC\uBCBC\uB9BC\\ \uC9D5\\ \uBC15\uD78C\\ \uB300\uACE4\uBD09(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC9D5\\ \uBC15\uD78C\\ \uB300\uACE4\uBD09|\uB8EC\uBCBC\uB9BC\\ \uC9D5\\ \uBC15\uD78C\\ \uB300\uACE4\uBD09|\uB8EC\uC219\uB828\\ \uC9D5\\ \uBC15\uD78C\\ \uB300\uACE4\uBD09(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -66940,50 +67287,45 @@
     "uniqueIds": [
       "FourUniqueHelmetDex11"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Helmets/FourHelmetDex11",
-      "Metadata/Items/Armours/Helmets/FourHelmetDex11VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uC6B0\uB450\uBA38\uB9AC\uC758 \uC6B8\uBD80\uC9D6\uC74C",
     "image": "Art/2DItems/Armours/Helmets/Uniques/AlphasHowl.png",
     "tradeItems": [
       {
-        "text": "\uC6B0\uB450\uBA38\uB9AC\uC758 \uC6B8\uBD80\uC9D6\uC74C \uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
+        "text": "\uC6B0\uB450\uBA38\uB9AC\uC758 \uC6B8\uBD80\uC9D6\uC74C \uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
         "name": "\uC6B0\uB450\uBA38\uB9AC\uC758 \uC6B8\uBD80\uC9D6\uC74C",
-        "type": "\uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
+        "type": "\uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
         "cat": "armour"
       },
       {
-        "text": "\uC6B0\uB450\uBA38\uB9AC\uC758 \uC6B8\uBD80\uC9D6\uC74C \uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
+        "text": "\uC6B0\uB450\uBA38\uB9AC\uC758 \uC6B8\uBD80\uC9D6\uC74C \uB8EC\uC219\uB828 \uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
         "name": "\uC6B0\uB450\uBA38\uB9AC\uC758 \uC6B8\uBD80\uC9D6\uC74C",
-        "type": "\uC7A5\uAC11\uC744 \uB450\uB978 \uBAA8\uC790",
+        "type": "\uB8EC\uC219\uB828 \uAE43\uD138 \uB2EC\uB9B0 \uBAA8\uC790",
         "cat": "armour"
       }
     ],
-    "namePattern": "^\uC6B0\uB450\uBA38\uB9AC\uC758\\ \uC6B8\uBD80\uC9D6\uC74C$",
-    "typePattern": "(?\u003C!\\p{L})\uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uBAA8\uC790|\uB8EC\uC219\uB828\\ \uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uBAA8\uC790(?!\\p{L})"
+    "namePattern": "^\uC6B0\uB450\uBA38\uB9AC\uC758\\ \uC6B8\uBD80\uC9D6\uC74C$"
   },
   {
     "uniqueIds": [
       "FourUniqueBootsDex4"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/Boots/FourBootsDex4"
+      "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
     "ninjaExchange": [],
     "name": "\uC6B0\uB808\uAC78\uC74C",
     "image": "Art/2DItems/Armours/Boots/Uniques/ThunderousSilence.png",
     "tradeItems": [
       {
-        "text": "\uC6B0\uB808\uAC78\uC74C \uAC15\uCCA0\uCF54 \uC7A5\uD654",
+        "text": "\uC6B0\uB808\uAC78\uC74C \uC9D5 \uBC15\uD78C \uC7A5\uD654",
         "name": "\uC6B0\uB808\uAC78\uC74C",
-        "type": "\uAC15\uCCA0\uCF54 \uC7A5\uD654",
+        "type": "\uC9D5 \uBC15\uD78C \uC7A5\uD654",
         "cat": "armour"
       }
     ],
     "namePattern": "^\uC6B0\uB808\uAC78\uC74C$",
-    "typePattern": "(?\u003C!\\p{L})\uAC15\uCCA0\uCF54\\ \uC7A5\uD654(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uC9D5\\ \uBC15\uD78C\\ \uC7A5\uD654(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -68069,16 +68411,18 @@
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/ZerphisSerape.png",
     "tradeItems": [
       {
-        "text": "\uC81C\uB974\uD53C\uC758 \uBAA8\uD3EC \uB450\uD53C\uC218\uC9D1\uAC00\uC758 \uC7AC\uD0B7",
+        "text": "\uC81C\uB974\uD53C\uC758 \uBAA8\uD3EC \uB450\uD53C\uC218\uC9D1\uAC00\uC758 \uC7AC\uD0B7 (\uC720\uC0B0)",
         "name": "\uC81C\uB974\uD53C\uC758 \uBAA8\uD3EC",
         "type": "\uB450\uD53C\uC218\uC9D1\uAC00\uC758 \uC7AC\uD0B7",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "\uC81C\uB974\uD53C\uC758 \uBAA8\uD3EC \uB8EC\uC219\uB828 \uB450\uD53C\uC218\uC9D1\uAC00\uC758 \uC7AC\uD0B7",
+        "text": "\uC81C\uB974\uD53C\uC758 \uBAA8\uD3EC \uB8EC\uC219\uB828 \uB450\uD53C\uC218\uC9D1\uAC00\uC758 \uC7AC\uD0B7 (\uC720\uC0B0)",
         "name": "\uC81C\uB974\uD53C\uC758 \uBAA8\uD3EC",
         "type": "\uB8EC\uC219\uB828 \uB450\uD53C\uC218\uC9D1\uAC00\uC758 \uC7AC\uD0B7",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^\uC81C\uB974\uD53C\uC758\\ \uBAA8\uD3EC$",
@@ -68529,22 +68873,11 @@
     "uniqueIds": [
       "FourUniqueBelt9"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Belts/FourBelt5"
-    ],
     "ninjaExchange": [],
     "name": "\uC9C0\uC625\uBD88 \uC8D4\uC1E0",
     "image": "Art/2DItems/Belts/Uniques/Infernoclasp.png",
-    "tradeItems": [
-      {
-        "text": "\uC9C0\uC625\uBD88 \uC8D4\uC1E0 \uD310\uAE08 \uD5C8\uB9AC\uB760",
-        "name": "\uC9C0\uC625\uBD88 \uC8D4\uC1E0",
-        "type": "\uD310\uAE08 \uD5C8\uB9AC\uB760",
-        "cat": "accessory"
-      }
-    ],
-    "namePattern": "^\uC9C0\uC625\uBD88\\ \uC8D4\uC1E0$",
-    "typePattern": "(?\u003C!\\p{L})\uD310\uAE08\\ \uD5C8\uB9AC\uB760(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^\uC9C0\uC625\uBD88\\ \uC8D4\uC1E0$"
   },
   {
     "uniqueIds": [
@@ -68734,8 +69067,7 @@
       "FourUniqueHelmetDex3"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/Helmets/FourHelmetDex3",
-      "Metadata/Items/Armours/Helmets/FourHelmetDex3Verisium"
+      "Metadata/Items/Armours/Helmets/FourHelmetDex3"
     ],
     "ninjaExchange": [],
     "name": "\uCC2C\uB780\uD55C \uC2AC\uD514",
@@ -68748,14 +69080,14 @@
         "cat": "armour"
       },
       {
-        "text": "\uCC2C\uB780\uD55C \uC2AC\uD514 \uB8EC\uBCBC\uB9BC \uB808\uC774\uC2A4 \uB450\uAC74",
+        "text": "\uCC2C\uB780\uD55C \uC2AC\uD514 \uB8EC\uC219\uB828 \uB808\uC774\uC2A4 \uB450\uAC74",
         "name": "\uCC2C\uB780\uD55C \uC2AC\uD514",
-        "type": "\uB8EC\uBCBC\uB9BC \uB808\uC774\uC2A4 \uB450\uAC74",
+        "type": "\uB8EC\uC219\uB828 \uB808\uC774\uC2A4 \uB450\uAC74",
         "cat": "armour"
       }
     ],
     "namePattern": "^\uCC2C\uB780\uD55C\\ \uC2AC\uD514$",
-    "typePattern": "(?\u003C!\\p{L})\uB808\uC774\uC2A4\\ \uB450\uAC74|\uB8EC\uBCBC\uB9BC\\ \uB808\uC774\uC2A4\\ \uB450\uAC74(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\uB808\uC774\uC2A4\\ \uB450\uAC74(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -68929,29 +69261,26 @@
     "uniqueIds": [
       "FourUniqueBodyStrDex3_"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3",
-      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uCCA0\uC190\uC544\uADC0",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/Irongrasp.png",
     "tradeItems": [
       {
-        "text": "\uCCA0\uC190\uC544\uADC0 \uB8EC\uC219\uB828 \uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
+        "text": "\uCCA0\uC190\uC544\uADC0 \uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C (\uC720\uC0B0)",
         "name": "\uCCA0\uC190\uC544\uADC0",
-        "type": "\uB8EC\uC219\uB828 \uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
-        "cat": "armour"
+        "type": "\uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "\uCCA0\uC190\uC544\uADC0 \uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
+        "text": "\uCCA0\uC190\uC544\uADC0 \uB8EC\uC219\uB828 \uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C (\uC720\uC0B0)",
         "name": "\uCCA0\uC190\uC544\uADC0",
-        "type": "\uBC29\uB791\uC790 \uBC29\uC5B4\uAD6C",
-        "cat": "armour"
+        "type": "\uB8EC\uC219\uB828 \uB5A0\uB3CC\uC774 \uBC29\uC5B4\uAD6C",
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
-    "namePattern": "^\uCCA0\uC190\uC544\uADC0$",
-    "typePattern": "(?\u003C!\\p{L})\uBC29\uB791\uC790\\ \uBC29\uC5B4\uAD6C|\uB8EC\uC219\uB828\\ \uBC29\uB791\uC790\\ \uBC29\uC5B4\uAD6C(?!\\p{L})"
+    "namePattern": "^\uCCA0\uC190\uC544\uADC0$"
   },
   {
     "uniqueIds": [
@@ -69127,29 +69456,11 @@
     "uniqueIds": [
       "FourUniqueBodyDexInt4"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
-      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uCDA4\uCD94\uB294 \uC2E0\uAE30\uB8E8",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/TheDancingMirage.png",
-    "tradeItems": [
-      {
-        "text": "\uCDA4\uCD94\uB294 \uC2E0\uAE30\uB8E8 \uB098\uADF8\uB124 \uC7AC\uD0B7",
-        "name": "\uCDA4\uCD94\uB294 \uC2E0\uAE30\uB8E8",
-        "type": "\uB098\uADF8\uB124 \uC7AC\uD0B7",
-        "cat": "armour"
-      },
-      {
-        "text": "\uCDA4\uCD94\uB294 \uC2E0\uAE30\uB8E8 \uB8EC\uC219\uB828 \uB098\uADF8\uB124 \uC7AC\uD0B7",
-        "name": "\uCDA4\uCD94\uB294 \uC2E0\uAE30\uB8E8",
-        "type": "\uB8EC\uC219\uB828 \uB098\uADF8\uB124 \uC7AC\uD0B7",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^\uCDA4\uCD94\uB294\\ \uC2E0\uAE30\uB8E8$",
-    "typePattern": "(?\u003C!\\p{L})\uB098\uADF8\uB124\\ \uC7AC\uD0B7|\uB8EC\uC219\uB828\\ \uB098\uADF8\uB124\\ \uC7AC\uD0B7(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^\uCDA4\uCD94\uB294\\ \uC2E0\uAE30\uB8E8$"
   },
   {
     "uniqueIds": [
@@ -70432,29 +70743,24 @@
     "uniqueIds": [
       "FourUniqueBodyDex15"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyDex15",
-      "Metadata/Items/Armours/BodyArmours/FourBodyDex15VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "\uD558\uC774\uB9AC\uC758 \uB178\uC5EC\uC6C0",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/HyrrisIre.png",
     "tradeItems": [
       {
-        "text": "\uD558\uC774\uB9AC\uC758 \uB178\uC5EC\uC6C0 \uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
+        "text": "\uD558\uC774\uB9AC\uC758 \uB178\uC5EC\uC6C0 \uB8EC\uC219\uB828 \uCE58\uC7A5\uB41C \uC678\uD22C",
         "name": "\uD558\uC774\uB9AC\uC758 \uB178\uC5EC\uC6C0",
-        "type": "\uB8EC\uC219\uB828 \uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
+        "type": "\uB8EC\uC219\uB828 \uCE58\uC7A5\uB41C \uC678\uD22C",
         "cat": "armour"
       },
       {
-        "text": "\uD558\uC774\uB9AC\uC758 \uB178\uC5EC\uC6C0 \uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
+        "text": "\uD558\uC774\uB9AC\uC758 \uB178\uC5EC\uC6C0 \uCE58\uC7A5\uB41C \uC678\uD22C",
         "name": "\uD558\uC774\uB9AC\uC758 \uB178\uC5EC\uC6C0",
-        "type": "\uC7A5\uAC11\uC744 \uB450\uB978 \uC870\uB07C",
+        "type": "\uCE58\uC7A5\uB41C \uC678\uD22C",
         "cat": "armour"
       }
     ],
-    "namePattern": "^\uD558\uC774\uB9AC\uC758\\ \uB178\uC5EC\uC6C0$",
-    "typePattern": "(?\u003C!\\p{L})\uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uC870\uB07C|\uB8EC\uC219\uB828\\ \uC7A5\uAC11\uC744\\ \uB450\uB978\\ \uC870\uB07C(?!\\p{L})"
+    "namePattern": "^\uD558\uC774\uB9AC\uC758\\ \uB178\uC5EC\uC6C0$"
   },
   {
     "uniqueIds": [

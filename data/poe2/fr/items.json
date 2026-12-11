@@ -1,12 +1,21 @@
 [
   {
+    "ninjaExchange": [],
+    "name": "Abattage de Medved",
+    "tradeItems": [
+      {
+        "type": "Abattage de Medved",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Abattage\\ de\\ Medved(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemGuatelitzi"
     ],
     "ninjaExchange": [],
-    "exchangeId": "guatelitzis-ablation",
     "name": "Ablation de Guatelitzi",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0d1YXRlbGl0emkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8ea2f0077d/Guatelitzi.png",
     "tradeItems": [
       {
         "type": "Ablation de Guatelitzi",
@@ -30,17 +39,23 @@
     "typePattern": "(?\u003C!\\p{L})Acc\u00E9l\u00E9ration(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Acc\u00E9l\u00E9ration des projectiles",
+    "tradeItems": [
+      {
+        "type": "Acc\u00E9l\u00E9ration des projectiles",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Acc\u00E9l\u00E9ration\\ des\\ projectiles(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemAcceleration"
     ],
     "ninjaExchange": [],
     "name": "Acc\u00E9l\u00E9ration des projectiles I",
-    "tradeItems": [
-      {
-        "type": "Acc\u00E9l\u00E9ration des projectiles I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Acc\u00E9l\u00E9ration\\ des\\ projectiles\\ I(?!\\p{L})"
   },
   {
@@ -49,12 +64,7 @@
     ],
     "ninjaExchange": [],
     "name": "Acc\u00E9l\u00E9ration des projectiles II",
-    "tradeItems": [
-      {
-        "type": "Acc\u00E9l\u00E9ration des projectiles II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Acc\u00E9l\u00E9ration\\ des\\ projectiles\\ II(?!\\p{L})"
   },
   {
@@ -63,12 +73,7 @@
     ],
     "ninjaExchange": [],
     "name": "Acc\u00E9l\u00E9ration des projectiles III",
-    "tradeItems": [
-      {
-        "type": "Acc\u00E9l\u00E9ration des projectiles III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Acc\u00E9l\u00E9ration\\ des\\ projectiles\\ III(?!\\p{L})"
   },
   {
@@ -151,6 +156,17 @@
     "typePattern": "(?\u003C!\\p{L})Affaiblissement(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Affliction aigu\u00EB",
+    "tradeItems": [
+      {
+        "type": "Affliction aigu\u00EB",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Affliction\\ aigu\u00EB(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemSwiftAffliction"
     ],
@@ -184,12 +200,7 @@
     ],
     "ninjaExchange": [],
     "name": "Affliction fulgurante III",
-    "tradeItems": [
-      {
-        "type": "Affliction fulgurante III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Affliction\\ fulgurante\\ III(?!\\p{L})"
   },
   {
@@ -535,9 +546,7 @@
       "Metadata/Items/Gem/SupportGemArbitersReach"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arbiters-reach",
     "name": "Allonge de l\u0027Arbitre",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNXYXJkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3da74f1c62/MothersWard.png",
     "tradeItems": [
       {
         "type": "Allonge de l\u0027Arbitre",
@@ -551,9 +560,7 @@
       "Metadata/Items/Gem/SupportGemBreachlordsAmalgam"
     ],
     "ninjaExchange": [],
-    "exchangeId": "breachlords-amalgam",
     "name": "Amalgame du Seigneur de Br\u00E8che",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzQW1hbGdhbSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/bdbefcb65b/BreachlordsAmalgam.png",
     "tradeItems": [
       {
         "type": "Amalgame du Seigneur de Br\u00E8che",
@@ -563,18 +570,35 @@
     "typePattern": "(?\u003C!\\p{L})Amalgame\\ du\\ Seigneur\\ de\\ Br\u00E8che(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Ambition d\u0027Innocence",
+    "tradeItems": [
+      {
+        "type": "Ambition d\u0027Innocence",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Ambition\\ d\u0027Innocence(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemAmbrosia"
     ],
     "ninjaExchange": [],
     "name": "Ambroisie",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Ambroisie(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Ambroisie I",
     "tradeItems": [
       {
-        "type": "Ambroisie",
+        "type": "Ambroisie I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ambroisie(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Ambroisie\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -949,9 +973,7 @@
       "Metadata/Items/Gem/SupportGemDoedresUndoing"
     ],
     "ninjaExchange": [],
-    "exchangeId": "doedres-undoing",
     "name": "Annulation de Doedre",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEb2VkcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/83dad35313/LineageDoedre.png",
     "tradeItems": [
       {
         "type": "Annulation de Doedre",
@@ -1464,6 +1486,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ robuste(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Arbal\u00E8te r\u00E9sistante",
+    "tradeItems": [
+      {
+        "type": "Arbal\u00E8te r\u00E9sistante",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ r\u00E9sistante(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2096,12 +2129,7 @@
     ],
     "ninjaExchange": [],
     "name": "Archer mirage",
-    "tradeItems": [
-      {
-        "type": "Archer mirage",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Archer\\ mirage(?!\\p{L})"
   },
   {
@@ -2161,12 +2189,7 @@
     ],
     "ninjaExchange": [],
     "name": "Armement \u00E9l\u00E9mentaire III",
-    "tradeItems": [
-      {
-        "type": "Armement \u00E9l\u00E9mentaire III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Armement\\ \u00E9l\u00E9mentaire\\ III(?!\\p{L})"
   },
   {
@@ -2754,9 +2777,7 @@
       "Metadata/Items/Gem/SupportGemCombatReload"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rathas-assault",
     "name": "Assaut de Ratha",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F6YWRpYW4iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a77457eef2/Azadian.png",
     "tradeItems": [
       {
         "type": "Assaut de Ratha",
@@ -2880,6 +2901,17 @@
     "typePattern": "(?\u003C!\\p{L})Attaque\\ sournoise(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Attaque surprise",
+    "tradeItems": [
+      {
+        "type": "Attaque surprise",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Attaque\\ surprise(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemMartialTempo"
     ],
@@ -2913,13 +2945,19 @@
     ],
     "ninjaExchange": [],
     "name": "Attaques rapides III",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Attaques\\ rapides\\ III(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Attaques rapides fr\u00E9n\u00E9tiques",
     "tradeItems": [
       {
-        "type": "Attaques rapides III",
+        "type": "Attaques rapides fr\u00E9n\u00E9tiques",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Attaques\\ rapides\\ III(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Attaques\\ rapides\\ fr\u00E9n\u00E9tiques(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2942,13 +2980,19 @@
     ],
     "ninjaExchange": [],
     "name": "Attisement des flammes",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Attisement\\ des\\ flammes(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Attisement des flammes I",
     "tradeItems": [
       {
-        "type": "Attisement des flammes",
+        "type": "Attisement des flammes I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Attisement\\ des\\ flammes(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Attisement\\ des\\ flammes\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -3006,9 +3050,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsAugury"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-augury",
     "name": "Augure d\u0027Uthred",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRHcmVhdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/207f49bf94/LineageUhtredGreater.png",
     "tradeItems": [
       {
         "type": "Augure d\u0027Uthred",
@@ -3031,9 +3073,7 @@
       "Metadata/Items/Gem/SupportGemTulsAvalanche"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tuls-avalanche",
     "name": "Avalanche de Tul",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1bHNQcm9nZW55Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c0458a3aa3/TulsProgeny.png",
     "tradeItems": [
       {
         "type": "Avalanche de Tul",
@@ -3112,12 +3152,7 @@
     ],
     "ninjaExchange": [],
     "name": "Aveuglement I",
-    "tradeItems": [
-      {
-        "type": "Aveuglement I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Aveuglement\\ I(?!\\p{L})"
   },
   {
@@ -3126,12 +3161,7 @@
     ],
     "ninjaExchange": [],
     "name": "Aveuglement II",
-    "tradeItems": [
-      {
-        "type": "Aveuglement II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Aveuglement\\ II(?!\\p{L})"
   },
   {
@@ -3711,6 +3741,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Baliste\\ de\\ si\u00E8ge(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Balistique",
+    "tradeItems": [
+      {
+        "type": "Balistique",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Balistique(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -5179,12 +5220,7 @@
     ],
     "ninjaExchange": [],
     "name": "Bottes \u00E0 embout d\u0027acier",
-    "tradeItems": [
-      {
-        "type": "Bottes \u00E0 embout d\u0027acier",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Bottes\\ \u00E0\\ embout\\ d\u0027acier(?!\\p{L})"
   },
   {
@@ -5193,12 +5229,7 @@
     ],
     "ninjaExchange": [],
     "name": "Bottes \u00E0 embout d\u0027acier runeforg\u00E9es",
-    "tradeItems": [
-      {
-        "type": "Bottes \u00E0 embout d\u0027acier runeforg\u00E9es",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Bottes\\ \u00E0\\ embout\\ d\u0027acier\\ runeforg\u00E9es(?!\\p{L})"
   },
   {
@@ -5578,6 +5609,17 @@
     "name": "Bras protecteur",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Bras\\ protecteur(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Brasier",
+    "tradeItems": [
+      {
+        "type": "Brasier",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Brasier(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -6005,9 +6047,7 @@
       "Metadata/Items/Gem/SupportGemCathasBrilliance"
     ],
     "ninjaExchange": [],
-    "exchangeId": "cathas-brilliance",
     "name": "Brillance de Catha",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0NhdGhhc0JyaWxsaWFuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/101f7491fe/CathasBrilliance.png",
     "tradeItems": [
       {
         "type": "Brillance de Catha",
@@ -6017,17 +6057,23 @@
     "typePattern": "(?\u003C!\\p{L})Brillance\\ de\\ Catha(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Bris d\u0027armure",
+    "tradeItems": [
+      {
+        "type": "Bris d\u0027armure",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Bris\\ d\u0027armure(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemSplinter"
     ],
     "ninjaExchange": [],
     "name": "Bris d\u0027armure I",
-    "tradeItems": [
-      {
-        "type": "Bris d\u0027armure I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Bris\\ d\u0027armure\\ I(?!\\p{L})"
   },
   {
@@ -6232,12 +6278,7 @@
     ],
     "ninjaExchange": [],
     "name": "Brutalit\u00E9 III",
-    "tradeItems": [
-      {
-        "type": "Brutalit\u00E9 III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Brutalit\u00E9\\ III(?!\\p{L})"
   },
   {
@@ -6248,6 +6289,17 @@
     "name": "Brutalit\u00E9 de K\u00E9lari",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Brutalit\u00E9\\ de\\ K\u00E9lari(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Brutalit\u00E9 pure",
+    "tradeItems": [
+      {
+        "type": "Brutalit\u00E9 pure",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Brutalit\u00E9\\ pure(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -6539,12 +6591,7 @@
     ],
     "ninjaExchange": [],
     "name": "B\u00E2ton de combat du wyrm",
-    "tradeItems": [
-      {
-        "type": "B\u00E2ton de combat du wyrm",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})B\u00E2ton\\ de\\ combat\\ du\\ wyrm(?!\\p{L})"
   },
   {
@@ -6851,6 +6898,17 @@
     "typePattern": "(?\u003C!\\p{L})B\u00E2ton\\ de\\ combat\\ \u00E9gide(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "B\u00E2ton de combat \u00E9onique",
+    "tradeItems": [
+      {
+        "type": "B\u00E2ton de combat \u00E9onique",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})B\u00E2ton\\ de\\ combat\\ \u00E9onique(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff8"
     ],
@@ -7090,9 +7148,7 @@
       "Metadata/Items/Gem/SupportGemVarashtasBlessing"
     ],
     "ninjaExchange": [],
-    "exchangeId": "varashtas-blessing",
     "name": "B\u00E9n\u00E9diction de Varashta",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEamlubiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/62882cee00/LineageDjinn.png",
     "tradeItems": [
       {
         "type": "B\u00E9n\u00E9diction de Varashta",
@@ -7129,9 +7185,7 @@
       "Metadata/Items/Gem/SupportGemXophsPyre"
     ],
     "ninjaExchange": [],
-    "exchangeId": "xophs-pyre",
     "name": "B\u00FBcher de Xoph",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYb3BoIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09f4b817dc/LineageXoph.png",
     "tradeItems": [
       {
         "type": "B\u00FBcher de Xoph",
@@ -7499,6 +7553,17 @@
     "typePattern": "(?\u003C!\\p{L})Capuche\\ en\\ dentelle\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Capuche en dentelle runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Capuche en dentelle runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Capuche\\ en\\ dentelle\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetDex3Cruel"
     ],
@@ -7653,12 +7718,7 @@
     ],
     "ninjaExchange": [],
     "name": "Capuchon blind\u00E9",
-    "tradeItems": [
-      {
-        "type": "Capuchon blind\u00E9",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Capuchon\\ blind\u00E9(?!\\p{L})"
   },
   {
@@ -7676,12 +7736,7 @@
     ],
     "ninjaExchange": [],
     "name": "Capuchon blind\u00E9 runoma\u00EEtris\u00E9",
-    "tradeItems": [
-      {
-        "type": "Capuchon blind\u00E9 runoma\u00EEtris\u00E9",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Capuchon\\ blind\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
   },
   {
@@ -8002,6 +8057,28 @@
     "typePattern": "(?\u003C!\\p{L})Capuchon\\ tress\u00E9\\ runeforg\u00E9(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Capuchon \u00E0 plumes",
+    "tradeItems": [
+      {
+        "type": "Capuchon \u00E0 plumes",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Capuchon\\ \u00E0\\ plumes(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Capuchon \u00E0 plumes runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "Capuchon \u00E0 plumes runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Capuchon\\ \u00E0\\ plumes\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "molten_shell",
       "molten_shell_barrier"
@@ -8026,9 +8103,7 @@
       "Metadata/Items/Gems/SupportGemAilithLineage"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ailiths-chimes",
     "name": "Carillons d\u0027Ailith",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vbmFzdGljIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/795375ce2d/Monastic.png",
     "tradeItems": [
       {
         "type": "Carillons d\u0027Ailith",
@@ -8268,6 +8343,17 @@
     "typePattern": "(?\u003C!\\p{L})Carreaux\\ de\\ permagivre(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Carreaux galvaniques",
+    "tradeItems": [
+      {
+        "type": "Carreaux galvaniques",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Carreaux\\ galvaniques(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "armour_piercing_rounds"
     ],
@@ -8343,12 +8429,7 @@
     ],
     "ninjaExchange": [],
     "name": "Carreaux \u00E9lectrochoquants",
-    "tradeItems": [
-      {
-        "type": "Carreaux \u00E9lectrochoquants",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Carreaux\\ \u00E9lectrochoquants(?!\\p{L})"
   },
   {
@@ -9576,9 +9657,7 @@
       "Metadata/Items/Gems/SupportGemBrutusBrain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "brutus-brain",
     "name": "Cerveau de Brutus",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZWF0c2hpZWxkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/115edf7e2f/LineageMeatshield.png",
     "tradeItems": [
       {
         "type": "Cerveau de Brutus",
@@ -9927,17 +10006,23 @@
     "typePattern": "(?\u003C!\\p{L})Charges\\ exalt\u00E9es(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Chargeur flambant neuf",
+    "tradeItems": [
+      {
+        "type": "Chargeur flambant neuf",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Chargeur\\ flambant\\ neuf(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemFreshClip"
     ],
     "ninjaExchange": [],
     "name": "Chargeur flambant neuf I",
-    "tradeItems": [
-      {
-        "type": "Chargeur flambant neuf I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Chargeur\\ flambant\\ neuf\\ I(?!\\p{L})"
   },
   {
@@ -9946,13 +10031,19 @@
     ],
     "ninjaExchange": [],
     "name": "Chargeur flambant neuf II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Chargeur\\ flambant\\ neuf\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Chargeur rapide",
     "tradeItems": [
       {
-        "type": "Chargeur flambant neuf II",
+        "type": "Chargeur rapide",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Chargeur\\ flambant\\ neuf\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Chargeur\\ rapide(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -10677,15 +10768,8 @@
       "Metadata/Items/Gem/SupportGemMedvedsFelling"
     ],
     "ninjaExchange": [],
-    "exchangeId": "medveds-felling",
     "name": "Chute de Medved",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01lZHZlZHNGZWxsaW5nIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4c502b452/MedvedsFelling.png",
-    "tradeItems": [
-      {
-        "type": "Chute de Medved",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Chute\\ de\\ Medved(?!\\p{L})"
   },
   {
@@ -10739,9 +10823,7 @@
       "Metadata/Items/Gems/SupportGemAhnsCitadel"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ahns-citadel",
     "name": "Citadelle d\u0027Ahn",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBaG5DaGlzZWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5e34f72a34/LineageAhnChisel.png",
     "tradeItems": [
       {
         "type": "Citadelle d\u0027Ahn",
@@ -10755,9 +10837,7 @@
       "Metadata/Items/Gem/SupportGemMorrigansInsight"
     ],
     "ninjaExchange": [],
-    "exchangeId": "m\u00F3rrigans-insight",
     "name": "Clairvoyance de la M\u00F3rrigan",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcnJpZ2Fuc1JlZnVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38291028f0/MorrigansRefuge.png",
     "tradeItems": [
       {
         "type": "Clairvoyance de la M\u00F3rrigan",
@@ -10882,17 +10962,23 @@
     "typePattern": "(?\u003C!\\p{L})Clavicule\\ rong\u00E9e(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Claymore",
+    "tradeItems": [
+      {
+        "type": "Claymore",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Claymore(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3"
     ],
     "ninjaExchange": [],
     "name": "Claymore b\u00E9nite",
-    "tradeItems": [
-      {
-        "type": "Claymore b\u00E9nite",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Claymore\\ b\u00E9nite(?!\\p{L})"
   },
   {
@@ -11428,9 +11514,7 @@
       "Metadata/Items/Gem/SupportGemAtzirisCommunion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "atziris-communion",
     "name": "Communion d\u0027Atziri",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUNvbW11bmlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/10509800d7/AtziriCommunion.png",
     "tradeItems": [
       {
         "type": "Communion d\u0027Atziri",
@@ -11594,6 +11678,17 @@
     "typePattern": "(?\u003C!\\p{L})Conflagration\\ vaal(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Confluence \u00E9l\u00E9mentaire",
+    "tradeItems": [
+      {
+        "type": "Confluence \u00E9l\u00E9mentaire",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Confluence\\ \u00E9l\u00E9mentaire(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "elemental_conflux"
     ],
@@ -11683,13 +11778,19 @@
     ],
     "ninjaExchange": [],
     "name": "Conservation de munitions III",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Conservation\\ de\\ munitions\\ III(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Conservation de munitions mesur\u00E9e",
     "tradeItems": [
       {
-        "type": "Conservation de munitions III",
+        "type": "Conservation de munitions mesur\u00E9e",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Conservation\\ de\\ munitions\\ III(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Conservation\\ de\\ munitions\\ mesur\u00E9e(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -11714,9 +11815,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsConstellation"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-constellation",
     "name": "Constellation d\u0027Uthred",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1VodHJlZHNDb25zdGVsbGF0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/feb7bc09b0/UhtredsConstellation.png",
     "tradeItems": [
       {
         "type": "Constellation d\u0027Uthred",
@@ -11932,9 +12031,7 @@
       "Metadata/Items/Gems/SupportOlrothsConviction"
     ],
     "ninjaExchange": [],
-    "exchangeId": "olroths-conviction",
     "name": "Conviction d\u0027Olroth",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNDb252aWN0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1c1940061e/OlrothsConviction.png",
     "tradeItems": [
       {
         "type": "Conviction d\u0027Olroth",
@@ -11948,9 +12045,7 @@
       "Metadata/Items/Gem/SupportGemArakaalisLust"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arakaalis-lust",
     "name": "Convoitise d\u0027Arakaali",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmFrYWFsaSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/be37cb2c77/LineageArakaali.png",
     "tradeItems": [
       {
         "type": "Convoitise d\u0027Arakaali",
@@ -13250,22 +13345,26 @@
     ],
     "ninjaExchange": [],
     "name": "Crescendo III",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Crescendo\\ III(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Crescendo ancestral",
     "tradeItems": [
       {
-        "type": "Crescendo III",
+        "type": "Crescendo ancestral",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Crescendo\\ III(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Crescendo\\ ancestral(?!\\p{L})"
   },
   {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemKalisasCrescendo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kalisas-crescendo",
     "name": "Crescendo de Kalisa",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYWxpc2FDaG9ydXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1d60b0db2f/LineageKalisaChorus.png",
     "tradeItems": [
       {
         "type": "Crescendo de Kalisa",
@@ -13488,17 +13587,23 @@
     "typePattern": "(?\u003C!\\p{L})Cristal\\ impossible(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Critique inexorable",
+    "tradeItems": [
+      {
+        "type": "Critique inexorable",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Critique\\ inexorable(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemInevitableCritical"
     ],
     "ninjaExchange": [],
     "name": "Critique inexorable I",
-    "tradeItems": [
-      {
-        "type": "Critique inexorable I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Critique\\ inexorable\\ I(?!\\p{L})"
   },
   {
@@ -13507,13 +13612,19 @@
     ],
     "ninjaExchange": [],
     "name": "Critique inexorable II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Critique\\ inexorable\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Critique inexorable assum\u00E9e",
     "tradeItems": [
       {
-        "type": "Critique inexorable II",
+        "type": "Critique inexorable assum\u00E9e",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Critique\\ inexorable\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Critique\\ inexorable\\ assum\u00E9e(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -13572,7 +13683,12 @@
     ],
     "ninjaExchange": [],
     "name": "Croissance acc\u00E9l\u00E9r\u00E9e",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Croissance acc\u00E9l\u00E9r\u00E9e",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Croissance\\ acc\u00E9l\u00E9r\u00E9e(?!\\p{L})"
   },
   {
@@ -13581,13 +13697,19 @@
     ],
     "ninjaExchange": [],
     "name": "Croissance acc\u00E9l\u00E9r\u00E9e II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Croissance\\ acc\u00E9l\u00E9r\u00E9e\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Croissance maligne",
     "tradeItems": [
       {
-        "type": "Croissance acc\u00E9l\u00E9r\u00E9e II",
+        "type": "Croissance maligne",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Croissance\\ acc\u00E9l\u00E9r\u00E9e\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Croissance\\ maligne(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -13595,12 +13717,7 @@
     ],
     "ninjaExchange": [],
     "name": "Croissance rapide",
-    "tradeItems": [
-      {
-        "type": "Croissance rapide",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Croissance\\ rapide(?!\\p{L})"
   },
   {
@@ -14168,9 +14285,7 @@
       "Metadata/Items/Gem/SupportGemGreatwood"
     ],
     "ninjaExchange": [],
-    "exchangeId": "cirels-cultivation",
     "name": "Culture de Cirel",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dyZWF0d29vZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9d2739c22d/Greatwood.png",
     "tradeItems": [
       {
         "type": "Culture de Cirel",
@@ -14282,9 +14397,7 @@
       "Metadata/Items/Gem/SupportGemSeraphsHeart"
     ],
     "ninjaExchange": [],
-    "exchangeId": "seraphs-heart",
     "name": "C\u0153ur de S\u00E9raphin",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NlcmFwaHNIZWFydCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b24b182f0b/SeraphsHeart.png",
     "tradeItems": [
       {
         "type": "C\u0153ur de S\u00E9raphin",
@@ -14928,9 +15041,7 @@
       "Metadata/Items/Gem/SupportGemKulemaksDominion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kulemaks-dominion",
     "name": "Domination de Kulemak",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLdWxlbWFrU3BpcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7f63599d16/LineageKulemakSpire.png",
     "tradeItems": [
       {
         "type": "Domination de Kulemak",
@@ -15184,13 +15295,19 @@
     ],
     "ninjaExchange": [],
     "name": "Durabilit\u00E9",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Durabilit\u00E9(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Durabilit\u00E9 I",
     "tradeItems": [
       {
-        "type": "Durabilit\u00E9",
+        "type": "Durabilit\u00E9 I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Durabilit\u00E9(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Durabilit\u00E9\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -15262,9 +15379,7 @@
       "Metadata/Items/Gem/SupportGemKhatalsRejuvenation"
     ],
     "ninjaExchange": [],
-    "exchangeId": "khatals-rejuvenation",
     "name": "Dynamisation de Khatal",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLaGF0YWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/e67d6a908e/LineageKhatal.png",
     "tradeItems": [
       {
         "type": "Dynamisation de Khatal",
@@ -15394,9 +15509,7 @@
       "Metadata/Items/Gem/SupportGemXibaquasRending"
     ],
     "ninjaExchange": [],
-    "exchangeId": "xibaquas-rending",
     "name": "D\u00E9chirure de Xibaqua",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYaWJhcXVhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4e4642563/LineageXibaqua.png",
     "tradeItems": [
       {
         "type": "D\u00E9chirure de Xibaqua",
@@ -15637,12 +15750,7 @@
     ],
     "ninjaExchange": [],
     "name": "D\u00E9c\u00E9l\u00E9ration des projectiles I",
-    "tradeItems": [
-      {
-        "type": "D\u00E9c\u00E9l\u00E9ration des projectiles I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})D\u00E9c\u00E9l\u00E9ration\\ des\\ projectiles\\ I(?!\\p{L})"
   },
   {
@@ -15651,12 +15759,7 @@
     ],
     "ninjaExchange": [],
     "name": "D\u00E9c\u00E9l\u00E9ration des projectiles II",
-    "tradeItems": [
-      {
-        "type": "D\u00E9c\u00E9l\u00E9ration des projectiles II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})D\u00E9c\u00E9l\u00E9ration\\ des\\ projectiles\\ II(?!\\p{L})"
   },
   {
@@ -15944,6 +16047,17 @@
     "typePattern": "(?\u003C!\\p{L})D\u00E9molisseur\\ d\u0027armure\\ II(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "D\u00E9phasage",
+    "tradeItems": [
+      {
+        "type": "D\u00E9phasage",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})D\u00E9phasage(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "disengage"
     ],
@@ -16008,9 +16122,7 @@
       "Metadata/Items/Gem/SupportGemDiallasDesire"
     ],
     "ninjaExchange": [],
-    "exchangeId": "diallas-desire",
     "name": "D\u00E9sir de Dialla",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0RpYWxsYSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1b959c86b4/Dialla.png",
     "tradeItems": [
       {
         "type": "D\u00E9sir de Dialla",
@@ -16067,9 +16179,7 @@
       "Metadata/Items/Gem/SupportGemGarukhansResolve"
     ],
     "ninjaExchange": [],
-    "exchangeId": "garukhans-resolve",
     "name": "D\u00E9termination de Garukhan",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dhcnVraGFuIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/392773e9fd/Garukhan.png",
     "tradeItems": [
       {
         "type": "D\u00E9termination de Garukhan",
@@ -16148,9 +16258,7 @@
       "Metadata/Items/Gem/SupportGemAmanamusTithe"
     ],
     "ninjaExchange": [],
-    "exchangeId": "amanamus-tithe",
     "name": "D\u00EEme d\u0027Amanamu",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBbWFuYW11Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/715766340e/LineageAmanamu.png",
     "tradeItems": [
       {
         "type": "D\u00EEme d\u0027Amanamu",
@@ -16380,12 +16488,7 @@
     ],
     "ninjaExchange": [],
     "name": "Embuscade",
-    "tradeItems": [
-      {
-        "type": "Embuscade",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Embuscade(?!\\p{L})"
   },
   {
@@ -16444,9 +16547,7 @@
       "Metadata/Items/Gem/SupportGemTangmazusThurible"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tangmazus-thurible",
     "name": "Encensoir de Tangmazu",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RhbmdtYXp1c1RodXJpYmxlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ae244c7e9f/TangmazusThurible.png",
     "tradeItems": [
       {
         "type": "Encensoir de Tangmazu",
@@ -16649,9 +16750,7 @@
       "Metadata/Items/Gem/SupportGemAtzirisAllure"
     ],
     "ninjaExchange": [],
-    "exchangeId": "atziris-allure",
     "name": "Envo\u00FBtement d\u0027Atziri",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBdHppcmkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/422053dc32/LineageAtziri.png",
     "tradeItems": [
       {
         "type": "Envo\u00FBtement d\u0027Atziri",
@@ -16680,12 +16779,7 @@
     ],
     "ninjaExchange": [],
     "name": "Espadon aff\u00FBt\u00E9",
-    "tradeItems": [
-      {
-        "type": "Espadon aff\u00FBt\u00E9",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Espadon\\ aff\u00FBt\u00E9(?!\\p{L})"
   },
   {
@@ -16694,12 +16788,7 @@
     ],
     "ninjaExchange": [],
     "name": "Espadon en fer",
-    "tradeItems": [
-      {
-        "type": "Espadon en fer",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Espadon\\ en\\ fer(?!\\p{L})"
   },
   {
@@ -16708,12 +16797,7 @@
     ],
     "ninjaExchange": [],
     "name": "Espadon en obsidienne",
-    "tradeItems": [
-      {
-        "type": "Espadon en obsidienne",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Espadon\\ en\\ obsidienne(?!\\p{L})"
   },
   {
@@ -16722,12 +16806,7 @@
     ],
     "ninjaExchange": [],
     "name": "Espadon en pierre",
-    "tradeItems": [
-      {
-        "type": "Espadon en pierre",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Espadon\\ en\\ pierre(?!\\p{L})"
   },
   {
@@ -16736,12 +16815,7 @@
     ],
     "ninjaExchange": [],
     "name": "Espadon large",
-    "tradeItems": [
-      {
-        "type": "Espadon large",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Espadon\\ large(?!\\p{L})"
   },
   {
@@ -16750,12 +16824,7 @@
     ],
     "ninjaExchange": [],
     "name": "Espadon ondul\u00E9",
-    "tradeItems": [
-      {
-        "type": "Espadon ondul\u00E9",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Espadon\\ ondul\u00E9(?!\\p{L})"
   },
   {
@@ -18374,12 +18443,7 @@
     ],
     "ninjaExchange": [],
     "name": "Exigences III",
-    "tradeItems": [
-      {
-        "type": "Exigences III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Exigences\\ III(?!\\p{L})"
   },
   {
@@ -18387,9 +18451,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsExodus"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-exodus",
     "name": "Exode d\u0027Uthred",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRMZXNzZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b286006915/LineageUhtredLesser.png",
     "tradeItems": [
       {
         "type": "Exode d\u0027Uthred",
@@ -18425,6 +18487,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Exploitation\\ de\\ faiblesse(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Exploitation des faiblesses",
+    "tradeItems": [
+      {
+        "type": "Exploitation des faiblesses",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Exploitation\\ des\\ faiblesses(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -19622,12 +19695,7 @@
     ],
     "ninjaExchange": [],
     "name": "Flamme \u00E9ternelle III",
-    "tradeItems": [
-      {
-        "type": "Flamme \u00E9ternelle III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Flamme\\ \u00E9ternelle\\ III(?!\\p{L})"
   },
   {
@@ -19713,9 +19781,7 @@
       "Metadata/Items/Gem/SupportGemRakiatasFlow"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rakiatas-flow",
     "name": "Flux de Rakiata",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Jha2lhdGEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20a70b7bd3/Rakiata.png",
     "tradeItems": [
       {
         "type": "Flux de Rakiata",
@@ -19978,7 +20044,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel2"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-2",
     "name": "Flux thaumaturgique (Niveau 2)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Flux\\ thaumaturgique\\ \\(Niveau\\ 2\\)(?!\\p{L})"
@@ -19988,7 +20053,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel3"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-3",
     "name": "Flux thaumaturgique (Niveau 3)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Flux\\ thaumaturgique\\ \\(Niveau\\ 3\\)(?!\\p{L})"
@@ -19998,7 +20062,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel4"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-4",
     "name": "Flux thaumaturgique (Niveau 4)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Flux\\ thaumaturgique\\ \\(Niveau\\ 4\\)(?!\\p{L})"
@@ -20008,7 +20071,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel5"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-5",
     "name": "Flux thaumaturgique (Niveau 5)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Flux\\ thaumaturgique\\ \\(Niveau\\ 5\\)(?!\\p{L})"
@@ -20018,7 +20080,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel6"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-6",
     "name": "Flux thaumaturgique (Niveau 6)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Flux\\ thaumaturgique\\ \\(Niveau\\ 6\\)(?!\\p{L})"
@@ -20028,7 +20089,6 @@
       "Metadata/Items/Currency/CurrencySetKalguuranSkillGemLevel7"
     ],
     "ninjaExchange": [],
-    "exchangeId": "thaumaturgic-flux-7",
     "name": "Flux thaumaturgique (Niveau 7)",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Flux\\ thaumaturgique\\ \\(Niveau\\ 7\\)(?!\\p{L})"
@@ -21218,9 +21278,7 @@
       "Metadata/Items/Gem/SupportGemKaomsMadness"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kaoms-madness",
     "name": "Folie de Kaom",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYW9tIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/82eacd9fdc/LineageKaom.png",
     "tradeItems": [
       {
         "type": "Folie de Kaom",
@@ -21234,9 +21292,7 @@
       "Metadata/Items/Gems/SupportGemUruksSmelting"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uruks-smelting",
     "name": "Fonderie d\u0027Uruk",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcm1vdXJCcmVhayIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/821e3c1334/LineageArmourBreak.png",
     "tradeItems": [
       {
         "type": "Fonderie d\u0027Uruk",
@@ -21630,13 +21686,19 @@
     ],
     "ninjaExchange": [],
     "name": "Foudre vivante",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Foudre\\ vivante(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Foudre vivante I",
     "tradeItems": [
       {
-        "type": "Foudre vivante",
+        "type": "Foudre vivante I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Foudre\\ vivante(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Foudre\\ vivante\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -22392,9 +22454,7 @@
       "Metadata/Items/Gem/SupportGemHayoxisFulmination"
     ],
     "ninjaExchange": [],
-    "exchangeId": "hayoxis-fulmination",
     "name": "Fulmination d\u0027Hayoxi",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0hheW94aSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e0817c923c/Hayoxi.png",
     "tradeItems": [
       {
         "type": "Fulmination d\u0027Hayoxi",
@@ -22525,9 +22585,7 @@
       "Metadata/Items/Gem/SupportGemRigwaldsFerocity"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rigwalds-ferocity",
     "name": "F\u00E9rocit\u00E9 de Rigwald",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1JpZ3dhbGQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a053a2b077/Rigwald.png",
     "tradeItems": [
       {
         "type": "F\u00E9rocit\u00E9 de Rigwald",
@@ -22541,9 +22599,7 @@
       "Metadata/Items/Gem/SupportGemStyrnsFerocity"
     ],
     "ninjaExchange": [],
-    "exchangeId": "styrns-ferocity",
     "name": "F\u00E9rocit\u00E9 de Styrn",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNGZXJvY2l0eSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e015819246/KnightsFerocity.png",
     "tradeItems": [
       {
         "type": "F\u00E9rocit\u00E9 de Styrn",
@@ -23521,9 +23577,7 @@
       "Metadata/Items/Gem/SupportGemHardyTotemsThree"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tawhoas-tending",
     "name": "Garde de Tawhoa",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1a29oYW1hIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8b469f3f5e/Tukohama.png",
     "tradeItems": [
       {
         "type": "Garde de Tawhoa",
@@ -25043,12 +25097,7 @@
     ],
     "ninjaExchange": [],
     "name": "Grande lame antique",
-    "tradeItems": [
-      {
-        "type": "Grande lame antique",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Grande\\ lame\\ antique(?!\\p{L})"
   },
   {
@@ -25057,12 +25106,7 @@
     ],
     "ninjaExchange": [],
     "name": "Grande lame \u00E9vas\u00E9e",
-    "tradeItems": [
-      {
-        "type": "Grande lame \u00E9vas\u00E9e",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Grande\\ lame\\ \u00E9vas\u00E9e(?!\\p{L})"
   },
   {
@@ -27252,7 +27296,6 @@
       "Metadata/Items/Gem/SupportGemKnightsAnthem"
     ],
     "ninjaExchange": [],
-    "exchangeId": "styrns-anthem",
     "name": "Hymne de Styrn",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Hymne\\ de\\ Styrn(?!\\p{L})"
@@ -27416,17 +27459,23 @@
     "typePattern": "(?\u003C!\\p{L})H\u00E9raut\\ du\\ tonnerre(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "H\u00E9raut mortel",
+    "tradeItems": [
+      {
+        "type": "H\u00E9raut mortel",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})H\u00E9raut\\ mortel(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemDeadlyHeralds"
     ],
     "ninjaExchange": [],
     "name": "H\u00E9rauts mortels",
-    "tradeItems": [
-      {
-        "type": "H\u00E9rauts mortels",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})H\u00E9rauts\\ mortels(?!\\p{L})"
   },
   {
@@ -27459,9 +27508,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyWingsofCaelyn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-wings-of-caelyn",
     "name": "H\u00E9ritage de \u00AB Ailes de Caelyn \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Ailes de Caelyn \u00BB",
@@ -27475,9 +27522,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAlkemEira"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-alkem-eira",
     "name": "H\u00E9ritage de \u00AB Alkem Eira \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Alkem Eira \u00BB",
@@ -27491,9 +27536,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAmorMandragora"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-amor-mandragora",
     "name": "H\u00E9ritage de \u00AB Amor Mandragora \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Amor Mandragora \u00BB",
@@ -27507,9 +27550,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyRuneseekersCall"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-runeseekers-call",
     "name": "H\u00E9ritage de \u00AB Appel du Chercheur de runes \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Appel du Chercheur de runes \u00BB",
@@ -27523,9 +27564,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyCandlemaker"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-candlemaker",
     "name": "H\u00E9ritage de \u00AB Attise-cierge \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Attise-cierge \u00BB",
@@ -27539,9 +27578,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyObernsBastion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-oberns-bastion",
     "name": "H\u00E9ritage de \u00AB Bastion d\u0027Obern \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Bastion d\u0027Obern \u00BB",
@@ -27555,9 +27592,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyLifesprig"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-lifesprig",
     "name": "H\u00E9ritage de \u00AB Bourgeon de vie \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Bourgeon de vie \u00BB",
@@ -27571,9 +27606,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyFacebreaker"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-facebreaker",
     "name": "H\u00E9ritage de \u00AB Brise-face \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Brise-face \u00BB",
@@ -27587,9 +27620,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBushwhack"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-bushwhack",
     "name": "H\u00E9ritage de \u00AB Bushwhack \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Bushwhack \u00BB",
@@ -27603,9 +27634,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAshrend"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-ashrend",
     "name": "H\u00E9ritage de \u00AB Cendrelambeaux \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Cendrelambeaux \u00BB",
@@ -27619,31 +27648,39 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyChernobogsPillar"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-chernobogs-pillar",
     "name": "H\u00E9ritage de \u00AB Chernobog\u0027s Pillar \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Chernobog\u0027s\\ Pillar\\ \u00BB(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "H\u00E9ritage de \u00AB Ch\u00EAneli\u00E9 \u00BB",
     "tradeItems": [
       {
-        "type": "H\u00E9ritage de \u00AB Chernobog\u0027s Pillar \u00BB",
+        "type": "H\u00E9ritage de \u00AB Ch\u00EAneli\u00E9 \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Chernobog\u0027s\\ Pillar\\ \u00BB(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Ch\u00EAneli\u00E9\\ \u00BB(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "H\u00E9ritage de \u00AB Cornes de Brynden \u00BB",
+    "tradeItems": [
+      {
+        "type": "H\u00E9ritage de \u00AB Cornes de Brynden \u00BB",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Cornes\\ de\\ Brynden\\ \u00BB(?!\\p{L})"
   },
   {
     "baseItemIds": [
       "Metadata/Items/SoulCores/RuneOlrothsLegacyHornsofBynden"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-horns-of-bynden",
     "name": "H\u00E9ritage de \u00AB Cornes de Bynden \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-    "tradeItems": [
-      {
-        "type": "H\u00E9ritage de \u00AB Cornes de Bynden \u00BB",
-        "cat": "currency"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Cornes\\ de\\ Bynden\\ \u00BB(?!\\p{L})"
   },
   {
@@ -27651,9 +27688,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDeathblow"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-deathblow",
     "name": "H\u00E9ritage de \u00AB Coup fatal \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Coup fatal \u00BB",
@@ -27667,9 +27702,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyCrownofThorns"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-crown-of-thorns",
     "name": "H\u00E9ritage de \u00AB Couronne d\u0027\u00E9pines \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Couronne d\u0027\u00E9pines \u00BB",
@@ -27683,9 +27716,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDionadair"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-dionadair",
     "name": "H\u00E9ritage de \u00AB Dionadair \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Dionadair \u00BB",
@@ -27699,9 +27730,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDuality"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-duality",
     "name": "H\u00E9ritage de \u00AB Dualit\u00E9 \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Dualit\u00E9 \u00BB",
@@ -27715,9 +27744,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDunkelhalt"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-dunkelhalt",
     "name": "H\u00E9ritage de \u00AB Dunkelhalt \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Dunkelhalt \u00BB",
@@ -27731,9 +27758,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEdyrnsTusks"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-edyrns-tusks",
     "name": "H\u00E9ritage de \u00AB D\u00E9fenses d\u0027\u00C9dyrn \u00BB ",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB D\u00E9fenses d\u0027\u00C9dyrn \u00BB ",
@@ -27747,9 +27772,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacySerlesGrit"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-serles-grit",
     "name": "H\u00E9ritage de \u00AB D\u00E9termination de Serle \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB D\u00E9termination de Serle \u00BB",
@@ -27763,9 +27786,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyAdoniasEgo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-adonias-ego",
     "name": "H\u00E9ritage de \u00AB Ego d\u0027Adonia \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Ego d\u0027Adonia \u00BB",
@@ -27779,9 +27800,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTwistedEmpyrean"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-twisted-empyrean",
     "name": "H\u00E9ritage de \u00AB Empyr\u00E9e d\u00E9form\u00E9 \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Empyr\u00E9e d\u00E9form\u00E9 \u00BB",
@@ -27795,9 +27814,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacySpitefulFloret"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-spiteful-floret",
     "name": "H\u00E9ritage de \u00AB Fleuron malveillant \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Fleuron malveillant \u00BB",
@@ -27811,9 +27828,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyWulfsbane"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-wulfsbane",
     "name": "H\u00E9ritage de \u00AB Fl\u00E9au des loups \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Fl\u00E9au des loups \u00BB",
@@ -27827,9 +27842,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyKeeperoftheArc"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-keeper-of-the-arc",
     "name": "H\u00E9ritage de \u00AB Gardien de la destin\u00E9e \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Gardien de la destin\u00E9e \u00BB",
@@ -27843,9 +27856,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDeidbell"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-deidbell",
     "name": "H\u00E9ritage de \u00AB Glas du Tr\u00E9pas \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Glas du Tr\u00E9pas \u00BB",
@@ -27859,9 +27870,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyCursecarver"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-cursecarver",
     "name": "H\u00E9ritage de \u00AB Graveuse de mal\u00E9dictions \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Graveuse de mal\u00E9dictions \u00BB",
@@ -27875,9 +27884,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyNorthpaw"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-northpaw",
     "name": "H\u00E9ritage de \u00AB Griffe du Nord \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Griffe du Nord \u00BB",
@@ -27891,9 +27898,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyGreymake"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-greymake",
     "name": "H\u00E9ritage de \u00AB Grisaille \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Grisaille \u00BB",
@@ -27907,9 +27912,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyHrimnorsHymn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-hrimnors-hymn",
     "name": "H\u00E9ritage de \u00AB Hymne de Hrimnor \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Hymne de Hrimnor \u00BB",
@@ -27923,9 +27926,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheBloodThorn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-blood-thorn",
     "name": "H\u00E9ritage de \u00AB L\u0027\u00C9pine de sang \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB L\u0027\u00C9pine de sang \u00BB",
@@ -27939,9 +27940,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyKingsguard"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-kingsguard",
     "name": "H\u00E9ritage de \u00AB La Bise gla\u00E7ante \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB La Bise gla\u00E7ante \u00BB",
@@ -27955,9 +27954,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheSentry"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-sentry",
     "name": "H\u00E9ritage de \u00AB La Sentinelle \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB La Sentinelle \u00BB",
@@ -27971,9 +27968,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheSmilingKnight"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-smiling-knight",
     "name": "H\u00E9ritage de \u00AB Le Chevalier au sourire \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Le Chevalier au sourire \u00BB",
@@ -27987,9 +27982,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheKnight-errant"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-knight-errant",
     "name": "H\u00E9ritage de \u00AB Le Chevalier errant \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Le Chevalier errant \u00BB",
@@ -28003,9 +27996,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheUnleashed"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-unleashed",
     "name": "H\u00E9ritage de \u00AB Le D\u00E9cha\u00EEn\u00E9 \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Le D\u00E9cha\u00EEn\u00E9 \u00BB",
@@ -28019,9 +28010,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTheVileKnight"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-the-vile-knight",
     "name": "H\u00E9ritage de \u00AB Le vil Chevalier \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Le vil Chevalier \u00BB",
@@ -28035,9 +28024,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyLegionstride"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-legionstride",
     "name": "H\u00E9ritage de \u00AB Marche de la L\u00E9gion \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Marche de la L\u00E9gion \u00BB",
@@ -28051,9 +28038,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBrynhandsMark"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-brynhands-mark",
     "name": "H\u00E9ritage de \u00AB Marque de Brynhand \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Marque de Brynhand \u00BB",
@@ -28067,9 +28052,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyMj\u00F6lner"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-mj\u00F6lner",
     "name": "H\u00E9ritage de \u00AB Mj\u00F6llnir \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Mj\u00F6llnir \u00BB",
@@ -28083,9 +28066,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyOlrovasara"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-olrovasara",
     "name": "H\u00E9ritage de \u00AB Olrovasara \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Olrovasara \u00BB",
@@ -28099,9 +28080,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyFoxshade"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-foxshade",
     "name": "H\u00E9ritage de \u00AB Ombrenard \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Ombrenard \u00BB",
@@ -28111,13 +28090,22 @@
     "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Ombrenard\\ \u00BB(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "H\u00E9ritage de \u00AB Pilier de Chernobog \u00BB",
+    "tradeItems": [
+      {
+        "type": "H\u00E9ritage de \u00AB Pilier de Chernobog \u00BB",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Pilier\\ de\\ Chernobog\\ \u00BB(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTrampletoe"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-trampletoe",
     "name": "H\u00E9ritage de \u00AB Pi\u00E9tineur \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Pi\u00E9tineur \u00BB",
@@ -28131,9 +28119,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyQuillRain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-quill-rain",
     "name": "H\u00E9ritage de \u00AB Pluie d\u0027aiguillons \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Pluie d\u0027aiguillons \u00BB",
@@ -28147,9 +28133,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTyrannysGrip"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-tyrannys-grip",
     "name": "H\u00E9ritage de \u00AB Poigne de la tyrannie \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Poigne de la tyrannie \u00BB",
@@ -28163,9 +28147,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEzomytePeak"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-ezomyte-peak",
     "name": "H\u00E9ritage de \u00AB Pointe \u00E9zomyte \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Pointe \u00E9zomyte \u00BB",
@@ -28179,9 +28161,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyHoghunt"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-hoghunt",
     "name": "H\u00E9ritage de \u00AB Porchasse \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Porchasse \u00BB",
@@ -28195,9 +28175,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyWanderlust"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-wanderlust",
     "name": "H\u00E9ritage de \u00AB P\u00E9rambulations \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB P\u00E9rambulations \u00BB",
@@ -28211,9 +28189,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEriansCobble"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-erians-cobble",
     "name": "H\u00E9ritage de \u00AB Rafistolage d\u0027\u00C9rian \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Rafistolage d\u0027\u00C9rian \u00BB",
@@ -28227,9 +28203,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBriarpatch"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-briarpatch",
     "name": "H\u00E9ritage de \u00AB Rapi\u00E9ceronces \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Rapi\u00E9ceronces \u00BB",
@@ -28243,9 +28217,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyIronbound"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-ironbound",
     "name": "H\u00E9ritage de \u00AB Ricochefer \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Ricochefer \u00BB",
@@ -28259,9 +28231,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyRondeldeEzo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-rondel-de-ezo",
     "name": "H\u00E9ritage de \u00AB Rondeau d\u0027Ezo \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Rondeau d\u0027Ezo \u00BB",
@@ -28275,9 +28245,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBrainRattler"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-brain-rattler",
     "name": "H\u00E9ritage de \u00AB Secoueur de Cervelle \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Secoueur de Cervelle \u00BB",
@@ -28291,15 +28259,8 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyOaksworn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-oaksworn",
     "name": "H\u00E9ritage de \u00AB Serment du Ch\u00EAne \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
-    "tradeItems": [
-      {
-        "type": "H\u00E9ritage de \u00AB Serment du Ch\u00EAne \u00BB",
-        "cat": "currency"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Serment\\ du\\ Ch\u00EAne\\ \u00BB(?!\\p{L})"
   },
   {
@@ -28307,9 +28268,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBristleboar"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-bristleboar",
     "name": "H\u00E9ritage de \u00AB Soie de sanglier \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Soie de sanglier \u00BB",
@@ -28323,9 +28282,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacySvalinn"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-svalinn",
     "name": "H\u00E9ritage de \u00AB Svalinn \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Svalinn \u00BB",
@@ -28339,9 +28296,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBlackbraid"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-blackbraid",
     "name": "H\u00E9ritage de \u00AB Tressenoire \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Tressenoire \u00BB",
@@ -28355,9 +28310,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyStarkonjasHead"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-starkonjas-head",
     "name": "H\u00E9ritage de \u00AB T\u00EAte de Starkonja \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB T\u00EAte de Starkonja \u00BB",
@@ -28371,9 +28324,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBramblejack"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-bramblejack",
     "name": "H\u00E9ritage de \u00AB Veste de ronces \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Veste de ronces \u00BB",
@@ -28387,9 +28338,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyBriskwrap"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-briskwrap",
     "name": "H\u00E9ritage de \u00AB Vifharnais \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Vifharnais \u00BB",
@@ -28403,9 +28352,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyDuskVigil"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-dusk-vigil",
     "name": "H\u00E9ritage de \u00AB Vigile cr\u00E9pusculaire \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Vigile cr\u00E9pusculaire \u00BB",
@@ -28419,9 +28366,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEyesOfTheRunefather"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-a-worthy-foe",
     "name": "H\u00E9ritage de \u00AB Yeux du P\u00E8re des runes \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB Yeux du P\u00E8re des runes \u00BB",
@@ -28435,9 +28380,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyTrenchtimbre"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-trenchtimbre",
     "name": "H\u00E9ritage de \u00AB \u00C0 l\u0027unisson \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB \u00C0 l\u0027unisson \u00BB",
@@ -28451,9 +28394,7 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyElevore"
     ],
     "ninjaExchange": [],
-    "exchangeId": "legacy-of-elevore",
     "name": "H\u00E9ritage de \u00AB \u00C9l\u00E9vore \u00BB",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png",
     "tradeItems": [
       {
         "type": "H\u00E9ritage de \u00AB \u00C9l\u00E9vore \u00BB",
@@ -29072,9 +29013,7 @@
       "Metadata/Items/Gem/SupportGemArbitersIgnition"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arbiters-ignition",
     "name": "Ignition de l\u0027Arbitre",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmJpdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52bc86c140/LineageArbiter.png",
     "tradeItems": [
       {
         "type": "Ignition de l\u0027Arbitre",
@@ -29121,9 +29060,7 @@
       "Metadata/Items/Gem/SupportGemTulsStillness"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tuls-stillness",
     "name": "Immobilit\u00E9 de Tul",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUdWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cff647542b/LineageTul.png",
     "tradeItems": [
       {
         "type": "Immobilit\u00E9 de Tul",
@@ -29193,9 +29130,7 @@
       "Metadata/Items/Gem/SupportGemAtzirisImpatience"
     ],
     "ninjaExchange": [],
-    "exchangeId": "atziris-impatience",
     "name": "Impatience d\u0027Atziri",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUltcGF0aWVuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9598c10260/AtziriImpatience.png",
     "tradeItems": [
       {
         "type": "Impatience d\u0027Atziri",
@@ -29261,13 +29196,19 @@
     ],
     "ninjaExchange": [],
     "name": "Incantation rapide III",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Incantation\\ rapide\\ III(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Incantation rapide altern\u00E9e",
     "tradeItems": [
       {
-        "type": "Incantation rapide III",
+        "type": "Incantation rapide altern\u00E9e",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Incantation\\ rapide\\ III(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Incantation\\ rapide\\ altern\u00E9e(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -29669,9 +29610,7 @@
       "Metadata/Items/Gem/SupportGemZerphisLegacy"
     ],
     "ninjaExchange": [],
-    "exchangeId": "zerphis-infamy",
     "name": "Infamie de Zerphi",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1plcnBoaXNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3b039ea679/ZerphisLegacy.png",
     "tradeItems": [
       {
         "type": "Infamie de Zerphi",
@@ -29803,13 +29742,19 @@
     ],
     "ninjaExchange": [],
     "name": "Inhibiteur",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Inhibiteur(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Inhibiteur de charges",
     "tradeItems": [
       {
-        "type": "Inhibiteur",
+        "type": "Inhibiteur de charges",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Inhibiteur(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Inhibiteur\\ de\\ charges(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -30545,9 +30490,7 @@
       "Metadata/Items/Gem/SupportGemVruunsInevitability"
     ],
     "ninjaExchange": [],
-    "exchangeId": "vruuns-inevitability",
     "name": "In\u00E9vitabilit\u00E9 de Vruun",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc1NwaWtlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/13d2115682/VruunsSpike.png",
     "tradeItems": [
       {
         "type": "In\u00E9vitabilit\u00E9 de Vruun",
@@ -30577,9 +30520,7 @@
       "Metadata/Items/Gem/SupportGemTacatisIre"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tacatis-ire",
     "name": "Ire de Tacati",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYWNhdGkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d5ded1baa6/LineageTacati.png",
     "tradeItems": [
       {
         "type": "Ire de Tacati",
@@ -30667,13 +30608,19 @@
     ],
     "ninjaExchange": [],
     "name": "Ivresse meurtri\u00E8re",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Ivresse\\ meurtri\u00E8re(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Ivresse meurtri\u00E8re I",
     "tradeItems": [
       {
-        "type": "Ivresse meurtri\u00E8re",
+        "type": "Ivresse meurtri\u00E8re I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ivresse\\ meurtri\u00E8re(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Ivresse\\ meurtri\u00E8re\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -31256,18 +31203,35 @@
     "typePattern": "(?\u003C!\\p{L})Kit\\ de\\ d\u00E9guisement\\ th\u00E9\u00E2tral(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Kopis",
+    "tradeItems": [
+      {
+        "type": "Kopis",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Kopis(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10"
     ],
     "ninjaExchange": [],
     "name": "Kriss",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Kriss(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Kriss fant\u00F4me",
     "tradeItems": [
       {
-        "type": "Kriss",
+        "type": "Kriss fant\u00F4me",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Kriss(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Kriss\\ fant\u00F4me(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -31319,9 +31283,7 @@
       "Metadata/Items/Gem/SupportGemKurgalsLeash"
     ],
     "ninjaExchange": [],
-    "exchangeId": "kurgals-leash",
     "name": "Laisse de Kurgal",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FieXNzS3VyZ2FsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3fbc251a84/AbyssKurgal.png",
     "tradeItems": [
       {
         "type": "Laisse de Kurgal",
@@ -31342,6 +31304,28 @@
     "typePattern": "(?\u003C!\\p{L})Lame\\ d\u0027\u00E9nergie(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Lame de scie",
+    "tradeItems": [
+      {
+        "type": "Lame de scie",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Lame\\ de\\ scie(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Lame du sanctuaire",
+    "tradeItems": [
+      {
+        "type": "Lame du sanctuaire",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Lame\\ du\\ sanctuaire(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordDemigod",
       "Metadata/items/Weapons/OneHandWeapons/OneHandSwords/OneHandSwordDemigods1"
@@ -31350,6 +31334,17 @@
     "name": "Lame en or",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Lame\\ en\\ or(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Lame meurtri\u00E8re",
+    "tradeItems": [
+      {
+        "type": "Lame meurtri\u00E8re",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Lame\\ meurtri\u00E8re(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -31371,12 +31366,7 @@
     ],
     "ninjaExchange": [],
     "name": "Lame sombre",
-    "tradeItems": [
-      {
-        "type": "Lame sombre",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Lame\\ sombre(?!\\p{L})"
   },
   {
@@ -31394,12 +31384,7 @@
     ],
     "ninjaExchange": [],
     "name": "Lame vampirique",
-    "tradeItems": [
-      {
-        "type": "Lame vampirique",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Lame\\ vampirique(?!\\p{L})"
   },
   {
@@ -31419,6 +31404,17 @@
     "name": "Lamecl\u00E9",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Lamecl\u00E9(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Lamentation de P\u00E9ch\u00E9",
+    "tradeItems": [
+      {
+        "type": "Lamentation de P\u00E9ch\u00E9",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Lamentation\\ de\\ P\u00E9ch\u00E9(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -31469,12 +31465,7 @@
     ],
     "ninjaExchange": [],
     "name": "Lance-\u00E9p\u00E9e",
-    "tradeItems": [
-      {
-        "type": "Lance-\u00E9p\u00E9e",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Lance-\u00E9p\u00E9e(?!\\p{L})"
   },
   {
@@ -32001,6 +31992,17 @@
     "typePattern": "(?\u003C!\\p{L})Lance\\ \u00E0\\ dents(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Lance \u00E0 lame",
+    "tradeItems": [
+      {
+        "type": "Lance \u00E0 lame",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Lance\\ \u00E0\\ lame(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9"
     ],
@@ -32390,17 +32392,23 @@
     "typePattern": "(?\u003C!\\p{L})Mages\\ de\\ l\u0027orage\\ squelettiques(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Magie pratique",
+    "tradeItems": [
+      {
+        "type": "Magie pratique",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Magie\\ pratique(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemPracticalMagic"
     ],
     "ninjaExchange": [],
     "name": "Magie pratique I",
-    "tradeItems": [
-      {
-        "type": "Magie pratique I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Magie\\ pratique\\ I(?!\\p{L})"
   },
   {
@@ -33479,13 +33487,19 @@
     ],
     "ninjaExchange": [],
     "name": "Marquage funeste",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Marquage\\ funeste(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Marquage funeste I",
     "tradeItems": [
       {
-        "type": "Marquage funeste",
+        "type": "Marquage funeste I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Marquage\\ funeste(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Marquage\\ funeste\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -33521,13 +33535,19 @@
     ],
     "ninjaExchange": [],
     "name": "Marque de siphonnement",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Marque\\ de\\ siphonnement(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Marque de siphonnement I",
     "tradeItems": [
       {
-        "type": "Marque de siphonnement",
+        "type": "Marque de siphonnement I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Marque\\ de\\ siphonnement(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Marque\\ de\\ siphonnement\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -34822,12 +34842,7 @@
     ],
     "ninjaExchange": [],
     "name": "Messer",
-    "tradeItems": [
-      {
-        "type": "Messer",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Messer(?!\\p{L})"
   },
   {
@@ -34953,6 +34968,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Minerai\\ \u00E9toil\u00E9\\ v\u00E9ridique(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Mirage projet\u00E9",
+    "tradeItems": [
+      {
+        "type": "Mirage projet\u00E9",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Mirage\\ projet\u00E9(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -35477,9 +35503,7 @@
       "Metadata/Items/Gem/SupportGemStyrnsMountain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "styrns-mountain",
     "name": "Montagne de Styrn",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2564cea11c/KnightsLegacy.png",
     "tradeItems": [
       {
         "type": "Montagne de Styrn",
@@ -35487,6 +35511,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Montagne\\ de\\ Styrn(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Montante",
+    "tradeItems": [
+      {
+        "type": "Montante",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Montante(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -35711,13 +35746,19 @@
     ],
     "ninjaExchange": [],
     "name": "Mur de bouclier",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Mur\\ de\\ bouclier(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Mur de boucliers",
     "tradeItems": [
       {
-        "type": "Mur de bouclier",
+        "type": "Mur de boucliers",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Mur\\ de\\ bouclier(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Mur\\ de\\ boucliers(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -35887,9 +35928,7 @@
       "Metadata/Items/Gem/SupportGemAmmoConservationFour"
     ],
     "ninjaExchange": [],
-    "exchangeId": "arjuns-medal",
     "name": "M\u00E9daille d\u2019Arjun",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FtbW9Db25zZXJ2YXRpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8220863d61/AmmoConservation.png",
     "tradeItems": [
       {
         "type": "M\u00E9daille d\u2019Arjun",
@@ -36086,17 +36125,23 @@
     "typePattern": "(?\u003C!\\p{L})Nova\\ de\\ glace(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Nova de projectiles",
+    "tradeItems": [
+      {
+        "type": "Nova de projectiles",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Nova\\ de\\ projectiles(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemNovaProjectiles"
     ],
     "ninjaExchange": [],
     "name": "Nova de projectiles I",
-    "tradeItems": [
-      {
-        "type": "Nova de projectiles I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Nova\\ de\\ projectiles\\ I(?!\\p{L})"
   },
   {
@@ -36105,13 +36150,19 @@
     ],
     "ninjaExchange": [],
     "name": "Nova de projectiles II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Nova\\ de\\ projectiles\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Nova d\u00E9ferlante",
     "tradeItems": [
       {
-        "type": "Nova de projectiles II",
+        "type": "Nova d\u00E9ferlante",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Nova\\ de\\ projectiles\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Nova\\ d\u00E9ferlante(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -38036,9 +38087,7 @@
       "Metadata/Items/Gems/SupportGemOlrothsHubris"
     ],
     "ninjaExchange": [],
-    "exchangeId": "olroths-hubris",
     "name": "Orgueil d\u0027Olroth",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNIdWJyaXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/60d750261f/OlrothsHubris.png",
     "tradeItems": [
       {
         "type": "Orgueil d\u0027Olroth",
@@ -38097,9 +38146,7 @@
       "Metadata/Items/Gems/SupportGemCorruptingCryThree"
     ],
     "ninjaExchange": [],
-    "exchangeId": "paquates-pact",
     "name": "Pacte de Paquate",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1BhcXVhdGUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/48c3b0fca2/Paquate.png",
     "tradeItems": [
       {
         "type": "Pacte de Paquate",
@@ -38264,6 +38311,28 @@
     "name": "Parchemin de sp\u00E9cularit\u00E9",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Parchemin\\ de\\ sp\u00E9cularit\u00E9(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Pardessus adorn\u00E9",
+    "tradeItems": [
+      {
+        "type": "Pardessus adorn\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Pardessus\\ adorn\u00E9(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Pardessus adorn\u00E9 runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "Pardessus adorn\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Pardessus\\ adorn\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -38639,9 +38708,7 @@
       "Metadata/Items/Gem/SupportGemDaressosPassion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "daressos-passion",
     "name": "Passion de Daresso",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEYXJlc3NvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/31805870df/LineageDaresso.png",
     "tradeItems": [
       {
         "type": "Passion de Daresso",
@@ -42021,22 +42088,26 @@
     ],
     "ninjaExchange": [],
     "name": "Poignard arcanique",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Poignard\\ arcanique(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Poignard charg\u00E9",
     "tradeItems": [
       {
-        "type": "Poignard arcanique",
+        "type": "Poignard charg\u00E9",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Poignard\\ arcanique(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Poignard\\ charg\u00E9(?!\\p{L})"
   },
   {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemPietysMercy"
     ],
     "ninjaExchange": [],
-    "exchangeId": "dominus-grasp",
     "name": "Poigne de Dominus",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZXJjeSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38123ca95d/LineageMercy.png",
     "tradeItems": [
       {
         "type": "Poigne de Dominus",
@@ -42437,17 +42508,23 @@
     "typePattern": "(?\u003C!\\p{L})Premier\\ sang(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Prime",
+    "tradeItems": [
+      {
+        "type": "Prime",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Prime(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemBounty"
     ],
     "ninjaExchange": [],
     "name": "Prime I",
-    "tradeItems": [
-      {
-        "type": "Prime I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Prime\\ I(?!\\p{L})"
   },
   {
@@ -42536,6 +42613,28 @@
     "typePattern": "(?\u003C!\\p{L})Projectile(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Projectiles lourds I",
+    "tradeItems": [
+      {
+        "type": "Projectiles lourds I",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Projectiles\\ lourds\\ I(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Projectiles lourds II",
+    "tradeItems": [
+      {
+        "type": "Projectiles lourds II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Projectiles\\ lourds\\ II(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemAstralProjection"
     ],
@@ -42596,9 +42695,7 @@
       "Metadata/Items/Gems/SupportGemVilentasPropulsion"
     ],
     "ninjaExchange": [],
-    "exchangeId": "vilentas-propulsion",
     "name": "Propulsion de Vilenta",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VWaWxlbnRhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/abda900f3c/LineageVilenta.png",
     "tradeItems": [
       {
         "type": "Propulsion de Vilenta",
@@ -42652,9 +42749,7 @@
       "Metadata/Items/Gem/SupportGemPrototypeSeventeen"
     ],
     "ninjaExchange": [],
-    "exchangeId": "prototype-seventeen",
     "name": "Prototype dix-sept",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Byb3RvdHlwZVNldmVudGVlbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/85059c19da/PrototypeSeventeen.png",
     "tradeItems": [
       {
         "type": "Prototype dix-sept",
@@ -42668,9 +42763,7 @@
       "Metadata/Items/Gem/SupportGemEshsProwess"
     ],
     "ninjaExchange": [],
-    "exchangeId": "eshs-prowess",
     "name": "Prouesse d\u0027Esh",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0VzaHNQcm93ZXNzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5deb667226/EshsProwess.png",
     "tradeItems": [
       {
         "type": "Prouesse d\u0027Esh",
@@ -42960,9 +43053,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsOmen"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-omen",
     "name": "Pr\u00E9sage d\u0027Uthred",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRTdGFuZGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e603483a5/LineageUhtredStandard.png",
     "tradeItems": [
       {
         "type": "Pr\u00E9sage d\u0027Uthred",
@@ -43492,6 +43583,17 @@
     "typePattern": "(?\u003C!\\p{L})Puissance\\ absolue(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Puissance aveuglante",
+    "tradeItems": [
+      {
+        "type": "Puissance aveuglante",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Puissance\\ aveuglante(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/SoulCores/RuneWarpingDestructionInfluence"
     ],
@@ -43506,6 +43608,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Puissance\\ de\\ Thurd(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Puissance des Reliquats",
+    "tradeItems": [
+      {
+        "type": "Puissance des Reliquats",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Puissance\\ des\\ Reliquats(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -43636,12 +43749,7 @@
     ],
     "ninjaExchange": [],
     "name": "P\u00E9n\u00E9tration de la foudre",
-    "tradeItems": [
-      {
-        "type": "P\u00E9n\u00E9tration de la foudre",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})P\u00E9n\u00E9tration\\ de\\ la\\ foudre(?!\\p{L})"
   },
   {
@@ -43650,12 +43758,7 @@
     ],
     "ninjaExchange": [],
     "name": "P\u00E9n\u00E9tration du feu I",
-    "tradeItems": [
-      {
-        "type": "P\u00E9n\u00E9tration du feu I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})P\u00E9n\u00E9tration\\ du\\ feu\\ I(?!\\p{L})"
   },
   {
@@ -43678,13 +43781,19 @@
     ],
     "ninjaExchange": [],
     "name": "P\u00E9n\u00E9tration du froid",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})P\u00E9n\u00E9tration\\ du\\ froid(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "P\u00E9n\u00E9tration \u00E9l\u00E9mentaire",
     "tradeItems": [
       {
-        "type": "P\u00E9n\u00E9tration du froid",
+        "type": "P\u00E9n\u00E9tration \u00E9l\u00E9mentaire",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})P\u00E9n\u00E9tration\\ du\\ froid(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})P\u00E9n\u00E9tration\\ \u00E9l\u00E9mentaire(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -43705,9 +43814,7 @@
       "Metadata/Items/Gem/SupportGemEshsRadiance"
     ],
     "ninjaExchange": [],
-    "exchangeId": "eshs-radiance",
     "name": "Radiance d\u0027Esh",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFc2giLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2bdbf8be07/LineageEsh.png",
     "tradeItems": [
       {
         "type": "Radiance d\u0027Esh",
@@ -44159,9 +44266,7 @@
       "Metadata/Items/Gem/SupportGemZarokhsRefrain"
     ],
     "ninjaExchange": [],
-    "exchangeId": "zarokhs-refrain",
     "name": "Refrain de Zarokh",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/78c9566961/Zarokh.png",
     "tradeItems": [
       {
         "type": "Refrain de Zarokh",
@@ -44333,12 +44438,7 @@
     ],
     "ninjaExchange": [],
     "name": "Reliquats puissants I",
-    "tradeItems": [
-      {
-        "type": "Reliquats puissants I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Reliquats\\ puissants\\ I(?!\\p{L})"
   },
   {
@@ -44347,12 +44447,7 @@
     ],
     "ninjaExchange": [],
     "name": "Reliquats puissants II",
-    "tradeItems": [
-      {
-        "type": "Reliquats puissants II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Reliquats\\ puissants\\ II(?!\\p{L})"
   },
   {
@@ -44692,9 +44787,7 @@
       "Metadata/Items/Gem/SupportGemUhtredsRite"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uhtreds-rite",
     "name": "Rite d\u0027Uhtred",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1V0aHJlZHNDaGFsaWNlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/484fb5bdbb/UthredsChalice.png",
     "tradeItems": [
       {
         "type": "Rite d\u0027Uhtred",
@@ -44717,9 +44810,7 @@
       "Metadata/Items/Gems/SupportGemEinharsBeastrite"
     ],
     "ninjaExchange": [],
-    "exchangeId": "einhars-beastrite",
     "name": "Rituel bestial d\u0027Einhar",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFaW5oYXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/aec9088873/LineageEinhar.png",
     "tradeItems": [
       {
         "type": "Rituel bestial d\u0027Einhar",
@@ -45144,12 +45235,7 @@
     ],
     "ninjaExchange": [],
     "name": "Robe \u00E9clair\u00E9e",
-    "tradeItems": [
-      {
-        "type": "Robe \u00E9clair\u00E9e",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Robe\\ \u00E9clair\u00E9e(?!\\p{L})"
   },
   {
@@ -45167,12 +45253,7 @@
     ],
     "ninjaExchange": [],
     "name": "Robe \u00E9clair\u00E9e runoma\u00EEtris\u00E9e",
-    "tradeItems": [
-      {
-        "type": "Robe \u00E9clair\u00E9e runoma\u00EEtris\u00E9e",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Robe\\ \u00E9clair\u00E9e\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
@@ -46534,6 +46615,17 @@
     "typePattern": "(?\u003C!\\p{L})Rune\\ de\\ la\\ Glace\\ parfaite(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Rune de la Lib\u00E9ration",
+    "tradeItems": [
+      {
+        "type": "Rune de la Lib\u00E9ration",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Rune\\ de\\ la\\ Lib\u00E9ration(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/SoulCores/RuneSpecial16"
     ],
@@ -46922,15 +47014,8 @@
       "Metadata/Items/SoulCores/RuneOfTheAncients16"
     ],
     "ninjaExchange": [],
-    "exchangeId": "rune-of-acrobatics",
     "name": "Rune des Acrobaties",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRWFybHlNeXRoaWNSdW5lMyIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/88b5625697/EarlyMythicRune3.png",
-    "tradeItems": [
-      {
-        "type": "Rune des Acrobaties",
-        "cat": "currency"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Rune\\ des\\ Acrobaties(?!\\p{L})"
   },
   {
@@ -47415,9 +47500,7 @@
       "Metadata/Items/Gem/SupportGemBreachlordsRift"
     ],
     "ninjaExchange": [],
-    "exchangeId": "breachlords-rift",
     "name": "Rupture du Seigneur de Br\u00E8che",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzUmVtb3JzZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6a18a03016/BreachlordsRemorse.png",
     "tradeItems": [
       {
         "type": "Rupture du Seigneur de Br\u00E8che",
@@ -47493,9 +47576,7 @@
       "Metadata/Items/Gem/SupportGemTasaliosRhythm"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tasalios-rhythm",
     "name": "Rythme de Tasalio",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYXNhbGlvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/19f9a64786/LineageTasalio.png",
     "tradeItems": [
       {
         "type": "Rythme de Tasalio",
@@ -47644,9 +47725,7 @@
       "Metadata/Items/Gem/SupportGemRomirasRequital"
     ],
     "ninjaExchange": [],
-    "exchangeId": "romiras-requital",
     "name": "R\u00E9compense de Romira",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VSb21pcmEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/62c07d95f0/LineageRomira.png",
     "tradeItems": [
       {
         "type": "R\u00E9compense de Romira",
@@ -47717,12 +47796,7 @@
     ],
     "ninjaExchange": [],
     "name": "R\u00E9fraction III",
-    "tradeItems": [
-      {
-        "type": "R\u00E9fraction III",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})R\u00E9fraction\\ III(?!\\p{L})"
   },
   {
@@ -47781,9 +47855,7 @@
       "Metadata/Items/Gem/SupportGemVruunsAftermath"
     ],
     "ninjaExchange": [],
-    "exchangeId": "vruuns-aftermath",
     "name": "R\u00E9percussions de Vruun",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc0FmdGVybWF0aCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/209e0d5270/VruunsAftermath.png",
     "tradeItems": [
       {
         "type": "R\u00E9percussions de Vruun",
@@ -47857,6 +47929,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})R\u00E9solution\\ mortelle(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "R\u00E9sonance des Reliquats",
+    "tradeItems": [
+      {
+        "type": "R\u00E9sonance des Reliquats",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})R\u00E9sonance\\ des\\ Reliquats(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -47975,9 +48058,7 @@
       "Metadata/Items/Gems/SupportGemZarokhsRevolt"
     ],
     "ninjaExchange": [],
-    "exchangeId": "zarokhs-revolt",
     "name": "R\u00E9volte de Zarokh",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raHNSZXZvbHQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a611b32c57/ZarokhsRevolt.png",
     "tradeItems": [
       {
         "type": "R\u00E9volte de Zarokh",
@@ -48000,9 +48081,7 @@
       "Metadata/Items/Gem/SupportGemHerDeclaration"
     ],
     "ninjaExchange": [],
-    "exchangeId": "her-declaration",
     "name": "Sa d\u00E9claration",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNEZWNsYXJhdGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b3b8f71aec/MothersDeclaration.png",
     "tradeItems": [
       {
         "type": "Sa d\u00E9claration",
@@ -48153,17 +48232,23 @@
     "typePattern": "(?\u003C!\\p{L})Sacrifice\\ \u00E0\u00A0midi(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Sacril\u00E8ge",
+    "tradeItems": [
+      {
+        "type": "Sacril\u00E8ge",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Sacril\u00E8ge(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemProfanity"
     ],
     "ninjaExchange": [],
     "name": "Sacril\u00E8ge I",
-    "tradeItems": [
-      {
-        "type": "Sacril\u00E8ge I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Sacril\u00E8ge\\ I(?!\\p{L})"
   },
   {
@@ -48172,13 +48257,19 @@
     ],
     "ninjaExchange": [],
     "name": "Sacril\u00E8ge II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Sacril\u00E8ge\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Sacril\u00E8ge omnipr\u00E9sent",
     "tradeItems": [
       {
-        "type": "Sacril\u00E8ge II",
+        "type": "Sacril\u00E8ge omnipr\u00E9sent",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Sacril\u00E8ge\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sacril\u00E8ge\\ omnipr\u00E9sent(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -48330,9 +48421,7 @@
       "Metadata/Items/Gems/SupportGemAtaluiBloodletting"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ataluis-bloodletting",
     "name": "Saign\u00E9e d\u0027Atalui",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VMaWZldGFwIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4d9a20ab28/LineageLifetap.png",
     "tradeItems": [
       {
         "type": "Saign\u00E9e d\u0027Atalui",
@@ -49646,12 +49735,7 @@
     ],
     "ninjaExchange": [],
     "name": "Scinde-gel",
-    "tradeItems": [
-      {
-        "type": "Scinde-gel",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Scinde-gel(?!\\p{L})"
   },
   {
@@ -49797,9 +49881,7 @@
       "Metadata/Items/Gems/SupportGemOisinsOath"
     ],
     "ninjaExchange": [],
-    "exchangeId": "oisins-oath",
     "name": "Serment d\u0027Ois\u00EDn",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dhbGtlcm9mdGhlV2lsZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/50c27082f9/WalkeroftheWilds.png",
     "tradeItems": [
       {
         "type": "Serment d\u0027Ois\u00EDn",
@@ -49957,9 +50039,7 @@
       "Metadata/Items/Gem/SupportGemVoranasSiege"
     ],
     "ninjaExchange": [],
-    "exchangeId": "voranas-siege",
     "name": "Si\u00E8ge de Vorana",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZvcmFuYXNTaWVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c3df9f3c9a/VoranasSiege.png",
     "tradeItems": [
       {
         "type": "Si\u00E8ge de Vorana",
@@ -50011,17 +50091,23 @@
     "typePattern": "(?\u003C!\\p{L})Sol\\ envahissant(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Sol irr\u00E9gulier",
+    "tradeItems": [
+      {
+        "type": "Sol irr\u00E9gulier",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Sol\\ irr\u00E9gulier(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemJaggedGround"
     ],
     "ninjaExchange": [],
     "name": "Sol irr\u00E9gulier I",
-    "tradeItems": [
-      {
-        "type": "Sol irr\u00E9gulier I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Sol\\ irr\u00E9gulier\\ I(?!\\p{L})"
   },
   {
@@ -50030,12 +50116,7 @@
     ],
     "ninjaExchange": [],
     "name": "Sol irr\u00E9gulier II",
-    "tradeItems": [
-      {
-        "type": "Sol irr\u00E9gulier II",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Sol\\ irr\u00E9gulier\\ II(?!\\p{L})"
   },
   {
@@ -50051,6 +50132,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Sol\\ maudit(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Sol tectonique",
+    "tradeItems": [
+      {
+        "type": "Sol tectonique",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Sol\\ tectonique(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -50780,17 +50872,23 @@
     "typePattern": "(?\u003C!\\p{L})Souliers\\ \u00E9l\u00E9gants\\ runeforg\u00E9s(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Soul\u00E8vement",
+    "tradeItems": [
+      {
+        "type": "Soul\u00E8vement",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Soul\u00E8vement(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemUpheaval"
     ],
     "ninjaExchange": [],
     "name": "Soul\u00E8vement I",
-    "tradeItems": [
-      {
-        "type": "Soul\u00E8vement I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Soul\u00E8vement\\ I(?!\\p{L})"
   },
   {
@@ -50799,13 +50897,30 @@
     ],
     "ninjaExchange": [],
     "name": "Soul\u00E8vement II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Soul\u00E8vement\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Soul\u00E8vement sismique",
     "tradeItems": [
       {
-        "type": "Soul\u00E8vement II",
+        "type": "Soul\u00E8vement sismique",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Soul\u00E8vement\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Soul\u00E8vement\\ sismique(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "Soumission",
+    "tradeItems": [
+      {
+        "type": "Soumission",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Soumission(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -51025,17 +51140,23 @@
     "typePattern": "(?\u003C!\\p{L})Surabondance\\ III(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Suramplification",
+    "tradeItems": [
+      {
+        "type": "Suramplification",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Suramplification(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemOvercharge"
     ],
     "ninjaExchange": [],
     "name": "Surcharge",
-    "tradeItems": [
-      {
-        "type": "Surcharge",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Surcharge(?!\\p{L})"
   },
   {
@@ -52394,9 +52515,7 @@
       "Metadata/Items/Gem/SupportGemWildshardsThree"
     ],
     "ninjaExchange": [],
-    "exchangeId": "siones-temper",
     "name": "Temp\u00E9rament de Sione",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dpbGRzaGFyZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6d700adf17/Wildshards.png",
     "tradeItems": [
       {
         "type": "Temp\u00E9rament de Sione",
@@ -52424,9 +52543,7 @@
       "Metadata/Items/Gem/SupportGemMorganasTempest"
     ],
     "ninjaExchange": [],
-    "exchangeId": "morganas-tempest",
     "name": "Temp\u00EAte de Morgana",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcmdhbmFzVGVtcGVzdCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/55ddb1bfc8/MorganasTempest.png",
     "tradeItems": [
       {
         "type": "Temp\u00EAte de Morgana",
@@ -53839,9 +53956,7 @@
       "Metadata/Items/Gem/SupportGemFlukeTwo"
     ],
     "ninjaExchange": [],
-    "exchangeId": "ixchels-torment",
     "name": "Tourment d\u0027Ixchel",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWFsbWFzdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/231195f1b3/Trialmaster.png",
     "tradeItems": [
       {
         "type": "Tourment d\u0027Ixchel",
@@ -53929,12 +54044,7 @@
     ],
     "ninjaExchange": [],
     "name": "Transperce-flammes",
-    "tradeItems": [
-      {
-        "type": "Transperce-flammes",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Transperce-flammes(?!\\p{L})"
   },
   {
@@ -54185,12 +54295,7 @@
     ],
     "ninjaExchange": [],
     "name": "Tunique blind\u00E9e",
-    "tradeItems": [
-      {
-        "type": "Tunique blind\u00E9e",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Tunique\\ blind\u00E9e(?!\\p{L})"
   },
   {
@@ -54208,12 +54313,7 @@
     ],
     "ninjaExchange": [],
     "name": "Tunique blind\u00E9e runoma\u00EEtris\u00E9e",
-    "tradeItems": [
-      {
-        "type": "Tunique blind\u00E9e runoma\u00EEtris\u00E9e",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Tunique\\ blind\u00E9e\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
@@ -54720,12 +54820,7 @@
     ],
     "ninjaExchange": [],
     "name": "Ultra espadon",
-    "tradeItems": [
-      {
-        "type": "Ultra espadon",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Ultra\\ espadon(?!\\p{L})"
   },
   {
@@ -54859,9 +54954,7 @@
       "Metadata/Items/Gems/SupportGemBhatairsVengeance"
     ],
     "ninjaExchange": [],
-    "exchangeId": "bhatairs-vengeance",
     "name": "Vengeance de Bhatair",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NoYXR0ZXJlZEZhbmciLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ed794a9e4b/ShatteredFang.png",
     "tradeItems": [
       {
         "type": "Vengeance de Bhatair",
@@ -54884,9 +54977,7 @@
       "Metadata/Items/Gem/SupportGemTecrodsRevenge"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tecrods-revenge",
     "name": "Vengeance de Tecrod",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUZWNyb2QiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/783b026592/LineageTecrod.png",
     "tradeItems": [
       {
         "type": "Vengeance de Tecrod",
@@ -54910,17 +55001,23 @@
     "typePattern": "(?\u003C!\\p{L})Verglas(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Verrouillage",
+    "tradeItems": [
+      {
+        "type": "Verrouillage",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Verrouillage(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Gems/SupportGemPin"
     ],
     "ninjaExchange": [],
     "name": "Verrouillage I",
-    "tradeItems": [
-      {
-        "type": "Verrouillage I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Verrouillage\\ I(?!\\p{L})"
   },
   {
@@ -55487,6 +55584,17 @@
     "typePattern": "(?\u003C!\\p{L})Volont\u00E9\\ de\\ Chayula(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "Volont\u00E9 du ma\u00EEtre",
+    "tradeItems": [
+      {
+        "type": "Volont\u00E9 du ma\u00EEtre",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Volont\u00E9\\ du\\ ma\u00EEtre(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "tangmazu_mad_flight"
     ],
@@ -55636,7 +55744,6 @@
       "Metadata/Items/Currency/CurrencyVerisiumMetalBreach1"
     ],
     "ninjaExchange": [],
-    "exchangeId": "mutated-verisium",
     "name": "V\u00E9risium alt\u00E9r\u00E9",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})V\u00E9risium\\ alt\u00E9r\u00E9(?!\\p{L})"
@@ -55646,7 +55753,6 @@
       "Metadata/Items/Currency/CurrencyVerisiumMetalVaal1"
     ],
     "ninjaExchange": [],
-    "exchangeId": "corrupted-verisium",
     "name": "V\u00E9risium corrompu",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})V\u00E9risium\\ corrompu(?!\\p{L})"
@@ -55656,7 +55762,6 @@
       "Metadata/Items/Currency/CurrencyVerisiumMetalKalguur1"
     ],
     "ninjaExchange": [],
-    "exchangeId": "founders-verisium",
     "name": "V\u00E9risium des fondateurs",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})V\u00E9risium\\ des\\ fondateurs(?!\\p{L})"
@@ -55699,7 +55804,12 @@
     ],
     "ninjaExchange": [],
     "name": "V\u00EAtement arcanique",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "V\u00EAtement arcanique",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ arcanique(?!\\p{L})"
   },
   {
@@ -55710,6 +55820,17 @@
     "name": "V\u00EAtement arcanique runeforg\u00E9e",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ arcanique\\ runeforg\u00E9e(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "V\u00EAtement arcanique runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "type": "V\u00EAtement arcanique runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ arcanique\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -55752,6 +55873,28 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ d\u0027os\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "V\u00EAtement d\u0027\u00E9rudit",
+    "tradeItems": [
+      {
+        "type": "V\u00EAtement d\u0027\u00E9rudit",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ d\u0027\u00E9rudit(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "V\u00EAtement d\u0027\u00E9rudit runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "V\u00EAtement d\u0027\u00E9rudit runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ d\u0027\u00E9rudit\\ runoma\u00EEtris\u00E9(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -55950,12 +56093,7 @@
     ],
     "ninjaExchange": [],
     "name": "V\u00EAtement plaqu\u00E9",
-    "tradeItems": [
-      {
-        "type": "V\u00EAtement plaqu\u00E9",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ plaqu\u00E9(?!\\p{L})"
   },
   {
@@ -55973,12 +56111,7 @@
     ],
     "ninjaExchange": [],
     "name": "V\u00EAtement plaqu\u00E9 runoma\u00EEtris\u00E9",
-    "tradeItems": [
-      {
-        "type": "V\u00EAtement plaqu\u00E9 runoma\u00EEtris\u00E9",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ plaqu\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
   },
   {
@@ -57861,9 +57994,7 @@
       "Metadata/Items/Gem/SupportGemTrickstersShard"
     ],
     "ninjaExchange": [],
-    "exchangeId": "tricksters-shard",
     "name": "\u00C9clat du Malicieux",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWNrc3RlcnNTaGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/ad689de215/TrickstersShard.png",
     "tradeItems": [
       {
         "type": "\u00C9clat du Malicieux",
@@ -57980,12 +58111,7 @@
     ],
     "ninjaExchange": [],
     "name": "\u00C9clats galvaniques",
-    "tradeItems": [
-      {
-        "type": "\u00C9clats galvaniques",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u00C9clats\\ galvaniques(?!\\p{L})"
   },
   {
@@ -58025,6 +58151,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u00C9clats\\ sauvages\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9clats \u00E9lectrochoquants",
+    "tradeItems": [
+      {
+        "type": "\u00C9clats \u00E9lectrochoquants",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9clats\\ \u00E9lectrochoquants(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -58687,13 +58824,19 @@
     ],
     "ninjaExchange": [],
     "name": "\u00C9lectrocution propag\u00E9e",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u00C9lectrocution\\ propag\u00E9e(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9lectrocution propag\u00E9e I",
     "tradeItems": [
       {
-        "type": "\u00C9lectrocution propag\u00E9e",
+        "type": "\u00C9lectrocution propag\u00E9e I",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\u00C9lectrocution\\ propag\u00E9e(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9lectrocution\\ propag\u00E9e\\ I(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -58857,6 +59000,17 @@
     "typePattern": "(?\u003C!\\p{L})\u00C9piphanie\\ de\\ Cadigan(?!\\p{L})"
   },
   {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e b\u00E2tarde",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e b\u00E2tarde",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ b\u00E2tarde(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1"
     ],
@@ -58897,6 +59051,17 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ courte\\ runique(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e de chef tribal",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e de chef tribal",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ de\\ chef\\ tribal(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -58983,13 +59148,74 @@
     ],
     "ninjaExchange": [],
     "name": "\u00C9p\u00E9e longue d\u0027apparat",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ d\u0027apparat(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e longue d\u0027armement",
     "tradeItems": [
       {
-        "type": "\u00C9p\u00E9e longue d\u0027apparat",
+        "type": "\u00C9p\u00E9e longue d\u0027armement",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ d\u0027apparat(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ d\u0027armement(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e longue du cr\u00E9puscule",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e longue du cr\u00E9puscule",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ du\\ cr\u00E9puscule(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e longue ondul\u00E9e",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e longue ondul\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ ondul\u00E9e(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e longue orn\u00E9e",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e longue orn\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ orn\u00E9e(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e longue vampirique",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e longue vampirique",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ vampirique(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9p\u00E9e rituelle",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e rituelle",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ rituelle(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -59176,12 +59402,7 @@
     ],
     "ninjaExchange": [],
     "name": "\u00C9tincelles am\u00E9lior\u00E9es I",
-    "tradeItems": [
-      {
-        "type": "\u00C9tincelles am\u00E9lior\u00E9es I",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u00C9tincelles\\ am\u00E9lior\u00E9es\\ I(?!\\p{L})"
   },
   {
@@ -59190,13 +59411,30 @@
     ],
     "ninjaExchange": [],
     "name": "\u00C9tincelles am\u00E9lior\u00E9es II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u00C9tincelles\\ am\u00E9lior\u00E9es\\ II(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9tincelles charg\u00E9es",
     "tradeItems": [
       {
-        "type": "\u00C9tincelles am\u00E9lior\u00E9es II",
+        "type": "\u00C9tincelles charg\u00E9es",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\u00C9tincelles\\ am\u00E9lior\u00E9es\\ II(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9tincelles\\ charg\u00E9es(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9tincelles polaires",
+    "tradeItems": [
+      {
+        "type": "\u00C9tincelles polaires",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9tincelles\\ polaires(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -59260,22 +59498,26 @@
     ],
     "ninjaExchange": [],
     "name": "\u00C9tourdissement III",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u00C9tourdissement\\ III(?!\\p{L})"
+  },
+  {
+    "ninjaExchange": [],
+    "name": "\u00C9tourdissement incessant",
     "tradeItems": [
       {
-        "type": "\u00C9tourdissement III",
+        "type": "\u00C9tourdissement incessant",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\u00C9tourdissement\\ III(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9tourdissement\\ incessant(?!\\p{L})"
   },
   {
     "baseItemIds": [
       "Metadata/Items/Gem/SupportGemUulNetolsEmbrace"
     ],
     "ninjaExchange": [],
-    "exchangeId": "uul-netols-embrace",
     "name": "\u00C9treinte d\u0027Uul-Netol",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVdWxOZXRvbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/751151f142/LineageUulNetol.png",
     "tradeItems": [
       {
         "type": "\u00C9treinte d\u0027Uul-Netol",
@@ -59500,29 +59742,11 @@
     "uniqueIds": [
       "FourUniqueGlovesStrDex5"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5",
-      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "Ailes d\u0027Aerisvane",
     "image": "Art/2DItems/Armours/Gloves/Uniques/AerisvanesWings.png",
-    "tradeItems": [
-      {
-        "text": "Ailes d\u0027Aerisvane Gantelets brunis",
-        "name": "Ailes d\u0027Aerisvane",
-        "type": "Gantelets brunis",
-        "cat": "armour"
-      },
-      {
-        "text": "Ailes d\u0027Aerisvane Gantelets brunis runoma\u00EEtris\u00E9s",
-        "name": "Ailes d\u0027Aerisvane",
-        "type": "Gantelets brunis runoma\u00EEtris\u00E9s",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^Ailes\\ d\u0027Aerisvane$",
-    "typePattern": "(?\u003C!\\p{L})Gantelets\\ brunis|Gantelets\\ brunis\\ runoma\u00EEtris\u00E9s(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^Ailes\\ d\u0027Aerisvane$"
   },
   {
     "uniqueIds": [
@@ -60533,6 +60757,38 @@
     "typePattern": "(?\u003C!\\p{L})Grand\\ marteau\\ en\\ plomb|Grand\\ marteau\\ en\\ plomb\\ runeforg\u00E9(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Shields/FourShieldStrInt2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u00C9cu sigillaire",
+    "tradeItems": [
+      {
+        "text": "Ch\u00EAneli\u00E9 \u00C9cu sigillaire",
+        "name": "Ch\u00EAneli\u00E9",
+        "type": "\u00C9cu sigillaire",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Ch\u00EAneli\u00E9$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u00C9cu sigillaire runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "text": "Ch\u00EAneli\u00E9 \u00C9cu sigillaire runoma\u00EEtris\u00E9",
+        "name": "Ch\u00EAneli\u00E9",
+        "type": "\u00C9cu sigillaire runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Ch\u00EAneli\u00E9$"
+  },
+  {
     "uniqueIds": [
       "FourUniqueBreach4b"
     ],
@@ -60761,32 +61017,46 @@
     "typePattern": "(?\u003C!\\p{L})Couronne\\ lourde|Couronne\\ lourde\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
-    "uniqueIds": [
-      "FourUniqueHelmetStr1a"
-    ],
     "baseItemIds": [
-      "Metadata/Items/Armours/Helmets/FourHelmetStr1",
+      "Metadata/Items/Armours/Helmets/FourHelmetStr1"
+    ],
+    "ninjaExchange": [],
+    "name": "Heaume rouill\u00E9",
+    "tradeItems": [
+      {
+        "text": "Cornes de Brynden Heaume rouill\u00E9",
+        "name": "Cornes de Brynden",
+        "type": "Heaume rouill\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Cornes\\ de\\ Brynden$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetStr1VerisiumUnique1"
     ],
     "ninjaExchange": [],
-    "name": "Cornes de Bynden",
-    "image": "Art/2DItems/Armours/Helmets/Uniques/HornsOfBrynden.png",
+    "name": "Heaume rouill\u00E9 runoma\u00EEtris\u00E9",
     "tradeItems": [
       {
-        "text": "Cornes de Bynden Heaume rouill\u00E9",
-        "name": "Cornes de Bynden",
-        "type": "Heaume rouill\u00E9",
-        "cat": "armour"
-      },
-      {
-        "text": "Cornes de Bynden Heaume rouill\u00E9 runoma\u00EEtris\u00E9",
-        "name": "Cornes de Bynden",
+        "text": "Cornes de Brynden Heaume rouill\u00E9 runoma\u00EEtris\u00E9",
+        "name": "Cornes de Brynden",
         "type": "Heaume rouill\u00E9 runoma\u00EEtris\u00E9",
         "cat": "armour"
       }
     ],
-    "namePattern": "^Cornes\\ de\\ Bynden$",
-    "typePattern": "(?\u003C!\\p{L})Heaume\\ rouill\u00E9|Heaume\\ rouill\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+    "namePattern": "^Cornes\\ de\\ Brynden$"
+  },
+  {
+    "uniqueIds": [
+      "FourUniqueHelmetStr1a"
+    ],
+    "ninjaExchange": [],
+    "name": "Cornes de Bynden",
+    "image": "Art/2DItems/Armours/Helmets/Uniques/HornsOfBrynden.png",
+    "tradeItems": [],
+    "namePattern": "^Cornes\\ de\\ Bynden$"
   },
   {
     "uniqueIds": [
@@ -62747,29 +63017,11 @@
     "uniqueIds": [
       "FourUniqueBodyStr7"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyStr7",
-      "Metadata/Items/Armours/BodyArmours/FourBodyStr7VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "Garderoi",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/Kingsguard.png",
-    "tradeItems": [
-      {
-        "text": "Garderoi Plastron complet",
-        "name": "Garderoi",
-        "type": "Plastron complet",
-        "cat": "armour"
-      },
-      {
-        "text": "Garderoi Plastron complet runoma\u00EEtris\u00E9",
-        "name": "Garderoi",
-        "type": "Plastron complet runoma\u00EEtris\u00E9",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^Garderoi$",
-    "typePattern": "(?\u003C!\\p{L})Plastron\\ complet|Plastron\\ complet\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^Garderoi$"
   },
   {
     "uniqueIds": [
@@ -63216,22 +63468,18 @@
     "uniqueIds": [
       "FourUniqueDelirium4__"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13"
-    ],
     "ninjaExchange": [],
     "name": "Horizon vacillant",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/CollapsingHorizon.png",
     "tradeItems": [
       {
-        "text": "Horizon vacillant B\u00E2ton de combat du wyrm",
+        "text": "Horizon vacillant B\u00E2ton de combat \u00E9onique",
         "name": "Horizon vacillant",
-        "type": "B\u00E2ton de combat du wyrm",
+        "type": "B\u00E2ton de combat \u00E9onique",
         "cat": "weapon"
       }
     ],
-    "namePattern": "^Horizon\\ vacillant$",
-    "typePattern": "(?\u003C!\\p{L})B\u00E2ton\\ de\\ combat\\ du\\ wyrm(?!\\p{L})"
+    "namePattern": "^Horizon\\ vacillant$"
   },
   {
     "uniqueIds": [
@@ -63258,29 +63506,24 @@
     "uniqueIds": [
       "FourUniqueHelmetDex11"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Helmets/FourHelmetDex11",
-      "Metadata/Items/Armours/Helmets/FourHelmetDex11VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "Hurlement de l\u0027Alpha",
     "image": "Art/2DItems/Armours/Helmets/Uniques/AlphasHowl.png",
     "tradeItems": [
       {
-        "text": "Hurlement de l\u0027Alpha Capuchon blind\u00E9",
+        "text": "Hurlement de l\u0027Alpha Capuchon \u00E0 plumes",
         "name": "Hurlement de l\u0027Alpha",
-        "type": "Capuchon blind\u00E9",
+        "type": "Capuchon \u00E0 plumes",
         "cat": "armour"
       },
       {
-        "text": "Hurlement de l\u0027Alpha Capuchon blind\u00E9 runoma\u00EEtris\u00E9",
+        "text": "Hurlement de l\u0027Alpha Capuchon \u00E0 plumes runoma\u00EEtris\u00E9",
         "name": "Hurlement de l\u0027Alpha",
-        "type": "Capuchon blind\u00E9 runoma\u00EEtris\u00E9",
+        "type": "Capuchon \u00E0 plumes runoma\u00EEtris\u00E9",
         "cat": "armour"
       }
     ],
-    "namePattern": "^Hurlement\\ de\\ l\u0027Alpha$",
-    "typePattern": "(?\u003C!\\p{L})Capuchon\\ blind\u00E9|Capuchon\\ blind\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+    "namePattern": "^Hurlement\\ de\\ l\u0027Alpha$"
   },
   {
     "uniqueIds": [
@@ -63405,22 +63648,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2"
-    ],
-    "ninjaExchange": [],
-    "name": "Couteau de m\u00E9g\u00E8re",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET Couteau de m\u00E9g\u00E8re",
-        "name": "INCOMPLET",
-        "type": "Couteau de m\u00E9g\u00E8re",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5"
     ],
     "ninjaExchange": [],
@@ -63484,16 +63711,13 @@
     "namePattern": "^INCOMPLET$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4"
-    ],
     "ninjaExchange": [],
-    "name": "Espadon large",
+    "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Espadon large",
+        "text": "INCOMPLET \u00C9p\u00E9e longue ondul\u00E9e",
         "name": "INCOMPLET",
-        "type": "Espadon large",
+        "type": "\u00C9p\u00E9e longue ondul\u00E9e",
         "cat": "weapon"
       }
     ],
@@ -63548,16 +63772,13 @@
     "namePattern": "^INCOMPLET$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5"
-    ],
     "ninjaExchange": [],
-    "name": "Espadon ondul\u00E9",
+    "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Espadon ondul\u00E9",
+        "text": "INCOMPLET \u00C9p\u00E9e rituelle",
         "name": "INCOMPLET",
-        "type": "Espadon ondul\u00E9",
+        "type": "\u00C9p\u00E9e rituelle",
         "cat": "weapon"
       }
     ],
@@ -63596,16 +63817,13 @@
     "namePattern": "^INCOMPLET$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2"
-    ],
     "ninjaExchange": [],
-    "name": "Espadon en fer",
+    "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Espadon en fer",
+        "text": "INCOMPLET \u00C9p\u00E9e b\u00E2tarde",
         "name": "INCOMPLET",
-        "type": "Espadon en fer",
+        "type": "\u00C9p\u00E9e b\u00E2tarde",
         "cat": "weapon"
       }
     ],
@@ -63756,16 +63974,13 @@
     "namePattern": "^INCOMPLET$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3"
-    ],
     "ninjaExchange": [],
-    "name": "Claymore b\u00E9nite",
+    "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Claymore b\u00E9nite",
+        "text": "INCOMPLET \u00C9p\u00E9e longue vampirique",
         "name": "INCOMPLET",
-        "type": "Claymore b\u00E9nite",
+        "type": "\u00C9p\u00E9e longue vampirique",
         "cat": "weapon"
       }
     ],
@@ -63804,16 +64019,13 @@
     "namePattern": "^INCOMPLET$"
   },
   {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3"
-    ],
     "ninjaExchange": [],
-    "name": "Lame vampirique",
+    "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Lame vampirique",
+        "text": "INCOMPLET Lame du sanctuaire",
         "name": "INCOMPLET",
-        "type": "Lame vampirique",
+        "type": "Lame du sanctuaire",
         "cat": "weapon"
       }
     ],
@@ -63848,6 +64060,23 @@
         "name": "INCOMPLET",
         "type": "Fendoir allong\u00E9",
         "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2"
+    ],
+    "ninjaExchange": [],
+    "name": "Couteau de m\u00E9g\u00E8re",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET Couteau de m\u00E9g\u00E8re (Legacy)",
+        "name": "INCOMPLET",
+        "type": "Couteau de m\u00E9g\u00E8re",
+        "cat": "weapon",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^INCOMPLET$"
@@ -63915,22 +64144,11 @@
     "uniqueIds": [
       "FourUniqueBelt9"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Belts/FourBelt5"
-    ],
     "ninjaExchange": [],
     "name": "Infernoboucle",
     "image": "Art/2DItems/Belts/Uniques/Infernoclasp.png",
-    "tradeItems": [
-      {
-        "text": "Infernoboucle Ceinture \u00E0 plaques",
-        "name": "Infernoboucle",
-        "type": "Ceinture \u00E0 plaques",
-        "cat": "accessory"
-      }
-    ],
-    "namePattern": "^Infernoboucle$",
-    "typePattern": "(?\u003C!\\p{L})Ceinture\\ \u00E0\\ plaques(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^Infernoboucle$"
   },
   {
     "uniqueIds": [
@@ -64034,29 +64252,24 @@
     "uniqueIds": [
       "FourUniqueBodyDex15"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyDex15",
-      "Metadata/Items/Armours/BodyArmours/FourBodyDex15VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "Ire d\u0027Hyrri",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/HyrrisIre.png",
     "tradeItems": [
       {
-        "text": "Ire d\u0027Hyrri Tunique blind\u00E9e",
+        "text": "Ire d\u0027Hyrri Pardessus adorn\u00E9",
         "name": "Ire d\u0027Hyrri",
-        "type": "Tunique blind\u00E9e",
+        "type": "Pardessus adorn\u00E9",
         "cat": "armour"
       },
       {
-        "text": "Ire d\u0027Hyrri Tunique blind\u00E9e runoma\u00EEtris\u00E9e",
+        "text": "Ire d\u0027Hyrri Pardessus adorn\u00E9 runoma\u00EEtris\u00E9",
         "name": "Ire d\u0027Hyrri",
-        "type": "Tunique blind\u00E9e runoma\u00EEtris\u00E9e",
+        "type": "Pardessus adorn\u00E9 runoma\u00EEtris\u00E9",
         "cat": "armour"
       }
     ],
-    "namePattern": "^Ire\\ d\u0027Hyrri$",
-    "typePattern": "(?\u003C!\\p{L})Tunique\\ blind\u00E9e|Tunique\\ blind\u00E9e\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+    "namePattern": "^Ire\\ d\u0027Hyrri$"
   },
   {
     "uniqueIds": [
@@ -64383,6 +64596,38 @@
     ],
     "namePattern": "^L\u0027\u00C9veil\\ du\\ Ph\u00E9nix$",
     "typePattern": "(?\u003C!\\p{L})\u00C9cu\\ augural|\u00C9cu\\ augural\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr7"
+    ],
+    "ninjaExchange": [],
+    "name": "Plastron complet",
+    "tradeItems": [
+      {
+        "text": "La Bise gla\u00E7ante Plastron complet",
+        "name": "La Bise gla\u00E7ante",
+        "type": "Plastron complet",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^La\\ Bise\\ gla\u00E7ante$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr7VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "Plastron complet runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "text": "La Bise gla\u00E7ante Plastron complet runoma\u00EEtris\u00E9",
+        "name": "La Bise gla\u00E7ante",
+        "type": "Plastron complet runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^La\\ Bise\\ gla\u00E7ante$"
   },
   {
     "uniqueIds": [
@@ -65374,29 +65619,11 @@
     "uniqueIds": [
       "FourUniqueBodyDexInt4"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4",
-      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "Le Mirage dansant",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/TheDancingMirage.png",
-    "tradeItems": [
-      {
-        "text": "Le Mirage dansant Veste de voyageur",
-        "name": "Le Mirage dansant",
-        "type": "Veste de voyageur",
-        "cat": "armour"
-      },
-      {
-        "text": "Le Mirage dansant Veste de voyageur runoma\u00EEtris\u00E9e",
-        "name": "Le Mirage dansant",
-        "type": "Veste de voyageur runoma\u00EEtris\u00E9e",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^Le\\ Mirage\\ dansant$",
-    "typePattern": "(?\u003C!\\p{L})Veste\\ de\\ voyageur|Veste\\ de\\ voyageur\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^Le\\ Mirage\\ dansant$"
   },
   {
     "uniqueIds": [
@@ -66299,21 +66526,21 @@
       "FourUniqueBootsDex4"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/Boots/FourBootsDex4"
+      "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
     "ninjaExchange": [],
     "name": "Marche-tonnerre",
     "image": "Art/2DItems/Armours/Boots/Uniques/ThunderousSilence.png",
     "tradeItems": [
       {
-        "text": "Marche-tonnerre Bottes \u00E0 embout d\u0027acier",
+        "text": "Marche-tonnerre Bottes clout\u00E9es",
         "name": "Marche-tonnerre",
-        "type": "Bottes \u00E0 embout d\u0027acier",
+        "type": "Bottes clout\u00E9es",
         "cat": "armour"
       }
     ],
     "namePattern": "^Marche-tonnerre$",
-    "typePattern": "(?\u003C!\\p{L})Bottes\\ \u00E0\\ embout\\ d\u0027acier(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Bottes\\ clout\u00E9es(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -66680,16 +66907,18 @@
     "image": "Art/2DItems/Armours/Boots/Uniques/ChainsOfDeshret.png",
     "tradeItems": [
       {
-        "text": "Morsure de scarab\u00E9e Chaussures en velours",
+        "text": "Morsure de scarab\u00E9e Chaussures en velours (Legacy)",
         "name": "Morsure de scarab\u00E9e",
         "type": "Chaussures en velours",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "Morsure de scarab\u00E9e Chaussures en velours runoma\u00EEtris\u00E9es",
+        "text": "Morsure de scarab\u00E9e Chaussures en velours runoma\u00EEtris\u00E9es (Legacy)",
         "name": "Morsure de scarab\u00E9e",
         "type": "Chaussures en velours runoma\u00EEtris\u00E9es",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Morsure\\ de\\ scarab\u00E9e$",
@@ -67519,8 +67748,7 @@
       "FourUniqueHelmetDex3"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/Helmets/FourHelmetDex3",
-      "Metadata/Items/Armours/Helmets/FourHelmetDex3Verisium"
+      "Metadata/Items/Armours/Helmets/FourHelmetDex3"
     ],
     "ninjaExchange": [],
     "name": "Peine radieuse",
@@ -67533,14 +67761,14 @@
         "cat": "armour"
       },
       {
-        "text": "Peine radieuse Capuche en dentelle runeforg\u00E9e",
+        "text": "Peine radieuse Capuche en dentelle runoma\u00EEtris\u00E9e",
         "name": "Peine radieuse",
-        "type": "Capuche en dentelle runeforg\u00E9e",
+        "type": "Capuche en dentelle runoma\u00EEtris\u00E9e",
         "cat": "armour"
       }
     ],
     "namePattern": "^Peine\\ radieuse$",
-    "typePattern": "(?\u003C!\\p{L})Capuche\\ en\\ dentelle|Capuche\\ en\\ dentelle\\ runeforg\u00E9e(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Capuche\\ en\\ dentelle(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -67951,16 +68179,18 @@
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/Irongrasp.png",
     "tradeItems": [
       {
-        "text": "Poignefer Armure de vagabond",
+        "text": "Poignefer Armure de vagabond (Legacy)",
         "name": "Poignefer",
         "type": "Armure de vagabond",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "Poignefer Armure de vagabond runoma\u00EEtris\u00E9e",
+        "text": "Poignefer Armure de vagabond runoma\u00EEtris\u00E9e (Legacy)",
         "name": "Poignefer",
         "type": "Armure de vagabond runoma\u00EEtris\u00E9e",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Poignefer$",
@@ -68238,10 +68468,11 @@
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/Pragmatism.png",
     "tradeItems": [
       {
-        "text": "Pragmatisme Armure d\u0027explorateur",
+        "text": "Pragmatisme Armure d\u0027explorateur (Legacy)",
         "name": "Pragmatisme",
         "type": "Armure d\u0027explorateur",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
         "text": "Pragmatisme Armure d\u0027explorateur runoma\u00EEtris\u00E9e",
@@ -68251,7 +68482,7 @@
       }
     ],
     "namePattern": "^Pragmatisme$",
-    "typePattern": "(?\u003C!\\p{L})Armure\\ d\u0027explorateur|Armure\\ d\u0027explorateur\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Armure\\ d\u0027explorateur\\ runoma\u00EEtris\u00E9e|Armure\\ d\u0027explorateur(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -68365,6 +68596,22 @@
     ],
     "namePattern": "^Prototype\\ de\\ Doryani$",
     "typePattern": "(?\u003C!\\p{L})Cotte\\ d\u0027\u00E9cailles|Cotte\\ d\u0027\u00E9cailles\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Belts/FourBelt5"
+    ],
+    "ninjaExchange": [],
+    "name": "Ceinture \u00E0 plaques",
+    "tradeItems": [
+      {
+        "text": "Pr\u00E9cepte incandescent Ceinture \u00E0 plaques",
+        "name": "Pr\u00E9cepte incandescent",
+        "type": "Ceinture \u00E0 plaques",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^Pr\u00E9cepte\\ incandescent$"
   },
   {
     "uniqueIds": [
@@ -69279,16 +69526,18 @@
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/ZerphisSerape.png",
     "tradeItems": [
       {
-        "text": "Sarape de Zerphi Veste de scalpeur",
+        "text": "Sarape de Zerphi Veste de scalpeur (Legacy)",
         "name": "Sarape de Zerphi",
         "type": "Veste de scalpeur",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "Sarape de Zerphi Veste de scalpeur runoma\u00EEtris\u00E9e",
+        "text": "Sarape de Zerphi Veste de scalpeur runoma\u00EEtris\u00E9e (Legacy)",
         "name": "Sarape de Zerphi",
         "type": "Veste de scalpeur runoma\u00EEtris\u00E9e",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Sarape\\ de\\ Zerphi$",
@@ -69397,35 +69646,17 @@
       }
     ],
     "namePattern": "^Secoueur\\ de\\ Cervelle$",
-    "typePattern": "(?\u003C!\\p{L})Grand\\ gourdin\\ clout\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runoma\u00EEtris\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runeforg\u00E9(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Grand\\ gourdin\\ clout\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runeforg\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
   },
   {
     "uniqueIds": [
       "FourUniqueShieldStrInt2"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/Shields/FourShieldStrInt2",
-      "Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "Serment du Ch\u00EAne",
     "image": "Art/2DItems/Offhand/Shields/Uniques/Oaksworn.png",
-    "tradeItems": [
-      {
-        "text": "Serment du Ch\u00EAne \u00C9cu sigillaire",
-        "name": "Serment du Ch\u00EAne",
-        "type": "\u00C9cu sigillaire",
-        "cat": "armour"
-      },
-      {
-        "text": "Serment du Ch\u00EAne \u00C9cu sigillaire runoma\u00EEtris\u00E9",
-        "name": "Serment du Ch\u00EAne",
-        "type": "\u00C9cu sigillaire runoma\u00EEtris\u00E9",
-        "cat": "armour"
-      }
-    ],
-    "namePattern": "^Serment\\ du\\ Ch\u00EAne$",
-    "typePattern": "(?\u003C!\\p{L})\u00C9cu\\ sigillaire|\u00C9cu\\ sigillaire\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+    "tradeItems": [],
+    "namePattern": "^Serment\\ du\\ Ch\u00EAne$"
   },
   {
     "uniqueIds": [
@@ -69593,28 +69824,27 @@
       "FourUniqueBodyInt14"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt14",
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt14VerisiumUnique1"
+      "Metadata/Items/Armours/BodyArmours/FourBodyInt15"
     ],
     "ninjaExchange": [],
     "name": "Soieries de v\u00E9n\u00E9ration",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/SilksOfVeneration.png",
     "tradeItems": [
       {
-        "text": "Soieries de v\u00E9n\u00E9ration Robe \u00E9clair\u00E9e",
+        "text": "Soieries de v\u00E9n\u00E9ration V\u00EAtement arcanique",
         "name": "Soieries de v\u00E9n\u00E9ration",
-        "type": "Robe \u00E9clair\u00E9e",
+        "type": "V\u00EAtement arcanique",
         "cat": "armour"
       },
       {
-        "text": "Soieries de v\u00E9n\u00E9ration Robe \u00E9clair\u00E9e runoma\u00EEtris\u00E9e",
+        "text": "Soieries de v\u00E9n\u00E9ration V\u00EAtement arcanique runoma\u00EEtris\u00E9e",
         "name": "Soieries de v\u00E9n\u00E9ration",
-        "type": "Robe \u00E9clair\u00E9e runoma\u00EEtris\u00E9e",
+        "type": "V\u00EAtement arcanique runoma\u00EEtris\u00E9e",
         "cat": "armour"
       }
     ],
     "namePattern": "^Soieries\\ de\\ v\u00E9n\u00E9ration$",
-    "typePattern": "(?\u003C!\\p{L})Robe\\ \u00E9clair\u00E9e|Robe\\ \u00E9clair\u00E9e\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ arcanique(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -70370,10 +70600,11 @@
     "image": "Art/2DItems/Belts/Uniques/MidnightBraid.png",
     "tradeItems": [
       {
-        "text": "Tresse de minuit Ceinture en cuir brut",
+        "text": "Tresse de minuit Ceinture en cuir brut (Legacy)",
         "name": "Tresse de minuit",
         "type": "Ceinture en cuir brut",
-        "cat": "accessory"
+        "cat": "accessory",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Tresse\\ de\\ minuit$",
@@ -70420,16 +70651,18 @@
     "image": "Art/2DItems/Armours/Gloves/Uniques/Killjoy.png",
     "tradeItems": [
       {
-        "text": "Trouble-f\u00EAte Mitaines en lin",
+        "text": "Trouble-f\u00EAte Mitaines en lin (Legacy)",
         "name": "Trouble-f\u00EAte",
         "type": "Mitaines en lin",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       },
       {
-        "text": "Trouble-f\u00EAte Mitaines en lin runoma\u00EEtris\u00E9es",
+        "text": "Trouble-f\u00EAte Mitaines en lin runoma\u00EEtris\u00E9es (Legacy)",
         "name": "Trouble-f\u00EAte",
         "type": "Mitaines en lin runoma\u00EEtris\u00E9es",
-        "cat": "armour"
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Trouble-f\u00EAte$",
@@ -70545,10 +70778,11 @@
     "image": "Art/2DItems/Belts/Uniques/UmbilicusImmortalis.png",
     "tradeItems": [
       {
-        "text": "Umbilicus Immortalis Ceinture en lin",
+        "text": "Umbilicus Immortalis Ceinture en lin (Legacy)",
         "name": "Umbilicus Immortalis",
         "type": "Ceinture en lin",
-        "cat": "accessory"
+        "cat": "accessory",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Umbilicus\\ Immortalis$",
@@ -70848,29 +71082,24 @@
     "uniqueIds": [
       "FourUniqueBodyInt12"
     ],
-    "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
-      "Metadata/Items/Armours/BodyArmours/FourBodyInt12VerisiumUnique1"
-    ],
     "ninjaExchange": [],
     "name": "Vis Mortis",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/VisMortis.png",
     "tradeItems": [
       {
-        "text": "Vis Mortis V\u00EAtement plaqu\u00E9",
+        "text": "Vis Mortis V\u00EAtement d\u0027\u00E9rudit",
         "name": "Vis Mortis",
-        "type": "V\u00EAtement plaqu\u00E9",
+        "type": "V\u00EAtement d\u0027\u00E9rudit",
         "cat": "armour"
       },
       {
-        "text": "Vis Mortis V\u00EAtement plaqu\u00E9 runoma\u00EEtris\u00E9",
+        "text": "Vis Mortis V\u00EAtement d\u0027\u00E9rudit runoma\u00EEtris\u00E9",
         "name": "Vis Mortis",
-        "type": "V\u00EAtement plaqu\u00E9 runoma\u00EEtris\u00E9",
+        "type": "V\u00EAtement d\u0027\u00E9rudit runoma\u00EEtris\u00E9",
         "cat": "armour"
       }
     ],
-    "namePattern": "^Vis\\ Mortis$",
-    "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ plaqu\u00E9|V\u00EAtement\\ plaqu\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+    "namePattern": "^Vis\\ Mortis$"
   },
   {
     "uniqueIds": [
@@ -71189,6 +71418,70 @@
     ],
     "namePattern": "^V\u00E9noponction$",
     "typePattern": "(?\u003C!\\p{L})Bague\\ en\\ fer(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5"
+    ],
+    "ninjaExchange": [],
+    "name": "Gantelets brunis",
+    "tradeItems": [
+      {
+        "text": "V\u0153u d\u0027absolution Gantelets brunis",
+        "name": "V\u0153u d\u0027absolution",
+        "type": "Gantelets brunis",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^V\u0153u\\ d\u0027absolution$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesStrDex5VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "Gantelets brunis runoma\u00EEtris\u00E9s",
+    "tradeItems": [
+      {
+        "text": "V\u0153u d\u0027absolution Gantelets brunis runoma\u00EEtris\u00E9s",
+        "name": "V\u0153u d\u0027absolution",
+        "type": "Gantelets brunis runoma\u00EEtris\u00E9s",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^V\u0153u\\ d\u0027absolution$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4"
+    ],
+    "ninjaExchange": [],
+    "name": "Veste de voyageur",
+    "tradeItems": [
+      {
+        "text": "V\u0153u de Naoma Veste de voyageur",
+        "name": "V\u0153u de Naoma",
+        "type": "Veste de voyageur",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^V\u0153u\\ de\\ Naoma$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt4VerisiumUnique1"
+    ],
+    "ninjaExchange": [],
+    "name": "Veste de voyageur runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "text": "V\u0153u de Naoma Veste de voyageur runoma\u00EEtris\u00E9e",
+        "name": "V\u0153u de Naoma",
+        "type": "Veste de voyageur runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^V\u0153u\\ de\\ Naoma$"
   },
   {
     "baseItemIds": [
