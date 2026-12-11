@@ -4,10 +4,10 @@
 <div class="flex flex-nowrap gap-0.5 items-center justify-end">
     <Heading3>@Value.ToString("0")</Heading3>
     <TextBase Class="text-[#a38d6d]">&times;</TextBase>
-    @if (Currency?.Image != null)
+    @if (Currency != null)
     {
         <Tooltip Text="@Currency.Name">
-            <img src="@Currency.Image" class="max-h-6" alt="@Currency.Name"/>
+            <ImageWithFallback Src="@Currency.Image" Label="@Currency.Name" Class="max-h-6" />
         </Tooltip>
     }
 </div>

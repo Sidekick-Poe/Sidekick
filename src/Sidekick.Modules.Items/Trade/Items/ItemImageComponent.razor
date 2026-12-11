@@ -2,7 +2,8 @@
 <div class="mt-3 flex flex-col w-full items-center">
     <ItemGemSocketsComponent Result="Result"/>
     <div class="relative text-center">
-        <img src="@Result.Item.Icon"/>
+        <ImageWithFallback Src="@Result.Item.Icon" Label="@(Result.Item.Name ?? Result.Item.Type)"
+                           FallbackClass="inline-block max-w-full text-center text-sm text-[#a38d6d]" />
         <div class="absolute inset-0">
             <ItemSocketsComponent Result="Result"/>
         </div>
