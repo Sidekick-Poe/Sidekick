@@ -10404,12 +10404,12 @@
     "text": "Item is overvalued by vendors"
   },
   {
-    "id": "delve.delve_corrupt_essence",
-    "text": "Has a Corrupt Essence modifier"
-  },
-  {
     "id": "delve.delve_corrupted_implicit",
     "text": "Corrupted\nHas a Corrupted implicit modifier"
+  },
+  {
+    "id": "delve.delve_corrupt_essence",
+    "text": "Has a Corrupt Essence modifier"
   },
   {
     "id": "delve.delve_duplicate",
@@ -20812,12 +20812,20 @@
     "text": "Molten Strike fires an additional Projectile"
   },
   {
+    "id": "explicit.delirium_reward_abyss",
+    "text": "Delirium Reward Type: Abyss Items"
+  },
+  {
     "id": "explicit.delirium_reward_armour",
     "text": "Delirium Reward Type: Armour"
   },
   {
     "id": "explicit.delirium_reward_blight",
     "text": "Delirium Reward Type: Blight Items"
+  },
+  {
+    "id": "explicit.delirium_reward_breach",
+    "text": "Delirium Reward Type: Breach Items"
   },
   {
     "id": "explicit.delirium_reward_currency",
@@ -20838,6 +20846,10 @@
   {
     "id": "explicit.delirium_reward_gems",
     "text": "Delirium Reward Type: Gems"
+  },
+  {
+    "id": "explicit.delirium_reward_labyrinth",
+    "text": "Delirium Reward Type: Labyrinth Items"
   },
   {
     "id": "explicit.delirium_reward_maps",
@@ -21000,6 +21012,10 @@
     "text": "Socketed Gems are Supported by Level # Added Fire Damage Support"
   },
   {
+    "id": "explicit.effect_1578227718",
+    "text": "Socketed Gems are Supported by Level # Cull the Weak Support"
+  },
+  {
     "id": "explicit.effect_1602381821",
     "text": "Socketed Gems are Supported by Level # Close Combat Support"
   },
@@ -21130,6 +21146,10 @@
   {
     "id": "explicit.effect_2014162730",
     "text": "Grants Level # Anger"
+  },
+  {
+    "id": "explicit.effect_2031996092",
+    "text": "Socketed Gems are Supported by Level # Divine Sentinel Support"
   },
   {
     "id": "explicit.effect_2052193809",
@@ -21458,6 +21478,10 @@
   {
     "id": "explicit.effect_3232631539",
     "text": "Socketed Gems are Supported by Level # Elemental Penetration Support"
+  },
+  {
+    "id": "explicit.effect_3251718963",
+    "text": "Socketed Gems are Supported by Level # Annihilation Support"
   },
   {
     "id": "explicit.effect_3257625635",
@@ -23793,7 +23817,7 @@
   },
   {
     "id": "explicit.pseudo_timeless_jewel_ahuana",
-    "text": "Bathed in the blood of # sacrificed in the name of Ahuana"
+    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl"
   },
   {
     "id": "explicit.pseudo_timeless_jewel_akoya",
@@ -53104,6 +53128,10 @@
     "text": "Your Critical Strike Chance is Lucky while Focused"
   },
   {
+    "id": "fractured.stat_1351682252",
+    "text": "#% increased Damage for each Trap and Mine you have"
+  },
+  {
     "id": "fractured.stat_1352418057",
     "text": "#% chance to Curse Enemies with Socketed Hex Curse Gem on Hit"
   },
@@ -53882,6 +53910,10 @@
   {
     "id": "fractured.stat_1813544255",
     "text": "Area is inhabited by Goatmen"
+  },
+  {
+    "id": "fractured.stat_181387736",
+    "text": "# Prefix Modifier cannot be changed"
   },
   {
     "id": "fractured.stat_1818773442",
@@ -54998,6 +55030,14 @@
   {
     "id": "fractured.stat_2396755365",
     "text": "1 Added Passive Skill is Feast of Flesh"
+  },
+  {
+    "id": "fractured.stat_2398157267",
+    "text": "Area contains a Mirror of Delirium"
+  },
+  {
+    "id": "fractured.stat_2398157267",
+    "text": "Your Maps contain a Mirror of Delirium"
   },
   {
     "id": "fractured.stat_2398198236",
@@ -58992,6 +59032,10 @@
     "text": "Adds # to # Fire Damage (Local)"
   },
   {
+    "id": "fractured.stat_70969043",
+    "text": "Area contains a buried Pandemonium Sentinel"
+  },
+  {
     "id": "fractured.stat_709768359",
     "text": "\u002B#% to Physical Damage over Time Multiplier with Attack Skills"
   },
@@ -60392,6 +60436,10 @@
     "text": "Grants Level # Sniper\u0027s Mark"
   },
   {
+    "id": "implicit.effect_2959432267",
+    "text": "Grants Summon Harbinger of Directions"
+  },
+  {
     "id": "implicit.effect_3009566559",
     "text": "Socketed Gems are Supported by Level # Chain Support"
   },
@@ -60538,6 +60586,10 @@
   {
     "id": "implicit.effect_626699959",
     "text": "Socketed Gems are Supported by Level # Cast on Death Support"
+  },
+  {
+    "id": "implicit.effect_668260863",
+    "text": "Grants Summon Harbinger of Storms"
   },
   {
     "id": "implicit.effect_682681978",
@@ -71121,7 +71173,7 @@
   },
   {
     "id": "pseudo.pseudo_map_conversion_scarab",
-    "text": "#% chance for dropped Maps to convert to Scarabs"
+    "text": "#% chance for dropped Maps to convert to Threads"
   },
   {
     "id": "pseudo.pseudo_map_conversion_shaper_map",
@@ -71145,7 +71197,7 @@
   },
   {
     "id": "pseudo.pseudo_map_more_scarab_drops",
-    "text": "More Scarabs: #%"
+    "text": "More Threads: #%"
   },
   {
     "id": "pseudo.pseudo_map_quality_cards",
@@ -71165,7 +71217,7 @@
   },
   {
     "id": "pseudo.pseudo_map_quality_scarabs",
-    "text": "Quality (Scarabs): #%"
+    "text": "Quality (Threads): #%"
   },
   {
     "id": "pseudo.pseudo_number_of_affix_mods",
@@ -71371,12 +71423,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#1",
-    "text": "Has Room: Omnitect Forge (Tier 2)",
+    "text": "Has Room: Royal Forge (Tier 2)",
     "optionText": "Open Room"
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#2",
-    "text": "Has Room: Omnitect Forge (Tier 2)",
+    "text": "Has Room: Royal Forge (Tier 2)",
     "optionText": "Closed Room"
   },
   {
@@ -71401,12 +71453,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#1",
-    "text": "Has Room: Omnitect Reactor Plant (Tier 2)",
+    "text": "Has Room: Grand Reactor (Tier 2)",
     "optionText": "Open Room"
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#2",
-    "text": "Has Room: Omnitect Reactor Plant (Tier 2)",
+    "text": "Has Room: Grand Reactor (Tier 2)",
     "optionText": "Closed Room"
   },
   {

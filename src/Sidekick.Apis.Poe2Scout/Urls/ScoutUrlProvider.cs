@@ -7,7 +7,7 @@ public class ScoutUrlProvider(LeagueProvider leagueProvider)
 {
     public Uri? GetUri(Item item)
     {
-        var league = leagueProvider.Current.ScoutValue;
+        var league = leagueProvider.Current.ScoutLeague?.ShortName;
         if (string.IsNullOrEmpty(league)) return null;
 
         var realm = GetRealm(item);

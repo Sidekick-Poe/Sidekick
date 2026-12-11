@@ -10404,12 +10404,12 @@
     "text": "\uC0C1\uC778\uC5D0\uAC8C \uD310\uB9E4\uD560 \uB54C \uC5BB\uB294 \uD654\uD3D0 \uC99D\uAC00"
   },
   {
-    "id": "delve.delve_corrupt_essence",
-    "text": "\uD0C0\uB77D \uC5D0\uC13C\uC2A4 \uC18D\uC131 \uBD80\uC5EC \uBCF4\uC720"
-  },
-  {
     "id": "delve.delve_corrupted_implicit",
     "text": "\uD0C0\uB77D\n\uD0C0\uB77D\uD55C \uACE0\uC815 \uC18D\uC131 \uBD80\uC5EC \uBCF4\uC720"
+  },
+  {
+    "id": "delve.delve_corrupt_essence",
+    "text": "\uD0C0\uB77D \uC5D0\uC13C\uC2A4 \uC18D\uC131 \uBD80\uC5EC \uBCF4\uC720"
   },
   {
     "id": "delve.delve_duplicate",
@@ -20808,12 +20808,20 @@
     "text": "\uC6A9\uC554 \uD0C0\uACA9\uC774 \uD22C\uC0AC\uCCB4 1\uAC1C \uCD94\uAC00 \uBC1C\uC0AC"
   },
   {
+    "id": "explicit.delirium_reward_abyss",
+    "text": "\uD658\uC601 \uBCF4\uC0C1 \uC720\uD615: \uC2EC\uC5F0 \uC544\uC774\uD15C"
+  },
+  {
     "id": "explicit.delirium_reward_armour",
     "text": "\uD658\uC601 \uBCF4\uC0C1 \uC720\uD615: \uBC29\uC5B4\uAD6C"
   },
   {
     "id": "explicit.delirium_reward_blight",
     "text": "\uD658\uC601 \uBCF4\uC0C1 \uC720\uD615: \uC5ED\uBCD1 \uC544\uC774\uD15C"
+  },
+  {
+    "id": "explicit.delirium_reward_breach",
+    "text": "\uD658\uC601 \uBCF4\uC0C1 \uC720\uD615: \uADE0\uC5F4 \uC544\uC774\uD15C"
   },
   {
     "id": "explicit.delirium_reward_currency",
@@ -20834,6 +20842,10 @@
   {
     "id": "explicit.delirium_reward_gems",
     "text": "\uD658\uC601 \uBCF4\uC0C1 \uC720\uD615: \uC82C"
+  },
+  {
+    "id": "explicit.delirium_reward_labyrinth",
+    "text": "\uD658\uC601 \uBCF4\uC0C1 \uC720\uD615: \uBBF8\uAD81 \uC544\uC774\uD15C"
   },
   {
     "id": "explicit.delirium_reward_maps",
@@ -20996,6 +21008,10 @@
     "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uD654\uC5FC \uD53C\uD574 \uCD94\uAC00 \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
   },
   {
+    "id": "explicit.effect_1578227718",
+    "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uC57D\uC790 \uC18E\uC544\uB0B4\uAE30 \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
+  },
+  {
     "id": "explicit.effect_1602381821",
     "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uADFC\uC811 \uC804\uD22C \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
   },
@@ -21126,6 +21142,10 @@
   {
     "id": "explicit.effect_2014162730",
     "text": "#\uB808\uBCA8 \uBD84\uB178 \uBD80\uC5EC"
+  },
+  {
+    "id": "explicit.effect_2031996092",
+    "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uC2E0\uC131\uD55C \uD30C\uC218\uAFBC \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
   },
   {
     "id": "explicit.effect_2052193809",
@@ -21454,6 +21474,10 @@
   {
     "id": "explicit.effect_3232631539",
     "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uC6D0\uC18C \uAD00\uD1B5 \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
+  },
+  {
+    "id": "explicit.effect_3251718963",
+    "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uC808\uBA78 \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
   },
   {
     "id": "explicit.effect_3257625635",
@@ -23789,7 +23813,7 @@
   },
   {
     "id": "explicit.pseudo_timeless_jewel_ahuana",
-    "text": "\uC544\uD6C4\uC544\uB098\uC758 \uC774\uB984\uC73C\uB85C \uD76C\uC0DD\uB41C #\uBA85\uC758 \uD53C\uB85C \uC801\uC154\uC9D0"
+    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl"
   },
   {
     "id": "explicit.pseudo_timeless_jewel_akoya",
@@ -29641,7 +29665,7 @@
   },
   {
     "id": "explicit.stat_1807432231",
-    "text": "\uD6A8\uACFC\uB97C \uBC1B\uB294 \uB3D9\uC548 \uCE58\uBA85\uD0C0\uB85C \uBC1B\uB294 \uBAA8\uB4E0 \uD53C\uD574\uAC00 \uBC88\uAC1C \uC0C1\uD0DC \uC774\uC0C1 \uC801\uC6A9 \uAC00\uB2A5"
+    "text": "\uD6A8\uACFC\uB97C \uBC1B\uB294 \uB3D9\uC548 \uBAA8\uB4E0 \uCE58\uBA85\uD0C0 \uD53C\uD574\uAC00 \uBC88\uAC1C \uC0C1\uD0DC \uC774\uC0C1 \uC801\uC6A9 \uAC00\uB2A5"
   },
   {
     "id": "explicit.stat_1807705940",
@@ -37433,7 +37457,7 @@
   },
   {
     "id": "explicit.stat_2899274448",
-    "text": "\uD6A8\uACFC\uB97C \uBC1B\uB294 \uB3D9\uC548 \uCE58\uBA85\uD0C0\uB85C \uBC1B\uB294 \uBAA8\uB4E0 \uD53C\uD574\uAC00 \uB0C9\uAE30 \uC0C1\uD0DC \uC774\uC0C1 \uC801\uC6A9 \uAC00\uB2A5"
+    "text": "\uD6A8\uACFC\uB97C \uBC1B\uB294 \uB3D9\uC548 \uBAA8\uB4E0 \uCE58\uBA85\uD0C0 \uD53C\uD574\uAC00 \uB0C9\uAE30 \uC0C1\uD0DC \uC774\uC0C1 \uC801\uC6A9 \uAC00\uB2A5"
   },
   {
     "id": "explicit.stat_2900084972",
@@ -53100,6 +53124,10 @@
     "text": "\uC9D1\uC911\uD558\uB294 \uB3D9\uC548 \uCE58\uBA85\uD0C0 \uD655\uB960\uC5D0 \uD589\uC6B4 \uC801\uC6A9"
   },
   {
+    "id": "fractured.stat_1351682252",
+    "text": "\uBCF4\uC720\uD55C \uAC01\uAC01\uC758 \uB36B \uBC0F \uC9C0\uB8B0 \uD53C\uD574 #% \uC99D\uAC00"
+  },
+  {
     "id": "fractured.stat_1352418057",
     "text": "\uBA85\uC911 \uC2DC \uC7A5\uCC29\uB41C \uC0AC\uC220 \uC800\uC8FC \uC82C\uC744 \uC0AC\uC6A9\uD574 #%\uC758 \uD655\uB960\uB85C \uC801 \uC800\uC8FC"
   },
@@ -53878,6 +53906,10 @@
   {
     "id": "fractured.stat_1813544255",
     "text": "\uC9C0\uC5ED\uC5D0 \uC5FC\uC18C\uC778\uAC04 \uC11C\uC2DD"
+  },
+  {
+    "id": "fractured.stat_181387736",
+    "text": "\uC811\uB450\uC5B4 \uC18D\uC131 #\uAC1C \uBCC0\uACBD \uBD88\uAC00"
   },
   {
     "id": "fractured.stat_1818773442",
@@ -54994,6 +55026,14 @@
   {
     "id": "fractured.stat_2396755365",
     "text": "\uC721\uCCB4\uC758 \uC5F0\uD68C \uD328\uC2DC\uBE0C \uC2A4\uD0AC 1\uAC1C \uCD94\uAC00"
+  },
+  {
+    "id": "fractured.stat_2398157267",
+    "text": "\uC9C0\uC5ED\uC5D0 \uD658\uC601\uC758 \uAC70\uC6B8 1\uAC1C \uB4F1\uC7A5"
+  },
+  {
+    "id": "fractured.stat_2398157267",
+    "text": "\uC9C0\uB3C4\uC5D0 \uD658\uC601\uC758 \uAC70\uC6B8 \uB4F1\uC7A5"
   },
   {
     "id": "fractured.stat_2398198236",
@@ -58988,6 +59028,10 @@
     "text": "\uD654\uC5FC \uD53C\uD574 #~# \uCD94\uAC00(\uD2B9\uC815)"
   },
   {
+    "id": "fractured.stat_70969043",
+    "text": "\uC9C0\uC5ED\uC5D0 \uBB3B\uD78C \uB300\uD63C\uB780 \uD30C\uC218\uAFBC \uB4F1\uC7A5"
+  },
+  {
     "id": "fractured.stat_709768359",
     "text": "\uACF5\uACA9 \uC2A4\uD0AC\uC758 \uC9C0\uC18D \uBB3C\uB9AC \uD53C\uD574 \uBC30\uC728 \u002B#%"
   },
@@ -60388,6 +60432,10 @@
     "text": "#\uB808\uBCA8 \uC800\uACA9\uC218\uC758 \uC9D5\uD45C \uBD80\uC5EC"
   },
   {
+    "id": "implicit.effect_2959432267",
+    "text": "\uC9C0\uC2DC\uC758 \uC120\uAD6C\uC790 \uC18C\uD658 \uBD80\uC5EC"
+  },
+  {
     "id": "implicit.effect_3009566559",
     "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uC5F0\uC1C4 \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
   },
@@ -60534,6 +60582,10 @@
   {
     "id": "implicit.effect_626699959",
     "text": "\uC7A5\uCC29\uB41C \uC82C\uC5D0 #\uB808\uBCA8 \uC0AC\uB9DD \uC2DC \uC2DC\uC804 \uBCF4\uC870 \uBCF4\uC870 \uD6A8\uACFC \uC801\uC6A9"
+  },
+  {
+    "id": "implicit.effect_668260863",
+    "text": "\uD3ED\uD48D\uC758 \uC120\uAD6C\uC790 \uC18C\uD658 \uBD80\uC5EC"
   },
   {
     "id": "implicit.effect_682681978",
@@ -71117,7 +71169,7 @@
   },
   {
     "id": "pseudo.pseudo_map_conversion_scarab",
-    "text": "\uB5A8\uC5B4\uC9C4 \uC9C0\uB3C4\uAC00 #%\uC758 \uD655\uB960\uB85C \uAC11\uCDA9\uC11D\uC73C\uB85C \uBCC0\uD658"
+    "text": "#% chance for dropped Maps to convert to Threads"
   },
   {
     "id": "pseudo.pseudo_map_conversion_shaper_map",
@@ -71141,7 +71193,7 @@
   },
   {
     "id": "pseudo.pseudo_map_more_scarab_drops",
-    "text": "\uAC11\uCDA9\uC11D \uB354 \uB9CE\uC74C: #%"
+    "text": "More Threads: #%"
   },
   {
     "id": "pseudo.pseudo_map_quality_cards",
@@ -71161,7 +71213,7 @@
   },
   {
     "id": "pseudo.pseudo_map_quality_scarabs",
-    "text": "\uD004\uB9AC\uD2F0 (\uAC11\uCDA9\uC11D): #%"
+    "text": "Quality (Threads): #%"
   },
   {
     "id": "pseudo.pseudo_number_of_affix_mods",
@@ -71367,12 +71419,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#1",
-    "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uC885\uD569\uCCB4 \uC81C\uB828\uC18C (2\uB4F1\uAE09)",
+    "text": "Has Room: Royal Forge (Tier 2)",
     "optionText": "\uC5F4\uB824 \uC788\uB294 \uBC29"
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#2",
-    "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uC885\uD569\uCCB4 \uC81C\uB828\uC18C (2\uB4F1\uAE09)",
+    "text": "Has Room: Royal Forge (Tier 2)",
     "optionText": "\uB2EB\uD600 \uC788\uB294 \uBC29"
   },
   {
@@ -71397,12 +71449,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#1",
-    "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uC885\uD569\uCCB4 \uC6D0\uC804 \uC2DC\uC124 (2\uB4F1\uAE09)",
+    "text": "Has Room: Grand Reactor (Tier 2)",
     "optionText": "\uC5F4\uB824 \uC788\uB294 \uBC29"
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#2",
-    "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uC885\uD569\uCCB4 \uC6D0\uC804 \uC2DC\uC124 (2\uB4F1\uAE09)",
+    "text": "Has Room: Grand Reactor (Tier 2)",
     "optionText": "\uB2EB\uD600 \uC788\uB294 \uBC29"
   },
   {

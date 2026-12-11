@@ -20,9 +20,9 @@ public class CurrencyFilterFactory(TradeFilterProvider tradeFilterProvider)
         {
             Text = priceFilters.Text ?? string.Empty,
             DefaultValue = null,
-            Options = priceFilters.Option.Options
+            Options = priceFilters.Options?
                 .Select(x => new OptionFilter.OptionFilterItem(x.Id, x.Text))
-                .ToList(),
+                .ToList() ?? [],
         });
     }
 }

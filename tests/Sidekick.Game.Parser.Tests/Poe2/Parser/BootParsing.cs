@@ -16,7 +16,7 @@ public class BootParsing(Poe2EnglishFixture fixture)
             @"Item Class: Boots
 Rarity: Unique
 Thunderstep
-Steeltoe Boots
+Studded Boots
 --------
 Evasion Rating: 129 (augmented)
 --------
@@ -45,9 +45,9 @@ Corrupted
 
         Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
-        Assert.Equal("Steeltoe Boots", actual.TradeItem?.Type);
+        Assert.Equal("Studded Boots", actual.TradeItem?.Type);
         Assert.Equal("Thunderstep", actual.TradeItem?.Name);
-        Assert.Equal("Thunderstep Steeltoe Boots", actual.TradeItem?.Text);
+        Assert.Equal("Thunderstep Studded Boots", actual.TradeItem?.Text);
 
         Assert.Equal(129, actual.Properties.EvasionRating);
 

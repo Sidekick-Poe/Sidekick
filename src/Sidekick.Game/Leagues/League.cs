@@ -11,7 +11,7 @@ public class League
 
     public required string Text { get; init; }
 
-    public string? ScoutValue { get; init; }
+    public ScoutLeague? ScoutLeague { get; init; }
 
     public LeagueRealm Realm { get; init; }
 
