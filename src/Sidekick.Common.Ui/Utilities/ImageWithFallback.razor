@@ -1,0 +1,50 @@
+@if (!string.IsNullOrWhiteSpace(Src) && !_loadFailed)
+{
+    <img src="@Src" alt="@Label" class="@Class" @onerror="OnError" />
+}
+else
+{
+    <span class="@FallbackClass" role="img" aria-label="@Label">@Label</span>
+}
+
+@code {
+
+    private string? _lastSrc;
+    private bool _loadFailed;
+
+    /// <summary>
+    /// The URL of the image to display.
+    /// </summary>
+    [Parameter]
+    public string? Src { get; set; }
+
+    /// <summary>
+    /// The accessible description of the image and the text shown when it cannot be loaded.
+    /// </summary>
+    [Parameter]
+    public string? Label { get; set; }
+
+    /// <summary>
+    /// The CSS classes applied to the image.
+    /// </summary>
+    [Parameter]
+    public string? Class { get; set; }
+
+    /// <summary>
+    /// The CSS classes applied to the fallback label.
+    /// </summary>
+    [Parameter]
+    public string FallbackClass { get; set; } = "inline-block max-w-24 text-center text-xs text-[#a38d6d]";
+
+    protected override void OnParametersSet()
+    {
+        if (!string.Equals(Src, _lastSrc, StringComparison.Ordinal))
+        {
+            _lastSrc = Src;
+            _loadFailed = false;
+        }
+    }
+
+    private void OnError(EventArgs _) => _loadFailed = true;
+
+}

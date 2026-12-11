@@ -90,6 +90,8 @@ if [[ -z "$container_engine" ]]; then
     exit 1
 fi
 
+rm -rf -- "$repo_root/Publish"
+
 "$dotnet_command" publish "$repo_root/src/Sidekick.Avalonia/Sidekick.Avalonia.csproj" \
     --configuration Release \
     --runtime linux-x64 \

@@ -10,7 +10,8 @@
     <div class="rounded-lg bg-stone-950 flex flex-nowrap items-center px-2 py-1 gap-2 mb-1"
          @key="item.Id">
         <div class="size-8">
-            <img src="@item.Icon" alt="@item.Name" class="mx-auto max-h-8"/>
+            <ImageWithFallback Src="@item.Icon" Label="@item.Name" Class="mx-auto max-h-8"
+                               FallbackClass="inline-block max-w-full text-center text-xs text-[#a38d6d]" />
         </div>
         <div class="flex-1">
             <Tooltip Text="@item.Name">

@@ -14,6 +14,7 @@ RUN apt-get update \
         libgdk-pixbuf-2.0-dev \
         libgirepository1.0-dev \
         libgtk-3-dev \
+        libinput10 \
         libwebkit2gtk-4.1-0 \
         libwebkit2gtk-4.1-dev \
         librsvg2-dev \

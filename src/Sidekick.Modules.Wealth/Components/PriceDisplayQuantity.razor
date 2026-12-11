@@ -9,7 +9,7 @@
     @if (Currency != null)
     {
         <Tooltip Text="@Currency.Name">
-            <img src="@Currency.Image" class="max-h-4" alt="chaos"/>
+            <ImageWithFallback Src="@Currency.Image" Label="@Currency.Name" Class="max-h-4" />
         </Tooltip>
     }
 </div>
