@@ -1,44 +1,70 @@
 [
   {
     "game": "poe2",
-    "id": "Forbidden Rites",
-    "text": "Forbidden Rites",
-    "scoutValue": "Forbidden Rites",
-    "realm": "poe2"
+    "id": "Covens",
+    "text": "Covens"
   },
   {
     "game": "poe2",
-    "id": "Runes of Aldur",
-    "text": "Runes of Aldur",
-    "scoutValue": "Runes of Aldur",
-    "realm": "poe2"
+    "id": "Hardcore Covens",
+    "text": "Hardcore Covens"
   },
   {
     "game": "poe2",
-    "id": "HC Forbidden Rites",
-    "text": "HC Forbidden Rites",
-    "scoutValue": "HC Forbidden Rites",
-    "realm": "poe2"
+    "id": "Ruthless Covens",
+    "text": "Ruthless Covens"
   },
   {
     "game": "poe2",
-    "id": "HC Runes of Aldur",
-    "text": "HC Runes of Aldur",
-    "scoutValue": "HC Runes of Aldur",
-    "realm": "poe2"
+    "id": "HC Ruthless Covens",
+    "text": "HC Ruthless Covens"
   },
   {
     "game": "poe2",
     "id": "Standard",
     "text": "Standard",
-    "scoutValue": "Standard",
+    "scoutLeague": {
+      "value": "Standard",
+      "shortName": "standard"
+    }
+  },
+  {
+    "game": "poe2",
+    "id": "Standard",
+    "text": "Standard",
+    "scoutLeague": {
+      "value": "Standard",
+      "shortName": "standard"
+    },
     "realm": "poe2"
   },
   {
     "game": "poe2",
     "id": "Hardcore",
     "text": "Hardcore",
-    "scoutValue": "Hardcore",
+    "scoutLeague": {
+      "value": "Hardcore",
+      "shortName": "hardcore"
+    }
+  },
+  {
+    "game": "poe2",
+    "id": "Hardcore",
+    "text": "Hardcore",
+    "scoutLeague": {
+      "value": "Hardcore",
+      "shortName": "hardcore"
+    },
     "realm": "poe2"
+  },
+  {
+    "game": "poe2",
+    "id": "Ruthless",
+    "text": "Ruthless"
+  },
+  {
+    "game": "poe2",
+    "id": "Hardcore Ruthless",
+    "text": "Hardcore Ruthless"
   }
 ]

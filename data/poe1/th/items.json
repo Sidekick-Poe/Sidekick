@@ -16726,8 +16726,15 @@
       "Metadata/Items/Currency/CurrencyAddModToRareOriginator"
     ],
     "ninjaExchange": [],
+    "exchangeId": "originators-exalted-orb",
     "name": "Originator\u0027s Exalted Orb",
-    "tradeItems": [],
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvT3JpZ2luYXRvcnNFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/49732248b0/OriginatorsExaltedOrb.png",
+    "tradeItems": [
+      {
+        "type": "Originator\u0027s Exalted Orb",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Originator\u0027s\\ Exalted\\ Orb(?!\\p{L})"
   },
   {
@@ -18551,8 +18558,15 @@
       "Metadata/Items/Currency/CurrencyStackedExalt"
     ],
     "ninjaExchange": [],
+    "exchangeId": "primordial-exalted-orb",
     "name": "Primordial Exalted Orb",
-    "tradeItems": [],
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU3Ryb25naG9sZHMvUHJpbW9yZGlhbEV4YWx0ZWRPcmIiLCJzY2FsZSI6MX1d/e885112ad7/PrimordialExaltedOrb.png",
+    "tradeItems": [
+      {
+        "type": "Primordial Exalted Orb",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Primordial\\ Exalted\\ Orb(?!\\p{L})"
   },
   {
@@ -39138,7 +39152,12 @@
     ],
     "ninjaExchange": [],
     "name": "\u0E0B\u0E2D\u0E07\u0E18\u0E19\u0E39\u0E2D\u0E33\u0E1E\u0E23\u0E32\u0E07",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u0E0B\u0E2D\u0E07\u0E18\u0E19\u0E39\u0E2D\u0E33\u0E1E\u0E23\u0E32\u0E07",
+        "cat": "enshrouded"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u0E0B\u0E2D\u0E07\u0E18\u0E19\u0E39\u0E2D\u0E33\u0E1E\u0E23\u0E32\u0E07(?!\\p{L})"
   },
   {
@@ -40628,7 +40647,12 @@
     ],
     "ninjaExchange": [],
     "name": "\u0E15\u0E23\u0E32\u0E40\u0E17\u0E27\u0E40\u0E19\u0E15\u0E23\u0E28\u0E31\u0E01\u0E14\u0E34\u0E4C\u0E2A\u0E34\u0E17\u0E18\u0E34\u0E4C",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u0E15\u0E23\u0E32\u0E40\u0E17\u0E27\u0E40\u0E19\u0E15\u0E23\u0E28\u0E31\u0E01\u0E14\u0E34\u0E4C\u0E2A\u0E34\u0E17\u0E18\u0E34\u0E4C",
+        "cat": "viscera"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u0E15\u0E23\u0E32\u0E40\u0E17\u0E27\u0E40\u0E19\u0E15\u0E23\u0E28\u0E31\u0E01\u0E14\u0E34\u0E4C\u0E2A\u0E34\u0E17\u0E18\u0E34\u0E4C(?!\\p{L})"
   },
   {
@@ -73772,12 +73796,20 @@
       "UniqueQuiver20__"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver8"
     ],
     "ninjaExchange": [],
     "name": "Ahuana\u0027s Bite",
     "image": "Art/2DItems/Quivers/AhuanaQuiver.png",
     "tradeItems": [
+      {
+        "text": "Ahuana\u0027s Bite Ornate Quiver (Legacy)",
+        "name": "Ahuana\u0027s Bite",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "Ahuana\u0027s Bite Sharktooth Arrow Quiver",
         "name": "Ahuana\u0027s Bite",
@@ -73786,7 +73818,7 @@
       }
     ],
     "namePattern": "^Ahuana\u0027s\\ Bite$",
-    "typePattern": "(?\u003C!\\p{L})Sharktooth\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sharktooth\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -73946,16 +73978,6 @@
   },
   {
     "uniqueIds": [
-      "UniqueMap21"
-    ],
-    "ninjaExchange": [],
-    "name": "Altered Distant Memory",
-    "image": "Art/2DItems/Maps/SynthesisColdGuardianMap.png",
-    "tradeItems": [],
-    "namePattern": "^Altered\\ Distant\\ Memory$"
-  },
-  {
-    "uniqueIds": [
       "UniqueJewel157"
     ],
     "baseItemIds": [
@@ -74023,7 +74045,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand5"
     ],
     "ninjaExchange": [],
-    "name": "Amplification Rod",
+    "name": "Reverberation Rod",
     "image": "Art/2DItems/Weapons/OneHandWeapons/Wands/ReverberationRod.png",
     "tradeItems": [
       {
@@ -74485,7 +74507,7 @@
       "Metadata/Items/Armours/Helmets/HelmetInt2"
     ],
     "ninjaExchange": [],
-    "name": "Asenath\u0027s Chant",
+    "name": "Asenath\u0027s Mark",
     "image": "Art/2DItems/Armours/Helmets/HyrrisMark.png",
     "tradeItems": [
       {
@@ -74641,6 +74663,7 @@
       "UniqueQuiver5"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver7",
       "Metadata/Items/Quivers/QuiverNew4"
     ],
@@ -74655,6 +74678,13 @@
         "cat": "armour"
       },
       {
+        "text": "Asphyxia\u0027s Wrath Ornate Quiver (Legacy)",
+        "name": "Asphyxia\u0027s Wrath",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
+      {
         "text": "Asphyxia\u0027s Wrath Two-Point Arrow Quiver (Legacy)",
         "name": "Asphyxia\u0027s Wrath",
         "type": "Two-Point Arrow Quiver",
@@ -74663,7 +74693,7 @@
       }
     ],
     "namePattern": "^Asphyxia\u0027s\\ Wrath$",
-    "typePattern": "(?\u003C!\\p{L})Feathered\\ Arrow\\ Quiver|Two-Point\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Feathered\\ Arrow\\ Quiver|Ornate\\ Quiver|Two-Point\\ Arrow\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -74876,7 +74906,7 @@
       "Metadata/Items/Armours/Shields/ShieldDex11"
     ],
     "ninjaExchange": [],
-    "name": "Atziri\u0027s Reflection",
+    "name": "Atziri\u0027s Mirror",
     "image": "Art/2DItems/Armours/Shields/ShieldDex5Unique.png",
     "tradeItems": [
       {
@@ -74972,16 +75002,6 @@
     ],
     "namePattern": "^Atziri\u0027s\\ Step$",
     "typePattern": "(?\u003C!\\p{L})Slink\\ Boots(?!\\p{L})"
-  },
-  {
-    "uniqueIds": [
-      "UniqueMap22"
-    ],
-    "ninjaExchange": [],
-    "name": "Augmented Distant Memory",
-    "image": "Art/2DItems/Maps/SynthesisFireGuardianMap.png",
-    "tradeItems": [],
-    "namePattern": "^Augmented\\ Distant\\ Memory$"
   },
   {
     "uniqueIds": [
@@ -75714,6 +75734,7 @@
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver1",
       "Metadata/Items/Quivers/Quiver10",
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/QuiverNew9"
     ],
     "ninjaExchange": [],
@@ -75739,10 +75760,17 @@
         "type": "Fire Arrow Quiver",
         "cat": "armour",
         "disc": "legacy"
+      },
+      {
+        "text": "Blackgleam Ornate Quiver (Legacy)",
+        "name": "Blackgleam",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Blackgleam$",
-    "typePattern": "(?\u003C!\\p{L})Blazing\\ Arrow\\ Quiver|Cured\\ Quiver|Fire\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Blazing\\ Arrow\\ Quiver|Cured\\ Quiver|Fire\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -76771,7 +76799,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace18"
     ],
     "ninjaExchange": [],
-    "name": "Cameria\u0027s Avarice",
+    "name": "Cameria\u0027s Maul",
     "image": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/AmericsMaul.png",
     "tradeItems": [
       {
@@ -76999,7 +77027,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace9"
     ],
     "ninjaExchange": [],
-    "name": "Chaber Cairn",
+    "name": "Chober Chaber",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/ChoberChaber.png",
     "tradeItems": [
       {
@@ -77948,7 +77976,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand9"
     ],
     "ninjaExchange": [],
-    "name": "Corona Solaris",
+    "name": "Eclipse Solaris",
     "image": "Art/2DItems/Weapons/OneHandWeapons/Wands/WandUnique1.png",
     "tradeItems": [
       {
@@ -78244,7 +78272,7 @@
       "Metadata/Items/Quivers/Quiver6"
     ],
     "ninjaExchange": [],
-    "name": "Cragfall",
+    "name": "Craghead",
     "image": "Art/2DItems/Quivers/QuiverUnique4.png",
     "tradeItems": [
       {
@@ -78269,12 +78297,20 @@
       "UniqueQuiver8"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver6"
     ],
     "ninjaExchange": [],
     "name": "Craghead",
     "image": "Art/2DItems/Quivers/QuiverUnique4.png",
     "tradeItems": [
+      {
+        "text": "Craghead Ornate Quiver (Legacy)",
+        "name": "Craghead",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "Craghead Serrated Arrow Quiver",
         "name": "Craghead",
@@ -78290,7 +78326,7 @@
       }
     ],
     "namePattern": "^Craghead$",
-    "typePattern": "(?\u003C!\\p{L})Serrated\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Serrated\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -78548,7 +78584,7 @@
       "Metadata/Items/Armours/BodyArmours/BodyStrInt8"
     ],
     "ninjaExchange": [],
-    "name": "Crystal Vault",
+    "name": "Icetomb",
     "image": "Art/2DItems/Armours/BodyArmours/Icetomb.png",
     "tradeItems": [
       {
@@ -79106,7 +79142,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Bows/Bow8"
     ],
     "ninjaExchange": [],
-    "name": "Death\u0027s Opus",
+    "name": "Death\u0027s Harp",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/Bows/Deathsharp.png",
     "tradeItems": [
       {
@@ -79257,7 +79293,7 @@
       "Metadata/Items/Armours/Helmets/HelmetStrDex4"
     ],
     "ninjaExchange": [],
-    "name": "Deidbellow",
+    "name": "Deidbell",
     "image": "Art/2DItems/Armours/Helmets/Deidbell.png",
     "tradeItems": [
       {
@@ -79793,7 +79829,7 @@
       "Metadata/Items/Armours/Gloves/GlovesInt2"
     ],
     "ninjaExchange": [],
-    "name": "Doedre\u0027s Malevolence",
+    "name": "Doedre\u0027s Tenure",
     "image": "Art/2DItems/Armours/Gloves/DoedresTenure.png",
     "tradeItems": [
       {
@@ -79919,7 +79955,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Bows/Bow7"
     ],
     "ninjaExchange": [],
-    "name": "Doomfletch\u0027s Prism",
+    "name": "Doomfletch",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/Bows/DoomFletch.png",
     "tradeItems": [
       {
@@ -80075,7 +80111,7 @@
       }
     ],
     "namePattern": "^Doryani\u0027s\\ Delusion$",
-    "typePattern": "(?\u003C!\\p{L})Leviathan\\ Greaves|Velour\\ Boots|Warlock\\ Boots|Slink\\ Boots|Sorcerer\\ Boots|Titan\\ Greaves(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Leviathan\\ Greaves|Warlock\\ Boots|Velour\\ Boots|Slink\\ Boots|Sorcerer\\ Boots|Titan\\ Greaves(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -80219,7 +80255,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/OneHandSword1"
     ],
     "ninjaExchange": [],
-    "name": "Dreadbeak",
+    "name": "Redbeak",
     "image": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/OneHandSword1Unique.png",
     "tradeItems": [
       {
@@ -80261,7 +80297,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe4"
     ],
     "ninjaExchange": [],
-    "name": "Dreadsurge",
+    "name": "Dreadarc",
     "image": "Art/2DItems/Weapons/OneHandWeapons/OneHandAxes/Dreadarc.png",
     "tradeItems": [
       {
@@ -80323,12 +80359,20 @@
       "UniqueQuiver3"
     ],
     "baseItemIds": [
-      "Metadata/Items/Quivers/Quiver12"
+      "Metadata/Items/Quivers/Quiver12",
+      "Metadata/Items/Quivers/Quiver14"
     ],
     "ninjaExchange": [],
     "name": "Drillneck",
     "image": "Art/2DItems/Quivers/Drillneck.png",
     "tradeItems": [
+      {
+        "text": "Drillneck Ornate Quiver (Legacy)",
+        "name": "Drillneck",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "Drillneck Penetrating Arrow Quiver",
         "name": "Drillneck",
@@ -80344,7 +80388,7 @@
       }
     ],
     "namePattern": "^Drillneck$",
-    "typePattern": "(?\u003C!\\p{L})Penetrating\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Penetrating\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -80355,7 +80399,7 @@
       "Metadata/Items/Armours/Boots/BootsStrDex2"
     ],
     "ninjaExchange": [],
-    "name": "Duskblight",
+    "name": "Dusktoe",
     "image": "Art/2DItems/Armours/Boots/BootsStrDexUnique3.png",
     "tradeItems": [
       {
@@ -81414,7 +81458,7 @@
       "Metadata/Items/Armours/Helmets/HelmetStr1"
     ],
     "ninjaExchange": [],
-    "name": "Ezomyte Hold",
+    "name": "Ezomyte Peak",
     "image": "Art/2DItems/Armours/Helmets/EzomytePeak.png",
     "tradeItems": [
       {
@@ -82365,7 +82409,7 @@
       "Metadata/Items/Jewels/JewelInt"
     ],
     "ninjaExchange": [],
-    "name": "Fortress Covenant",
+    "name": "Fortified Legion",
     "image": "Art/2DItems/Jewels/BlueJewel4.png",
     "tradeItems": [
       {
@@ -82405,7 +82449,7 @@
       "Metadata/Items/Armours/BodyArmours/BodyDex4"
     ],
     "ninjaExchange": [],
-    "name": "Fox\u0027s Fortune",
+    "name": "Foxshade",
     "image": "Art/2DItems/Armours/BodyArmours/Foxshade.png",
     "tradeItems": [
       {
@@ -82568,7 +82612,7 @@
       "Metadata/Items/Armours/Helmets/HelmetDex3"
     ],
     "ninjaExchange": [],
-    "name": "Frostferno",
+    "name": "Heatshiver",
     "image": "Art/2DItems/Armours/Helmets/Heatshiver.png",
     "tradeItems": [
       {
@@ -82795,7 +82839,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace6"
     ],
     "ninjaExchange": [],
-    "name": "Geofri\u0027s Devotion",
+    "name": "Geofri\u0027s Baptism",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace7Unique.png",
     "tradeItems": [
       {
@@ -82816,7 +82860,7 @@
       "Metadata/Items/Armours/Helmets/HelmetStrInt7"
     ],
     "ninjaExchange": [],
-    "name": "Geofri\u0027s Legacy",
+    "name": "Geofri\u0027s Crest",
     "image": "Art/2DItems/Armours/Helmets/GeofrisCrest.png",
     "tradeItems": [
       {
@@ -83366,7 +83410,7 @@
       "Metadata/Items/Armours/Boots/BootsInt2"
     ],
     "ninjaExchange": [],
-    "name": "Greedtrap",
+    "name": "Wondertrap",
     "image": "Art/2DItems/Armours/Boots/Wondertrap.png",
     "tradeItems": [
       {
@@ -84190,7 +84234,7 @@
       "Metadata/Items/Armours/Gloves/GlovesDex2"
     ],
     "ninjaExchange": [],
-    "name": "Hrimburn",
+    "name": "Hrimsorrow",
     "image": "Art/2DItems/Armours/Gloves/Hrimsorrow.png",
     "tradeItems": [
       {
@@ -84211,7 +84255,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace4"
     ],
     "ninjaExchange": [],
-    "name": "Hrimnor\u0027s Dirge",
+    "name": "Hrimnor\u0027s Hymn",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace6Unique.png",
     "tradeItems": [
       {
@@ -84356,12 +84400,20 @@
       "UniqueQuiver6"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver8"
     ],
     "ninjaExchange": [],
     "name": "Hyrri\u0027s Bite",
     "image": "Art/2DItems/Quivers/HryyisBite.png",
     "tradeItems": [
+      {
+        "text": "Hyrri\u0027s Bite Ornate Quiver (Legacy)",
+        "name": "Hyrri\u0027s Bite",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "Hyrri\u0027s Bite Sharktooth Arrow Quiver",
         "name": "Hyrri\u0027s Bite",
@@ -84377,7 +84429,7 @@
       }
     ],
     "namePattern": "^Hyrri\u0027s\\ Bite$",
-    "typePattern": "(?\u003C!\\p{L})Sharktooth\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sharktooth\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -84387,7 +84439,7 @@
       "Metadata/Items/Quivers/Quiver8"
     ],
     "ninjaExchange": [],
-    "name": "Hyrri\u0027s Demise",
+    "name": "Hyrri\u0027s Bite",
     "image": "Art/2DItems/Quivers/HryyisBite.png",
     "tradeItems": [
       {
@@ -85234,7 +85286,7 @@
       "Metadata/Items/Armours/Shields/ShieldDex3"
     ],
     "ninjaExchange": [],
-    "name": "Kaltensoul",
+    "name": "Kaltenhalt",
     "image": "Art/2DItems/Armours/Shields/ShieldDexUnique6.png",
     "tradeItems": [
       {
@@ -85403,7 +85455,7 @@
       "Metadata/Items/Rings/Ring2"
     ],
     "ninjaExchange": [],
-    "name": "Kaom\u0027s Way",
+    "name": "Kaom\u0027s Sign",
     "image": "Art/2DItems/Rings/Ring2Unique.png",
     "tradeItems": [
       {
@@ -85424,7 +85476,7 @@
       "Metadata/Items/Amulets/Amulet4"
     ],
     "ninjaExchange": [],
-    "name": "Karui Charge",
+    "name": "Karui Ward",
     "image": "Art/2DItems/Amulets/Amulet4Unique.png",
     "tradeItems": [
       {
@@ -86631,7 +86683,7 @@
       "Metadata/Items/Armours/Helmets/HelmetDexInt3"
     ],
     "ninjaExchange": [],
-    "name": "Malachai\u0027s Awakening",
+    "name": "Malachai\u0027s Simula",
     "image": "Art/2DItems/Armours/Helmets/MalachaisSimula.png",
     "tradeItems": [
       {
@@ -86860,6 +86912,7 @@
       "UniqueQuiver9"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver9",
       "Metadata/Items/Quivers/QuiverNew11"
     ],
@@ -86875,6 +86928,13 @@
         "disc": "legacy"
       },
       {
+        "text": "Maloney\u0027s Nightfall Ornate Quiver (Legacy)",
+        "name": "Maloney\u0027s Nightfall",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
+      {
         "text": "Maloney\u0027s Nightfall Vile Arrow Quiver",
         "name": "Maloney\u0027s Nightfall",
         "type": "Vile Arrow Quiver",
@@ -86882,7 +86942,7 @@
       }
     ],
     "namePattern": "^Maloney\u0027s\\ Nightfall$",
-    "typePattern": "(?\u003C!\\p{L})Vile\\ Arrow\\ Quiver|Blunt\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Vile\\ Arrow\\ Quiver|Ornate\\ Quiver|Blunt\\ Arrow\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -87154,7 +87214,7 @@
       "Metadata/Items/Armours/Helmets/HelmetInt1"
     ],
     "ninjaExchange": [],
-    "name": "Martyr\u0027s Crown",
+    "name": "Crown of Thorns",
     "image": "Art/2DItems/Armours/Helmets/CrownofThorns.png",
     "tradeItems": [
       {
@@ -87736,7 +87796,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/Staff1"
     ],
     "ninjaExchange": [],
-    "name": "Mirebough",
+    "name": "Fencoil",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Staff1unique.png",
     "tradeItems": [
       {
@@ -88248,7 +88308,7 @@
       "Metadata/Items/Amulets/Amulet2"
     ],
     "ninjaExchange": [],
-    "name": "Ngamahu Tiki",
+    "name": "Araku Tiki",
     "image": "Art/2DItems/Amulets/Amulet2Unique.png",
     "tradeItems": [
       {
@@ -88733,7 +88793,7 @@
       "Metadata/items/Weapons/OneHandWeapons/OneHandSwords/OneHandSwordC"
     ],
     "ninjaExchange": [],
-    "name": "Oni-Goroshi",
+    "name": "The Goddess Unleashed",
     "image": "Art/2DItems/Weapons/OneHandWeapons/OneHandSwords/TheGoddessUnleashed.png",
     "tradeItems": [
       {
@@ -88964,7 +89024,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace5"
     ],
     "ninjaExchange": [],
-    "name": "Panquetzaliztli",
+    "name": "Quecholli",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace5Unique.png",
     "tradeItems": [
       {
@@ -89951,7 +90011,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSword6"
     ],
     "ninjaExchange": [],
-    "name": "Queen\u0027s Escape",
+    "name": "Queen\u0027s Decree",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSwordUnique3.png",
     "tradeItems": [
       {
@@ -89993,7 +90053,7 @@
       "Metadata/Items/Jewels/JewelDex"
     ],
     "ninjaExchange": [],
-    "name": "Quickening Covenant",
+    "name": "Apparitions",
     "image": "Art/2DItems/Jewels/unique10.png",
     "tradeItems": [
       {
@@ -90291,7 +90351,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/Staff4"
     ],
     "ninjaExchange": [],
-    "name": "Realm Ender",
+    "name": "Realmshaper",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Staff5unique.png",
     "tradeItems": [
       {
@@ -90353,6 +90413,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver11",
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver9"
     ],
     "ninjaExchange": [],
@@ -90371,10 +90432,17 @@
         "type": "Broadhead Arrow Quiver",
         "cat": "armour",
         "disc": "legacy"
+      },
+      {
+        "text": "Rearguard Ornate Quiver (Legacy)",
+        "name": "Rearguard",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Rearguard$",
-    "typePattern": "(?\u003C!\\p{L})Blunt\\ Arrow\\ Quiver|Broadhead\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Blunt\\ Arrow\\ Quiver|Broadhead\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -92948,16 +93016,6 @@
   },
   {
     "uniqueIds": [
-      "UniqueMap24"
-    ],
-    "ninjaExchange": [],
-    "name": "Rewritten Distant Memory",
-    "image": "Art/2DItems/Maps/SynthesisGolemGuardianMap.png",
-    "tradeItems": [],
-    "namePattern": "^Rewritten\\ Distant\\ Memory$"
-  },
-  {
-    "uniqueIds": [
       "UniqueTwoHandSword1"
     ],
     "baseItemIds": [
@@ -93074,12 +93132,20 @@
       "UniqueQuiver10"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver7"
     ],
     "ninjaExchange": [],
     "name": "Rigwald\u0027s Quills",
     "image": "Art/2DItems/Quivers/RigwaldsQuills.png",
     "tradeItems": [
+      {
+        "text": "Rigwald\u0027s Quills Ornate Quiver (Legacy)",
+        "name": "Rigwald\u0027s Quills",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "Rigwald\u0027s Quills Two-Point Arrow Quiver",
         "name": "Rigwald\u0027s Quills",
@@ -93095,7 +93161,7 @@
       }
     ],
     "namePattern": "^Rigwald\u0027s\\ Quills$",
-    "typePattern": "(?\u003C!\\p{L})Two-Point\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Two-Point\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -93494,6 +93560,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver13",
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/QuiverNew4"
     ],
     "ninjaExchange": [],
@@ -93507,6 +93574,13 @@
         "cat": "armour"
       },
       {
+        "text": "Saemus\u0027 Gift Ornate Quiver (Legacy)",
+        "name": "Saemus\u0027 Gift",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
+      {
         "text": "Saemus\u0027 Gift Spike-Point Arrow Quiver (Legacy)",
         "name": "Saemus\u0027 Gift",
         "type": "Spike-Point Arrow Quiver",
@@ -93515,7 +93589,7 @@
       }
     ],
     "namePattern": "^Saemus\u0027\\ Gift$",
-    "typePattern": "(?\u003C!\\p{L})Feathered\\ Arrow\\ Quiver|Spike-Point\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Feathered\\ Arrow\\ Quiver|Spike-Point\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -93568,7 +93642,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/Daggers/Dagger2"
     ],
     "ninjaExchange": [],
-    "name": "Sanguine Gambol",
+    "name": "Goredrill",
     "image": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Goredrill.png",
     "tradeItems": [
       {
@@ -93792,6 +93866,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver11",
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/QuiverNew12"
     ],
     "ninjaExchange": [],
@@ -93810,10 +93885,17 @@
         "name": "Scorpion\u0027s Call",
         "type": "Heavy Arrow Quiver",
         "cat": "armour"
+      },
+      {
+        "text": "Scorpion\u0027s Call Ornate Quiver (Legacy)",
+        "name": "Scorpion\u0027s Call",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^Scorpion\u0027s\\ Call$",
-    "typePattern": "(?\u003C!\\p{L})Heavy\\ Arrow\\ Quiver|Broadhead\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Heavy\\ Arrow\\ Quiver|Broadhead\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -94374,7 +94456,7 @@
       "Metadata/Items/Armours/Boots/BootsInt4"
     ],
     "ninjaExchange": [],
-    "name": "Shavronne\u0027s Gambit",
+    "name": "Shavronne\u0027s Pace",
     "image": "Art/2DItems/Armours/Boots/ShavronnesPace.png",
     "tradeItems": [
       {
@@ -94609,7 +94691,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Bows/Bow1"
     ],
     "ninjaExchange": [],
-    "name": "Silverbough",
+    "name": "Silverbranch",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/Bows/Bow1Unique.png",
     "tradeItems": [
       {
@@ -94812,12 +94894,20 @@
       "UniqueQuiver12"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver7"
     ],
     "ninjaExchange": [],
     "name": "Skirmish",
     "image": "Art/2DItems/Quivers/TheSkirmish.png",
     "tradeItems": [
+      {
+        "text": "Skirmish Ornate Quiver (Legacy)",
+        "name": "Skirmish",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "Skirmish Two-Point Arrow Quiver",
         "name": "Skirmish",
@@ -94826,7 +94916,7 @@
       }
     ],
     "namePattern": "^Skirmish$",
-    "typePattern": "(?\u003C!\\p{L})Two-Point\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Two-Point\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -95225,12 +95315,20 @@
       "UniqueQuiver7"
     ],
     "baseItemIds": [
-      "Metadata/Items/Quivers/Quiver13"
+      "Metadata/Items/Quivers/Quiver13",
+      "Metadata/Items/Quivers/Quiver14"
     ],
     "ninjaExchange": [],
     "name": "Soul Strike",
     "image": "Art/2DItems/Quivers/Soulstrike.png",
     "tradeItems": [
+      {
+        "text": "Soul Strike Ornate Quiver (Legacy)",
+        "name": "Soul Strike",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "Soul Strike Spike-Point Arrow Quiver",
         "name": "Soul Strike",
@@ -95246,7 +95344,7 @@
       }
     ],
     "namePattern": "^Soul\\ Strike$",
-    "typePattern": "(?\u003C!\\p{L})Spike-Point\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Spike-Point\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -96344,7 +96442,7 @@
       "Metadata/Items/Armours/Boots/BootsDexInt3"
     ],
     "ninjaExchange": [],
-    "name": "Sunspite",
+    "name": "Sundance",
     "image": "Art/2DItems/Armours/Boots/Sundance.png",
     "tradeItems": [
       {
@@ -97618,7 +97716,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe3"
     ],
     "ninjaExchange": [],
-    "name": "The Cauteriser",
+    "name": "Limbsplit",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe_spare.png",
     "tradeItems": [
       {
@@ -97869,7 +97967,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSword15"
     ],
     "ninjaExchange": [],
-    "name": "The Dancing Duo",
+    "name": "The Dancing Dervish",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Rhysblade.png",
     "tradeItems": [
       {
@@ -98058,7 +98156,7 @@
       "Metadata/Items/Amulets/Amulet6"
     ],
     "ninjaExchange": [],
-    "name": "The Effigon",
+    "name": "The Ignomon",
     "image": "Art/2DItems/Amulets/Amulet6Unique.png",
     "tradeItems": [
       {
@@ -98747,7 +98845,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe2"
     ],
     "ninjaExchange": [],
-    "name": "The Gryphon",
+    "name": "The Screaming Eagle",
     "image": "Art/2DItems/Weapons/OneHandWeapons/OneHandAxes/Screamingeagle.png",
     "tradeItems": [
       {
@@ -99067,7 +99165,7 @@
       "Metadata/Items/Armours/BodyArmours/BodyStr14"
     ],
     "ninjaExchange": [],
-    "name": "The Iron Fortress",
+    "name": "Iron Heart",
     "image": "Art/2DItems/Armours/BodyArmours/IronHeart Final.png",
     "tradeItems": [
       {
@@ -99151,7 +99249,7 @@
       "Metadata/Items/Jewels/JewelPrismatic"
     ],
     "ninjaExchange": [],
-    "name": "The Light of Meaning",
+    "name": "That Which Was Taken",
     "image": "Art/2DItems/Jewels/AfflictionJewel.png",
     "tradeItems": [
       {
@@ -99273,7 +99371,7 @@
       "Metadata/Items/Belts/Belt6"
     ],
     "ninjaExchange": [],
-    "name": "The Nomad",
+    "name": "The Magnate",
     "image": "Art/2DItems/Belts/BuckledBeltUnique.png",
     "tradeItems": [
       {
@@ -99294,7 +99392,7 @@
       "Metadata/Items/Armours/Shields/ShieldStrInt1"
     ],
     "ninjaExchange": [],
-    "name": "The Oak",
+    "name": "Springleaf",
     "image": "Art/2DItems/Armours/Shields/ShieldStrIntUnique2.png",
     "tradeItems": [
       {
@@ -99535,12 +99633,20 @@
       "UniqueQuiver19"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/QuiverNew13"
     ],
     "ninjaExchange": [],
     "name": "The Poised Prism",
     "image": "Art/2DItems/Quivers/PrismaticGleam.png",
     "tradeItems": [
+      {
+        "text": "The Poised Prism Ornate Quiver (Legacy)",
+        "name": "The Poised Prism",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
+      },
       {
         "text": "The Poised Prism Primal Arrow Quiver",
         "name": "The Poised Prism",
@@ -99549,7 +99655,7 @@
       }
     ],
     "namePattern": "^The\\ Poised\\ Prism$",
-    "typePattern": "(?\u003C!\\p{L})Primal\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Primal\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -100043,6 +100149,7 @@
       "UniqueQuiver17"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver14",
       "Metadata/Items/Quivers/Quiver9"
     ],
     "ninjaExchange": [],
@@ -100061,10 +100168,17 @@
         "type": "Blunt Arrow Quiver",
         "cat": "armour",
         "disc": "legacy"
+      },
+      {
+        "text": "The Shattered Divinity Ornate Quiver (Legacy)",
+        "name": "The Shattered Divinity",
+        "type": "Ornate Quiver",
+        "cat": "armour",
+        "disc": "legacy"
       }
     ],
     "namePattern": "^The\\ Shattered\\ Divinity$",
-    "typePattern": "(?\u003C!\\p{L})Blunt\\ Arrow\\ Quiver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Blunt\\ Arrow\\ Quiver|Ornate\\ Quiver(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -100097,7 +100211,7 @@
       "Metadata/Items/Quivers/QuiverNew9"
     ],
     "ninjaExchange": [],
-    "name": "The Signal Fire",
+    "name": "Blackgleam",
     "image": "Art/2DItems/Quivers/QuiverUnique1.png",
     "tradeItems": [
       {
@@ -100245,7 +100359,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/Staff6"
     ],
     "ninjaExchange": [],
-    "name": "The Stormwall",
+    "name": "The Stormheart",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Staff8uniqueX.png",
     "tradeItems": [
       {
@@ -100371,7 +100485,7 @@
       "Metadata/Items/Belts/Belt6"
     ],
     "ninjaExchange": [],
-    "name": "The Tactician",
+    "name": "The Magnate",
     "image": "Art/2DItems/Belts/BuckledBeltUnique.png",
     "tradeItems": [
       {
@@ -100414,7 +100528,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Bows/Bow3"
     ],
     "ninjaExchange": [],
-    "name": "The Tempest",
+    "name": "Storm Cloud",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/Bows/Stormcloud.png",
     "tradeItems": [
       {
@@ -101206,7 +101320,7 @@
       "Metadata/Items/Armours/Shields/ShieldDex5"
     ],
     "ninjaExchange": [],
-    "name": "Thirst for Horrors",
+    "name": "Chalice of Horrors",
     "image": "Art/2DItems/Armours/Shields/Chaliceofhorrors.png",
     "tradeItems": [
       {
@@ -101465,7 +101579,7 @@
       "Metadata/Items/Rings/Ring9"
     ],
     "ninjaExchange": [],
-    "name": "Timetwist",
+    "name": "Timeclasp",
     "image": "Art/2DItems/Rings/Timeclasp.png",
     "tradeItems": [
       {
@@ -101507,7 +101621,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/OneHandThrustingSwords/Rapier2"
     ],
     "ninjaExchange": [],
-    "name": "Tipua Kaikohuru",
+    "name": "The Goddess Bound",
     "image": "Art/2DItems/Weapons/OneHandWeapons/Rapiers/UniqueRapier6.png",
     "tradeItems": [
       {
@@ -101550,7 +101664,7 @@
       "Metadata/Items/Armours/Shields/ShieldStr6"
     ],
     "ninjaExchange": [],
-    "name": "Titucus Span",
+    "name": "Titucius\u0027 Span",
     "image": "Art/2DItems/Armours/Shields/ShieldStrUnique7.png",
     "tradeItems": [
       {
@@ -101935,16 +102049,6 @@
       }
     ],
     "namePattern": "^Twist\\ of\\ Fate$"
-  },
-  {
-    "uniqueIds": [
-      "UniqueMap23"
-    ],
-    "ninjaExchange": [],
-    "name": "Twisted Distant Memory",
-    "image": "Art/2DItems/Maps/SynthesisLightningGuardianMap.png",
-    "tradeItems": [],
-    "namePattern": "^Twisted\\ Distant\\ Memory$"
   },
   {
     "baseItemIds": [
@@ -103155,7 +103259,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSword19"
     ],
     "ninjaExchange": [],
-    "name": "Voidforge",
+    "name": "Starforge",
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandSwords/Starforge.png",
     "tradeItems": [
       {
@@ -103176,7 +103280,7 @@
       "Metadata/Items/Rings/Ring1"
     ],
     "ninjaExchange": [],
-    "name": "Voidheart",
+    "name": "Blackheart",
     "image": "Art/2DItems/Rings/Ring1Unique.png",
     "tradeItems": [
       {
@@ -103453,7 +103557,7 @@
       "Metadata/Items/Armours/BodyArmours/BodyStr1"
     ],
     "ninjaExchange": [],
-    "name": "Wall of Brambles",
+    "name": "Bramblejack",
     "image": "Art/2DItems/Armours/BodyArmours/Bramblejack.png",
     "tradeItems": [
       {
@@ -103729,7 +103833,7 @@
       "Metadata/Items/Armours/Shields/ShieldInt4"
     ],
     "ninjaExchange": [],
-    "name": "Whakatutuki o Matua",
+    "name": "Matua Tupuna",
     "image": "Art/2DItems/Armours/Shields/Matuatupuna.png",
     "tradeItems": [
       {
@@ -103962,7 +104066,7 @@
       "Metadata/Items/Armours/BodyArmours/BodyDex2"
     ],
     "ninjaExchange": [],
-    "name": "Wildwrap",
+    "name": "Briskwrap",
     "image": "Art/2DItems/Armours/BodyArmours/Briskwrap.png",
     "tradeItems": [
       {
@@ -104110,7 +104214,7 @@
       "Metadata/Items/Armours/Boots/BootsStr4"
     ],
     "ninjaExchange": [],
-    "name": "Windshriek",
+    "name": "Windscream",
     "image": "Art/2DItems/Armours/Boots/Windscream.png",
     "tradeItems": [
       {
@@ -104266,7 +104370,7 @@
       "Metadata/Items/Rings/Ring2"
     ],
     "ninjaExchange": [],
-    "name": "Winterweave",
+    "name": "Bloodboil",
     "image": "Art/2DItems/Rings/BloodBoil.png",
     "tradeItems": [
       {
@@ -104828,5 +104932,97 @@
     ],
     "namePattern": "^Zerphi\u0027s\\ Last\\ Breath$",
     "typePattern": "(?\u003C!\\p{L})Grand\\ Mana\\ Flask(?!\\p{L})"
+  },
+  {
+    "uniqueIds": [
+      "UniqueMap23"
+    ],
+    "baseItemIds": [
+      "Metadata/Items/TradeProxy/MapKey"
+    ],
+    "ninjaExchange": [],
+    "exchangeId": "sep",
+    "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E1A\u0E34\u0E14\u0E40\u0E1A\u0E37\u0E2D\u0E19",
+    "image": "Art/2DItems/Maps/SynthesisLightningGuardianMap.png",
+    "tradeItems": [
+      {
+        "text": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E1A\u0E34\u0E14\u0E40\u0E1A\u0E37\u0E2D\u0E19 \u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E1A\u0E34\u0E14\u0E40\u0E1A\u0E37\u0E2D\u0E19",
+        "type": "\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "cat": "map",
+        "disc": "map"
+      }
+    ],
+    "namePattern": "^\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E1A\u0E34\u0E14\u0E40\u0E1A\u0E37\u0E2D\u0E19$",
+    "typePattern": "(?\u003C!\\p{L})\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48(?!\\p{L})"
+  },
+  {
+    "uniqueIds": [
+      "UniqueMap24"
+    ],
+    "baseItemIds": [
+      "Metadata/Items/TradeProxy/MapKey"
+    ],
+    "ninjaExchange": [],
+    "exchangeId": "sep",
+    "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E40\u0E02\u0E35\u0E22\u0E19\u0E43\u0E2B\u0E21\u0E48",
+    "image": "Art/2DItems/Maps/SynthesisGolemGuardianMap.png",
+    "tradeItems": [
+      {
+        "text": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E40\u0E02\u0E35\u0E22\u0E19\u0E43\u0E2B\u0E21\u0E48 \u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E40\u0E02\u0E35\u0E22\u0E19\u0E43\u0E2B\u0E21\u0E48",
+        "type": "\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "cat": "map",
+        "disc": "map"
+      }
+    ],
+    "namePattern": "^\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E40\u0E02\u0E35\u0E22\u0E19\u0E43\u0E2B\u0E21\u0E48$",
+    "typePattern": "(?\u003C!\\p{L})\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48(?!\\p{L})"
+  },
+  {
+    "uniqueIds": [
+      "UniqueMap21"
+    ],
+    "baseItemIds": [
+      "Metadata/Items/TradeProxy/MapKey"
+    ],
+    "ninjaExchange": [],
+    "exchangeId": "sep",
+    "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E01\u0E49\u0E44\u0E02",
+    "image": "Art/2DItems/Maps/SynthesisColdGuardianMap.png",
+    "tradeItems": [
+      {
+        "text": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E01\u0E49\u0E44\u0E02 \u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E01\u0E49\u0E44\u0E02",
+        "type": "\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "cat": "map",
+        "disc": "map"
+      }
+    ],
+    "namePattern": "^\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E01\u0E49\u0E44\u0E02$",
+    "typePattern": "(?\u003C!\\p{L})\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48(?!\\p{L})"
+  },
+  {
+    "uniqueIds": [
+      "UniqueMap22"
+    ],
+    "baseItemIds": [
+      "Metadata/Items/TradeProxy/MapKey"
+    ],
+    "ninjaExchange": [],
+    "exchangeId": "sep",
+    "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E15\u0E48\u0E07\u0E40\u0E15\u0E34\u0E21",
+    "image": "Art/2DItems/Maps/SynthesisFireGuardianMap.png",
+    "tradeItems": [
+      {
+        "text": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E15\u0E48\u0E07\u0E40\u0E15\u0E34\u0E21 \u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "name": "\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E15\u0E48\u0E07\u0E40\u0E15\u0E34\u0E21",
+        "type": "\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48",
+        "cat": "map",
+        "disc": "map"
+      }
+    ],
+    "namePattern": "^\u0E04\u0E27\u0E32\u0E21\u0E17\u0E23\u0E07\u0E08\u0E33\u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E44\u0E01\u0E25\u0E17\u0E35\u0E48\u0E16\u0E39\u0E01\u0E41\u0E15\u0E48\u0E07\u0E40\u0E15\u0E34\u0E21$",
+    "typePattern": "(?\u003C!\\p{L})\u0E41\u0E1C\u0E19\u0E17\u0E35\u0E48(?!\\p{L})"
   }
 ]

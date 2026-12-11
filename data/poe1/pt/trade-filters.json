@@ -1,801 +1,32 @@
 [
   {
     "id": "status_filters",
+    "title": "",
     "filters": [
       {
         "id": "status",
-        "option": {
-          "options": [
-            {
-              "id": "securable",
-              "text": "Comprar imediatamente"
-            },
-            {
-              "id": "available",
-              "text": "Comprar imediatamente e pessoalmente"
-            },
-            {
-              "id": "onlineleague",
-              "text": "Pessoalmente (on-line na liga)"
-            },
-            {
-              "id": "online",
-              "text": "Pessoalmente (on-line)"
-            },
-            {
-              "id": "any",
-              "text": "Qualquer"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "id": "trade_filters",
-    "title": "Filtro de Troca",
-    "filters": [
-      {
-        "id": "account",
-        "text": "Conta do Vendedor",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "collapse",
-        "text": "Fechar Listagens por Conta",
-        "option": {
-          "options": [
-            {
-              "id": "",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "indexed",
-        "text": "Listado",
-        "option": {
-          "options": [
-            {
-              "id": "1month",
-              "text": "At\u00E9 1 M\u00EAs Atr\u00E1s"
-            },
-            {
-              "id": "12hours",
-              "text": "At\u00E9 12 Horas Atr\u00E1s"
-            },
-            {
-              "id": "2months",
-              "text": "At\u00E9 2 Meses Atr\u00E1s"
-            },
-            {
-              "id": "2weeks",
-              "text": "At\u00E9 2 Semanas Atr\u00E1s"
-            },
-            {
-              "id": "3days",
-              "text": "At\u00E9 3 Dias Atr\u00E1s"
-            },
-            {
-              "id": "3hours",
-              "text": "At\u00E9 3 Horas Atr\u00E1s"
-            },
-            {
-              "id": "1day",
-              "text": "At\u00E9 um Dia Atr\u00E1s"
-            },
-            {
-              "id": "1hour",
-              "text": "At\u00E9 uma Hora Atr\u00E1s"
-            },
-            {
-              "id": "1week",
-              "text": "At\u00E9 uma Semana Atr\u00E1s"
-            },
-            {
-              "id": "",
-              "text": "Qualquer Hora"
-            }
-          ]
-        }
-      },
-      {
-        "id": "price",
-        "text": "Pre\u00E7o de Compra",
-        "option": {
-          "options": [
-            {
-              "id": "",
-              "text": "Equivalente a Orbe do Caos"
-            },
-            {
-              "id": "mirror",
-              "text": "Espelho de Kalandra"
-            },
-            {
-              "id": "blessed",
-              "text": "Orbe Aben\u00E7oado"
-            },
-            {
-              "id": "chrome",
-              "text": "Orbe Crom\u00E1tico"
-            },
-            {
-              "id": "divine",
-              "text": "Orbe Divino"
-            },
-            {
-              "id": "exalted",
-              "text": "Orbe Exaltado"
-            },
-            {
-              "id": "regal",
-              "text": "Orbe Real"
-            },
-            {
-              "id": "vaal",
-              "text": "Orbe Vaal"
-            },
-            {
-              "id": "alch",
-              "text": "Orbe da Alquimia"
-            },
-            {
-              "id": "chance",
-              "text": "Orbe da Chance"
-            },
-            {
-              "id": "fusing",
-              "text": "Orbe da Fus\u00E3o"
-            },
-            {
-              "id": "alt",
-              "text": "Orbe de Altera\u00E7\u00E3o"
-            },
-            {
-              "id": "regret",
-              "text": "Orbe do Arrependimento"
-            },
-            {
-              "id": "chaos",
-              "text": "Orbe do Caos"
-            },
-            {
-              "id": "scour",
-              "text": "Orbe do Expurgo"
-            },
-            {
-              "id": "jewellers",
-              "text": "Orbe do Joalheiro"
-            },
-            {
-              "id": "chaos_divine",
-              "text": "Orbes do Caos ou Divinos"
-            },
-            {
-              "id": "gcp",
-              "text": "Prisma do Lapid\u00E1rio"
-            }
-          ]
-        }
-      },
-      {
-        "id": "fee",
-        "text": "Taxa de Ouro",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "sale_type",
-        "text": "Tipo de Venda",
-        "option": {
-          "options": [
-            {
-              "id": "",
-              "text": "Compra ou Pre\u00E7o Fixo"
-            },
-            {
-              "id": "unpriced",
-              "text": "Pre\u00E7o N\u00E3o Listado"
-            },
-            {
-              "id": "priced_with_info",
-              "text": "Pre\u00E7o com Nota:"
-            },
-            {
-              "id": "any",
-              "text": "Qualquer"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "id": "heist_filters",
-    "title": "Filtros Heist",
-    "filters": [
-      {
-        "id": "heist_wings",
-        "text": "Alas Reveladas",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_agility",
-        "text": "N\u00EDvel de Agilidade",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_lockpicking",
-        "text": "N\u00EDvel de Arrombamento",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_counter_thaumaturgy",
-        "text": "N\u00EDvel de Contra-Taum.",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_demolition",
-        "text": "N\u00EDvel de Demoli\u00E7\u00E3o",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_trap_disarmament",
-        "text": "N\u00EDvel de Desarmamento de Armadilhas",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_deception",
-        "text": "N\u00EDvel de Engana\u00E7\u00E3o",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_engineering",
-        "text": "N\u00EDvel de Engenharia",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_brute_force",
-        "text": "N\u00EDvel de For\u00E7a Bruta",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_perception",
-        "text": "N\u00EDvel de Percep\u00E7\u00E3o",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_escape_routes",
-        "text": "Rotas de Fuga Reveladas",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_reward_rooms",
-        "text": "Salas de Recompensas Reveladas",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_max_wings",
-        "text": "Total de Alas",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_max_escape_routes",
-        "text": "Total de Rotas de Fuga",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_max_reward_rooms",
-        "text": "Total de Salas de Recompensas",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "heist_objective_value",
-        "text": "Valor do Objetivo do Contrato",
-        "option": {
-          "options": [
-            {
-              "id": "precious",
-              "text": "Precioso"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "priceless",
-              "text": "Sem Pre\u00E7o"
-            },
-            {
-              "id": "high",
-              "text": "Valor Alto"
-            },
-            {
-              "id": "moderate",
-              "text": "Valor Moderado"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "id": "sanctum_filters",
-    "title": "Filtros Santum",
-    "filters": [
-      {
-        "id": "sanctum_gold",
-        "text": "Aureus",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "sanctum_resolve",
-        "text": "Determina\u00E7\u00E3o",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "sanctum_max_resolve",
-        "text": "Determina\u00E7\u00E3o M\u00E1xima",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "sanctum_inspiration",
-        "text": "Inspira\u00E7\u00E3o",
-        "option": {
-          "options": []
-        }
-      }
-    ]
-  },
-  {
-    "id": "ultimatum_filters",
-    "title": "Filtros Ultimatum",
-    "filters": [
-      {
-        "id": "ultimatum_output",
-        "text": "Recompensa \u00DAnica",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "ultimatum_input",
-        "text": "Requer Item",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "ultimatum_challenge",
-        "text": "Tipo de Desafio",
-        "option": {
-          "options": [
-            {
-              "id": "Exterminate",
-              "text": "Derrote Ondas de Inimigos"
-            },
-            {
-              "id": "Conquer",
-              "text": "Fique no C\u00EDrculo de Pedras"
-            },
-            {
-              "id": "Defense",
-              "text": "Proteja o Altar"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "Survival",
-              "text": "Sobreviva"
-            }
-          ]
-        }
-      },
-      {
-        "id": "ultimatum_reward",
-        "text": "Tipo de Recompensa",
-        "option": {
-          "options": [
-            {
-              "id": "DoubleDivCards",
-              "text": "Cartas da Adivinha\u00E7\u00E3o"
-            },
-            {
-              "id": "MirrorRare",
-              "text": "Item Raro Espelhado"
-            },
-            {
-              "id": "ExchangeUnique",
-              "text": "Item \u00DAnico"
-            },
-            {
-              "id": "DoubleCurrency",
-              "text": "Itens Monet\u00E1rios"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "id": "weapon_filters",
-    "title": "Filtros de Arma",
-    "filters": [
-      {
-        "id": "aps",
-        "text": "Ataques por Segundo",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "crit",
-        "text": "Chance de Cr\u00EDtico",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "edps",
-        "text": "DPS Elemental",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "pdps",
-        "text": "DPS F\u00EDsico",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "damage",
-        "text": "Dano",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "dps",
-        "text": "Dano por Segundo",
-        "option": {
-          "options": []
-        }
-      }
-    ]
-  },
-  {
-    "id": "armour_filters",
-    "title": "Filtros de Armadura",
-    "filters": [
-      {
-        "id": "ar",
-        "text": "Armadura",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "block",
-        "text": "Bloqueio",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "es",
-        "text": "Escudo de Energia",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "ev",
-        "text": "Evas\u00E3o",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "base_defence_percentile",
-        "text": "Porcentagem base",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "ward",
-        "text": "Prote\u00E7\u00E3o",
-        "option": {
-          "options": []
-        }
-      }
-    ]
-  },
-  {
-    "id": "socket_filters",
-    "title": "Filtros de Encaixe",
-    "filters": [
-      {
-        "id": "sockets",
-        "text": "Encaixes",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "links",
-        "text": "Grupos de links",
-        "option": {
-          "options": []
-        }
-      }
-    ]
-  },
-  {
-    "id": "map_filters",
-    "title": "Filtros de Mapas",
-    "filters": [
-      {
-        "id": "map_bonus",
-        "text": "Itens do Atlas",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "map_uberblighted",
-        "text": "Mapa Arruinado-castigado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "map_blighted",
-        "text": "Mapa Infestado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "area_level",
-        "text": "N\u00EDvel da \u00C1rea",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "map_iiq",
-        "text": "Quantidade de Itens Aumentada",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "map_iir",
-        "text": "Raridade de Itens Aumentada",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "map_completion_reward",
-        "text": "Recompensa por Completar o Mapa",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "map_series",
-        "text": "S\u00E9rie de Mapas",
-        "option": {
-          "options": [
-            {
-              "id": "azmeri",
-              "text": "Affliction"
-            },
-            {
-              "id": "ancestor",
-              "text": "Ancestral"
-            },
-            {
-              "id": "archnemesis",
-              "text": "Arqui-inimigo"
-            },
-            {
-              "id": "atlasofworlds",
-              "text": "Atlas of Worlds"
-            },
-            {
-              "id": "current",
-              "text": "Atual"
-            },
-            {
-              "id": "betrayal",
-              "text": "Betrayal"
-            },
-            {
-              "id": "crucible",
-              "text": "Crucible"
-            },
-            {
-              "id": "delirium",
-              "text": "Delirium"
-            },
-            {
-              "id": "expedition",
-              "text": "Expedition"
-            },
-            {
-              "id": "warfortheatlas",
-              "text": "Guerra pelo Atlas"
-            },
-            {
-              "id": "harvest",
-              "text": "Harvest"
-            },
-            {
-              "id": "heist",
-              "text": "Heist"
-            },
-            {
-              "id": "lake",
-              "text": "Kalandra"
-            },
-            {
-              "id": "keepers",
-              "text": "Keepers"
-            },
-            {
-              "id": "original",
-              "text": "Legacy"
-            },
-            {
-              "id": "legion",
-              "text": "Legion"
-            },
-            {
-              "id": "blight",
-              "text": "Mangra"
-            },
-            {
-              "id": "settlers",
-              "text": "Mediadores"
-            },
-            {
-              "id": "mercenary",
-              "text": "Mercen\u00E1rios"
-            },
-            {
-              "id": "metamorph",
-              "text": "Metamorph"
-            },
-            {
-              "id": "necropolis",
-              "text": "Necr\u00F3polis"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "ritual",
-              "text": "Ritual"
-            },
-            {
-              "id": "sanctum",
-              "text": "Sanctum"
-            },
-            {
-              "id": "scourge",
-              "text": "Scourge"
-            },
-            {
-              "id": "sentinel",
-              "text": "Sentinel"
-            },
-            {
-              "id": "synthesis",
-              "text": "Synthesis"
-            },
-            {
-              "id": "theawakening",
-              "text": "The Awakening"
-            }
-          ]
-        }
-      },
-      {
-        "id": "map_packsize",
-        "text": "Tamanho de Grupo Aumentado",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "map_tier",
-        "text": "Tier do Mapa",
-        "option": {
-          "options": []
-        }
+        "options": [
+          {
+            "id": "available",
+            "text": "Comprar imediatamente e pessoalmente"
+          },
+          {
+            "id": "securable",
+            "text": "Comprar imediatamente"
+          },
+          {
+            "id": "onlineleague",
+            "text": "Pessoalmente (on-line na liga)"
+          },
+          {
+            "id": "online",
+            "text": "Pessoalmente (on-line)"
+          },
+          {
+            "id": "any",
+            "text": "Qualquer"
+          }
+        ]
       }
     ]
   },
@@ -806,398 +37,468 @@
       {
         "id": "category",
         "text": "Categoria dos Itens",
-        "option": {
-          "options": [
-            {
-              "id": "weapon.basedagger",
-              "text": "Adaga Base"
-            },
-            {
-              "id": "weapon.runedagger",
-              "text": "Adaga R\u00FAnica"
-            },
-            {
-              "id": "accessory.trinket",
-              "text": "Adorno"
-            },
-            {
-              "id": "armour.quiver",
-              "text": "Aljava"
-            },
-            {
-              "id": "currency.heistobjective",
-              "text": "Alvo Heist"
-            },
-            {
-              "id": "accessory.amulet",
-              "text": "Amuleto"
-            },
-            {
-              "id": "accessory.ring",
-              "text": "Anel"
-            },
-            {
-              "id": "weapon.bow",
-              "text": "Arco"
-            },
-            {
-              "id": "weapon.twomelee",
-              "text": "Arma Corpo a Corpo de Duas M\u00E3os"
-            },
-            {
-              "id": "weapon.onemelee",
-              "text": "Arma Corpo a Corpo de Uma M\u00E3o"
-            },
-            {
-              "id": "weapon.one",
-              "text": "Arma de Uma M\u00E3o"
-            },
-            {
-              "id": "weapon.basesword",
-              "text": "Base: Espada de Uma M\u00E3o"
-            },
-            {
-              "id": "monster.yellowbeast",
-              "text": "Besta Amarela"
-            },
-            {
-              "id": "monster.beast",
-              "text": "Bestas Capturadas"
-            },
-            {
-              "id": "armour.boots",
-              "text": "Botas"
-            },
-            {
-              "id": "heistequipment.heistreward",
-              "text": "Broche Heist"
-            },
-            {
-              "id": "weapon.basestaff",
-              "text": "Cajado Base"
-            },
-            {
-              "id": "weapon.warstaff",
-              "text": "Cajado de Guerra"
-            },
-            {
-              "id": "heistequipment.heistutility",
-              "text": "Capa Heist"
-            },
-            {
-              "id": "card",
-              "text": "Cartas de Adivinha\u00E7\u00E3o"
-            },
-            {
-              "id": "weapon.sceptre",
-              "text": "Cetro"
-            },
-            {
-              "id": "accessory.belt",
-              "text": "Cinto"
-            },
-            {
-              "id": "heistmission.contract",
-              "text": "Contrato Heist"
-            },
-            {
-              "id": "map.invitation",
-              "text": "Convite da Maven"
-            },
-            {
-              "id": "armour.helmet",
-              "text": "Elmo"
-            },
-            {
-              "id": "heistequipment.heistweapon",
-              "text": "Equipamento Heist"
-            },
-            {
-              "id": "map.scarab",
-              "text": "Escaravelho"
-            },
-            {
-              "id": "armour.shield",
-              "text": "Escudo"
-            },
-            {
-              "id": "weapon.twosword",
-              "text": "Espada de Duas M\u00E3os"
-            },
-            {
-              "id": "monster.redbeast",
-              "text": "Fera Vermelha"
-            },
-            {
-              "id": "heistequipment.heisttool",
-              "text": "Ferramenta Heist"
-            },
-            {
-              "id": "map.fragment",
-              "text": "Fragmento de Mapa"
-            },
-            {
-              "id": "currency.piece",
-              "text": "Fragmento \u00DAnico"
-            },
-            {
-              "id": "flask",
-              "text": "Frasco"
-            },
-            {
-              "id": "currency.fossil",
-              "text": "F\u00F3ssil"
-            },
-            {
-              "id": "weapon.claw",
-              "text": "Garra"
-            },
-            {
-              "id": "gem.supportgemplus",
-              "text": "Gema de Suporta Desperta"
-            },
-            {
-              "id": "gem.supportgem",
-              "text": "Gema de Suporte"
-            },
-            {
-              "id": "currency.incubator",
-              "text": "Incubador"
-            },
-            {
-              "id": "jewel.abyss",
-              "text": "Joia Abissal"
-            },
-            {
-              "id": "jewel.base",
-              "text": "Joia Base"
-            },
-            {
-              "id": "jewel.cluster",
-              "text": "Joia de Grupo"
-            },
-            {
-              "id": "memoryline",
-              "text": "Linha de Mem\u00F3ria"
-            },
-            {
-              "id": "armour.gloves",
-              "text": "Luvas"
-            },
-            {
-              "id": "weapon.twoaxe",
-              "text": "Machado de Duas M\u00E3os"
-            },
-            {
-              "id": "weapon.oneaxe",
-              "text": "Machado de Uma M\u00E3o"
-            },
-            {
-              "id": "map",
-              "text": "Mapa"
-            },
-            {
-              "id": "weapon.twomace",
-              "text": "Ma\u00E7a de Duas M\u00E3os"
-            },
-            {
-              "id": "weapon.basemace",
-              "text": "Ma\u00E7a de Uma M\u00E3o Base"
-            },
-            {
-              "id": "map.breachstone",
-              "text": "Pedra de Fenda"
-            },
-            {
-              "id": "leaguestone",
-              "text": "Pedra de Liga"
-            },
-            {
-              "id": "armour.chest",
-              "text": "Peitoral"
-            },
-            {
-              "id": "sanctum.research",
-              "text": "Pesquisa Sanctum"
-            },
-            {
-              "id": "heistmission.blueprint",
-              "text": "Planta Heist"
-            },
-            {
-              "id": "currency.omen",
-              "text": "Press\u00E1gio"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "accessory",
-              "text": "Qualquer Acess\u00F3rio"
-            },
-            {
-              "id": "weapon.dagger",
-              "text": "Qualquer Adaga"
-            },
-            {
-              "id": "weapon",
-              "text": "Qualquer Arma"
-            },
-            {
-              "id": "armour",
-              "text": "Qualquer Armadura"
-            },
-            {
-              "id": "corpse",
-              "text": "Qualquer Cad\u00E1ver"
-            },
-            {
-              "id": "weapon.staff",
-              "text": "Qualquer Cajado"
-            },
-            {
-              "id": "chart",
-              "text": "Qualquer Carta N\u00E1utica"
-            },
-            {
-              "id": "logbook",
-              "text": "Qualquer Di\u00E1rio de Bordo Expedition"
-            },
-            {
-              "id": "wombgift",
-              "text": "Qualquer D\u00E1diva do Ventre"
-            },
-            {
-              "id": "graft",
-              "text": "Qualquer Enxerto"
-            },
-            {
-              "id": "heistequipment",
-              "text": "Qualquer Equipamento Heist"
-            },
-            {
-              "id": "weapon.onesword",
-              "text": "Qualquer Espada de Uma M\u00E3o"
-            },
-            {
-              "id": "gem",
-              "text": "Qualquer Gema"
-            },
-            {
-              "id": "gem.activegem",
-              "text": "Qualquer Habilidade"
-            },
-            {
-              "id": "enshrouded",
-              "text": "Qualquer Item Encoberto"
-            },
-            {
-              "id": "currency",
-              "text": "Qualquer Item Monet\u00E1rio"
-            },
-            {
-              "id": "jewel",
-              "text": "Qualquer Joia"
-            },
-            {
-              "id": "weapon.onemace",
-              "text": "Qualquer Ma\u00E7a de Uma M\u00E3o"
-            },
-            {
-              "id": "heistmission",
-              "text": "Qualquer Miss\u00E3o Heist"
-            },
-            {
-              "id": "tincture",
-              "text": "Qualquer Tintura"
-            },
-            {
-              "id": "viscera",
-              "text": "Qualquer V\u00EDscera"
-            },
-            {
-              "id": "idol",
-              "text": "Qualquer \u00CDdolo"
-            },
-            {
-              "id": "weapon.rapier",
-              "text": "Rapieira"
-            },
-            {
-              "id": "sanctum.relic",
-              "text": "Rel\u00EDquia Sanctum"
-            },
-            {
-              "id": "currency.resonator",
-              "text": "Ressonador"
-            },
-            {
-              "id": "currency.tattoo",
-              "text": "Tatuagem"
-            },
-            {
-              "id": "weapon.rod",
-              "text": "Vara de Pescar"
-            },
-            {
-              "id": "weapon.wand",
-              "text": "Varinha"
-            },
-            {
-              "id": "viscera.arm",
-              "text": "V\u00EDsceras de Bra\u00E7o"
-            },
-            {
-              "id": "viscera.head",
-              "text": "V\u00EDsceras de Cabe\u00E7a"
-            },
-            {
-              "id": "viscera.body",
-              "text": "V\u00EDsceras de Corpo"
-            },
-            {
-              "id": "viscera.leg",
-              "text": "V\u00EDsceras de Perna"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "weapon",
+            "text": "Qualquer Arma"
+          },
+          {
+            "id": "weapon.one",
+            "text": "Arma de Uma M\u00E3o"
+          },
+          {
+            "id": "weapon.onemelee",
+            "text": "Arma Corpo a Corpo de Uma M\u00E3o"
+          },
+          {
+            "id": "weapon.twomelee",
+            "text": "Arma Corpo a Corpo de Duas M\u00E3os"
+          },
+          {
+            "id": "weapon.bow",
+            "text": "Arco"
+          },
+          {
+            "id": "weapon.claw",
+            "text": "Garra"
+          },
+          {
+            "id": "weapon.dagger",
+            "text": "Qualquer Adaga"
+          },
+          {
+            "id": "weapon.basedagger",
+            "text": "Adaga Base"
+          },
+          {
+            "id": "weapon.runedagger",
+            "text": "Adaga R\u00FAnica"
+          },
+          {
+            "id": "weapon.oneaxe",
+            "text": "Machado de Uma M\u00E3o"
+          },
+          {
+            "id": "weapon.onesword",
+            "text": "Qualquer Espada de Uma M\u00E3o"
+          },
+          {
+            "id": "weapon.basesword",
+            "text": "Base: Espada de Uma M\u00E3o"
+          },
+          {
+            "id": "weapon.rapier",
+            "text": "Rapieira"
+          },
+          {
+            "id": "weapon.onemace",
+            "text": "Qualquer Ma\u00E7a de Uma M\u00E3o"
+          },
+          {
+            "id": "weapon.basemace",
+            "text": "Ma\u00E7a de Uma M\u00E3o Base"
+          },
+          {
+            "id": "weapon.sceptre",
+            "text": "Cetro"
+          },
+          {
+            "id": "weapon.staff",
+            "text": "Qualquer Cajado"
+          },
+          {
+            "id": "weapon.basestaff",
+            "text": "Cajado Base"
+          },
+          {
+            "id": "weapon.warstaff",
+            "text": "Cajado de Guerra"
+          },
+          {
+            "id": "weapon.twoaxe",
+            "text": "Machado de Duas M\u00E3os"
+          },
+          {
+            "id": "weapon.twomace",
+            "text": "Ma\u00E7a de Duas M\u00E3os"
+          },
+          {
+            "id": "weapon.twosword",
+            "text": "Espada de Duas M\u00E3os"
+          },
+          {
+            "id": "weapon.wand",
+            "text": "Varinha"
+          },
+          {
+            "id": "weapon.rod",
+            "text": "Vara de Pescar"
+          },
+          {
+            "id": "armour",
+            "text": "Qualquer Armadura"
+          },
+          {
+            "id": "armour.chest",
+            "text": "Peitoral"
+          },
+          {
+            "id": "armour.boots",
+            "text": "Botas"
+          },
+          {
+            "id": "armour.gloves",
+            "text": "Luvas"
+          },
+          {
+            "id": "armour.helmet",
+            "text": "Elmo"
+          },
+          {
+            "id": "armour.shield",
+            "text": "Escudo"
+          },
+          {
+            "id": "armour.quiver",
+            "text": "Aljava"
+          },
+          {
+            "id": "accessory",
+            "text": "Qualquer Acess\u00F3rio"
+          },
+          {
+            "id": "accessory.amulet",
+            "text": "Amuleto"
+          },
+          {
+            "id": "accessory.belt",
+            "text": "Cinto"
+          },
+          {
+            "id": "accessory.ring",
+            "text": "Anel"
+          },
+          {
+            "id": "accessory.trinket",
+            "text": "Adorno"
+          },
+          {
+            "id": "gem",
+            "text": "Qualquer Gema"
+          },
+          {
+            "id": "gem.activegem",
+            "text": "Qualquer Habilidade"
+          },
+          {
+            "id": "gem.supportgem",
+            "text": "Gema de Suporte"
+          },
+          {
+            "id": "gem.supportgemplus",
+            "text": "Gema de Suporta Desperta"
+          },
+          {
+            "id": "jewel",
+            "text": "Qualquer Joia"
+          },
+          {
+            "id": "jewel.base",
+            "text": "Joia Base"
+          },
+          {
+            "id": "jewel.abyss",
+            "text": "Joia Abissal"
+          },
+          {
+            "id": "jewel.cluster",
+            "text": "Joia de Grupo"
+          },
+          {
+            "id": "flask",
+            "text": "Frasco"
+          },
+          {
+            "id": "map",
+            "text": "Mapa"
+          },
+          {
+            "id": "map.fragment",
+            "text": "Fragmento de Mapa"
+          },
+          {
+            "id": "map.breachstone",
+            "text": "Pedra de Fenda"
+          },
+          {
+            "id": "map.invitation",
+            "text": "Convite da Maven"
+          },
+          {
+            "id": "map.scarab",
+            "text": "Escaravelho"
+          },
+          {
+            "id": "leaguestone",
+            "text": "Pedra de Liga"
+          },
+          {
+            "id": "memoryline",
+            "text": "Linha de Mem\u00F3ria"
+          },
+          {
+            "id": "card",
+            "text": "Cartas de Adivinha\u00E7\u00E3o"
+          },
+          {
+            "id": "monster.beast",
+            "text": "Bestas Capturadas"
+          },
+          {
+            "id": "monster.yellowbeast",
+            "text": "Besta Amarela"
+          },
+          {
+            "id": "monster.redbeast",
+            "text": "Fera Vermelha"
+          },
+          {
+            "id": "heistequipment",
+            "text": "Qualquer Equipamento Heist"
+          },
+          {
+            "id": "heistequipment.heistweapon",
+            "text": "Equipamento Heist"
+          },
+          {
+            "id": "heistequipment.heisttool",
+            "text": "Ferramenta Heist"
+          },
+          {
+            "id": "heistequipment.heistutility",
+            "text": "Capa Heist"
+          },
+          {
+            "id": "heistequipment.heistreward",
+            "text": "Broche Heist"
+          },
+          {
+            "id": "heistmission",
+            "text": "Qualquer Miss\u00E3o Heist"
+          },
+          {
+            "id": "heistmission.contract",
+            "text": "Contrato Heist"
+          },
+          {
+            "id": "heistmission.blueprint",
+            "text": "Planta Heist"
+          },
+          {
+            "id": "logbook",
+            "text": "Qualquer Di\u00E1rio de Bordo Expedition"
+          },
+          {
+            "id": "sanctum.research",
+            "text": "Pesquisa Sanctum"
+          },
+          {
+            "id": "sanctum.relic",
+            "text": "Rel\u00EDquia Sanctum"
+          },
+          {
+            "id": "tincture",
+            "text": "Qualquer Tintura"
+          },
+          {
+            "id": "corpse",
+            "text": "Qualquer Cad\u00E1ver"
+          },
+          {
+            "id": "idol",
+            "text": "Qualquer \u00CDdolo"
+          },
+          {
+            "id": "graft",
+            "text": "Qualquer Enxerto"
+          },
+          {
+            "id": "wombgift",
+            "text": "Qualquer D\u00E1diva do Ventre"
+          },
+          {
+            "id": "enshrouded",
+            "text": "Qualquer Item Encoberto"
+          },
+          {
+            "id": "chart",
+            "text": "Qualquer Carta N\u00E1utica"
+          },
+          {
+            "id": "viscera",
+            "text": "Qualquer V\u00EDscera"
+          },
+          {
+            "id": "viscera.head",
+            "text": "V\u00EDsceras de Cabe\u00E7a"
+          },
+          {
+            "id": "viscera.arm",
+            "text": "V\u00EDsceras de Bra\u00E7o"
+          },
+          {
+            "id": "viscera.body",
+            "text": "V\u00EDsceras de Corpo"
+          },
+          {
+            "id": "viscera.leg",
+            "text": "V\u00EDsceras de Perna"
+          },
+          {
+            "id": "currency",
+            "text": "Qualquer Item Monet\u00E1rio"
+          },
+          {
+            "id": "currency.piece",
+            "text": "Fragmento \u00DAnico"
+          },
+          {
+            "id": "currency.resonator",
+            "text": "Ressonador"
+          },
+          {
+            "id": "currency.fossil",
+            "text": "F\u00F3ssil"
+          },
+          {
+            "id": "currency.incubator",
+            "text": "Incubador"
+          },
+          {
+            "id": "currency.heistobjective",
+            "text": "Alvo Heist"
+          },
+          {
+            "id": "currency.omen",
+            "text": "Press\u00E1gio"
+          },
+          {
+            "id": "currency.tattoo",
+            "text": "Tatuagem"
+          }
+        ]
       },
       {
         "id": "rarity",
         "text": "Raridade do Item",
-        "option": {
-          "options": [
-            {
-              "id": "magic",
-              "text": "M\u00E1gico"
-            },
-            {
-              "id": "normal",
-              "text": "Normal"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "nonunique",
-              "text": "Qualquer N\u00E3o-\u00DAnico"
-            },
-            {
-              "id": "rare",
-              "text": "Raro"
-            },
-            {
-              "id": "unique",
-              "text": "\u00DAnico"
-            },
-            {
-              "id": "uniquefoil",
-              "text": "\u00DAnico (Laminado)"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "normal",
+            "text": "Normal"
+          },
+          {
+            "id": "magic",
+            "text": "M\u00E1gico"
+          },
+          {
+            "id": "rare",
+            "text": "Raro"
+          },
+          {
+            "id": "unique",
+            "text": "\u00DAnico"
+          },
+          {
+            "id": "uniquefoil",
+            "text": "\u00DAnico (Laminado)"
+          },
+          {
+            "id": "nonunique",
+            "text": "Qualquer N\u00E3o-\u00DAnico"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weapon_filters",
+    "title": "Filtros de Arma",
+    "filters": [
+      {
+        "id": "damage",
+        "text": "Dano"
+      },
+      {
+        "id": "aps",
+        "text": "Ataques por Segundo"
+      },
+      {
+        "id": "crit",
+        "text": "Chance de Cr\u00EDtico"
+      },
+      {
+        "id": "dps",
+        "text": "Dano por Segundo"
+      },
+      {
+        "id": "pdps",
+        "text": "DPS F\u00EDsico"
+      },
+      {
+        "id": "edps",
+        "text": "DPS Elemental"
+      }
+    ]
+  },
+  {
+    "id": "armour_filters",
+    "title": "Filtros de Armadura",
+    "filters": [
+      {
+        "id": "ar",
+        "text": "Armadura"
+      },
+      {
+        "id": "ev",
+        "text": "Evas\u00E3o"
+      },
+      {
+        "id": "es",
+        "text": "Escudo de Energia"
+      },
+      {
+        "id": "ward",
+        "text": "Prote\u00E7\u00E3o"
+      },
+      {
+        "id": "block",
+        "text": "Bloqueio"
+      },
+      {
+        "id": "base_defence_percentile",
+        "text": "Porcentagem base"
+      }
+    ]
+  },
+  {
+    "id": "socket_filters",
+    "title": "Filtros de Encaixe",
+    "filters": [
+      {
+        "id": "sockets",
+        "text": "Encaixes"
+      },
+      {
+        "id": "links",
+        "text": "Grupos de links"
       }
     ]
   },
@@ -1206,72 +507,426 @@
     "title": "Requerimentos",
     "filters": [
       {
-        "id": "class",
-        "text": "Classe do Personagem",
-        "option": {
-          "options": [
-            {
-              "id": "witch",
-              "text": "Bruxa"
-            },
-            {
-              "id": "ranger",
-              "text": "Ca\u00E7adora"
-            },
-            {
-              "id": "duelist",
-              "text": "Duelista"
-            },
-            {
-              "id": "scion",
-              "text": "Herdeira"
-            },
-            {
-              "id": "marauder",
-              "text": "Marauder"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "shadow",
-              "text": "Sombra"
-            },
-            {
-              "id": "templar",
-              "text": "Templ\u00E1rio"
-            }
-          ]
-        }
-      },
-      {
-        "id": "dex",
-        "text": "Destreza",
-        "option": {
-          "options": []
-        }
+        "id": "lvl",
+        "text": "N\u00EDvel"
       },
       {
         "id": "str",
-        "text": "For\u00E7a",
-        "option": {
-          "options": []
-        }
+        "text": "For\u00E7a"
+      },
+      {
+        "id": "dex",
+        "text": "Destreza"
       },
       {
         "id": "int",
-        "text": "Intelig\u00EAncia",
-        "option": {
-          "options": []
-        }
+        "text": "Intelig\u00EAncia"
       },
       {
-        "id": "lvl",
-        "text": "N\u00EDvel",
-        "option": {
-          "options": []
-        }
+        "id": "class",
+        "text": "Classe do Personagem",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "scion",
+            "text": "Herdeira"
+          },
+          {
+            "id": "marauder",
+            "text": "Marauder"
+          },
+          {
+            "id": "ranger",
+            "text": "Ca\u00E7adora"
+          },
+          {
+            "id": "witch",
+            "text": "Bruxa"
+          },
+          {
+            "id": "duelist",
+            "text": "Duelista"
+          },
+          {
+            "id": "templar",
+            "text": "Templ\u00E1rio"
+          },
+          {
+            "id": "shadow",
+            "text": "Sombra"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map_filters",
+    "title": "Filtros de Mapas",
+    "filters": [
+      {
+        "id": "map_tier",
+        "text": "Tier do Mapa"
+      },
+      {
+        "id": "map_packsize",
+        "text": "Tamanho de Grupo Aumentado"
+      },
+      {
+        "id": "map_iiq",
+        "text": "Quantidade de Itens Aumentada"
+      },
+      {
+        "id": "map_iir",
+        "text": "Raridade de Itens Aumentada"
+      },
+      {
+        "id": "map_bonus",
+        "text": "Itens do Atlas"
+      },
+      {
+        "id": "area_level",
+        "text": "N\u00EDvel da \u00C1rea"
+      },
+      {
+        "id": "map_blighted",
+        "text": "Mapa Infestado",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      },
+      {
+        "id": "map_uberblighted",
+        "text": "Mapa Arruinado-castigado",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      },
+      {
+        "id": "map_completion_reward",
+        "text": "Recompensa por Completar o Mapa"
+      },
+      {
+        "id": "map_series",
+        "text": "S\u00E9rie de Mapas",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "current",
+            "text": "Atual"
+          },
+          {
+            "id": "keepers",
+            "text": "Keepers"
+          },
+          {
+            "id": "mercenary",
+            "text": "Mercen\u00E1rios"
+          },
+          {
+            "id": "settlers",
+            "text": "Mediadores"
+          },
+          {
+            "id": "necropolis",
+            "text": "Necr\u00F3polis"
+          },
+          {
+            "id": "azmeri",
+            "text": "Affliction"
+          },
+          {
+            "id": "ancestor",
+            "text": "Ancestral"
+          },
+          {
+            "id": "crucible",
+            "text": "Crucible"
+          },
+          {
+            "id": "sanctum",
+            "text": "Sanctum"
+          },
+          {
+            "id": "lake",
+            "text": "Kalandra"
+          },
+          {
+            "id": "sentinel",
+            "text": "Sentinel"
+          },
+          {
+            "id": "archnemesis",
+            "text": "Arqui-inimigo"
+          },
+          {
+            "id": "scourge",
+            "text": "Scourge"
+          },
+          {
+            "id": "expedition",
+            "text": "Expedition"
+          },
+          {
+            "id": "ritual",
+            "text": "Ritual"
+          },
+          {
+            "id": "heist",
+            "text": "Heist"
+          },
+          {
+            "id": "harvest",
+            "text": "Harvest"
+          },
+          {
+            "id": "delirium",
+            "text": "Delirium"
+          },
+          {
+            "id": "metamorph",
+            "text": "Metamorph"
+          },
+          {
+            "id": "blight",
+            "text": "Mangra"
+          },
+          {
+            "id": "legion",
+            "text": "Legion"
+          },
+          {
+            "id": "synthesis",
+            "text": "Synthesis"
+          },
+          {
+            "id": "betrayal",
+            "text": "Betrayal"
+          },
+          {
+            "id": "warfortheatlas",
+            "text": "Guerra pelo Atlas"
+          },
+          {
+            "id": "atlasofworlds",
+            "text": "Atlas of Worlds"
+          },
+          {
+            "id": "theawakening",
+            "text": "The Awakening"
+          },
+          {
+            "id": "original",
+            "text": "Legacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heist_filters",
+    "title": "Filtros Heist",
+    "filters": [
+      {
+        "id": "heist_wings",
+        "text": "Alas Reveladas"
+      },
+      {
+        "id": "heist_max_wings",
+        "text": "Total de Alas"
+      },
+      {
+        "id": "heist_escape_routes",
+        "text": "Rotas de Fuga Reveladas"
+      },
+      {
+        "id": "heist_max_escape_routes",
+        "text": "Total de Rotas de Fuga"
+      },
+      {
+        "id": "heist_reward_rooms",
+        "text": "Salas de Recompensas Reveladas"
+      },
+      {
+        "id": "heist_max_reward_rooms",
+        "text": "Total de Salas de Recompensas"
+      },
+      {
+        "id": "heist_objective_value",
+        "text": "Valor do Objetivo do Contrato",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "moderate",
+            "text": "Valor Moderado"
+          },
+          {
+            "id": "high",
+            "text": "Valor Alto"
+          },
+          {
+            "id": "precious",
+            "text": "Precioso"
+          },
+          {
+            "id": "priceless",
+            "text": "Sem Pre\u00E7o"
+          }
+        ]
+      },
+      {
+        "id": "heist_lockpicking",
+        "text": "N\u00EDvel de Arrombamento"
+      },
+      {
+        "id": "heist_brute_force",
+        "text": "N\u00EDvel de For\u00E7a Bruta"
+      },
+      {
+        "id": "heist_perception",
+        "text": "N\u00EDvel de Percep\u00E7\u00E3o"
+      },
+      {
+        "id": "heist_demolition",
+        "text": "N\u00EDvel de Demoli\u00E7\u00E3o"
+      },
+      {
+        "id": "heist_counter_thaumaturgy",
+        "text": "N\u00EDvel de Contra-Taum."
+      },
+      {
+        "id": "heist_trap_disarmament",
+        "text": "N\u00EDvel de Desarmamento de Armadilhas"
+      },
+      {
+        "id": "heist_agility",
+        "text": "N\u00EDvel de Agilidade"
+      },
+      {
+        "id": "heist_deception",
+        "text": "N\u00EDvel de Engana\u00E7\u00E3o"
+      },
+      {
+        "id": "heist_engineering",
+        "text": "N\u00EDvel de Engenharia"
+      }
+    ]
+  },
+  {
+    "id": "sanctum_filters",
+    "title": "Filtros Santum",
+    "filters": [
+      {
+        "id": "sanctum_resolve",
+        "text": "Determina\u00E7\u00E3o"
+      },
+      {
+        "id": "sanctum_max_resolve",
+        "text": "Determina\u00E7\u00E3o M\u00E1xima"
+      },
+      {
+        "id": "sanctum_inspiration",
+        "text": "Inspira\u00E7\u00E3o"
+      },
+      {
+        "id": "sanctum_gold",
+        "text": "Aureus"
+      }
+    ]
+  },
+  {
+    "id": "ultimatum_filters",
+    "title": "Filtros Ultimatum",
+    "filters": [
+      {
+        "id": "ultimatum_challenge",
+        "text": "Tipo de Desafio",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "Exterminate",
+            "text": "Derrote Ondas de Inimigos"
+          },
+          {
+            "id": "Survival",
+            "text": "Sobreviva"
+          },
+          {
+            "id": "Defense",
+            "text": "Proteja o Altar"
+          },
+          {
+            "id": "Conquer",
+            "text": "Fique no C\u00EDrculo de Pedras"
+          }
+        ]
+      },
+      {
+        "id": "ultimatum_reward",
+        "text": "Tipo de Recompensa",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "DoubleCurrency",
+            "text": "Itens Monet\u00E1rios"
+          },
+          {
+            "id": "DoubleDivCards",
+            "text": "Cartas da Adivinha\u00E7\u00E3o"
+          },
+          {
+            "id": "MirrorRare",
+            "text": "Item Raro Espelhado"
+          },
+          {
+            "id": "ExchangeUnique",
+            "text": "Item \u00DAnico"
+          }
+        ]
+      },
+      {
+        "id": "ultimatum_input",
+        "text": "Requer Item"
+      },
+      {
+        "id": "ultimatum_output",
+        "text": "Recompensa \u00DAnica"
       }
     ]
   },
@@ -1280,586 +935,686 @@
     "title": "Variados",
     "filters": [
       {
-        "id": "alternate_art",
-        "text": "Arte Alternativa",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "id": "quality",
+        "text": "Qualidade"
       },
       {
-        "id": "corrupted",
-        "text": "Corrompido",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "id": "ilvl",
+        "text": "N\u00EDvel do Item"
       },
       {
-        "id": "twice_corrupted",
-        "text": "Corrompido Duas Vezes",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "fated",
-        "text": "Destinado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "split",
-        "text": "Dividir",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "mirrored",
-        "text": "Espelhado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "stored_experience",
-        "text": "Experi\u00EAncia Armazenada",
-        "option": {
-          "options": []
-        }
+        "id": "gem_level",
+        "text": "N\u00EDvel da Gema"
       },
       {
         "id": "gem_level_progress",
-        "text": "Experi\u00EAncia da Gema %",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "memory_level",
-        "text": "Fios de Mem\u00F3ria",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "gem_imbued",
-        "text": "Gema Imbu\u00EDda",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "text": "Experi\u00EAncia da Gema %"
       },
       {
         "id": "gem_transfigured",
         "text": "Gema Transfigurada",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
         "id": "gem_vaal",
         "text": "Gema Vaal",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "identified",
-        "text": "Identificado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "intangibility",
-        "text": "Intangibilidade",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "synthesised_item",
-        "text": "Item Sintetizado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "id": "gem_imbued",
+        "text": "Gema Imbu\u00EDda",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
         "id": "fractured_item",
         "text": "Item Trincado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "crucible_item",
-        "text": "Item do Crisol",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
-      },
-      {
-        "id": "tangled_item",
-        "text": "Item do Devorador de Mundos",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "id": "synthesised_item",
+        "text": "Item Sintetizado",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
         "id": "searing_item",
         "text": "Item do Exarca Cauterizado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "mutated",
-        "text": "Natimpuro",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "id": "tangled_item",
+        "text": "Item do Devorador de Mundos",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "gem_level",
-        "text": "N\u00EDvel da Gema",
-        "option": {
-          "options": []
-        }
+        "id": "identified",
+        "text": "Identificado",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "ilvl",
-        "text": "N\u00EDvel do Item",
-        "option": {
-          "options": []
-        }
+        "id": "unidentified_tier",
+        "text": "Tier n\u00E3o Identificado"
       },
       {
-        "id": "veiled",
-        "text": "Oculto",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "id": "fated",
+        "text": "Destinado",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "foreseeing",
-        "text": "Prevendo",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "id": "corrupted",
+        "text": "Corrompido",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "quality",
-        "text": "Qualidade",
-        "option": {
-          "options": []
-        }
+        "id": "twice_corrupted",
+        "text": "Corrompido Duas Vezes",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      },
+      {
+        "id": "mirrored",
+        "text": "Espelhado",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      },
+      {
+        "id": "split",
+        "text": "Dividir",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
         "id": "crafted",
         "text": "Refinado",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "stack_size",
-        "text": "Tamanho do Agrupamento",
-        "option": {
-          "options": []
-        }
+        "id": "veiled",
+        "text": "Oculto",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
-        "id": "scourge_tier",
-        "text": "Tier do Castigo",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "unidentified_tier",
-        "text": "Tier n\u00E3o Identificado",
-        "option": {
-          "options": []
-        }
-      },
-      {
-        "id": "corpse_type",
-        "text": "Tipo do Cad\u00E1ver",
-        "option": {
-          "options": [
-            {
-              "id": "eldritch",
-              "text": "Ancestral"
-            },
-            {
-              "id": "beast",
-              "text": "Bestial"
-            },
-            {
-              "id": "construct",
-              "text": "Construto"
-            },
-            {
-              "id": "demon",
-              "text": "Demon\u00EDaco"
-            },
-            {
-              "id": "humanoid",
-              "text": "Human\u00F3ide"
-            },
-            {
-              "id": "undead",
-              "text": "Morto-vivo"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            }
-          ]
-        }
-      },
-      {
-        "id": "foil_variation",
-        "text": "Varia\u00E7ao Laminada",
-        "option": {
-          "options": [
-            {
-              "id": "1",
-              "text": "Ametista"
-            },
-            {
-              "id": "12",
-              "text": "Ametista Celestial"
-            },
-            {
-              "id": "0",
-              "text": "Arco-\u00EDris (Padr\u00E3o)"
-            },
-            {
-              "id": "6",
-              "text": "Aureate"
-            },
-            {
-              "id": "4",
-              "text": "Cobalto"
-            },
-            {
-              "id": "9",
-              "text": "Esperalda Celestial"
-            },
-            {
-              "id": "none",
-              "text": "Nenhum"
-            },
-            {
-              "id": "5",
-              "text": "Por do Sol"
-            },
-            {
-              "id": "11",
-              "text": "P\u00E9rola Celestial"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "celestial",
-              "text": "Qualquer Varia\u00E7\u00E3o Celestial"
-            },
-            {
-              "id": "voidborn",
-              "text": "Qualquer Vari\u00E1vel Nascida do V\u00E1cuo"
-            },
-            {
-              "id": "7",
-              "text": "Quartzo Celestial"
-            },
-            {
-              "id": "3",
-              "text": "Rubi"
-            },
-            {
-              "id": "8",
-              "text": "Rubi Celestial"
-            },
-            {
-              "id": "2",
-              "text": "Verdejante"
-            },
-            {
-              "id": "10",
-              "text": "\u00C1ureo Celestial"
-            }
-          ]
-        }
+        "id": "foreseeing",
+        "text": "Prevendo",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
       },
       {
         "id": "vestigial",
         "text": "Vestigial",
-        "option": {
-          "options": [
-            {
-              "id": "false",
-              "text": "N\u00E3o"
-            },
-            {
-              "id": "",
-              "text": "Qualquer"
-            },
-            {
-              "id": "true",
-              "text": "Sim"
-            }
-          ]
-        }
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      },
+      {
+        "id": "memory_level",
+        "text": "Fios de Mem\u00F3ria"
+      },
+      {
+        "id": "intangibility",
+        "text": "Intangibilidade"
+      },
+      {
+        "id": "stored_experience",
+        "text": "Experi\u00EAncia Armazenada"
+      },
+      {
+        "id": "stack_size",
+        "text": "Tamanho do Agrupamento"
+      },
+      {
+        "id": "alternate_art",
+        "text": "Arte Alternativa",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      },
+      {
+        "id": "foil_variation",
+        "text": "Varia\u00E7ao Laminada",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "none",
+            "text": "Nenhum"
+          },
+          {
+            "id": "0",
+            "text": "Arco-\u00EDris (Padr\u00E3o)"
+          },
+          {
+            "id": "voidborn",
+            "text": "Qualquer Vari\u00E1vel Nascida do V\u00E1cuo"
+          },
+          {
+            "id": "1",
+            "text": "Ametista"
+          },
+          {
+            "id": "2",
+            "text": "Verdejante"
+          },
+          {
+            "id": "3",
+            "text": "Rubi"
+          },
+          {
+            "id": "4",
+            "text": "Cobalto"
+          },
+          {
+            "id": "5",
+            "text": "Por do Sol"
+          },
+          {
+            "id": "6",
+            "text": "Aureate"
+          },
+          {
+            "id": "celestial",
+            "text": "Qualquer Varia\u00E7\u00E3o Celestial"
+          },
+          {
+            "id": "7",
+            "text": "Quartzo Celestial"
+          },
+          {
+            "id": "8",
+            "text": "Rubi Celestial"
+          },
+          {
+            "id": "9",
+            "text": "Esperalda Celestial"
+          },
+          {
+            "id": "10",
+            "text": "\u00C1ureo Celestial"
+          },
+          {
+            "id": "11",
+            "text": "P\u00E9rola Celestial"
+          },
+          {
+            "id": "12",
+            "text": "Ametista Celestial"
+          }
+        ]
+      },
+      {
+        "id": "corpse_type",
+        "text": "Tipo do Cad\u00E1ver",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "eldritch",
+            "text": "Ancestral"
+          },
+          {
+            "id": "demon",
+            "text": "Demon\u00EDaco"
+          },
+          {
+            "id": "construct",
+            "text": "Construto"
+          },
+          {
+            "id": "undead",
+            "text": "Morto-vivo"
+          },
+          {
+            "id": "beast",
+            "text": "Bestial"
+          },
+          {
+            "id": "humanoid",
+            "text": "Human\u00F3ide"
+          }
+        ]
+      },
+      {
+        "id": "scourge_tier",
+        "text": "Tier do Castigo"
+      },
+      {
+        "id": "crucible_item",
+        "text": "Item do Crisol",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      },
+      {
+        "id": "mutated",
+        "text": "Natimpuro",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          },
+          {
+            "id": "false",
+            "text": "N\u00E3o"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trade_filters",
+    "title": "Filtro de Troca",
+    "filters": [
+      {
+        "id": "account",
+        "text": "Conta do Vendedor"
+      },
+      {
+        "id": "collapse",
+        "text": "Fechar Listagens por Conta",
+        "options": [
+          {
+            "id": "",
+            "text": "N\u00E3o"
+          },
+          {
+            "id": "true",
+            "text": "Sim"
+          }
+        ]
+      },
+      {
+        "id": "indexed",
+        "text": "Listado",
+        "options": [
+          {
+            "id": "",
+            "text": "Qualquer Hora"
+          },
+          {
+            "id": "1hour",
+            "text": "At\u00E9 uma Hora Atr\u00E1s"
+          },
+          {
+            "id": "3hours",
+            "text": "At\u00E9 3 Horas Atr\u00E1s"
+          },
+          {
+            "id": "12hours",
+            "text": "At\u00E9 12 Horas Atr\u00E1s"
+          },
+          {
+            "id": "1day",
+            "text": "At\u00E9 um Dia Atr\u00E1s"
+          },
+          {
+            "id": "3days",
+            "text": "At\u00E9 3 Dias Atr\u00E1s"
+          },
+          {
+            "id": "1week",
+            "text": "At\u00E9 uma Semana Atr\u00E1s"
+          },
+          {
+            "id": "2weeks",
+            "text": "At\u00E9 2 Semanas Atr\u00E1s"
+          },
+          {
+            "id": "1month",
+            "text": "At\u00E9 1 M\u00EAs Atr\u00E1s"
+          },
+          {
+            "id": "2months",
+            "text": "At\u00E9 2 Meses Atr\u00E1s"
+          }
+        ]
+      },
+      {
+        "id": "sale_type",
+        "text": "Tipo de Venda",
+        "options": [
+          {
+            "id": "any",
+            "text": "Qualquer"
+          },
+          {
+            "id": "",
+            "text": "Compra ou Pre\u00E7o Fixo"
+          },
+          {
+            "id": "priced_with_info",
+            "text": "Pre\u00E7o com Nota:"
+          },
+          {
+            "id": "unpriced",
+            "text": "Pre\u00E7o N\u00E3o Listado"
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "text": "Taxa de Ouro"
+      },
+      {
+        "id": "price",
+        "text": "Pre\u00E7o de Compra",
+        "options": [
+          {
+            "id": "",
+            "text": "Equivalente a Orbe do Caos"
+          },
+          {
+            "id": "chaos_divine",
+            "text": "Orbes do Caos ou Divinos"
+          },
+          {
+            "id": "chaos",
+            "text": "Orbe do Caos"
+          },
+          {
+            "id": "exalted",
+            "text": "Orbe Exaltado"
+          },
+          {
+            "id": "divine",
+            "text": "Orbe Divino"
+          },
+          {
+            "id": "mirror",
+            "text": "Espelho de Kalandra"
+          },
+          {
+            "id": "blessed",
+            "text": "Orbe Aben\u00E7oado"
+          },
+          {
+            "id": "chrome",
+            "text": "Orbe Crom\u00E1tico"
+          },
+          {
+            "id": "gcp",
+            "text": "Prisma do Lapid\u00E1rio"
+          },
+          {
+            "id": "jewellers",
+            "text": "Orbe do Joalheiro"
+          },
+          {
+            "id": "scour",
+            "text": "Orbe do Expurgo"
+          },
+          {
+            "id": "regret",
+            "text": "Orbe do Arrependimento"
+          },
+          {
+            "id": "fusing",
+            "text": "Orbe da Fus\u00E3o"
+          },
+          {
+            "id": "chance",
+            "text": "Orbe da Chance"
+          },
+          {
+            "id": "alt",
+            "text": "Orbe de Altera\u00E7\u00E3o"
+          },
+          {
+            "id": "alch",
+            "text": "Orbe da Alquimia"
+          },
+          {
+            "id": "regal",
+            "text": "Orbe Real"
+          },
+          {
+            "id": "vaal",
+            "text": "Orbe Vaal"
+          }
+        ]
       }
     ]
   }

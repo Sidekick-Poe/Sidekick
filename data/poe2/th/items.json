@@ -62071,7 +62071,7 @@
       }
     ],
     "namePattern": "^Brain\\ Rattler$",
-    "typePattern": "(?\u003C!\\p{L})Studded\\ Greatclub|Runeforged\\ Studded\\ Greatclub|Runemastered\\ Studded\\ Greatclub(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Studded\\ Greatclub|Runemastered\\ Studded\\ Greatclub|Runeforged\\ Studded\\ Greatclub(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -65152,7 +65152,7 @@
       "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6a"
     ],
     "ninjaExchange": [],
-    "name": "Guiding Palm",
+    "name": "Guiding Palm of the Heart",
     "image": "Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmFire.png",
     "tradeItems": [
       {
@@ -65642,15 +65642,15 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2"
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4"
     ],
     "ninjaExchange": [],
-    "name": "Hook Axe",
+    "name": "Skinning Knife",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Hook Axe",
+        "text": "INCOMPLETE Skinning Knife",
         "name": "INCOMPLETE",
-        "type": "Hook Axe",
+        "type": "Skinning Knife",
         "cat": "weapon"
       }
     ],
@@ -65674,15 +65674,63 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2"
     ],
     "ninjaExchange": [],
-    "name": "Splitting Greataxe",
+    "name": "Light Halberd",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Splitting Greataxe",
+        "text": "INCOMPLETE Light Halberd",
         "name": "INCOMPLETE",
-        "type": "Splitting Greataxe",
+        "type": "Light Halberd",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4"
+    ],
+    "ninjaExchange": [],
+    "name": "Broad Greatsword",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Broad Greatsword",
+        "name": "INCOMPLETE",
+        "type": "Broad Greatsword",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2"
+    ],
+    "ninjaExchange": [],
+    "name": "Chain Flail",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Chain Flail",
+        "name": "INCOMPLETE",
+        "type": "Chain Flail",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2"
+    ],
+    "ninjaExchange": [],
+    "name": "Hook Axe",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Hook Axe",
+        "name": "INCOMPLETE",
+        "type": "Hook Axe",
         "cat": "weapon"
       }
     ],
@@ -65706,6 +65754,22 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5"
+    ],
+    "ninjaExchange": [],
+    "name": "Rippled Greatsword",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Rippled Greatsword",
+        "name": "INCOMPLETE",
+        "type": "Rippled Greatsword",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
     ],
     "ninjaExchange": [],
@@ -65715,6 +65779,22 @@
         "text": "INCOMPLETE Simple Dagger",
         "name": "INCOMPLETE",
         "type": "Simple Dagger",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
+    ],
+    "ninjaExchange": [],
+    "name": "Broadsword",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Broadsword",
+        "name": "INCOMPLETE",
+        "type": "Broadsword",
         "cat": "weapon"
       }
     ],
@@ -65754,63 +65834,15 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4"
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3"
     ],
     "ninjaExchange": [],
-    "name": "Skinning Knife",
+    "name": "Bearded Axe",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Skinning Knife",
+        "text": "INCOMPLETE Bearded Axe",
         "name": "INCOMPLETE",
-        "type": "Skinning Knife",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
-    ],
-    "ninjaExchange": [],
-    "name": "Broadsword",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Broadsword",
-        "name": "INCOMPLETE",
-        "type": "Broadsword",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2"
-    ],
-    "ninjaExchange": [],
-    "name": "Light Halberd",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Light Halberd",
-        "name": "INCOMPLETE",
-        "type": "Light Halberd",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3"
-    ],
-    "ninjaExchange": [],
-    "name": "Executioner Greataxe",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Executioner Greataxe",
-        "name": "INCOMPLETE",
-        "type": "Executioner Greataxe",
+        "type": "Bearded Axe",
         "cat": "weapon"
       }
     ],
@@ -65834,15 +65866,15 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2"
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5"
     ],
     "ninjaExchange": [],
-    "name": "Chain Flail",
+    "name": "Moon Dagger",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Chain Flail",
+        "text": "INCOMPLETE Moon Dagger",
         "name": "INCOMPLETE",
-        "type": "Chain Flail",
+        "type": "Moon Dagger",
         "cat": "weapon"
       }
     ],
@@ -65866,15 +65898,15 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1"
     ],
     "ninjaExchange": [],
-    "name": "Bearded Axe",
+    "name": "Splitting Greataxe",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Bearded Axe",
+        "text": "INCOMPLETE Splitting Greataxe",
         "name": "INCOMPLETE",
-        "type": "Bearded Axe",
+        "type": "Splitting Greataxe",
         "cat": "weapon"
       }
     ],
@@ -65882,47 +65914,15 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3"
     ],
     "ninjaExchange": [],
-    "name": "Broad Greatsword",
+    "name": "Executioner Greataxe",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Broad Greatsword",
+        "text": "INCOMPLETE Executioner Greataxe",
         "name": "INCOMPLETE",
-        "type": "Broad Greatsword",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5"
-    ],
-    "ninjaExchange": [],
-    "name": "Rippled Greatsword",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Rippled Greatsword",
-        "name": "INCOMPLETE",
-        "type": "Rippled Greatsword",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5"
-    ],
-    "ninjaExchange": [],
-    "name": "Moon Dagger",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Moon Dagger",
-        "name": "INCOMPLETE",
-        "type": "Moon Dagger",
+        "type": "Executioner Greataxe",
         "cat": "weapon"
       }
     ],
@@ -68397,7 +68397,7 @@
       }
     ],
     "namePattern": "^Rampart\\ Raptor$",
-    "typePattern": "(?\u003C!\\p{L})Tense\\ Crossbow|Runeforged\\ Tense\\ Crossbow|Runemastered\\ Tense\\ Crossbow(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Tense\\ Crossbow|Runemastered\\ Tense\\ Crossbow|Runeforged\\ Tense\\ Crossbow(?!\\p{L})"
   },
   {
     "uniqueIds": [

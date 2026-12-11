@@ -10404,12 +10404,12 @@
     "text": "O item tem um valor melhor nos vendedores"
   },
   {
-    "id": "delve.delve_corrupt_essence",
-    "text": "Possui um mod Corr\u00FApto de Ess\u00EAncia"
-  },
-  {
     "id": "delve.delve_corrupted_implicit",
     "text": "Corrompido\nTem um modificador impl\u00EDcito Corrompido"
+  },
+  {
+    "id": "delve.delve_corrupt_essence",
+    "text": "Possui um mod Corr\u00FApto de Ess\u00EAncia"
   },
   {
     "id": "delve.delve_duplicate",
@@ -20816,12 +20816,20 @@
     "text": "Golpe Vulc\u00E2nico dispara um Proj\u00E9til adicional"
   },
   {
+    "id": "explicit.delirium_reward_abyss",
+    "text": "Tipo de recompensa do Del\u00EDrio: Itens Abissais"
+  },
+  {
     "id": "explicit.delirium_reward_armour",
     "text": "Tipo de recompensa do Del\u00EDrio: Armaduras"
   },
   {
     "id": "explicit.delirium_reward_blight",
     "text": "Tipo de recompensa do Del\u00EDrio: Itens Blight"
+  },
+  {
+    "id": "explicit.delirium_reward_breach",
+    "text": "Tipo de recompensa do Del\u00EDrio: Itens da Fenda"
   },
   {
     "id": "explicit.delirium_reward_currency",
@@ -20842,6 +20850,10 @@
   {
     "id": "explicit.delirium_reward_gems",
     "text": "Tipo de recompensa do Del\u00EDrio: Gemas"
+  },
+  {
+    "id": "explicit.delirium_reward_labyrinth",
+    "text": "Tipo de recompensa do Del\u00EDrio: Itens do Labirinto"
   },
   {
     "id": "explicit.delirium_reward_maps",
@@ -21004,6 +21016,10 @@
     "text": "Gemas encaixadas recebem refor\u00E7o de Dano de Fogo Adicionado (Refor\u00E7o) de n\u00EDvel #"
   },
   {
+    "id": "explicit.effect_1578227718",
+    "text": "Gemas encaixadas recebem refor\u00E7o de Exterminar os Fracos (Refor\u00E7o) de n\u00EDvel #"
+  },
+  {
     "id": "explicit.effect_1602381821",
     "text": "Gemas encaixadas recebem refor\u00E7o de Combate Corpo a Corpo (Refor\u00E7o) de n\u00EDvel #"
   },
@@ -21134,6 +21150,10 @@
   {
     "id": "explicit.effect_2014162730",
     "text": "Concede C\u00F3lera de n\u00EDvel #"
+  },
+  {
+    "id": "explicit.effect_2031996092",
+    "text": "Gemas encaixadas recebem refor\u00E7o de Sentinela Divina (Refor\u00E7o) de n\u00EDvel #"
   },
   {
     "id": "explicit.effect_2052193809",
@@ -21462,6 +21482,10 @@
   {
     "id": "explicit.effect_3232631539",
     "text": "Gemas encaixadas recebem refor\u00E7o de Penetra\u00E7\u00E3o Elemental (Refor\u00E7o) de n\u00EDvel #"
+  },
+  {
+    "id": "explicit.effect_3251718963",
+    "text": "Gemas encaixadas recebem refor\u00E7o de Aniquila\u00E7\u00E3o (Refor\u00E7o) de n\u00EDvel #"
   },
   {
     "id": "explicit.effect_3257625635",
@@ -23797,7 +23821,7 @@
   },
   {
     "id": "explicit.pseudo_timeless_jewel_ahuana",
-    "text": "Banhado no sangue de # sacrificador em nome de Ahuana"
+    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl"
   },
   {
     "id": "explicit.pseudo_timeless_jewel_akoya",
@@ -30097,11 +30121,11 @@
   },
   {
     "id": "explicit.stat_1871805225",
-    "text": "\u002B#% Surpassing Chance for Remnants to have an additional Suffix Modifier"
+    "text": "\u002B#% de chance superior de os vest\u00EDgios terem 1 modificador de sufixo adicional"
   },
   {
     "id": "explicit.stat_1871805225",
-    "text": "\u002B#% Surpassing Chance for Remnants in your Maps to have an additional Suffix Modifier"
+    "text": "\u002B#% de chance superior de os vest\u00EDgios em seus mapas terem 1 modificador de sufixo adicional"
   },
   {
     "id": "explicit.stat_1871938116",
@@ -53108,6 +53132,10 @@
     "text": "Sua Chance de Acerto Cr\u00EDtico \u00E9 Sortuda enquanto Concentrado"
   },
   {
+    "id": "fractured.stat_1351682252",
+    "text": "Dano aumentado em #% por cada Armadilha e Mina ativa"
+  },
+  {
     "id": "fractured.stat_1352418057",
     "text": "#% de chance de Amaldi\u00E7oar Inimigos com Gema de Maldi\u00E7\u00E3o Feiti\u00E7o Encaixada ao Acertar"
   },
@@ -53882,6 +53910,10 @@
   {
     "id": "fractured.stat_1813544255",
     "text": "\u00C1rea \u00E9 habitada por homens-cabra"
+  },
+  {
+    "id": "fractured.stat_181387736",
+    "text": "# modificador de prefixo n\u00E3o pode ser alterado"
   },
   {
     "id": "fractured.stat_1818773442",
@@ -54998,6 +55030,14 @@
   {
     "id": "fractured.stat_2396755365",
     "text": "1 das Habilidades Passivas Adicionadas \u00E9 Banquete de Carne"
+  },
+  {
+    "id": "fractured.stat_2398157267",
+    "text": "\u00C1rea cont\u00E9m um Espelho do Del\u00EDrio"
+  },
+  {
+    "id": "fractured.stat_2398157267",
+    "text": "Seus mapas cont\u00EAm um Espelho do Del\u00EDrio"
   },
   {
     "id": "fractured.stat_2398198236",
@@ -58992,6 +59032,10 @@
     "text": "Adiciona de # a # de dano de fogo (Local)"
   },
   {
+    "id": "fractured.stat_70969043",
+    "text": "\u00C1rea cont\u00E9m uma Sentinela do Pandem\u00F4nio enterrada"
+  },
+  {
     "id": "fractured.stat_709768359",
     "text": "\u002B#% de Multiplicador de Dano F\u00EDsico com Habilidades de Ataque"
   },
@@ -60392,6 +60436,10 @@
     "text": "Concede Marca do Atirador de n\u00EDvel #"
   },
   {
+    "id": "implicit.effect_2959432267",
+    "text": "Concede Convocar Emiss\u00E1rio das Dire\u00E7\u00F5es"
+  },
+  {
     "id": "implicit.effect_3009566559",
     "text": "Gemas encaixadas recebem refor\u00E7o de Propaga\u00E7\u00E3o (Refor\u00E7o) de n\u00EDvel #"
   },
@@ -60538,6 +60586,10 @@
   {
     "id": "implicit.effect_626699959",
     "text": "Gemas encaixadas recebem refor\u00E7o de Conjurar ao Morrer (Refor\u00E7o) de n\u00EDvel #"
+  },
+  {
+    "id": "implicit.effect_668260863",
+    "text": "Concede Convocar Emiss\u00E1rio das Tempestades"
   },
   {
     "id": "implicit.effect_682681978",
@@ -62325,11 +62377,11 @@
   },
   {
     "id": "implicit.stat_1871805225",
-    "text": "\u002B#% Surpassing Chance for Remnants to have an additional Suffix Modifier"
+    "text": "\u002B#% de chance superior de os vest\u00EDgios terem 1 modificador de sufixo adicional"
   },
   {
     "id": "implicit.stat_1871805225",
-    "text": "\u002B#% Surpassing Chance for Remnants in your Maps to have an additional Suffix Modifier"
+    "text": "\u002B#% de chance superior de os vest\u00EDgios em seus mapas terem 1 modificador de sufixo adicional"
   },
   {
     "id": "implicit.stat_1873457881",
@@ -71121,7 +71173,7 @@
   },
   {
     "id": "pseudo.pseudo_map_conversion_scarab",
-    "text": "#% de chance dos Mapas derrubados serem convertidos para Escaravelhos"
+    "text": "#% chance for dropped Maps to convert to Threads"
   },
   {
     "id": "pseudo.pseudo_map_conversion_shaper_map",
@@ -71145,7 +71197,7 @@
   },
   {
     "id": "pseudo.pseudo_map_more_scarab_drops",
-    "text": "Mais Escaravelhos: #%"
+    "text": "More Threads: #%"
   },
   {
     "id": "pseudo.pseudo_map_quality_cards",
@@ -71165,7 +71217,7 @@
   },
   {
     "id": "pseudo.pseudo_map_quality_scarabs",
-    "text": "Qualidade (Escaravelhos): #%"
+    "text": "Quality (Threads): #%"
   },
   {
     "id": "pseudo.pseudo_number_of_affix_mods",
@@ -71371,12 +71423,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#1",
-    "text": "Possui Sal\u00E3o: Forja Omniteca (Tier 2)",
+    "text": "Has Room: Royal Forge (Tier 2)",
     "optionText": "Abrir Sal\u00E3o"
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#2",
-    "text": "Possui Sal\u00E3o: Forja Omniteca (Tier 2)",
+    "text": "Has Room: Royal Forge (Tier 2)",
     "optionText": "Fechar Sal\u00E3o"
   },
   {
@@ -71401,12 +71453,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#1",
-    "text": "Possui Sal\u00E3o: Planta do Reator Omniteca (Tier 2)",
+    "text": "Has Room: Grand Reactor (Tier 2)",
     "optionText": "Abrir Sal\u00E3o"
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#2",
-    "text": "Possui Sal\u00E3o: Planta do Reator Omniteca (Tier 2)",
+    "text": "Has Room: Grand Reactor (Tier 2)",
     "optionText": "Fechar Sal\u00E3o"
   },
   {
