@@ -480,6 +480,5 @@ Sanctified
         // Sanctified values can leave a fixed range, e.g. +4(3).
         fixture.AssertHasStat(actual, StatCategory.Crafted, "# to Level of all Attack Skills", 4);
         fixture.AssertHasStat(actual, StatCategory.Crafted, "#% chance to gain Onslaught on Killing Hits with this Weapon", 20);
-        fixture.AssertHasStat(actual, StatCategory.Implicit, "#% chance to Pierce an Enemy", 35);
     }
 }

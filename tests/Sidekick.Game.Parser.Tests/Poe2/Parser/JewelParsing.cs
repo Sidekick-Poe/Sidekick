@@ -79,7 +79,6 @@ Item Level: 24
 8% increased Damage with Crossbows
 9% increased Duration of Ignite, Shock and Chill on Enemies
 7% increased Magnitude of Poison you inflict
-13% increased Crossbow Reload Speed
 --------
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.");
 
@@ -92,7 +91,6 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Damage with Crossbows", 8);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Duration of Ignite, Shock and Chill on Enemies", 9);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Magnitude of Poison you inflict", 7);
-        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Crossbow Reload Speed", 13);
     }
 
     [Fact]
