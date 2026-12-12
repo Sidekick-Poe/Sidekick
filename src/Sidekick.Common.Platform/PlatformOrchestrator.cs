@@ -105,6 +105,7 @@ public static class PlatformOrchestrator
         }
         else if (OperatingSystem.IsLinux())
         {
+            services.TryAddSingleton<KWinFocusWatcher>();
             services.AddSidekickInitializableService<IProcessProvider, LinuxProcessProvider>();
             services.TryAddSingleton<LinuxProcessProvider>(serviceProvider =>
                 (LinuxProcessProvider)serviceProvider.GetRequiredService<IProcessProvider>());
