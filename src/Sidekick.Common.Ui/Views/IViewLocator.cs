@@ -17,6 +17,12 @@ public interface IViewLocator
     bool IsOpened(SidekickViewType type);
 
     /// <summary>
+    /// Check if a view has the keyboard focus
+    /// </summary>
+    /// <returns>true if the view is opened and focused. false otherwise</returns>
+    bool IsFocused(SidekickViewType type);
+
+    /// <summary>
     /// Opens a view of the specified type and navigates to the given URL.
     /// </summary>
     /// <param name="type">The type of view to open.</param>

@@ -21,6 +21,8 @@ public class WebViewLocator : IViewLocator
 
     public bool IsOpened(SidekickViewType type) => false;
 
+    public bool IsFocused(SidekickViewType type) => false;
+
     /// <summary>
     /// Does nothing, since the browser decides the size of the page.
     /// </summary>

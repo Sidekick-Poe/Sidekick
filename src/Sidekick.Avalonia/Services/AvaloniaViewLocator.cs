@@ -1,5 +1,6 @@
 using Sidekick.Avalonia.Controls;
 using Avalonia;
+using Avalonia.Controls;
 using Microsoft.AspNetCore.Components.Server;
 using Microsoft.Extensions.Options;
 using Sidekick.Common.Ui.Views;
@@ -26,6 +27,15 @@ public class AvaloniaViewLocator(
 
     private volatile bool isSplashVisible;
 
+    /// <summary>
+    /// Window focus, kept up to date on the UI thread for the same reason as the visibility.
+    /// </summary>
+    private volatile bool isStandardActive;
+
+    private volatile bool isOverlayActive;
+
+    private volatile bool isSplashActive;
+
     private Application GetApplication() => Application.Current ?? throw new Exception("Application is not initialized.");
 
     public void Open(SidekickViewType type, string url)
@@ -46,17 +56,17 @@ public class AvaloniaViewLocator(
             switch (type)
             {
                 case SidekickViewType.Overlay:
-                    OverlayWindow ??= Track(new OverlayWindow(), window => OverlayWindow = window, visible => isOverlayVisible = visible);
+                    OverlayWindow ??= Track(new OverlayWindow(), window => OverlayWindow = window, visible => isOverlayVisible = visible, active => isOverlayActive = active);
                     OverlayWindow.CancelRelease();
                     await OverlayWindow.OpenView(uri.ToString());
                     break;
                 case SidekickViewType.Splash:
-                    SplashWindow ??= Track(new SplashWindow(), window => SplashWindow = window, visible => isSplashVisible = visible);
+                    SplashWindow ??= Track(new SplashWindow(), window => SplashWindow = window, visible => isSplashVisible = visible, active => isSplashActive = active);
                     SplashWindow.CancelRelease();
                     await SplashWindow.OpenView(uri.ToString());
                     break;
                 default:
-                    StandardWindow ??= Track(new StandardWindow(), window => StandardWindow = window, visible => isStandardVisible = visible);
+                    StandardWindow ??= Track(new StandardWindow(), window => StandardWindow = window, visible => isStandardVisible = visible, active => isStandardActive = active);
                     StandardWindow.CancelRelease();
                     await StandardWindow.OpenView(uri.ToString());
                     break;
@@ -65,9 +75,9 @@ public class AvaloniaViewLocator(
     }
 
     /// <summary>
-    /// Follows the window's visibility, and forgets the window once it is released, so that the next open creates a new one.
+    /// Follows the window's visibility and focus, and forgets the window once it is released, so that the next open creates a new one.
     /// </summary>
-    private TWindow Track<TWindow>(TWindow window, Action<TWindow?> setWindow, Action<bool> setVisible)
+    private TWindow Track<TWindow>(TWindow window, Action<TWindow?> setWindow, Action<bool> setVisible, Action<bool> setActive)
         where TWindow : BaseWindow
     {
         window.PropertyChanged += (_, e) =>
@@ -76,10 +86,15 @@ public class AvaloniaViewLocator(
             {
                 setVisible(window.IsVisible);
             }
+            else if (e.Property == WindowBase.IsActiveProperty)
+            {
+                setActive(window.IsActive);
+            }
         };
         window.Closed += (_, _) =>
         {
             setVisible(false);
+            setActive(false);
             setWindow(null);
             ScheduleMemoryTrim();
         };
@@ -152,6 +167,16 @@ public class AvaloniaViewLocator(
             SidekickViewType.Overlay => isOverlayVisible,
             SidekickViewType.Splash => isSplashVisible,
             _ => isStandardVisible,
+        };
+    }
+
+    public bool IsFocused(SidekickViewType type)
+    {
+        return type switch
+        {
+            SidekickViewType.Overlay => isOverlayVisible && isOverlayActive,
+            SidekickViewType.Splash => isSplashVisible && isSplashActive,
+            _ => isStandardVisible && isStandardActive,
         };
     }
 
