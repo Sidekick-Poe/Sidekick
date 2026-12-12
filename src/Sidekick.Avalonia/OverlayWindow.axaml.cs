@@ -3,6 +3,7 @@ using System.Text.Json;
 using Sidekick.Avalonia.Controls;
 using Sidekick.Common.Platform;
 using Sidekick.Common.Platform.Linux;
+using Sidekick.Common.Platform.Linux.Wayland;
 using Sidekick.Common.Platform.Linux.X11;
 using Sidekick.Common.Settings;
 
@@ -15,10 +16,16 @@ public partial class OverlayWindow : BaseWindow
 
     private readonly IInputProvider inputProvider;
 
+    /// <summary>
+    /// Set while the overlay is an on-screen display, see <see cref="StackAboveGame"/>.
+    /// </summary>
+    private bool isOnScreenDisplay;
+
     public OverlayWindow():base(HEIGHT, WIDTH, "OverlayWindow")
     {
         InitializeComponent();
         Deactivated += OverlayWindow_Deactivated;
+        Activated += OverlayWindow_Activated;
 
         inputProvider = ServiceProvider.GetRequiredService<IInputProvider>();
         inputProvider.OnMouseDown += InputProvider_OnMouseDown;
@@ -37,19 +44,23 @@ public partial class OverlayWindow : BaseWindow
     {
         await Dispatcher.InvokeAsync(async () =>
         {
+            if (IsVisible && OperatingSystem.IsLinux() && IsBehindWaylandGame())
+            {
+                // KWin only picks the stacking layer when a window is shown, so the overlay is shown again as an
+                // on-screen display. The window manager places a shown window again, so the position is kept.
+                var position = Position;
+                Hide();
+                ShowAboveGame();
+                Position = position;
+            }
+
             if (IsVisible)
             {
                 _ = WebView.InvokeScript($"sidekick.app.navigationManager.navigateTo({JsonSerializer.Serialize(url)});");
             }
             else
             {
-                if (OperatingSystem.IsLinux())
-                {
-                    StackAboveGame();
-                }
-
-                ShowActivated = false;
-                Show();
+                ShowAboveGame();
                 WebView.Navigate(new Uri(url));
             }
 
@@ -59,19 +70,74 @@ public partial class OverlayWindow : BaseWindow
 
     /// <summary>
     /// The overlay opens without focus, and KDE keeps a focused fullscreen game above it unless the overlay is one of
-    /// the game's dialogs. While the game doesn't have focus, the mark is removed.
+    /// the game's dialogs. A game in Proton's Wayland mode has no X11 window to be a dialog of, so the overlay becomes an
+    /// on-screen display instead.
     /// </summary>
     [SupportedOSPlatform(PlatformNames.Linux)]
     private void StackAboveGame()
     {
-        var handle = TryGetPlatformHandle();
-        if (handle?.HandleDescriptor != "XID")
+        var window = GetX11Window();
+        if (window == 0)
         {
             return;
         }
 
-        var gameWindow = ServiceProvider.GetRequiredService<LinuxProcessProvider>().GameWindow;
-        ServiceProvider.GetRequiredService<X11Connection>().SetTransientFor(handle.Handle, gameWindow);
+        var processProvider = ServiceProvider.GetRequiredService<LinuxProcessProvider>();
+        var x11 = ServiceProvider.GetRequiredService<X11Connection>();
+        x11.SetTransientFor(window, processProvider.GameWindow);
+
+        isOnScreenDisplay = processProvider.IsWaylandGameInFocus;
+        x11.SetOnScreenDisplay(window, isOnScreenDisplay);
+    }
+
+    /// <summary>
+    /// Clicking the overlay focuses it, so the game no longer stays above it. It then becomes a normal window again, which
+    /// the user can move and resize.
+    /// </summary>
+    private void OverlayWindow_Activated(object? sender, EventArgs e)
+    {
+        if (!OperatingSystem.IsLinux() || !isOnScreenDisplay)
+        {
+            return;
+        }
+
+        isOnScreenDisplay = false;
+        var window = GetX11Window();
+        if (window != 0)
+        {
+            ServiceProvider.GetRequiredService<X11Connection>().SetOnScreenDisplay(window, false);
+        }
+    }
+
+    /// <summary>
+    /// Shows the overlay without taking the focus from the game.
+    /// </summary>
+    private void ShowAboveGame()
+    {
+        if (OperatingSystem.IsLinux())
+        {
+            StackAboveGame();
+        }
+
+        ShowActivated = false;
+        Show();
+    }
+
+    /// <summary>
+    /// After the overlay was clicked, it is a normal window, which a focused fullscreen game covers once it gets the
+    /// focus back.
+    /// </summary>
+    [SupportedOSPlatform(PlatformNames.Linux)]
+    private bool IsBehindWaylandGame()
+    {
+        return !isOnScreenDisplay && ServiceProvider.GetRequiredService<LinuxProcessProvider>().IsWaylandGameInFocus;
+    }
+
+    [SupportedOSPlatform(PlatformNames.Linux)]
+    private nint GetX11Window()
+    {
+        var handle = TryGetPlatformHandle();
+        return handle?.HandleDescriptor == "XID" ? handle.Handle : 0;
     }
 
     protected override void OnClosed(EventArgs e)
@@ -102,7 +168,14 @@ public partial class OverlayWindow : BaseWindow
     {
         Dispatcher.Post(() =>
         {
-            if (!IsVisible || ContainsScreenPoint(x, y))
+            if (!IsVisible)
+            {
+                return;
+            }
+
+            // On Wayland, the global hook has no mouse position and reports clicks at 0, 0.
+            var isInside = OperatingSystem.IsLinux() && WaylandSession.IsActive && x == 0 && y == 0 ? IsPointerOver : ContainsScreenPoint(x, y);
+            if (isInside)
             {
                 return;
             }

@@ -36,6 +36,13 @@ internal static class Xlib
     public const int GrabModeSync = 0;
     public const int GrabModeAsync = 1;
 
+    public const int PropModeReplace = 0;
+
+    /// <summary>
+    /// The predefined ATOM type (XA_ATOM).
+    /// </summary>
+    public const nint XaAtom = 4;
+
     public const int AsyncPointer = 0;
     public const int ReplayPointer = 2;
     public const int AsyncKeyboard = 3;
@@ -86,6 +93,9 @@ internal static class Xlib
 
     [DllImport(LibX11)]
     public static extern int XDeleteProperty(nint display, nint window, nint property);
+
+    [DllImport(LibX11)]
+    public static extern int XChangeProperty(nint display, nint window, nint property, nint type, int format, int mode, nint[] data, int elementCount);
 
     [DllImport(LibX11)]
     public static extern byte XKeysymToKeycode(nint display, nint keysym);

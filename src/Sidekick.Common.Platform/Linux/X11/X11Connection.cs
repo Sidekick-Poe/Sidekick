@@ -68,6 +68,10 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
 
     private nint netWmNameAtom;
 
+    private nint windowTypeAtom;
+
+    private nint[] onScreenDisplayTypes = [];
+
     private Thread? thread;
 
     private volatile bool disposed;
@@ -148,6 +152,14 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
             activeWindowAtom = Xlib.XInternAtom(display, "_NET_ACTIVE_WINDOW", false);
             pidAtom = Xlib.XInternAtom(display, "_NET_WM_PID", false);
             netWmNameAtom = Xlib.XInternAtom(display, "_NET_WM_NAME", false);
+            windowTypeAtom = Xlib.XInternAtom(display, "_NET_WM_WINDOW_TYPE", false);
+
+            // The normal type follows as the fallback for window managers without on-screen displays.
+            onScreenDisplayTypes =
+            [
+                Xlib.XInternAtom(display, "_KDE_NET_WM_WINDOW_TYPE_ON_SCREEN_DISPLAY", false),
+                Xlib.XInternAtom(display, "_NET_WM_WINDOW_TYPE_NORMAL", false),
+            ];
             Xlib.XSelectInput(display, root, (nint)Xlib.PropertyChangeMask);
             ActiveWindow = ReadWindowProperty(root, activeWindowAtom);
             Xlib.XSync(display, false);
@@ -242,6 +254,33 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
             else
             {
                 Xlib.XDeleteProperty(display, window, Xlib.WmTransientForAtom);
+            }
+
+            Xlib.XSync(display, false);
+        }
+    }
+
+    /// <summary>
+    /// Marks a window as an on-screen display, or removes the mark. KDE keeps on-screen displays above a focused
+    /// fullscreen window without giving them the focus, but doesn't let the user move or resize them. KWin also applies
+    /// the change to a window that is already shown.
+    /// </summary>
+    public void SetOnScreenDisplay(nint window, bool onScreenDisplay)
+    {
+        lock (sync)
+        {
+            if (display == 0)
+            {
+                return;
+            }
+
+            if (onScreenDisplay)
+            {
+                Xlib.XChangeProperty(display, window, windowTypeAtom, Xlib.XaAtom, 32, Xlib.PropModeReplace, onScreenDisplayTypes, onScreenDisplayTypes.Length);
+            }
+            else
+            {
+                Xlib.XDeleteProperty(display, window, windowTypeAtom);
             }
 
             Xlib.XSync(display, false);
