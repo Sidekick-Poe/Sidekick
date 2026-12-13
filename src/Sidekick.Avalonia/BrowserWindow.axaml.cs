@@ -1,8 +1,12 @@
 using System.Net;
+using System.Runtime.Versioning;
 using Avalonia.Controls;
+using Avalonia.Platform;
 using Avalonia.Threading;
 using Sidekick.Avalonia.Controls;
 using Sidekick.Common.Dialogs;
+using Sidekick.Common.Platform;
+using Sidekick.Common.Platform.Linux.WebKit;
 
 namespace Sidekick.Avalonia;
 
@@ -137,6 +141,11 @@ public partial class BrowserWindow : BaseWindow
     {
         var cookieDictionary = new Dictionary<string, string>();
         var cookieManager = WebView.TryGetCookieManager();
+        if (cookieManager == null && PlatformOrchestrator.IsLinux)
+        {
+            return await GetWebKitGtkCookies() ?? cookieDictionary;
+        }
+
         if (cookieManager != null)
         {
             var cookies = await cookieManager.GetCookiesAsync();
@@ -148,6 +157,28 @@ public partial class BrowserWindow : BaseWindow
         }
 
         return cookieDictionary;
+    }
+
+    /// <summary>
+    /// Avalonia's web view has no cookie manager with WebKitGTK, so the cookies are read from WebKitGTK itself.
+    /// </summary>
+    [SupportedOSPlatform(PlatformNames.Linux)]
+    private async Task<Dictionary<string, string>?> GetWebKitGtkCookies()
+    {
+        if (!WebKitGtkCookies.IsAvailable || WebView.TryGetPlatformHandle() is not IGtkWebViewPlatformHandle handle || WebView.Source == null)
+        {
+            return null;
+        }
+
+        try
+        {
+            return await WebKitGtkCookies.GetAsync(() => handle.WebKitWebView, WebView.Source.ToString()).WaitAsync(TimeSpan.FromSeconds(5));
+        }
+        catch (Exception ex)
+        {
+            logger.LogError(ex, "[BrowserWindow] Error getting the cookies from WebKitGTK.");
+            return null;
+        }
     }
 
     private async Task<(bool IsJson, string Content)> GetPageJson()
