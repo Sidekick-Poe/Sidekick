@@ -394,6 +394,6 @@ Right click this item then left click a rare map item to apply it.
         Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Originator's Exalted Orb", actual.TradeItem?.Type);
-        actual.AssertHasNinjaExchange("vivid-vulture");
+        actual.AssertHasNinjaExchange("originators-exalted-orb");
     }
 }
