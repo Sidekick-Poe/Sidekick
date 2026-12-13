@@ -3,7 +3,8 @@
 
 <div class="relative py-0 px-1.75 @BackgroundClass @(Game == GameType.Poe1 ? "" : "poe2")">
     <div class="absolute inset-y-0 flex items-center left-0.5">
-        <ItemInfluencesComponent Influences="Influences"/>
+        <ItemInfluencesComponent Influences="Influences"
+                                 Side="@(SingleLine ? null : ItemInfluencesComponent.SymbolSide.Left)"/>
     </div>
     @if (SingleLine)
     {
@@ -35,7 +36,8 @@
         }
 
         <div class="absolute inset-y-0 flex items-center right-0.5">
-            <ItemInfluencesComponent Influences="Influences"/>
+            <ItemInfluencesComponent Influences="Influences"
+                                     Side="ItemInfluencesComponent.SymbolSide.Right"/>
         </div>
     }
 </div>
