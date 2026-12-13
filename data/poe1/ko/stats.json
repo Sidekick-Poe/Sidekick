@@ -4084,60 +4084,10 @@
     "pattern": "^8%\uC758\\ \uD655\uB960\uB85C\\ \uC8FC\uBB38\\ \uD53C\uD574\uB97C\\ \uB9C9\uC544\uB0C4\\n\uD53C\uACA9\uC744\\ \uB9C9\uC544\uB0BC\\ \uC2DC\\ \uD53C\uD574\uC758\\ 10%\uB97C\\ \uBC1B\uC74C$"
   },
   {
-    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.pseudo_timeless_jewel_ahuana"
-    ],
-    "pattern": "^Bathed\\ in\\ the\\ blood\\ of\\ ([-0-9,.]\u002B)\\ sacrificed\\ in\\ the\\ name\\ of\\ Mazcotl$"
-  },
-  {
-    "text": "Has Room: Cradle of Creation",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_queens_chambers_1#1",
-      "pseudo.pseudo_temple_queens_chambers_2#1",
-      "pseudo.pseudo_temple_queens_chambers_3#1"
-    ],
-    "pattern": "^Cradle\\ of\\ Creation(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Grand Reactor",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_lightning_2#1"
-    ],
-    "pattern": "^Grand\\ Reactor(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Royal Forge",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_fire_2#1"
-    ],
-    "pattern": "^Royal\\ Forge(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "More Threads: #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_more_scarab_drops"
-    ],
-    "pattern": "^More\\ Threads:\\ ([-0-9,.]\u002B)%$"
-  },
-  {
     "text": "NPC\uC640 \uC544\uC774\uD15C \uB9E4\uB9E4 \uBD88\uAC00",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^NPC\uC640\\ \uC544\uC774\uD15C\\ \uB9E4\uB9E4\\ \uBD88\uAC00$"
-  },
-  {
-    "text": "Quality : #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_quality_scarabs"
-    ],
-    "pattern": "^Quality\\ :\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "\u002B#% Surpassing Chance for Remnants in your Maps to have an additional Suffix Modifier",
@@ -4147,15 +4097,6 @@
       "implicit.stat_1871805225"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ Surpassing\\ Chance\\ for\\ Remnants\\ in\\ your\\ Maps\\ to\\ have\\ an\\ additional\\ Suffix\\ Modifier$"
-  },
-  {
-    "text": "\u002B#% Surpassing Chance for Remnants to have an additional Suffix Modifier",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1871805225",
-      "implicit.stat_1871805225"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ Surpassing\\ Chance\\ for\\ Remnants\\ to\\ have\\ an\\ additional\\ Suffix\\ Modifier$"
   },
   {
     "text": "\uC544\uB4DC\uB808\uB0A0\uB9B0",
@@ -5073,33 +5014,25 @@
   {
     "text": "\uC544\uC774\uD15C \uC218\uB7C9 \uC18D\uC131 \uBD80\uC5EC\uAC00 \uC778\uCE74\uC6B4\uD130\uC5D0\uC11C \uB5A8\uC5B4\uC9C0\uB294 \uBCF4\uC0C1\uC758 \uAC1C\uC218\uC5D0 \uD574\uB2F9 \uC218\uCE58\uC758 #%\uB9CC\uD07C \uC801\uC6A9",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^\uC544\uC774\uD15C\\ \uC218\uB7C9\\ \uC18D\uC131\\ \uBD80\uC5EC\uAC00\\ \uC778\uCE74\uC6B4\uD130\uC5D0\uC11C\\ \uB5A8\uC5B4\uC9C0\uB294\\ \uBCF4\uC0C1\uC758\\ \uAC1C\uC218\uC5D0\\ \uD574\uB2F9\\ \uC218\uCE58\uC758\\ ([-0-9,.]\u002B)%\uB9CC\uD07C\\ \uC801\uC6A9$"
   },
   {
     "text": "\uC544\uC774\uD15C \uC218\uB7C9 \uC18D\uC131 \uBD80\uC5EC\uAC00 \uC778\uCE74\uC6B4\uD130\uC5D0\uC11C \uB5A8\uC5B4\uC9C0\uB294 \uBCF4\uC0C1\uC758 \uAC1C\uC218\uC5D0\uB3C4 \uC801\uC6A9",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^\uC544\uC774\uD15C\\ \uC218\uB7C9\\ \uC18D\uC131\\ \uBD80\uC5EC\uAC00\\ \uC778\uCE74\uC6B4\uD130\uC5D0\uC11C\\ \uB5A8\uC5B4\uC9C0\uB294\\ \uBCF4\uC0C1\uC758\\ \uAC1C\uC218\uC5D0\uB3C4\\ \uC801\uC6A9$"
   },
   {
     "text": "\uC544\uC774\uD15C \uC218\uB7C9\uC5D0 \uBD80\uC5EC\uB41C \uC18D\uC131\uC774 \uBCF4\uC2A4\uAC00 \uB5A8\uC5B4\uB728\uB9AC\uB294 \uBCF4\uC0C1\uC758 \uC218\uB7C9\uC5D0\uB3C4 \uC801\uC6A9",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^\uC544\uC774\uD15C\\ \uC218\uB7C9\uC5D0\\ \uBD80\uC5EC\uB41C\\ \uC18D\uC131\uC774\\ \uBCF4\uC2A4\uAC00\\ \uB5A8\uC5B4\uB728\uB9AC\uB294\\ \uBCF4\uC0C1\uC758\\ \uC218\uB7C9\uC5D0\uB3C4\\ \uC801\uC6A9$"
   },
   {
     "text": "\uC544\uC774\uD15C \uC218\uB7C9\uC5D0 \uBD80\uC5EC\uB41C \uC18D\uC131\uC758 #%\uB9CC\uD07C \uBCF4\uC2A4\uAC00 \uB5A8\uC5B4\uB728\uB9AC\uB294 \uBCF4\uC0C1\uC758 \uC218\uB7C9\uC5D0 \uC801\uC6A9",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^\uC544\uC774\uD15C\\ \uC218\uB7C9\uC5D0\\ \uBD80\uC5EC\uB41C\\ \uC18D\uC131\uC758\\ ([-0-9,.]\u002B)%\uB9CC\uD07C\\ \uBCF4\uC2A4\uAC00\\ \uB5A8\uC5B4\uB728\uB9AC\uB294\\ \uBCF4\uC0C1\uC758\\ \uC218\uB7C9\uC5D0\\ \uC801\uC6A9$"
   },
   {
@@ -18381,14 +18314,6 @@
       "fractured.stat_3539175001"
     ],
     "pattern": "^\uCC30\uB098\uC758\\ \uC74C\uBBF8\\ \uD328\uC2DC\uBE0C\\ \uC2A4\uD0AC\\ 1\uAC1C\\ \uCD94\uAC00$"
-  },
-  {
-    "text": "#% chance for dropped Maps to convert to Threads",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_conversion_scarab"
-    ],
-    "pattern": "^([-0-9,.]\u002B)%\\ chance\\ for\\ dropped\\ Maps\\ to\\ convert\\ to\\ Threads$"
   },
   {
     "text": "\uCC28\uC624\uB974\uB294 \uC874\uC7AC\uAC10 \uD328\uC2DC\uBE0C \uC2A4\uD0AC 1\uAC1C \uCD94\uAC00",
@@ -36765,12 +36690,30 @@
     "pattern": "^\uCC3D\uACE0(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
+    "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uCC3D\uC870\uC758 \uC694\uB78C",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_queens_chambers_1#1",
+      "pseudo.pseudo_temple_queens_chambers_2#1",
+      "pseudo.pseudo_temple_queens_chambers_3#1"
+    ],
+    "pattern": "^\uCC3D\uC870\uC758\\ \uC694\uB78C(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
     "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uCE21\uB7C9\uC0AC\uC758 \uC11C\uC7AC",
     "lines": 1,
     "tradeIds": [
       "pseudo.pseudo_temple_cartography_room_1#1"
     ],
     "pattern": "^\uCE21\uB7C9\uC0AC\uC758\\ \uC11C\uC7AC(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uB300\uBC18\uC751\uB85C",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_lightning_2#1"
+    ],
+    "pattern": "^\uB300\uBC18\uC751\uB85C(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uB300\uAE30\uC2E4",
@@ -37235,6 +37178,14 @@
       "pseudo.pseudo_temple_passageways#1"
     ],
     "pattern": "^\uD1B5\uB85C(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uC655\uC2E4 \uB300\uC7A5\uAC04",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_fire_2#1"
+    ],
+    "pattern": "^\uC655\uC2E4\\ \uB300\uC7A5\uAC04(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "\uB2E4\uC74C\uC758 \uBC29 \uBCF4\uC720: \uC704\uBCD1\uC18C",
@@ -39916,18 +39867,21 @@
   },
   {
     "text": "\uB3C4\uB07C\uB098 \uAC80\uC73C\uB85C \uBA85\uC911 \uC2DC \uACA9\uB178 # \uD68D\uB4DD",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_326480871",
-      "fractured.stat_326480871"
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
     ],
     "pattern": "^\uB3C4\uB07C\uB098\\ \uAC80\uC73C\uB85C\\ \uBA85\uC911\\ \uC2DC\\ \uACA9\uB178\\ ([-0-9,.]\u002B)\\ \uD68D\uB4DD$"
   },
   {
     "text": "\uB3C4\uB07C\uB85C \uBA85\uC911 \uC2DC \uACA9\uB178 # \uD68D\uB4DD",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
+    ],
     "pattern": "^\uB3C4\uB07C\uB85C\\ \uBA85\uC911\\ \uC2DC\\ \uACA9\uB178\\ ([-0-9,.]\u002B)\\ \uD68D\uB4DD$"
   },
   {
@@ -125940,7 +125894,8 @@
       "pseudo.pseudo_map_quality_cards",
       "pseudo.pseudo_map_quality_currency",
       "pseudo.pseudo_map_quality_pack_size",
-      "pseudo.pseudo_map_quality_rarity"
+      "pseudo.pseudo_map_quality_rarity",
+      "pseudo.pseudo_map_quality_scarabs"
     ],
     "pattern": "^\uD004\uB9AC\uD2F0\\ :\\ ([-0-9,.]\u002B)%$"
   },
@@ -128801,6 +128756,14 @@
       "fractured.stat_3360430812"
     ],
     "pattern": "^\uB9C8\uC11D\uD559\\ \uB8E8\uC5B4$"
+  },
+  {
+    "text": "\uB9C8\uC2A4\uCF54\uD2C0\uC758 \uC774\uB984\uC73C\uB85C \uD76C\uC0DD\uB41C #\uBA85\uC758 \uD53C\uB85C \uC801\uC154\uC9D0",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
+    "pattern": "^\uB9C8\uC2A4\uCF54\uD2C0\uC758\\ \uC774\uB984\uC73C\uB85C\\ \uD76C\uC0DD\uB41C\\ ([-0-9,.]\u002B)\uBA85\uC758\\ \uD53C\uB85C\\ \uC801\uC154\uC9D0$"
   },
   {
     "text": "\uBA54\uB4DC\uBCA0\uB4DC\uC758 \uD54F\uC904\uC774 \uD589\uD55C \uB178\uB798\uB85C \uB0A8\uC744 \uACF5\uC801 #\uAC1C \uCD94\uBAA8",
@@ -154297,10 +154260,13 @@
   },
   {
     "text": "#\uB808\uBCA8 \uB3D9\uC0C1 \uC2A4\uD0AC \uC0AC\uC6A9 \uAC00\uB2A5",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1169502663",
-      "implicit.stat_1169502663"
+      "explicit.stat_3086585712",
+      "explicit.stat_3734675602",
+      "fractured.stat_3086585712",
+      "fractured.stat_3734675602"
     ],
     "pattern": "^([-0-9,.]\u002B)\uB808\uBCA8\\ \uB3D9\uC0C1\\ \uC2A4\uD0AC\\ \uC0AC\uC6A9\\ \uAC00\uB2A5$"
   },
@@ -175354,6 +175320,14 @@
     "pattern": "^\uB5A8\uC5B4\uC9C4\\ \uC9C0\uB3C4\uAC00\\ ([-0-9,.]\u002B)%\uC758\\ \uD655\uB960\uB85C\\ \uBA54\uC774\uBE10\uC758\\ \uCD08\uB300\uB85C\\ \uBCC0\uD658$"
   },
   {
+    "text": "\uB5A8\uC5B4\uC9C4 \uC9C0\uB3C4\uAC00 #%\uC758 \uD655\uB960\uB85C \uC2E4\uB0B1\uC73C\uB85C \uBCC0\uD658",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_conversion_scarab"
+    ],
+    "pattern": "^\uB5A8\uC5B4\uC9C4\\ \uC9C0\uB3C4\uAC00\\ ([-0-9,.]\u002B)%\uC758\\ \uD655\uB960\uB85C\\ \uC2E4\uB0B1\uC73C\uB85C\\ \uBCC0\uD658$"
+  },
+  {
     "text": "\uB5A8\uC5B4\uC9C4 \uC9C0\uB3C4\uAC00 #%\uC758 \uD655\uB960\uB85C \uC250\uC774\uD37C \uC9C0\uB3C4\uB85C \uBCC0\uD658",
     "lines": 1,
     "tradeIds": [
@@ -179577,7 +179551,6 @@
   },
   {
     "text": "\uC6D0\uC18C \uD53C\uD574 #% \uAC10\uC18C",
-    "negate": true,
     "lines": 1,
     "tradeIds": [
       "enchant.stat_692420067",
@@ -179591,6 +179564,7 @@
   },
   {
     "text": "\uC6D0\uC18C \uD53C\uD574 #% \uAC10\uC18C",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "enchant.stat_692420067",
@@ -186627,6 +186601,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uC2E0\uAE30\uB8E8\\ \uAD81\uC218\uAC00\\ \uD50C\uB808\uC774\uC5B4\uC5D0\uAC8C\\ \uBD99\uC5B4\\ \uC788\uC9C0\\ \uC54A\uC74C$"
+  },
+  {
+    "text": "\uC2E4\uB0B1 \uB354 \uB9CE\uC74C: #%",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_more_scarab_drops"
+    ],
+    "pattern": "^\uC2E4\uB0B1\\ \uB354\\ \uB9CE\uC74C:\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "\uC2E4\uBA85\uB420 \uC218 \uC5C6\uC74C",

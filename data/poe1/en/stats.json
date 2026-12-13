@@ -63114,7 +63114,10 @@
   {
     "text": "Gain # Rage on Hit with Axes or Swords",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
+    ],
     "pattern": "^Gain\\ ([-0-9,.]\u002B)\\ Rage\\ on\\ Hit\\ with\\ Axes\\ or\\ Swords$"
   },
   {
@@ -66893,9 +66896,7 @@
     "lines": 1,
     "tradeIds": [
       "explicit.effect_2455845502",
-      "explicit.stat_1169502663",
-      "implicit.effect_2455845502",
-      "implicit.stat_1169502663"
+      "implicit.effect_2455845502"
     ],
     "pattern": "^Grants\\ Level\\ ([-0-9,.]\u002B)\\ Frostbite$"
   },
@@ -90579,33 +90580,25 @@
   {
     "text": "Modifiers to Item Quantity affect the amount of rewards dropped by the boss",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Modifiers\\ to\\ Item\\ Quantity\\ affect\\ the\\ amount\\ of\\ rewards\\ dropped\\ by\\ the\\ boss$"
   },
   {
     "text": "Modifiers to Item Quantity affect the amount of rewards dropped by the boss by #% of their value",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Modifiers\\ to\\ Item\\ Quantity\\ affect\\ the\\ amount\\ of\\ rewards\\ dropped\\ by\\ the\\ boss\\ by\\ ([-0-9,.]\u002B)%\\ of\\ their\\ value$"
   },
   {
     "text": "Modifiers to Item Quantity will affect the number of encounter rewards dropped",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Modifiers\\ to\\ Item\\ Quantity\\ will\\ affect\\ the\\ number\\ of\\ encounter\\ rewards\\ dropped$"
   },
   {
     "text": "Modifiers to Item Quantity will affect the number of encounter rewards dropped by #% of their value",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Modifiers\\ to\\ Item\\ Quantity\\ will\\ affect\\ the\\ number\\ of\\ encounter\\ rewards\\ dropped\\ by\\ ([-0-9,.]\u002B)%\\ of\\ their\\ value$"
   },
   {
@@ -125432,6 +125425,7 @@
   },
   {
     "text": "\u002B#% Surpassing Chance for Remnants to have an additional Suffix Modifier",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1871805225",

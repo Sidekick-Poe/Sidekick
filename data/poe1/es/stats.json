@@ -27879,14 +27879,6 @@
     "pattern": "^Basti\u00F3n\\ impenetrable$"
   },
   {
-    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.pseudo_timeless_jewel_ahuana"
-    ],
-    "pattern": "^Bathed\\ in\\ the\\ blood\\ of\\ ([-0-9,.]\u002B)\\ sacrificed\\ in\\ the\\ name\\ of\\ Mazcotl$"
-  },
-  {
     "text": "Ba\u00F1ada en la sangre de # sacrificados en el nombre de Doryani",
     "lines": 1,
     "tradeIds": [
@@ -27909,9 +27901,19 @@
     "pattern": "^Ba\u00F1ada\\ en\\ la\\ sangre\\ de\\ ([-0-9,.]\u002B)\\ sacrificados\\ en\\ el\\ nombre\\ de\\ ([-0-9,.]\u002B)\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ ([-0-9,.]\u002B)$"
   },
   {
+    "text": "Ba\u00F1ada en la sangre de # sacrificados en el nombre de Mazcotl",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
+    "pattern": "^Ba\u00F1ada\\ en\\ la\\ sangre\\ de\\ ([-0-9,.]\u002B)\\ sacrificados\\ en\\ el\\ nombre\\ de\\ Mazcotl$"
+  },
+  {
     "text": "Ba\u00F1ada en la sangre de # sacrificados en el nombre de Mazcotl\nLas pasivas dentro del radio est\u00E1n conquistadas por los vaal",
     "lines": 2,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
     "pattern": "^Ba\u00F1ada\\ en\\ la\\ sangre\\ de\\ ([-0-9,.]\u002B)\\ sacrificados\\ en\\ el\\ nombre\\ de\\ Mazcotl\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ vaal$"
   },
   {
@@ -28790,7 +28792,8 @@
       "pseudo.pseudo_map_quality_cards",
       "pseudo.pseudo_map_quality_currency",
       "pseudo.pseudo_map_quality_pack_size",
-      "pseudo.pseudo_map_quality_rarity"
+      "pseudo.pseudo_map_quality_rarity",
+      "pseudo.pseudo_map_quality_scarabs"
     ],
     "pattern": "^Calidad\\ :\\ ([-0-9,.]\u002B)%$"
   },
@@ -73639,6 +73642,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307",
       "implicit.stat_2802161115"
     ],
     "pattern": "^Ganas\\ ([-0-9,.]\u002B)\\ de\\ furia\\ con\\ cada\\ golpe\\ con\\ hachas$"
@@ -73646,7 +73651,10 @@
   {
     "text": "Ganas # de furia con cada golpe con hachas o espadas",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
+    ],
     "pattern": "^Ganas\\ ([-0-9,.]\u002B)\\ de\\ furia\\ con\\ cada\\ golpe\\ con\\ hachas\\ o\\ espadas$"
   },
   {
@@ -76967,32 +76975,6 @@
       "pseudo.pseudo_logbook_area_vaal_temple"
     ],
     "pattern": "^Has\\ Logbook\\ Area:\\ Templo\\ vaal$"
-  },
-  {
-    "text": "Has Room: Cradle of Creation",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_queens_chambers_1#1",
-      "pseudo.pseudo_temple_queens_chambers_2#1",
-      "pseudo.pseudo_temple_queens_chambers_3#1"
-    ],
-    "pattern": "^Cradle\\ of\\ Creation(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Grand Reactor",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_lightning_2#1"
-    ],
-    "pattern": "^Grand\\ Reactor(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Royal Forge",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_fire_2#1"
-    ],
-    "pattern": "^Royal\\ Forge(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "Hasta # monstruos raros adicionales del \u00E1rea est\u00E1n tocados por el pante\u00F3n",
@@ -121377,33 +121359,25 @@
   {
     "text": "Los modificadores a la cantidad de objetos afectan a la cantidad de recompensas que arroja el jefe",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Los\\ modificadores\\ a\\ la\\ cantidad\\ de\\ objetos\\ afectan\\ a\\ la\\ cantidad\\ de\\ recompensas\\ que\\ arroja\\ el\\ jefe$"
   },
   {
     "text": "Los modificadores a la cantidad de objetos afectan a la cantidad de recompensas que arroja el jefe al #% de su valor",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Los\\ modificadores\\ a\\ la\\ cantidad\\ de\\ objetos\\ afectan\\ a\\ la\\ cantidad\\ de\\ recompensas\\ que\\ arroja\\ el\\ jefe\\ al\\ ([-0-9,.]\u002B)%\\ de\\ su\\ valor$"
   },
   {
     "text": "Los modificadores a la cantidad de objetos afectar\u00E1n a la cantidad de recompensas que arroje al encuentro",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Los\\ modificadores\\ a\\ la\\ cantidad\\ de\\ objetos\\ afectar\u00E1n\\ a\\ la\\ cantidad\\ de\\ recompensas\\ que\\ arroje\\ al\\ encuentro$"
   },
   {
     "text": "Los modificadores a la cantidad de objetos afectar\u00E1n a la cantidad de recompensas que arroje al encuentro al #% de su valor",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Los\\ modificadores\\ a\\ la\\ cantidad\\ de\\ objetos\\ afectar\u00E1n\\ a\\ la\\ cantidad\\ de\\ recompensas\\ que\\ arroje\\ al\\ encuentro\\ al\\ ([-0-9,.]\u002B)%\\ de\\ su\\ valor$"
   },
   {
@@ -133780,14 +133754,6 @@
     "pattern": "^Monstruos\\ \u00FAnicos\\ :\\ ([-0-9,.]\u002B)$"
   },
   {
-    "text": "More Threads: #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_more_scarab_drops"
-    ],
-    "pattern": "^More\\ Threads:\\ ([-0-9,.]\u002B)%$"
-  },
-  {
     "text": "Mortero sagrado",
     "lines": 1,
     "tradeIds": [
@@ -134212,6 +134178,14 @@
       "mercenary.support_2602"
     ],
     "pattern": "^M\u00E1s\\ duraci\u00F3n\\ menor$"
+  },
+  {
+    "text": "M\u00E1s hilos: #%",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_more_scarab_drops"
+    ],
+    "pattern": "^M\u00E1s\\ hilos:\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "M\u00E1s mapas: #%",
@@ -138804,10 +138778,11 @@
   },
   {
     "text": "Otorga la habilidad Congelaci\u00F3n de nivel #",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1169502663",
-      "implicit.stat_1169502663"
+      "explicit.stat_3734675602",
+      "fractured.stat_3734675602"
     ],
     "pattern": "^Otorga\\ la\\ habilidad\\ Congelaci\u00F3n\\ de\\ nivel\\ ([-0-9,.]\u002B)$"
   },
@@ -145555,14 +145530,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^P\u00E9rdida\\ de\\ experiencia\\ al\\ morir\\ reducida\\ un\\ ([-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Quality : #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_quality_scarabs"
-    ],
-    "pattern": "^Quality\\ :\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "Quemarropa",
@@ -155017,6 +154984,16 @@
     "pattern": "^Cuartel(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
+    "text": "Tiene la sala: Cuna de la creaci\u00F3n",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_queens_chambers_1#1",
+      "pseudo.pseudo_temple_queens_chambers_2#1",
+      "pseudo.pseudo_temple_queens_chambers_3#1"
+    ],
+    "pattern": "^Cuna\\ de\\ la\\ creaci\u00F3n(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
     "text": "Tiene la sala: C\u00E1mara de cajas fuertes",
     "lines": 1,
     "tradeIds": [
@@ -155121,6 +155098,14 @@
     "pattern": "^Forja\\ de\\ joyer\u00EDa(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
+    "text": "Tiene la sala: Forja real",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_fire_2#1"
+    ],
+    "pattern": "^Forja\\ real(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
     "text": "Tiene la sala: F\u00E1brica",
     "lines": 1,
     "tradeIds": [
@@ -155135,6 +155120,14 @@
       "pseudo.pseudo_temple_storm_room_1#1"
     ],
     "pattern": "^Generador\\ de\\ tempestades(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "Tiene la sala: Gran reactor",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_lightning_2#1"
+    ],
+    "pattern": "^Gran\\ reactor(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "Tiene la sala: Guarida del s\u00E1dico",
@@ -177578,14 +177571,6 @@
     "pattern": "^([-0-9,.]\u002B)\\ bestias\\ rojas\\ del\\ \u00E1rea\\ se\\ reemplazan\\ por\\ bestias\\ de\\ Harvest$"
   },
   {
-    "text": "#% chance for dropped Maps to convert to Threads",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_conversion_scarab"
-    ],
-    "pattern": "^([-0-9,.]\u002B)%\\ chance\\ for\\ dropped\\ Maps\\ to\\ convert\\ to\\ Threads$"
-  },
-  {
     "text": "#% de Absorci\u00F3n de Vida se aplica a los Enemigos como Da\u00F1o de Caos",
     "lines": 1,
     "tradeIds": [
@@ -184387,9 +184372,20 @@
     "pattern": "^([-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ que\\ los\\ mapas\\ que\\ caen\\ se\\ conviertan\\ en\\ mapas\\ \u00FAnicos$"
   },
   {
-    "text": "#% de probabilidad de que los mapas se conviertan en hilos",
+    "text": "#% de probabilidad de que los mapas que caigan se conviertan en hilos",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "pseudo.pseudo_map_conversion_scarab"
+    ],
+    "pattern": "^([-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ que\\ los\\ mapas\\ que\\ caigan\\ se\\ conviertan\\ en\\ hilos$"
+  },
+  {
+    "text": "#% de probabilidad de que los mapas se conviertan en hilos",
+    "matchedFuzzily": true,
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_conversion_scarab"
+    ],
     "pattern": "^([-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ que\\ los\\ mapas\\ se\\ conviertan\\ en\\ hilos$"
   },
   {
@@ -185219,15 +185215,6 @@
       "scourge.stat_3370064078"
     ],
     "pattern": "^([-0-9,.]\u002B)%\\ de\\ probabilidad\\ ser\\ maldecido\\ con\\ Silencio\\ cuando\\ te\\ golpean$"
-  },
-  {
-    "text": "\u002B#% de probabilidad sobrepasante de que los remanentes tengan un modificador de sufijo adicional",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1871805225",
-      "implicit.stat_1871805225"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ de\\ probabilidad\\ sobrepasante\\ de\\ que\\ los\\ remanentes\\ tengan\\ un\\ modificador\\ de\\ sufijo\\ adicional$"
   },
   {
     "text": "\u002B#% de rareza de objetos",

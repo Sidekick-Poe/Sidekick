@@ -27540,9 +27540,19 @@
     "pattern": "^Baign\u00E9\\ dans\\ le\\ sang\\ de\\ ([-0-9,.]\u002B)\\ sacrifi\u00E9s\\ au\\ nom\\ de\\ Doryani\\nLes\\ Talents\\ dans\\ le\\ Rayon\\ sont\\ conquis\\ par\\ les\\ Vaal$"
   },
   {
+    "text": "Baign\u00E9 dans le sang de # sacrifi\u00E9s au nom de Mazcotl",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
+    "pattern": "^Baign\u00E9\\ dans\\ le\\ sang\\ de\\ ([-0-9,.]\u002B)\\ sacrifi\u00E9s\\ au\\ nom\\ de\\ Mazcotl$"
+  },
+  {
     "text": "Baign\u00E9 dans le sang de # sacrifi\u00E9s au nom de Mazcotl\nLes Talents dans le Rayon sont conquis par les Vaal",
     "lines": 2,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
     "pattern": "^Baign\u00E9\\ dans\\ le\\ sang\\ de\\ ([-0-9,.]\u002B)\\ sacrifi\u00E9s\\ au\\ nom\\ de\\ Mazcotl\\nLes\\ Talents\\ dans\\ le\\ Rayon\\ sont\\ conquis\\ par\\ les\\ Vaal$"
   },
   {
@@ -27777,14 +27787,6 @@
       "mercenary.skill_45615"
     ],
     "pattern": "^Bastion\\ imp\u00E9n\u00E9trable$"
-  },
-  {
-    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.pseudo_timeless_jewel_ahuana"
-    ],
-    "pattern": "^Bathed\\ in\\ the\\ blood\\ of\\ ([-0-9,.]\u002B)\\ sacrificed\\ in\\ the\\ name\\ of\\ Mazcotl$"
   },
   {
     "text": "Batterie surnaturelle",
@@ -31512,6 +31514,32 @@
       "explicit.stat_1968038301"
     ],
     "pattern": "^Contient\\ des\\ vagues\\ suppl\u00E9mentaires\\ de\\ Monstres\\ morts-vivants$"
+  },
+  {
+    "text": "Contient la Salle : Berceau de la cr\u00E9ation",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_queens_chambers_1#1",
+      "pseudo.pseudo_temple_queens_chambers_2#1",
+      "pseudo.pseudo_temple_queens_chambers_3#1"
+    ],
+    "pattern": "^Berceau\\ de\\ la\\ cr\u00E9ation(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "Contient la Salle : Forge royale",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_fire_2#1"
+    ],
+    "pattern": "^Forge\\ royale(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "Contient la Salle : Grand r\u00E9acteur",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_lightning_2#1"
+    ],
+    "pattern": "^Grand\\ r\u00E9acteur(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "Contient les Grands ma\u00EEtres immortalis\u00E9s\n\u00C9chelonnage de d\u00E9g\u00E2ts de PvP actif",
@@ -37616,6 +37644,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^([-0-9,.]\u002B)%\\ Davantage\\ de\\ D\u00E9g\u00E2ts\\ \u00E9l\u00E9mentaires\\ tant\\ que\\ vous\\ \u00EAtes\\ D\u00E9cha\u00EEn\u00E9$"
+  },
+  {
+    "text": "Davantage de Fils : #%",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_more_scarab_drops"
+    ],
+    "pattern": "^Davantage\\ de\\ Fils\\ :\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "#% Davantage de Fils trouv\u00E9s dans la Zone",
@@ -45388,32 +45424,6 @@
       "enchant.stat_1076392774"
     ],
     "pattern": "^Hant\u00E9\\ par\\ des\\ Esprits\\ tourment\u00E9s$"
-  },
-  {
-    "text": "Has Room: Cradle of Creation",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_queens_chambers_1#1",
-      "pseudo.pseudo_temple_queens_chambers_2#1",
-      "pseudo.pseudo_temple_queens_chambers_3#1"
-    ],
-    "pattern": "^Cradle\\ of\\ Creation(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Grand Reactor",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_lightning_2#1"
-    ],
-    "pattern": "^Grand\\ Reactor(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Royal Forge",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_fire_2#1"
-    ],
-    "pattern": "^Royal\\ Forge(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "Haste has #% de R\u00E9duction d\u0027Effet d\u0027Aura",
@@ -89262,17 +89272,13 @@
   {
     "text": "Les Modificateurs affectant la Quantit\u00E9 d\u0027Objets affectent la quantit\u00E9 de r\u00E9compenses c\u00E9d\u00E9es par le Boss",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Les\\ Modificateurs\\ affectant\\ la\\ Quantit\u00E9\\ d\u0027Objets\\ affectent\\ la\\ quantit\u00E9\\ de\\ r\u00E9compenses\\ c\u00E9d\u00E9es\\ par\\ le\\ Boss$"
   },
   {
     "text": "Les Modificateurs affectant la Quantit\u00E9 d\u0027Objets affectent la quantit\u00E9 de r\u00E9compenses c\u00E9d\u00E9es par le Boss, \u00E0 #% de leur valeur",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Les\\ Modificateurs\\ affectant\\ la\\ Quantit\u00E9\\ d\u0027Objets\\ affectent\\ la\\ quantit\u00E9\\ de\\ r\u00E9compenses\\ c\u00E9d\u00E9es\\ par\\ le\\ Boss,\\ \u00E0\\ ([-0-9,.]\u002B)%\\ de\\ leur\\ valeur$"
   },
   {
@@ -98282,15 +98288,6 @@
     "pattern": "^Les\\ Vestiges\\ ont\\ ([-0-9,.]\u002B)\\ Suffixes\\ suppl\u00E9mentaires$"
   },
   {
-    "text": "Les Vestiges ont \u002B#% de Chances cumulatives d\u0027avoir un Suffixe al\u00E9atoire suppl\u00E9mentaire",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1871805225",
-      "implicit.stat_1871805225"
-    ],
-    "pattern": "^Les\\ Vestiges\\ ont\\ \\\u002B([-0-9,.]\u002B)%\\ de\\ Chances\\ cumulatives\\ d\u0027avoir\\ un\\ Suffixe\\ al\u00E9atoire\\ suppl\u00E9mentaire$"
-  },
-  {
     "text": "Les Vestiges ont un Pr\u00E9fixe suppl\u00E9mentaire",
     "lines": 1,
     "tradeIds": [],
@@ -100211,17 +100208,13 @@
   {
     "text": "Les modificateurs affectant la Quantit\u00E9 d\u0027Objets vont affecter le nombre de r\u00E9compenses de rencontre qui vous sont c\u00E9d\u00E9es",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Les\\ modificateurs\\ affectant\\ la\\ Quantit\u00E9\\ d\u0027Objets\\ vont\\ affecter\\ le\\ nombre\\ de\\ r\u00E9compenses\\ de\\ rencontre\\ qui\\ vous\\ sont\\ c\u00E9d\u00E9es$"
   },
   {
     "text": "Les modificateurs affectant la Quantit\u00E9 d\u0027Objets vont affecter le nombre de r\u00E9compenses de rencontre qui vous sont c\u00E9d\u00E9es, \u00E0 #% de leur valeur",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Les\\ modificateurs\\ affectant\\ la\\ Quantit\u00E9\\ d\u0027Objets\\ vont\\ affecter\\ le\\ nombre\\ de\\ r\u00E9compenses\\ de\\ rencontre\\ qui\\ vous\\ sont\\ c\u00E9d\u00E9es,\\ \u00E0\\ ([-0-9,.]\u002B)%\\ de\\ leur\\ valeur$"
   },
   {
@@ -104899,14 +104892,6 @@
     "pattern": "^Monstres\\ submergeants$"
   },
   {
-    "text": "More Threads: #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_more_scarab_drops"
-    ],
-    "pattern": "^More\\ Threads:\\ ([-0-9,.]\u002B)%$"
-  },
-  {
     "text": "Morsure de vip\u00E8re",
     "lines": 1,
     "tradeIds": [
@@ -106721,10 +106706,11 @@
   },
   {
     "text": "Octroie l\u0027Aptitude Frilosit\u00E9",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1169502663",
-      "implicit.stat_1169502663"
+      "explicit.stat_3612470379",
+      "fractured.stat_3612470379"
     ],
     "pattern": "^Octroie\\ l\u0027Aptitude\\ Frilosit\u00E9$"
   },
@@ -110253,12 +110239,12 @@
     "pattern": "^P\u00E9trifi\u00E9$"
   },
   {
-    "text": "Quality : #%",
+    "text": "Quality  : #%",
     "lines": 1,
     "tradeIds": [
       "pseudo.pseudo_map_quality_scarabs"
     ],
-    "pattern": "^Quality\\ :\\ ([-0-9,.]\u002B)%$"
+    "pattern": "^Quality\\ \\ :\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "Qualit\u00E9  : #%",
@@ -132452,16 +132438,18 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307",
       "implicit.stat_2802161115"
     ],
     "pattern": "^Vous\\ gagnez\\ ([-0-9,.]\u002B)\\ de\\ Rage\\ au\\ Toucher\\ avec\\ les\\ haches$"
   },
   {
     "text": "Vous gagnez # de Rage au Toucher avec les haches et \u00E9p\u00E9es",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "implicit.stat_2012294704"
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
     ],
     "pattern": "^Vous\\ gagnez\\ ([-0-9,.]\u002B)\\ de\\ Rage\\ au\\ Toucher\\ avec\\ les\\ haches\\ et\\ \u00E9p\u00E9es$"
   },
@@ -142909,14 +142897,6 @@
       "pseudo.pseudo_base_defence_percentile"
     ],
     "pattern": "^([-0-9,.]\u002B)%\\ centile\\ de\\ D\u00E9fense\\ de\\ base$"
-  },
-  {
-    "text": "#% chance for dropped Maps to convert to Threads",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_conversion_scarab"
-    ],
-    "pattern": "^([-0-9,.]\u002B)%\\ chance\\ for\\ dropped\\ Maps\\ to\\ convert\\ to\\ Threads$"
   },
   {
     "text": "#% chances de Manger une \u00C2me lorsque vous Consommez le cadavre d\u0027un Monstre Rare",
@@ -185633,6 +185613,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^([-0-9,.]\u002B)%\\ de\\ chances\\ que\\ les\\ Aptitudes\\ de\\ Riposte\\ Utilis\u00E9es\\ restent\\ Utilisables\\ et\\ ne\\ consomment\\ pas\\ de\\ charge\\ d\u0027utilisation$"
+  },
+  {
+    "text": "#% de chances que les Cartes c\u00E9d\u00E9es soient converties en Fils",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_conversion_scarab"
+    ],
+    "pattern": "^([-0-9,.]\u002B)%\\ de\\ chances\\ que\\ les\\ Cartes\\ c\u00E9d\u00E9es\\ soient\\ converties\\ en\\ Fils$"
   },
   {
     "text": "#% de chances que les Coffres infest\u00E9s c\u00E8dent une R\u00E9compense suppl\u00E9mentaire",

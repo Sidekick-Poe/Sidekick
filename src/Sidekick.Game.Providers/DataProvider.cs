@@ -1,6 +1,5 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using Sidekick.Common;
 using Sidekick.Common.Debugging;
@@ -11,8 +10,6 @@ namespace Sidekick.Game.Providers;
 
 public class DataProvider
 {
-    private readonly ILogger<DataProvider> logger;
-
     private static readonly JsonSerializerOptions JsonOptions = new()
     {
         PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
@@ -26,9 +23,8 @@ public class DataProvider
 
     public string DataDirectory { get; }
 
-    public DataProvider(IOptions<SidekickConfiguration> configuration, ILogger<DataProvider> logger, DebugService debugService)
+    public DataProvider(IOptions<SidekickConfiguration> configuration, DebugService debugService)
     {
-        this.logger = logger;
         DataDirectory = GetDataDirectory();
 
         return;
@@ -68,21 +64,10 @@ public class DataProvider
         }
     }
 
-    public Task<TResult> Read<TResult>(GameType game, GameDataType type, IGameLanguage language)
+    public async Task<TResult> Read<TResult>(GameType game, GameDataType type, IGameLanguage language)
         where TResult : class
     {
-        return Read<TResult>(GetFilePath(game, type, language.Code));
-    }
-
-    public Task<TResult> Read<TResult>(GameType game, GameDataType type)
-        where TResult : class
-    {
-        return Read<TResult>(GetFilePath(game, type, "invariant"));
-    }
-
-    private async Task<TResult> Read<TResult>(string filePath)
-        where TResult : class
-    {
+        var filePath = GetFilePath(game, type, language.Code);
         Directory.CreateDirectory(DataDirectory);
 
         var path = Path.Combine(DataDirectory, filePath);

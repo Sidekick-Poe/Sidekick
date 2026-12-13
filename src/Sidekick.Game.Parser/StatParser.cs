@@ -63,7 +63,7 @@ public class StatParser
             ? definitions
             : await dataProvider.Read<List<StatDefinition>>(game, GameDataType.Stats, currentGameLanguage.InvariantLanguage);
 
-        InvariantDetails = await dataProvider.Read<StatsInvariantDetails>(game, GameDataType.StatsInvariant);
+        InvariantDetails = await dataProvider.Read<StatsInvariantDetails>(game, GameDataType.StatsInvariant, currentGameLanguage.InvariantLanguage);
     }
 
     public Stat? ParseInvariant(StatCategory category, string? line)
