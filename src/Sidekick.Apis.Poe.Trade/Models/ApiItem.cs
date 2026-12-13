@@ -4,7 +4,7 @@ using Sidekick.Common.Converters;
 using Sidekick.Game.Parser.Items;
 namespace Sidekick.Apis.Poe.Trade.Models;
 
-public class ApiItem
+public class ApiItem : IJsonOnDeserialized
 {
     public string? Id { get; set; }
 
@@ -50,6 +50,12 @@ public class ApiItem
     public bool IsRelic { get; set; }
 
     public Influences Influences { get; set; } = new();
+
+    [JsonPropertyName("searing")]
+    public bool SearingExarch { get; set; }
+
+    [JsonPropertyName("tangled")]
+    public bool EaterOfWorlds { get; set; }
 
     public bool Verified { get; set; }
 
@@ -166,4 +172,11 @@ public class ApiItem
                             Split ||
                             Fractured ||
                             Mirrored;
+
+    /// <inheritdoc/>
+    public void OnDeserialized()
+    {
+        Influences.SearingExarch = SearingExarch;
+        Influences.EaterOfWorlds = EaterOfWorlds;
+    }
 }

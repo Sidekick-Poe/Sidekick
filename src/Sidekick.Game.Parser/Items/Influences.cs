@@ -13,4 +13,8 @@ public class Influences
     public bool Shaper { get; set; }
 
     public bool Warlord { get; set; }
+
+    public bool SearingExarch { get; set; }
+
+    public bool EaterOfWorlds { get; set; }
 }

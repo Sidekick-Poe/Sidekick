@@ -1,31 +1,83 @@
 @using Sidekick.Game.Parser.Items
 
-@if (Influences is not null && Influences.Shaper)
+@foreach (var symbol in VisibleSymbols)
 {
-    <img alt="Shaper" src="@Assets["_content/Sidekick.Common.Ui/images/influences/shaper-symbol.png"]" />
-}
-@if (Influences is not null && Influences.Elder)
-{
-    <img alt="Elder" src="@Assets["_content/Sidekick.Common.Ui/images/influences/elder-symbol.png"]" />
-}
-@if (Influences is not null && Influences.Crusader)
-{
-    <img alt="Crusader" src="@Assets["_content/Sidekick.Common.Ui/images/influences/crusader-symbol.png"]" />
-}
-@if (Influences is not null && Influences.Redeemer)
-{
-    <img alt="Redeemer" src="@Assets["_content/Sidekick.Common.Ui/images/influences/redeemer-symbol.png"]" />
-}
-@if (Influences is not null && Influences.Hunter)
-{
-    <img alt="Hunter" src="@Assets["_content/Sidekick.Common.Ui/images/influences/hunter-symbol.png"]" />
-}
-@if (Influences is not null && Influences.Warlord)
-{
-    <img alt="Warlord" src="@Assets["_content/Sidekick.Common.Ui/images/influences/warlord-symbol.png"]" />
+    <img alt="@symbol.Name" src="@Assets[$"_content/Sidekick.Common.Ui/images/influences/{symbol.File}"]" />
 }
 
 @code {
+    /// <summary>
+    /// Which header side the symbols are drawn on.
+    /// </summary>
+    public enum SymbolSide
+    {
+        Left,
+        Right,
+    }
+
     [Parameter]
     public Influences? Influences { get; set; }
+
+    /// <summary>
+    /// Like in game, one symbol shows on both sides, and two symbols split with the first on the left and the second on the right. Null shows every symbol.
+    /// </summary>
+    [Parameter]
+    public SymbolSide? Side { get; set; }
+
+    private IEnumerable<(string Name, string File)> VisibleSymbols
+    {
+        get
+        {
+            var symbols = GetSymbols().ToList();
+            if (Side is null || symbols.Count < 2)
+            {
+                return symbols;
+            }
+
+            return Side == SymbolSide.Left ? symbols.Take(1) : symbols.Skip(1);
+        }
+    }
+
+    private IEnumerable<(string Name, string File)> GetSymbols()
+    {
+        if (Influences?.Shaper == true)
+        {
+            yield return ("Shaper", "shaper-symbol.png");
+        }
+
+        if (Influences?.Elder == true)
+        {
+            yield return ("Elder", "elder-symbol.png");
+        }
+
+        if (Influences?.Crusader == true)
+        {
+            yield return ("Crusader", "crusader-symbol.png");
+        }
+
+        if (Influences?.Redeemer == true)
+        {
+            yield return ("Redeemer", "redeemer-symbol.png");
+        }
+
+        if (Influences?.Hunter == true)
+        {
+            yield return ("Hunter", "hunter-symbol.png");
+        }
+
+        if (Influences?.Warlord == true)
+        {
+            yield return ("Warlord", "warlord-symbol.png");
+        }
+
+        if (Influences?.SearingExarch == true)
+        {
+            yield return ("Searing Exarch", "searing-symbol.png");
+        }
+
+        if (Influences?.EaterOfWorlds == true)
+        {
+            yield return ("Eater of Worlds", "tangled-symbol.png");
+        }
+    }
 }
