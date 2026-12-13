@@ -1,7 +1,7 @@
 using Sidekick.Common.Platform.Linux;
 using Xunit;
 
-namespace Sidekick.Common.Tests.Platform;
+namespace Sidekick.Common.Platform.Tests;
 
 public class GameWindowMatcherTests
 {

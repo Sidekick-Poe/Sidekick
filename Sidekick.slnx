@@ -92,6 +92,10 @@
       <BuildType Solution="Linux-Debug|Any CPU" Project="Debug" />
       <BuildType Solution="Linux-Release|Any CPU" Project="Debug" />
     </Project>
+    <Project Path="tests/Sidekick.Common.Platform.Tests/Sidekick.Common.Platform.Tests.csproj">
+      <BuildType Solution="Linux-Debug|Any CPU" Project="Debug" />
+      <BuildType Solution="Linux-Release|Any CPU" Project="Debug" />
+    </Project>
     <Project Path="tests/Sidekick.Localization.Generators.Tests/Sidekick.Localization.Generators.Tests.csproj" />
     <Project Path="tests/Sidekick.Game.Parser.Tests/Sidekick.Game.Parser.Tests.csproj">
       <BuildType Solution="Linux-Debug|Any CPU" Project="Debug" />
