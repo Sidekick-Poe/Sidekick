@@ -481,4 +481,60 @@ Sanctified
         fixture.AssertHasStat(actual, StatCategory.Crafted, "# to Level of all Attack Skills", 4);
         fixture.AssertHasStat(actual, StatCategory.Crafted, "#% chance to gain Onslaught on Killing Hits with this Weapon", 20);
     }
+
+    [Fact]
+    public void Shiversting()
+    {
+        var actual = parser.ParseItem(
+        @"Item Class: Two Hand Swords
+Rarity: Unique
+Shiversting
+Bastard Sword
+--------
+Physical Damage: 21-39 (augmented)
+Cold Damage: 15-32 (cold)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.25
+--------
+Requires: Level 5, 9 Str, 8 Dex
+--------
+Item Level: 20
+--------
+Grants Skill: Level 6 Arctic Cyclone
+--------
+{ Unique Modifier — Damage, Physical, Attack }
+78(60-90)% increased Physical Damage
+{ Unique Modifier — Damage, Elemental, Cold, Attack }
+Adds 15(15-20) to 32(30-40) Cold Damage
+{ Unique Modifier — Mana, Physical, Attack }
+Leeches 9.04(8-10)% of Physical Damage as Mana
+{ Unique Modifier — Elemental, Cold, Ailment }
+50% increased Freeze Buildup
+{ Unique Modifier — Elemental, Cold, Ailment }
+Cannot be Frozen — Unscalable Value
+--------
+Hrimnor swung wildly, his blade carving chasms
+out of flesh. Blood bloomed where it had struck, 
+but the rivulets soon hardened to ice, a deathly
+frost that would not thaw.
+--------
+Note: ~price 1 exalted");
+
+        Assert.Equal(ItemClass.TwoHandSword, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal("Shiversting", actual.TradeItem?.Name);
+        Assert.Equal("Bastard Sword", actual.TradeItem?.Type);
+        Assert.Equal(20, actual.Properties.ItemLevel);
+
+        Assert.Equal(21, actual.Properties.PhysicalDamage?.Min);
+        Assert.Equal(39, actual.Properties.PhysicalDamage?.Max);
+        Assert.Equal(15, actual.Properties.ColdDamage?.Min);
+        Assert.Equal(32, actual.Properties.ColdDamage?.Max);
+
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Physical Damage", 78);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Cold Damage", 15, 32);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Leeches #% of Physical Damage as Mana", 9.04);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Freeze Buildup", 50);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Cannot be Frozen");
+    }
 }
