@@ -483,6 +483,38 @@ Sanctified
     }
 
     [Fact]
+    public void MagicTrap()
+    {
+        var actual = parser.ParseItem(
+        @"Item Class: Traps
+Rarity: Magic
+Heated Basket Trap of the Pupil
+--------
+Physical Damage: 6-9
+Fire Damage: 3-7 (fire)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.80
+--------
+Item Level: 1
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Prefix Modifier ""Heated"" (Tier: 10) — Damage, Elemental, Fire, Attack }
+Adds 3(2-4) to 7(5-7) Fire Damage
+{ Suffix Modifier ""of the Pupil"" (Tier: 8) — Attribute }
++7(5-8) to Intelligence
+");
+
+        Assert.Equal(ItemClass.Trap, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
+        Assert.Equal("Basket Trap", actual.TradeItem?.Type);
+
+        Assert.Equal(6, actual.Properties.PhysicalDamage?.Min);
+        Assert.Equal(9, actual.Properties.PhysicalDamage?.Max);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Fire Damage", 3, 7);
+    }
+
+    [Fact]
     public void Shiversting()
     {
         var actual = parser.ParseItem(

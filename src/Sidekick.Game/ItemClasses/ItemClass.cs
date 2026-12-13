@@ -308,4 +308,8 @@ public enum ItemClass
     [ItemClassGameId(GameType.Poe1, "BrequelFruit")]
     [ItemClassGameId(GameType.Poe2, "BrequelFruit")]
     Wombgift,
+
+    [ItemClassTradeId(GameType.Poe2, "weapon.trap")]
+    [ItemClassGameId(GameType.Poe2, "TrapTool")]
+    Trap,
 }
