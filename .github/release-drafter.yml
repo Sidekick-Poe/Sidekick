@@ -15,6 +15,8 @@ categories:
         - 'Maintenance'
 change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
 change-title-escapes: '\<*_&@' # You can add # to disable issue links, and add ` to disable code blocks.
+exclude-contributors:
+  - 'Junie'
 template: |
   # Changes
 

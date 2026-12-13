@@ -375,4 +375,25 @@ Note: ~price .5 chaos
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Simulacrum Splinter", actual.TradeItem?.Type);
     }
+
+    [Fact]
+    public void OriginatorsExaltedOrb()
+    {
+        var actual = parser.ParseItem(@"Item Class: Stackable Currency
+Rarity: Currency
+Originator's Exalted Orb
+--------
+Stack Size: 1/20
+--------
+Removes a random Suffix modifier and adds a random
+rare-only modifier to a rare map item
+--------
+Right click this item then left click a rare map item to apply it.
+");
+
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
+        Assert.Equal("Originator's Exalted Orb", actual.TradeItem?.Type);
+        actual.AssertHasNinjaExchange("originators-exalted-orb");
+    }
 }

@@ -26,8 +26,6 @@ public class WeaponDamageProperty(
 
     public override void Parse(Item item)
     {
-        if (!item.ItemClass.IsWeapon()) return;
-
         // Parse damage ranges
         foreach (var line in item.Text.Blocks.SelectMany(x => x.Lines))
         {
