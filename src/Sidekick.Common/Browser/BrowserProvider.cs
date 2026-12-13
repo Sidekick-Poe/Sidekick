@@ -17,15 +17,23 @@ public class BrowserProvider(ILogger<BrowserProvider> logger) : IBrowserProvider
 
         try
         {
-            Process.Start(new ProcessStartInfo
-            {
-                FileName = uri.AbsoluteUri,
-                UseShellExecute = true,
-            });
+            Start(uri.AbsoluteUri);
         }
         catch (Exception ex)
         {
             logger.LogError(ex, "[Browser] Failed to open URL: {uri}", uri.AbsoluteUri);
         }
+    }
+
+    /// <summary>
+    /// Opens the URL in the default browser. Linux overrides this, so the browser doesn't inherit the AppImage's bundled libraries.
+    /// </summary>
+    protected virtual void Start(string url)
+    {
+        Process.Start(new ProcessStartInfo
+        {
+            FileName = url,
+            UseShellExecute = true,
+        });
     }
 }

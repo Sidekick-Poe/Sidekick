@@ -1,5 +1,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
+using Sidekick.Common.Browser;
+using Sidekick.Common.Folder;
 using System.Runtime.Versioning;
 using Sidekick.Common.Platform.Clipboard;
 using Sidekick.Common.Platform.GameLogs;
@@ -81,6 +83,7 @@ public static class PlatformOrchestrator
         services.TryAddSingleton<IGameLogProvider, GameLogProvider>();
 
         RegisterLinuxDependencies(services);
+        RegisterLinuxOpeners(services);
 
         return services;
     }
@@ -123,6 +126,17 @@ public static class PlatformOrchestrator
         {
             services.AddSidekickInitializableService<IHotkeyBlocker, Windows.WindowsHotkeyBlocker>();
         }
+    }
+
+    /// <summary>
+    /// Sidekick.Common registers the shared browser and folder providers first, so the Linux ones replace them.
+    /// </summary>
+    private static void RegisterLinuxOpeners(IServiceCollection services)
+    {
+        if (!OperatingSystem.IsLinux()) return;
+
+        services.Replace(ServiceDescriptor.Singleton<IBrowserProvider, LinuxBrowserProvider>());
+        services.Replace(ServiceDescriptor.Singleton<IFolderProvider, LinuxFolderProvider>());
     }
 
     private static void RegisterLinuxDependencies(IServiceCollection services)

@@ -14,18 +14,26 @@ public class FolderProvider(ILogger<FolderProvider> logger) : IFolderProvider
     {
         try
         {
-            using var process = new Process();
-            process.StartInfo = new ProcessStartInfo
-            {
-                FileName = path,
-                UseShellExecute = true,
-                Verb = "open"
-            };
-            process.Start();
+            Start(path);
         }
         catch (Exception e)
         {
             logger.LogError(e, "[Folder] Failed to open the folder {Path}.", path);
         }
+    }
+
+    /// <summary>
+    /// Opens the folder in the default file manager. Linux overrides this, so the file manager doesn't inherit the AppImage's bundled libraries.
+    /// </summary>
+    protected virtual void Start(string path)
+    {
+        using var process = new Process();
+        process.StartInfo = new ProcessStartInfo
+        {
+            FileName = path,
+            UseShellExecute = true,
+            Verb = "open"
+        };
+        process.Start();
     }
 }
