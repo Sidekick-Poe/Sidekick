@@ -14,13 +14,7 @@ public class Influences
 
     public bool Warlord { get; set; }
 
-    /// <summary>
-    /// Whether the item has Searing Exarch implicit modifiers.
-    /// </summary>
     public bool SearingExarch { get; set; }
 
-    /// <summary>
-    /// Whether the item has Eater of Worlds implicit modifiers.
-    /// </summary>
     public bool EaterOfWorlds { get; set; }
 }
