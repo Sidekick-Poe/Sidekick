@@ -226,6 +226,10 @@ public class GameText
     public string InfluenceHunter { get; set; } = string.Empty;
     [TextValue("ItemPopupWarlordItem")]
     public string InfluenceWarlord { get; set; } = string.Empty;
+    [TextValue("ItemPopupSearingExarchItem")]
+    public string InfluenceSearingExarch { get; set; } = string.Empty;
+    [TextValue("ItemPopupEaterofWorldsItem")]
+    public string InfluenceEaterOfWorlds { get; set; } = string.Empty;
 
     #endregion
 
