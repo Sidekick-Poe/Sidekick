@@ -537,4 +537,65 @@ Note: ~price 1 exalted");
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Freeze Buildup", 50);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Cannot be Frozen");
     }
+
+    [Fact]
+    public void GrimSaw()
+    {
+        var actual = parser.ParseItem(
+        @"Item Class: Two Hand Swords
+Rarity: Rare
+Grim Saw
+Regalia Longsword
+--------
+Quality: +19% (augmented)
+Physical Damage: 208-349 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45 (augmented)
+--------
+Requires: Level 58, 68 (unmet) Str, 48 Dex
+--------
+Sockets: S S 
+--------
+Item Level: 63
+--------
+32% increased Physical Damage (rune)
+--------
+{ Implicit Modifier }
+Purifies on Killing Blow
+--------
+{ Fractured Prefix Modifier ""Consistent"" (Tier: 5) — Attack }
++155(124-167) to Accuracy Rating
+{ Prefix Modifier ""Bloodthirsty"" (Tier: 4) — Damage, Physical, Attack }
+125(110-134)% increased Physical Damage
+{ Prefix Modifier ""Burnished"" (Tier: 8) — Damage, Physical, Attack }
+Adds 5(5-8) to 10(9-14) Physical Damage
+{ Suffix Modifier ""of Renown"" (Tier: 5) — Attack, Speed }
+16(14-16)% increased Attack Speed
+{ Suffix Modifier ""of Rage"" (Tier: 4) — Damage, Attack, Critical }
++14(14-16)% to Critical Damage Bonus
+{ Suffix Modifier ""of Vanquishing"" (Tier: 4) — Life }
+Gain 37(29-40) Life per enemy killed
+--------
+Fractured Item");
+
+        Assert.Equal(ItemClass.TwoHandSword, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
+        Assert.Equal("Grim Saw", actual.Name);
+        Assert.Equal("Regalia Longsword", actual.TradeItem?.Type);
+        Assert.Null(actual.TradeItem?.Name);
+        Assert.Equal(63, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Fractured);
+
+        Assert.Equal(208, actual.Properties.PhysicalDamage?.Min);
+        Assert.Equal(349, actual.Properties.PhysicalDamage?.Max);
+
+        fixture.AssertHasStat(actual, StatCategory.Rune, "#% increased Physical Damage", 32);
+        fixture.AssertHasStat(actual, StatCategory.Implicit, "Purifies on Killing Blow");
+        fixture.AssertHasStat(actual, StatCategory.Fractured, "# to Accuracy Rating", 155);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Physical Damage", 125);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Physical Damage", 5, 10);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Attack Speed", 16);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% to Critical Damage Bonus", 14);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Gain # Life per enemy killed", 37);
+    }
 }
