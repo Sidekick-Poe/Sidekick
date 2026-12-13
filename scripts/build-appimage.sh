@@ -136,6 +136,16 @@ for resource_dir in /usr/share/webkitgtk-4.1 /usr/share/webkit2gtk-4.1; do
     fi
 done
 
+# WebKitGTK needs a GIO TLS module for HTTPS. GLib only finds the host's module
+# on Debian-based systems, and newer hosts' modules don't load with this GLib.
+gio_tls_module="$(find /usr/lib -path '*/gio/modules/libgiognutls.so' -print -quit)"
+if [[ -z "$gio_tls_module" ]]; then
+    printf 'The build environment must provide glib-networking. Use the scripts/appimage/Dockerfile builder image.\n' >&2
+    exit 1
+fi
+mkdir -p "$appdir/usr/lib/x86_64-linux-gnu/gio/modules"
+cp -a --no-preserve=ownership "$gio_tls_module" "$appdir/usr/lib/x86_64-linux-gnu/gio/modules/"
+
 if ! find "$appdir/usr/libexec/webkit2gtk-4.1" -path '*/injected-bundle/*.so' \( -type f -o -type l \) -print -quit | grep --quiet .; then
     printf 'The WebKitGTK package did not provide an injected bundle shared library.\n' >&2
     exit 1

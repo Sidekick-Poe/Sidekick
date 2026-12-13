@@ -9,6 +9,7 @@ RUN apt-get update \
         curl \
         desktop-file-utils \
         file \
+        glib-networking \
         gobject-introspection \
         gsettings-desktop-schemas \
         libgdk-pixbuf-2.0-dev \
