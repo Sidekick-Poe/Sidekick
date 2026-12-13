@@ -1,6 +1,33 @@
 [
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0022O\u0027 Eternal\u0022",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0022O\u0027\\ Eternal\u0022(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKarst2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0022The Kiss Goodnight\u0022",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0022The\\ Kiss\\ Goodnight\u0022(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestGianna1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0022The Nameless Play\u0022",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0022The\\ Nameless\\ Play\u0022(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardAChillingWind"
     ],
     "ninjaExchange": [
@@ -681,6 +708,7 @@
       "abyssal-sceptre-84-warlord",
       "abyssal-sceptre-85",
       "abyssal-sceptre-85-crusader",
+      "abyssal-sceptre-85-crusader-redeemer",
       "abyssal-sceptre-85-elder",
       "abyssal-sceptre-85-hunter",
       "abyssal-sceptre-85-redeemer",
@@ -972,6 +1000,25 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Adherent\\ of\\ Zarokh(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus1",
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus1B"
+    ],
+    "ninjaExchange": [],
+    "name": "Admiral Darnaw\u0027s Papers",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Admiral\\ Darnaw\u0027s\\ Papers(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus3"
+    ],
+    "ninjaExchange": [],
+    "name": "Admiral Darnaw",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Admiral\\ Darnaw(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -1319,6 +1366,24 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece4"
+    ],
+    "ninjaExchange": [],
+    "name": "Alchemical Exchange",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Alchemical\\ Exchange(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestVinderi1"
+    ],
+    "ninjaExchange": [],
+    "name": "Alchemical Supplies",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Alchemical\\ Supplies(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "alchemists_mark"
     ],
     "ninjaExchange": [],
@@ -1433,6 +1498,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/IntAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "Alira\u0027s Amulet",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Alira\u0027s\\ Amulet(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardAliviasGrace"
     ],
     "ninjaExchange": [
@@ -1459,6 +1533,16 @@
     "name": "Alleyways Map",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Alleyways\\ Map(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/AllFlameLantern1",
+      "Metadata/Items/QuestItems/AllFlameLanternDeepwater"
+    ],
+    "ninjaExchange": [],
+    "name": "Allflame",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Allflame(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2267,6 +2351,7 @@
       "alloyed-spiked-shield-82",
       "alloyed-spiked-shield-83",
       "alloyed-spiked-shield-83-crusader",
+      "alloyed-spiked-shield-83-elder",
       "alloyed-spiked-shield-83-shaper",
       "alloyed-spiked-shield-84",
       "alloyed-spiked-shield-84-shaper",
@@ -2953,6 +3038,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Glyphs/Glyph2"
+    ],
+    "ninjaExchange": [],
+    "name": "Ammonite Glyph",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Ammonite\\ Glyph(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Currency/SentinelCurrencyUpgradeMod"
     ],
     "ninjaExchange": [],
@@ -3592,7 +3686,8 @@
       "ancient-spirit-shield-86-elder",
       "ancient-spirit-shield-86-hunter",
       "ancient-spirit-shield-86-redeemer",
-      "ancient-spirit-shield-86-shaper"
+      "ancient-spirit-shield-86-shaper",
+      "ancient-spirit-shield-86-warlord"
     ],
     "name": "Ancient Spirit Shield",
     "tradeItems": [
@@ -3939,6 +4034,7 @@
       "animate-guardian-of-smiting-lifetap",
       "animate-guardian-of-smiting-maim",
       "animate-guardian-of-smiting-mana-leech",
+      "animate-guardian-of-smiting-mediocrity",
       "animate-guardian-of-smiting-melee-physical-damage",
       "animate-guardian-of-smiting-minion-damage",
       "animate-guardian-of-smiting-minion-life",
@@ -4256,6 +4352,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Animate\\ Weapon\\ of\\ Self\\ Reflection(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/AnkhOfEternity"
+    ],
+    "ninjaExchange": [],
+    "name": "Ankh of Eternity",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Ankh\\ of\\ Eternity(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -5422,6 +5527,7 @@
       "archon-kite-shield-86-hunter",
       "archon-kite-shield-86-redeemer",
       "archon-kite-shield-86-shaper",
+      "archon-kite-shield-86-shaper-elder",
       "archon-kite-shield-86-shaper-hunter",
       "archon-kite-shield-86-warlord"
     ],
@@ -5645,6 +5751,7 @@
       "armageddon-brand-power-charge-on-critical",
       "armageddon-brand-spell-echo",
       "armageddon-brand-spellblade",
+      "armageddon-brand-summon-phantasm",
       "armageddon-brand-swift-affliction",
       "armageddon-brand-swiftbrand",
       "armageddon-brand-unbound-ailments",
@@ -6761,6 +6868,23 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookBlackStar",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookCleansingFire",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookElder",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookFirstMemoryBoss",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookInfiniteHunger",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookMaven",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookSecondMemoryBoss",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookTangle",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookThirdMemoryBoss"
+    ],
+    "ninjaExchange": [],
+    "name": "Atlas Book of Skill",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Atlas\\ Book\\ of\\ Skill(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "atlas_riftwalk"
     ],
     "ninjaExchange": [],
@@ -7832,6 +7956,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestIsla2"
+    ],
+    "ninjaExchange": [],
+    "name": "Baffling Blueprints",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Baffling\\ Blueprints(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardBaitedExpectations"
     ],
     "ninjaExchange": [
@@ -7860,6 +7993,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Balah,\\ Duke(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/PoisonSkillGem"
+    ],
+    "ninjaExchange": [],
+    "name": "Baleful Gem",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Baleful\\ Gem(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -8024,6 +8166,7 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "ball-lightning-of-static-arcane-surge",
       "ball-lightning-of-static-bonechill",
       "ball-lightning-of-static-cast-on-critical-strike",
       "ball-lightning-of-static-constriction",
@@ -8240,7 +8383,9 @@
       "banishing-blade-83",
       "banishing-blade-84",
       "banishing-blade-85",
-      "banishing-blade-86"
+      "banishing-blade-86",
+      "banishing-blade-86-crusader-redeemer",
+      "banishing-blade-86-shaper-elder"
     ],
     "name": "Banishing Blade",
     "tradeItems": [
@@ -8726,6 +8871,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/Ingredient2"
+    ],
+    "ninjaExchange": [],
+    "name": "Basilisk Acid",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Basilisk\\ Acid(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandThrustingSwords/Rapier4"
     ],
     "ninjaExchange": [],
@@ -9176,6 +9330,7 @@
       "bear-trap-elemental-proliferation",
       "bear-trap-hypothermia",
       "bear-trap-ignite-proliferation",
+      "bear-trap-increased-critical-strikes",
       "bear-trap-iron-will",
       "bear-trap-lifetap",
       "bear-trap-more-duration",
@@ -9405,6 +9560,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Berserk(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act6/BestelsManuscript"
+    ],
+    "ninjaExchange": [],
+    "name": "Bestel\u0027s Manuscript",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Bestel\u0027s\\ Manuscript(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -9869,6 +10033,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/BlackVenom"
+    ],
+    "ninjaExchange": [],
+    "name": "Black Venom",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Black\\ Venom(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Amulets/Talismans/TalismanSpider"
     ],
     "ninjaExchange": [],
@@ -9926,6 +10099,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Blackguard\u0027s\\ Leg(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestHuck1"
+    ],
+    "ninjaExchange": [],
+    "name": "Blackguard Personnel Files",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Blackguard\\ Personnel\\ Files(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -10521,6 +10703,7 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "bladed-mace-83",
       "bladed-mace-83-elder",
       "bladed-mace-85",
       "bladed-mace-85-elder",
@@ -10554,6 +10737,7 @@
       "bladefall-brutality",
       "bladefall-burning-damage",
       "bladefall-cast-on-critical-strike",
+      "bladefall-cast-on-death",
       "bladefall-cast-on-melee-kill",
       "bladefall-cast-when-damage-taken",
       "bladefall-cast-when-stunned",
@@ -10860,6 +11044,7 @@
       "bladestorm-added-cold-damage",
       "bladestorm-additional-accuracy",
       "bladestorm-blind",
+      "bladestorm-bloodthirst",
       "bladestorm-bonechill",
       "bladestorm-brutality",
       "bladestorm-cast-on-critical-strike",
@@ -10942,6 +11127,7 @@
       "bladestorm-of-uncertainty-knockback",
       "bladestorm-of-uncertainty-mediocrity",
       "bladestorm-of-uncertainty-taxation",
+      "bladestorm-of-uncertainty-volatility",
       "bladestorm-of-uncertainty-1",
       "bladestorm-of-uncertainty-1-20",
       "bladestorm-of-uncertainty-20",
@@ -11051,6 +11237,7 @@
       "blast-rain-lifetap",
       "blast-rain-maim",
       "blast-rain-mana-leech",
+      "blast-rain-manaforged-arrows",
       "blast-rain-mediocrity",
       "blast-rain-mirage-archer",
       "blast-rain-momentum",
@@ -11750,10 +11937,12 @@
       "blight-of-contagion-brutality",
       "blight-of-contagion-cast-while-channelling",
       "blight-of-contagion-concentrated-effect",
+      "blight-of-contagion-constriction",
       "blight-of-contagion-controlled-destruction",
       "blight-of-contagion-destitution",
       "blight-of-contagion-diminishment",
       "blight-of-contagion-efficacy",
+      "blight-of-contagion-encumbrance",
       "blight-of-contagion-faster-casting",
       "blight-of-contagion-focused-channelling",
       "blight-of-contagion-hypothermia",
@@ -11762,6 +11951,7 @@
       "blight-of-contagion-iron-will",
       "blight-of-contagion-item-rarity",
       "blight-of-contagion-less-duration",
+      "blight-of-contagion-penance",
       "blight-of-contagion-poverty",
       "blight-of-contagion-spell-totem",
       "blight-of-contagion-taxation",
@@ -11964,6 +12154,7 @@
       "blink-arrow-trinity",
       "blink-arrow-void-manipulation",
       "blink-arrow-volley",
+      "blink-arrow-withering-touch",
       "blink-arrow-1",
       "blink-arrow-1-20",
       "blink-arrow-1-23c",
@@ -12170,6 +12361,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Blood\\ Chieftain(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Hellscape/BloodCrucible"
+    ],
+    "ninjaExchange": [],
+    "name": "Blood Crucible",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Blood\\ Crucible(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -12598,6 +12798,7 @@
     "ninjaStash": [
       "blue-pearl-amulet-82",
       "blue-pearl-amulet-83",
+      "blue-pearl-amulet-83-warlord",
       "blue-pearl-amulet-84",
       "blue-pearl-amulet-85",
       "blue-pearl-amulet-85-crusader",
@@ -12998,6 +13199,7 @@
       "bone-armour-83-crusader",
       "bone-armour-83-elder",
       "bone-armour-83-hunter",
+      "bone-armour-83-redeemer",
       "bone-armour-83-shaper",
       "bone-armour-83-warlord",
       "bone-armour-84",
@@ -13594,6 +13796,76 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecAlira",
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecEramir",
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecKraityn",
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecOak"
+    ],
+    "ninjaExchange": [],
+    "name": "Book of Reform",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Book\\ of\\ Reform(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SkillBooks/DelevelBook"
+    ],
+    "ninjaExchange": [],
+    "name": "Book of Regression",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Book\\ of\\ Regression(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Book-a10q4",
+      "Metadata/Items/QuestItems/Act6/Book-a6q4",
+      "Metadata/Items/QuestItems/Act9/Book-a9q4",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q8"
+    ],
+    "ninjaExchange": [],
+    "name": "Book of Regrets",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Book\\ of\\ Regrets(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Book-a10q3",
+      "Metadata/Items/QuestItems/Act10/Book-a10q6",
+      "Metadata/Items/QuestItems/Act4/Book-a4q6",
+      "Metadata/Items/QuestItems/Act5/Book-a5q3",
+      "Metadata/Items/QuestItems/Act5/Book-a5q7",
+      "Metadata/Items/QuestItems/Act6/Book-a6q3",
+      "Metadata/Items/QuestItems/Act6/Book-a6q6",
+      "Metadata/Items/QuestItems/Act6/Book-a6q7",
+      "Metadata/Items/QuestItems/Act7/Book-a7q1",
+      "Metadata/Items/QuestItems/Act7/Book-a7q3",
+      "Metadata/Items/QuestItems/Act7/Book-a7q6",
+      "Metadata/Items/QuestItems/Act7/Book-a7q9",
+      "Metadata/Items/QuestItems/Act8/Book-a8q4",
+      "Metadata/Items/QuestItems/Act8/Book-a8q6",
+      "Metadata/Items/QuestItems/Act8/Book-a8q7",
+      "Metadata/Items/QuestItems/Act9/Book-a9q2",
+      "Metadata/Items/QuestItems/Act9/Book-a9q5",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q6",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q7",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q9",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a2q5",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q11v0",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q11v1",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q11v2",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q9",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_1",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_2",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_3",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_4"
+    ],
+    "ninjaExchange": [],
+    "name": "Book of Skill",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Book\\ of\\ Skill(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMaceE3"
     ],
     "ninjaExchange": [],
@@ -13745,6 +14017,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Borealwood\\ Tincture(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/BottledStorm"
+    ],
+    "ninjaExchange": [],
+    "name": "Bottled Storm",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Bottled\\ Storm(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -14193,6 +14474,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Breach\\ Thread(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart9"
+    ],
+    "ninjaExchange": [],
+    "name": "Breachlord Limbs",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Breachlord\\ Limbs(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -15078,6 +15368,7 @@
     "ninjaStash": [
       "burning-arrow-of-vigour-added-cold-damage",
       "burning-arrow-of-vigour-burning-damage",
+      "burning-arrow-of-vigour-cold-to-fire",
       "burning-arrow-of-vigour-critical-strike-affliction",
       "burning-arrow-of-vigour-cruelty",
       "burning-arrow-of-vigour-fire-penetration",
@@ -15094,6 +15385,7 @@
       "burning-arrow-of-vigour-withering-touch",
       "burning-arrow-of-vigour-1",
       "burning-arrow-of-vigour-1-20",
+      "burning-arrow-of-vigour-1-23c",
       "burning-arrow-of-vigour-20",
       "burning-arrow-of-vigour-20-20",
       "burning-arrow-of-vigour-20-20c",
@@ -15261,6 +15553,33 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Bust\\ of\\ Emperor\\ Caspiro(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Busts/Bust2"
+    ],
+    "ninjaExchange": [],
+    "name": "Bust of Gaius Sentari",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Bust\\ of\\ Gaius\\ Sentari(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Busts/Bust1"
+    ],
+    "ninjaExchange": [],
+    "name": "Bust of Hector Titucius",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Bust\\ of\\ Hector\\ Titucius(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Busts/Bust3"
+    ],
+    "ninjaExchange": [],
+    "name": "Bust of Marceus Lioneye",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Bust\\ of\\ Marceus\\ Lioneye(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -15451,6 +15770,15 @@
     "name": "Caldera Map",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Caldera\\ Map(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/Calendar"
+    ],
+    "ninjaExchange": [],
+    "name": "Calendar of Fortune",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Calendar\\ of\\ Fortune(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -16964,6 +17292,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTibbs1"
+    ],
+    "ninjaExchange": [],
+    "name": "Census Records",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Census\\ Records(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe14"
     ],
     "ninjaExchange": [],
@@ -17205,7 +17542,8 @@
       "chain-boots-84",
       "chain-boots-85",
       "chain-boots-85-elder",
-      "chain-boots-85-hunter"
+      "chain-boots-85-hunter",
+      "chain-boots-85-shaper"
     ],
     "name": "Chain Boots",
     "tradeItems": [
@@ -18170,6 +18508,7 @@
       "chimeral-talisman-83",
       "chimeral-talisman-84",
       "chimeral-talisman-85",
+      "chimeral-talisman-85-elder",
       "chimeral-talisman-85-hunter"
     ],
     "name": "Chimeral Talisman",
@@ -18356,6 +18695,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Chitinous\\ Leg(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Fairgraves/Fruit"
+    ],
+    "ninjaExchange": [],
+    "name": "Chitus\u0027 Plum",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Chitus\u0027\\ Plum(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -18792,6 +19140,7 @@
       "clasped-mitts-82-elder",
       "clasped-mitts-82-shaper",
       "clasped-mitts-83",
+      "clasped-mitts-83-crusader",
       "clasped-mitts-83-elder",
       "clasped-mitts-83-hunter",
       "clasped-mitts-83-shaper",
@@ -18818,6 +19167,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Clasped\\ Mitts(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart2"
+    ],
+    "ninjaExchange": [],
+    "name": "Clasped Skull",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Clasped\\ Skull(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart4"
+    ],
+    "ninjaExchange": [],
+    "name": "Claw Bramble",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Claw\\ Bramble(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -20723,6 +21090,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestAdiyah3"
+    ],
+    "ninjaExchange": [],
+    "name": "Confront Nashta",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Confront\\ Nashta(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Gems/SupportGemCongregation"
     ],
     "ninjaExchange": [],
@@ -21118,6 +21494,7 @@
       "conquest-helmet-86-redeemer",
       "conquest-helmet-86-redeemer-warlord",
       "conquest-helmet-86-shaper",
+      "conquest-helmet-86-shaper-warlord",
       "conquest-helmet-86-warlord"
     ],
     "name": "Conquest Helmet",
@@ -21202,6 +21579,7 @@
       "consecrated-path-close-combat",
       "consecrated-path-combustion",
       "consecrated-path-concentrated-effect",
+      "consecrated-path-constriction",
       "consecrated-path-controlled-destruction",
       "consecrated-path-cruelty",
       "consecrated-path-culling-strike",
@@ -21215,6 +21593,7 @@
       "consecrated-path-elemental-proliferation",
       "consecrated-path-endurance-charge-on-melee-stun",
       "consecrated-path-excommunicate",
+      "consecrated-path-faster-attacks",
       "consecrated-path-fire-penetration",
       "consecrated-path-fist-of-war",
       "consecrated-path-fortify",
@@ -21227,6 +21606,7 @@
       "consecrated-path-increased-critical-strikes",
       "consecrated-path-inspiration",
       "consecrated-path-item-rarity",
+      "consecrated-path-less-duration",
       "consecrated-path-lethargy",
       "consecrated-path-lifetap",
       "consecrated-path-maim",
@@ -21269,6 +21649,7 @@
     "ninjaStash": [
       "consecrated-path-of-endurance-added-cold-damage",
       "consecrated-path-of-endurance-added-fire-damage",
+      "consecrated-path-of-endurance-added-lightning-damage",
       "consecrated-path-of-endurance-bloodlust",
       "consecrated-path-of-endurance-bloodthirst",
       "consecrated-path-of-endurance-brutality",
@@ -21566,6 +21947,24 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestAdiyah1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: A Matter of Honour",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ A\\ Matter\\ of\\ Honour(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestNiles2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: A Mundane Sample",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ A\\ Mundane\\ Sample(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractControlBlocks"
     ],
     "ninjaExchange": [],
@@ -21577,6 +21976,123 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Contract:\\ Bunker(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKarst3"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Credit Where Credit\u0027s Due",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Credit\\ Where\\ Credit\u0027s\\ Due(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTullina2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Disengagement",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Disengagement(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestHuck2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Enoch\u0027s Remains",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Enoch\u0027s\\ Remains(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestHuck1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Enoch\u0027s Whereabouts",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Enoch\u0027s\\ Whereabouts(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTibbs1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Finding Opal",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Finding\\ Opal(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestFaustus2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Findings for Fidium",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Findings\\ for\\ Fidium(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestAdiyah2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Flying False Colours",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Flying\\ False\\ Colours(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestWhakano2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Follow the Paper Trail",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Follow\\ the\\ Paper\\ Trail(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestVinderi1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Grocery List",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Grocery\\ List(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKurai1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Hyrri\u0027s Gift",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Hyrri\u0027s\\ Gift(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestIsla2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Isla\u0027s Designs",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Isla\u0027s\\ Designs(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestIsla1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Isla\u0027s Prototypes",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Isla\u0027s\\ Prototypes(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKarst2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Karst\u0027s Revenge",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Karst\u0027s\\ Revenge(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -21608,6 +22124,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTibbs2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Opal\u0027s Jewels",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Opal\u0027s\\ Jewels(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractLibrary"
     ],
     "ninjaExchange": [],
@@ -21619,6 +22144,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Contract:\\ Prohibited\\ Library(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestNiles1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Rational Tools",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Rational\\ Tools(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -21650,6 +22184,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestWhakano1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Slaver\u0027s Revenge",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Slaver\u0027s\\ Revenge(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractMines"
     ],
     "ninjaExchange": [],
@@ -21661,6 +22204,96 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Contract:\\ Smuggler\u0027s\\ Den(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKarst1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Stolen Lockpicks",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Stolen\\ Lockpicks(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestFaustus1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Admiral\u0027s Records",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Admiral\u0027s\\ Records(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestNenet1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Book of Jamanra",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Book\\ of\\ Jamanra(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestGianna2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Finest Costumes",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Finest\\ Costumes(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestGianna1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Nameless Play",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Nameless\\ Play(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKurai2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Negotiation",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Negotiation(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKurai3"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Rescue",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Rescue(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestVinderi2"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Vinderi Bomb",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Vinderi\\ Bomb(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTullina1"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: The Wedding Dress",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ The\\ Wedding\\ Dress(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractTutorial"
+    ],
+    "ninjaExchange": [],
+    "name": "Contract: Trial Run",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Contract:\\ Trial\\ Run(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -21763,6 +22396,7 @@
       "convening-wand-84",
       "convening-wand-84-crusader",
       "convening-wand-84-elder",
+      "convening-wand-84-hunter",
       "convening-wand-84-redeemer",
       "convening-wand-84-shaper",
       "convening-wand-84-shaper-elder",
@@ -21989,6 +22623,7 @@
       "copper-plate-84",
       "copper-plate-85",
       "copper-plate-85-elder",
+      "copper-plate-85-shaper",
       "copper-plate-86"
     ],
     "name": "Copper Plate",
@@ -22239,6 +22874,7 @@
       "cord-belt-86-redeemer",
       "cord-belt-86-redeemer-hunter",
       "cord-belt-86-shaper",
+      "cord-belt-86-shaper-crusader",
       "cord-belt-86-shaper-hunter",
       "cord-belt-86-shaper-redeemer",
       "cord-belt-86-warlord",
@@ -23228,6 +23864,7 @@
       "crack-mace-84",
       "crack-mace-85",
       "crack-mace-86",
+      "crack-mace-86-elder",
       "crack-mace-86-elder-warlord"
     ],
     "name": "Crack Mace",
@@ -23252,6 +23889,7 @@
       "crackling-lance-archmage",
       "crackling-lance-blastchain-mine",
       "crackling-lance-bonechill",
+      "crackling-lance-burning-damage",
       "crackling-lance-cast-on-critical-strike",
       "crackling-lance-cast-on-melee-kill",
       "crackling-lance-cast-when-stunned",
@@ -24121,6 +24759,7 @@
       "crimson-raiment-84-elder",
       "crimson-raiment-84-hunter",
       "crimson-raiment-84-redeemer",
+      "crimson-raiment-84-shaper",
       "crimson-raiment-84-warlord",
       "crimson-raiment-85",
       "crimson-raiment-85-crusader",
@@ -24627,6 +25266,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "crusader-plate-82",
+      "crusader-plate-82-crusader",
       "crusader-plate-82-elder",
       "crusader-plate-82-hunter",
       "crusader-plate-82-redeemer",
@@ -24886,6 +25526,7 @@
       "crypt-armour-86-elder",
       "crypt-armour-86-hunter",
       "crypt-armour-86-redeemer",
+      "crypt-armour-86-redeemer-warlord",
       "crypt-armour-86-shaper",
       "crypt-armour-86-shaper-crusader",
       "crypt-armour-86-shaper-hunter",
@@ -25885,6 +26526,7 @@
       "dark-bargain-life-leech",
       "dark-bargain-overcharge",
       "dark-bargain-physical-to-lightning",
+      "dark-bargain-power-charge-on-critical",
       "dark-bargain-sacrifice",
       "dark-bargain-spell-totem",
       "dark-bargain-spellblade",
@@ -26138,6 +26780,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Dead\\ Man\u0027s\\ Sulphur(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece1"
+    ],
+    "ninjaExchange": [],
+    "name": "Deadcaller Bellows",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Deadcaller\\ Bellows(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -26718,6 +27369,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Fairgraves/Decanter"
+    ],
+    "ninjaExchange": [],
+    "name": "Decanter Spiritus",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Decanter\\ Spiritus(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Gems/SupportGemDecay"
     ],
     "ninjaExchange": [],
@@ -27155,6 +27815,7 @@
       "deerskin-boots-82-warlord",
       "deerskin-boots-83",
       "deerskin-boots-83-elder",
+      "deerskin-boots-83-redeemer",
       "deerskin-boots-84",
       "deerskin-boots-85",
       "deerskin-boots-85-crusader",
@@ -27389,7 +28050,6 @@
     ],
     "exchangeId": "delirium-orb",
     "name": "Delirium Orb",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0vRGVsaXJpdW1PcmJHZW5lcmljIiwic2NhbGUiOjF9XQ/ea58fed29d/DeliriumOrbGeneric.png",
     "tradeItems": [
       {
         "type": "Delirium Orb",
@@ -27701,6 +28361,7 @@
       "desecrate-encumbrance",
       "desecrate-faster-casting",
       "desecrate-high-impact-mine",
+      "desecrate-hypothermia",
       "desecrate-impotence",
       "desecrate-increased-area-of-effect",
       "desecrate-inspiration",
@@ -27860,6 +28521,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Desert\\ Sword(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/RedBanner"
+    ],
+    "ninjaExchange": [],
+    "name": "Deshret\u0027s Banner",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Deshret\u0027s\\ Banner(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -28330,7 +29000,9 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "detonate-dead-of-chain-reaction-archmage",
       "detonate-dead-of-chain-reaction-blastchain-mine",
+      "detonate-dead-of-chain-reaction-controlled-destruction",
       "detonate-dead-of-chain-reaction-ignite-proliferation",
       "detonate-dead-of-chain-reaction-overcharge",
       "detonate-dead-of-chain-reaction-spell-echo",
@@ -29757,7 +30429,6 @@
     ],
     "exchangeId": "divine-vessel",
     "name": "Divine Vessel",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TaW5GbGFza0VtcHR5Iiwic2NhbGUiOjF9XQ/3a2d49608a/SinFlaskEmpty.png",
     "tradeItems": [
       {
         "type": "Divine Vessel",
@@ -29967,6 +30638,7 @@
       "dominating-blow-of-inspiring-elemental-proliferation",
       "dominating-blow-of-inspiring-encumbrance",
       "dominating-blow-of-inspiring-endurance-charge-on-melee-stun",
+      "dominating-blow-of-inspiring-energy-leech",
       "dominating-blow-of-inspiring-excommunicate",
       "dominating-blow-of-inspiring-exemplar",
       "dominating-blow-of-inspiring-faster-attacks",
@@ -29981,6 +30653,7 @@
       "dominating-blow-of-inspiring-impale",
       "dominating-blow-of-inspiring-impotence",
       "dominating-blow-of-inspiring-infernal-legion",
+      "dominating-blow-of-inspiring-innervate",
       "dominating-blow-of-inspiring-item-rarity",
       "dominating-blow-of-inspiring-knockback",
       "dominating-blow-of-inspiring-less-duration",
@@ -30365,6 +31038,7 @@
       "double-strike-of-momentum-elemental-focus",
       "double-strike-of-momentum-elemental-proliferation",
       "double-strike-of-momentum-encumbrance",
+      "double-strike-of-momentum-endurance-charge-on-melee-stun",
       "double-strike-of-momentum-energy-leech",
       "double-strike-of-momentum-excommunicate",
       "double-strike-of-momentum-fire-penetration",
@@ -30844,6 +31518,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Dread\\ Primate(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Hellscape/DreamFurnace"
+    ],
+    "ninjaExchange": [],
+    "name": "Dream Furnace",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Dream\\ Furnace(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -31769,9 +32452,11 @@
       "earthshatter-ruthless",
       "earthshatter-sadism",
       "earthshatter-stun",
+      "earthshatter-summon-phantasm",
       "earthshatter-swift-affliction",
       "earthshatter-taxation",
       "earthshatter-unbound-ailments",
+      "earthshatter-vile-toxins",
       "earthshatter-void-manipulation",
       "earthshatter-volatility",
       "earthshatter-1",
@@ -31963,7 +32648,8 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/AtlasMemory/CurrencyIgnoranceKey"
+      "Metadata/Items/MapFragments/AtlasMemory/CurrencyIgnoranceKey",
+      "Metadata/Items/MapFragments/AtlasMemory/QuestIgnoranceKey"
     ],
     "ninjaExchange": [
       "echo-of-loneliness"
@@ -31973,7 +32659,6 @@
     ],
     "exchangeId": "echo-of-loneliness",
     "name": "Echo of Loneliness",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9JZ25vcmFuY2VCb3NzTWVtb3J5S2V5Iiwic2NhbGUiOjF9XQ/f297c3c619/IgnoranceBossMemoryKey.png",
     "tradeItems": [
       {
         "type": "Echo of Loneliness",
@@ -31984,7 +32669,8 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/AtlasMemory/CurrencyBenevolenceKey"
+      "Metadata/Items/MapFragments/AtlasMemory/CurrencyBenevolenceKey",
+      "Metadata/Items/MapFragments/AtlasMemory/QuestBenevolenceKey"
     ],
     "ninjaExchange": [
       "echo-of-reverence"
@@ -31994,7 +32680,6 @@
     ],
     "exchangeId": "echo-of-reverence",
     "name": "Echo of Reverence",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9CZW5ldm9sZW5jZUJvc3NNZW1vcnlLZXkiLCJzY2FsZSI6MX1d/ca22192d81/BenevolenceBossMemoryKey.png",
     "tradeItems": [
       {
         "type": "Echo of Reverence",
@@ -32005,7 +32690,8 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/AtlasMemory/CurrencyFearKey"
+      "Metadata/Items/MapFragments/AtlasMemory/CurrencyFearKey",
+      "Metadata/Items/MapFragments/AtlasMemory/QuestFearKey"
     ],
     "ninjaExchange": [
       "echo-of-trauma"
@@ -32015,7 +32701,6 @@
     ],
     "exchangeId": "echo-of-trauma",
     "name": "Echo of Trauma",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BbmdlckJvc3NNZW1vcnlLZXkiLCJzY2FsZSI6MX1d/dd51600b23/AngerBossMemoryKey.png",
     "tradeItems": [
       {
         "type": "Echo of Trauma",
@@ -32075,6 +32760,7 @@
       "eclipse-staff-83-warlord",
       "eclipse-staff-84",
       "eclipse-staff-84-crusader",
+      "eclipse-staff-84-elder",
       "eclipse-staff-84-hunter",
       "eclipse-staff-84-redeemer",
       "eclipse-staff-84-shaper",
@@ -32489,6 +33175,15 @@
     "typePattern": "(?\u003C!\\p{L})Elder\u0027s\\ Head(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTierTo16"
+    ],
+    "ninjaExchange": [],
+    "name": "Elder\u0027s Orb",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Elder\u0027s\\ Orb(?!\\p{L})"
+  },
+  {
     "ninjaExchange": [],
     "name": "Elder-Blessed Cobra",
     "tradeItems": [
@@ -32558,6 +33253,7 @@
       "elder-sword-83-shaper",
       "elder-sword-83-warlord",
       "elder-sword-84",
+      "elder-sword-84-elder",
       "elder-sword-84-redeemer",
       "elder-sword-84-shaper",
       "elder-sword-84-warlord",
@@ -32765,6 +33461,7 @@
       "elegant-foil-84-hunter",
       "elegant-foil-85",
       "elegant-foil-85-elder",
+      "elegant-foil-85-redeemer",
       "elegant-foil-85-shaper",
       "elegant-foil-85-warlord",
       "elegant-foil-86",
@@ -33171,6 +33868,7 @@
       "elemental-hit-of-the-spectrum-immolate",
       "elemental-hit-of-the-spectrum-impale",
       "elemental-hit-of-the-spectrum-impotence",
+      "elemental-hit-of-the-spectrum-increased-area-of-effect",
       "elemental-hit-of-the-spectrum-increased-critical-damage",
       "elemental-hit-of-the-spectrum-innervate",
       "elemental-hit-of-the-spectrum-inspiration",
@@ -33371,6 +34069,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Elevated\\ Sextant(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Potion"
+    ],
+    "ninjaExchange": [],
+    "name": "Elixir of Allure",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Elixir\\ of\\ Allure(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -34173,6 +34880,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Enlighten\\ Support(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestHuck2"
+    ],
+    "ninjaExchange": [],
+    "name": "Enoch\u0027s Tags",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Enoch\u0027s\\ Tags(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -36306,6 +37022,7 @@
       "explosive-concoction-decay",
       "explosive-concoction-devour",
       "explosive-concoction-elemental-damage-with-attacks",
+      "explosive-concoction-elemental-focus",
       "explosive-concoction-elemental-proliferation",
       "explosive-concoction-encumbrance",
       "explosive-concoction-energy-leech",
@@ -36324,6 +37041,7 @@
       "explosive-concoction-item-rarity",
       "explosive-concoction-lethargy",
       "explosive-concoction-life-leech",
+      "explosive-concoction-lifetap",
       "explosive-concoction-multiple-projectiles",
       "explosive-concoction-nullification",
       "explosive-concoction-overcharge",
@@ -36815,6 +37533,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act6/KaruiEye"
+    ],
+    "ninjaExchange": [],
+    "name": "Eye of Conquest",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Eye\\ of\\ Conquest(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "eye_of_winter"
     ],
     "ninjaExchange": [],
@@ -36967,6 +37694,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Eyepecker(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/TemplarCourtKey"
+    ],
+    "ninjaExchange": [],
+    "name": "Eyes of Zeal",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Eyes\\ of\\ Zeal(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -37505,6 +38241,7 @@
       "fancy-foil-83-hunter",
       "fancy-foil-83-redeemer",
       "fancy-foil-83-shaper",
+      "fancy-foil-83-warlord",
       "fancy-foil-84",
       "fancy-foil-84-crusader",
       "fancy-foil-84-elder",
@@ -38118,6 +38855,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "fencer-helm-82",
+      "fencer-helm-82-elder",
       "fencer-helm-82-redeemer",
       "fencer-helm-82-shaper",
       "fencer-helm-82-warlord",
@@ -38650,7 +39388,6 @@
     ],
     "exchangeId": "fine-delirium-orb",
     "name": "Fine Delirium Orb",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0vRGVsaXJpdW1PcmJDdXJyZW5jeSIsInNjYWxlIjoxfV0/a0ccb93233/DeliriumOrbCurrency.png",
     "tradeItems": [
       {
         "type": "Fine Delirium Orb",
@@ -38728,6 +39465,7 @@
       "fingerless-silk-gloves-82",
       "fingerless-silk-gloves-83",
       "fingerless-silk-gloves-84",
+      "fingerless-silk-gloves-84-elder",
       "fingerless-silk-gloves-84-shaper-elder",
       "fingerless-silk-gloves-85",
       "fingerless-silk-gloves-85-crusader",
@@ -38807,6 +39545,7 @@
       "fire-arrow-quiver-83-crusader",
       "fire-arrow-quiver-83-elder",
       "fire-arrow-quiver-83-hunter",
+      "fire-arrow-quiver-83-redeemer",
       "fire-arrow-quiver-83-shaper",
       "fire-arrow-quiver-83-warlord",
       "fire-arrow-quiver-84",
@@ -38900,6 +39639,7 @@
       "fire-penetration-support-20-20",
       "fire-penetration-support-20-20c",
       "fire-penetration-support-20-23c",
+      "fire-penetration-support-20c",
       "fire-penetration-support-21-20c",
       "fire-penetration-support-21c"
     ],
@@ -39176,6 +39916,7 @@
       "fireball-of-radiation-arcane-surge",
       "fireball-of-radiation-blind",
       "fireball-of-radiation-bonechill",
+      "fireball-of-radiation-brutality",
       "fireball-of-radiation-burning-damage",
       "fireball-of-radiation-cast-on-critical-strike",
       "fireball-of-radiation-cast-on-melee-kill",
@@ -39189,6 +39930,7 @@
       "fireball-of-radiation-concentrated-effect",
       "fireball-of-radiation-constriction",
       "fireball-of-radiation-critical-strike-affliction",
+      "fireball-of-radiation-cruelty",
       "fireball-of-radiation-deadly-ailments",
       "fireball-of-radiation-destitution",
       "fireball-of-radiation-disempower",
@@ -39218,6 +39960,7 @@
       "fireball-of-radiation-mediocrity",
       "fireball-of-radiation-more-duration",
       "fireball-of-radiation-multiple-projectiles",
+      "fireball-of-radiation-nullification",
       "fireball-of-radiation-penance",
       "fireball-of-radiation-pierce",
       "fireball-of-radiation-sacrifice",
@@ -39256,6 +39999,21 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Fireball\\ of\\ Radiation(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/Firefly1",
+      "Metadata/Items/QuestItems/Act7/Firefly2",
+      "Metadata/Items/QuestItems/Act7/Firefly3",
+      "Metadata/Items/QuestItems/Act7/Firefly4",
+      "Metadata/Items/QuestItems/Act7/Firefly5",
+      "Metadata/Items/QuestItems/Act7/Firefly6",
+      "Metadata/Items/QuestItems/Act7/Firefly7"
+    ],
+    "ninjaExchange": [],
+    "name": "Firefly",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Firefly(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -39341,6 +40099,7 @@
       "firestorm-of-meteors-hextouch",
       "firestorm-of-meteors-increased-critical-damage",
       "firestorm-of-meteors-physical-to-lightning",
+      "firestorm-of-meteors-spell-cascade",
       "firestorm-of-meteors-spellblade",
       "firestorm-of-meteors-1",
       "firestorm-of-meteors-1-20",
@@ -39386,6 +40145,7 @@
       "firestorm-of-pelting-taxation",
       "firestorm-of-pelting-trap",
       "firestorm-of-pelting-trinity",
+      "firestorm-of-pelting-vile-toxins",
       "firestorm-of-pelting-void-manipulation",
       "firestorm-of-pelting-1",
       "firestorm-of-pelting-1-20",
@@ -39552,6 +40312,7 @@
       "flame-dash-item-rarity",
       "flame-dash-less-duration",
       "flame-dash-lethargy",
+      "flame-dash-overcharge",
       "flame-dash-penance",
       "flame-dash-power-charge-on-critical",
       "flame-dash-stun",
@@ -39598,6 +40359,7 @@
       "flame-dash-of-return-20",
       "flame-dash-of-return-20-20",
       "flame-dash-of-return-20-20c",
+      "flame-dash-of-return-20-23c",
       "flame-dash-of-return-21-20c",
       "flame-dash-of-return-21-23c",
       "flame-dash-of-return-21c"
@@ -40056,6 +40818,7 @@
       "flamethrower-trap-increased-critical-damage",
       "flamethrower-trap-increased-critical-strikes",
       "flamethrower-trap-item-rarity",
+      "flamethrower-trap-life-leech",
       "flamethrower-trap-lifetap",
       "flamethrower-trap-multiple-traps",
       "flamethrower-trap-sadism",
@@ -40516,6 +41279,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus2"
+    ],
+    "ninjaExchange": [],
+    "name": "Fleet Orders",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Fleet\\ Orders(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Viscera/VisceraTheBurningMan"
     ],
     "ninjaExchange": [],
@@ -40533,6 +41305,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/TangleMapDeviceAlteration"
+    ],
+    "ninjaExchange": [],
+    "name": "Flesh Compass",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Flesh\\ Compass(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "flesh_offering"
     ],
     "ninjaExchange": [],
@@ -40547,6 +41328,7 @@
       "flesh-offering-constriction",
       "flesh-offering-efficacy",
       "flesh-offering-faster-casting",
+      "flesh-offering-high-impact-mine",
       "flesh-offering-inspiration",
       "flesh-offering-lethargy",
       "flesh-offering-lifetap",
@@ -41023,12 +41805,14 @@
       "focused-amulet-84-hunter",
       "focused-amulet-84-redeemer",
       "focused-amulet-84-shaper",
+      "focused-amulet-84-warlord",
       "focused-amulet-85",
       "focused-amulet-85-crusader",
       "focused-amulet-85-elder",
       "focused-amulet-85-hunter",
       "focused-amulet-85-redeemer",
       "focused-amulet-85-shaper",
+      "focused-amulet-85-shaper-crusader",
       "focused-amulet-85-shaper-hunter",
       "focused-amulet-85-warlord",
       "focused-amulet-86",
@@ -41036,6 +41820,7 @@
       "focused-amulet-86-hunter",
       "focused-amulet-86-redeemer",
       "focused-amulet-86-shaper",
+      "focused-amulet-86-shaper-crusader",
       "focused-amulet-86-warlord"
     ],
     "name": "Focused Amulet",
@@ -41134,6 +41919,7 @@
       "footman-sword-83-crusader",
       "footman-sword-83-elder",
       "footman-sword-83-hunter",
+      "footman-sword-83-redeemer",
       "footman-sword-84",
       "footman-sword-84-crusader",
       "footman-sword-84-hunter",
@@ -41346,6 +42132,7 @@
       "forbidden-rite-of-soul-sacrifice-faster-projectiles",
       "forbidden-rite-of-soul-sacrifice-fire-penetration",
       "forbidden-rite-of-soul-sacrifice-fork",
+      "forbidden-rite-of-soul-sacrifice-greater-multiple-projectiles",
       "forbidden-rite-of-soul-sacrifice-greater-volley",
       "forbidden-rite-of-soul-sacrifice-hextouch",
       "forbidden-rite-of-soul-sacrifice-high-impact-mine",
@@ -41355,6 +42142,7 @@
       "forbidden-rite-of-soul-sacrifice-immolate",
       "forbidden-rite-of-soul-sacrifice-impotence",
       "forbidden-rite-of-soul-sacrifice-increased-area-of-effect",
+      "forbidden-rite-of-soul-sacrifice-increased-critical-damage",
       "forbidden-rite-of-soul-sacrifice-increased-critical-strikes",
       "forbidden-rite-of-soul-sacrifice-innervate",
       "forbidden-rite-of-soul-sacrifice-inspiration",
@@ -41375,6 +42163,7 @@
       "forbidden-rite-of-soul-sacrifice-pierce",
       "forbidden-rite-of-soul-sacrifice-pinpoint",
       "forbidden-rite-of-soul-sacrifice-poverty",
+      "forbidden-rite-of-soul-sacrifice-power-charge-on-critical",
       "forbidden-rite-of-soul-sacrifice-returning-projectiles",
       "forbidden-rite-of-soul-sacrifice-sacrifice",
       "forbidden-rite-of-soul-sacrifice-sadism",
@@ -41412,6 +42201,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Forbidden\\ Rite\\ of\\ Soul\\ Sacrifice(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece5"
+    ],
+    "ninjaExchange": [],
+    "name": "Forbidden Scripture",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Forbidden\\ Scripture(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -41821,6 +42619,7 @@
       "fossilised-spirit-shield-82-hunter",
       "fossilised-spirit-shield-82-redeemer",
       "fossilised-spirit-shield-82-shaper",
+      "fossilised-spirit-shield-82-shaper-hunter",
       "fossilised-spirit-shield-82-warlord",
       "fossilised-spirit-shield-83",
       "fossilised-spirit-shield-83-crusader",
@@ -41866,6 +42665,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Fossilised\\ Spirit\\ Shield(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart7"
+    ],
+    "ninjaExchange": [],
+    "name": "Foul Hand",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Foul\\ Hand(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -42295,7 +43103,6 @@
     ],
     "exchangeId": "chimer",
     "name": "Fragment of the Chimera",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRDaGltZXJhIiwic2NhbGUiOjF9XQ/191b838e55/FragmentChimera.png",
     "tradeItems": [
       {
         "type": "Fragment of the Chimera",
@@ -42317,7 +43124,6 @@
     ],
     "exchangeId": "hydra",
     "name": "Fragment of the Hydra",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRIeWRyYSIsInNjYWxlIjoxfV0/975dcd6b1c/FragmentHydra.png",
     "tradeItems": [
       {
         "type": "Fragment of the Hydra",
@@ -42339,7 +43145,6 @@
     ],
     "exchangeId": "minot",
     "name": "Fragment of the Minotaur",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRNaW5vdGF1ciIsInNjYWxlIjoxfV0/e976236f7a/FragmentMinotaur.png",
     "tradeItems": [
       {
         "type": "Fragment of the Minotaur",
@@ -42361,7 +43166,6 @@
     ],
     "exchangeId": "phoenix",
     "name": "Fragment of the Phoenix",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRQaG9lbml4Iiwic2NhbGUiOjF9XQ/3091d971ad/FragmentPhoenix.png",
     "tradeItems": [
       {
         "type": "Fragment of the Phoenix",
@@ -42599,6 +43403,7 @@
       "frenzy-additional-accuracy",
       "frenzy-arrow-nova",
       "frenzy-ballista-totem",
+      "frenzy-blastchain-mine",
       "frenzy-blind",
       "frenzy-brutality",
       "frenzy-chain",
@@ -42613,6 +43418,7 @@
       "frenzy-deadly-ailments",
       "frenzy-decay",
       "frenzy-devour",
+      "frenzy-diminishment",
       "frenzy-efficacy",
       "frenzy-elemental-damage-with-attacks",
       "frenzy-elemental-focus",
@@ -42622,6 +43428,7 @@
       "frenzy-faster-attacks",
       "frenzy-faster-projectiles",
       "frenzy-fork",
+      "frenzy-greater-multiple-projectiles",
       "frenzy-greater-volley",
       "frenzy-ice-bite",
       "frenzy-immolate",
@@ -42629,6 +43436,7 @@
       "frenzy-increased-critical-strikes",
       "frenzy-iron-grip",
       "frenzy-item-rarity",
+      "frenzy-lethargy",
       "frenzy-lifetap",
       "frenzy-lightning-penetration",
       "frenzy-locus-mine",
@@ -42700,6 +43508,7 @@
       "frenzy-of-onslaught-cold-to-fire",
       "frenzy-of-onslaught-controlled-blaze",
       "frenzy-of-onslaught-controlled-destruction",
+      "frenzy-of-onslaught-cruelty",
       "frenzy-of-onslaught-deadly-ailments",
       "frenzy-of-onslaught-destitution",
       "frenzy-of-onslaught-elemental-damage-with-attacks",
@@ -42925,6 +43734,7 @@
     "ninjaStash": [
       "frontier-leather-82",
       "frontier-leather-82-crusader",
+      "frontier-leather-82-elder",
       "frontier-leather-82-hunter",
       "frontier-leather-82-shaper",
       "frontier-leather-82-warlord",
@@ -43403,6 +44213,7 @@
       "frostbite-more-duration",
       "frostbite-penance",
       "frostbite-spell-cascade",
+      "frostbite-spell-echo",
       "frostbite-spell-totem",
       "frostbite-swift-affliction",
       "frostbite-unleash",
@@ -43460,6 +44271,7 @@
       "frostblink-impotence",
       "frostblink-increased-critical-damage",
       "frostblink-innervate",
+      "frostblink-inspiration",
       "frostblink-iron-will",
       "frostblink-item-rarity",
       "frostblink-knockback",
@@ -43748,6 +44560,7 @@
       "frozen-legion-culling-strike",
       "frozen-legion-damage-on-full-life",
       "frozen-legion-destitution",
+      "frozen-legion-disempower",
       "frozen-legion-elemental-damage-with-attacks",
       "frozen-legion-elemental-focus",
       "frozen-legion-elemental-proliferation",
@@ -43843,6 +44656,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "fugitive-boots-82",
+      "fugitive-boots-82-elder",
       "fugitive-boots-82-hunter",
       "fugitive-boots-82-redeemer-hunter",
       "fugitive-boots-83",
@@ -43892,6 +44706,7 @@
       "fugitive-boots-86-redeemer-warlord",
       "fugitive-boots-86-shaper",
       "fugitive-boots-86-shaper-hunter",
+      "fugitive-boots-86-shaper-redeemer",
       "fugitive-boots-86-shaper-warlord",
       "fugitive-boots-86-warlord",
       "fugitive-boots-86-warlord-hunter"
@@ -44240,6 +45055,7 @@
       "full-wyvernscale-83-redeemer",
       "full-wyvernscale-83-shaper",
       "full-wyvernscale-83-shaper-redeemer",
+      "full-wyvernscale-83-warlord",
       "full-wyvernscale-84",
       "full-wyvernscale-84-crusader",
       "full-wyvernscale-84-elder",
@@ -44271,6 +45087,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Full\\ Wyvernscale(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestVinderi2"
+    ],
+    "ninjaExchange": [],
+    "name": "Fumarole Tar",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Fumarole\\ Tar(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -44420,6 +45245,7 @@
       "galvanic-arrow-impotence",
       "galvanic-arrow-increased-critical-damage",
       "galvanic-arrow-increased-critical-strikes",
+      "galvanic-arrow-innervate",
       "galvanic-arrow-lethargy",
       "galvanic-arrow-life-gain-on-hit",
       "galvanic-arrow-lightning-penetration",
@@ -45297,6 +46123,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "giant-life-flask-82",
+      "giant-life-flask-83",
       "giant-life-flask-84"
     ],
     "name": "Giant Life Flask",
@@ -46018,6 +46845,7 @@
       "glacial-hammer-power-charge-on-critical",
       "glacial-hammer-pulverise",
       "glacial-hammer-rage",
+      "glacial-hammer-taxation",
       "glacial-hammer-trauma",
       "glacial-hammer-trinity",
       "glacial-hammer-withering-touch",
@@ -46412,6 +47240,7 @@
       "glorious-leather-83-crusader",
       "glorious-leather-83-elder",
       "glorious-leather-83-hunter",
+      "glorious-leather-83-redeemer",
       "glorious-leather-83-shaper",
       "glorious-leather-83-warlord",
       "glorious-leather-84",
@@ -46522,6 +47351,7 @@
     "ninjaStash": [
       "gluttony-support-1",
       "gluttony-support-1-20",
+      "gluttony-support-1-23c",
       "gluttony-support-3-20",
       "gluttony-support-3-20c",
       "gluttony-support-3-23c",
@@ -47076,6 +47906,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/GoldenHand"
+    ],
+    "ninjaExchange": [],
+    "name": "Golden Hand",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Golden\\ Hand(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistFinalObjective21"
     ],
     "ninjaExchange": [],
@@ -47134,6 +47973,7 @@
       "golden-kris-84-hunter",
       "golden-kris-84-redeemer",
       "golden-kris-84-shaper",
+      "golden-kris-84-warlord",
       "golden-kris-85",
       "golden-kris-85-crusader",
       "golden-kris-85-elder",
@@ -47278,6 +48118,18 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/GoldenPages/Page1",
+      "Metadata/Items/QuestItems/GoldenPages/Page2",
+      "Metadata/Items/QuestItems/GoldenPages/Page3",
+      "Metadata/Items/QuestItems/GoldenPages/Page4"
+    ],
+    "ninjaExchange": [],
+    "name": "Golden Page",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Golden\\ Page(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/BodyStr13"
     ],
     "ninjaExchange": [],
@@ -47297,6 +48149,7 @@
       "golden-plate-83-warlord",
       "golden-plate-84",
       "golden-plate-84-crusader",
+      "golden-plate-84-elder",
       "golden-plate-84-hunter",
       "golden-plate-84-redeemer",
       "golden-plate-84-shaper",
@@ -47535,6 +48388,7 @@
       "goliath-greaves-86",
       "goliath-greaves-86-crusader",
       "goliath-greaves-86-elder",
+      "goliath-greaves-86-elder-crusader",
       "goliath-greaves-86-hunter",
       "goliath-greaves-86-redeemer",
       "goliath-greaves-86-shaper",
@@ -48505,6 +49359,9 @@
       "Metadata/Items/Flasks/FlaskLife4"
     ],
     "ninjaExchange": [],
+    "ninjaStash": [
+      "greater-life-flask-83"
+    ],
     "name": "Greater Life Flask",
     "tradeItems": [
       {
@@ -48717,6 +49574,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Greatwolf\\ Talisman(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/GreustNecklace"
+    ],
+    "ninjaExchange": [],
+    "name": "Greust\u0027s Necklace",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Greust\u0027s\\ Necklace(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -48980,6 +49846,7 @@
       "ground-slam-of-earthshaking-multistrike",
       "ground-slam-of-earthshaking-overexertion",
       "ground-slam-of-earthshaking-penance",
+      "ground-slam-of-earthshaking-pulverise",
       "ground-slam-of-earthshaking-rage",
       "ground-slam-of-earthshaking-taxation",
       "ground-slam-of-earthshaking-1",
@@ -49318,6 +50185,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Glyphs/Glyph1"
+    ],
+    "ninjaExchange": [],
+    "name": "Haliotis Glyph",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Haliotis\\ Glyph(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Gems/SupportGemHallow"
     ],
     "ninjaExchange": [],
@@ -49456,6 +50332,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Hand\\ of\\ Arimor(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart3"
+    ],
+    "ninjaExchange": [],
+    "name": "Handmouth",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Handmouth(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestWhakano1"
+    ],
+    "ninjaExchange": [],
+    "name": "Hapihapi\u0027s Charm",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Hapihapi\u0027s\\ Charm(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -50650,6 +51544,7 @@
       "heavy-strike-of-trarthus-trauma",
       "heavy-strike-of-trarthus-trinity",
       "heavy-strike-of-trarthus-unbound-ailments",
+      "heavy-strike-of-trarthus-vile-toxins",
       "heavy-strike-of-trarthus-void-manipulation",
       "heavy-strike-of-trarthus-volatility",
       "heavy-strike-of-trarthus-withering-touch",
@@ -50727,6 +51622,7 @@
       "helical-ring-85-crusader-warlord",
       "helical-ring-85-elder",
       "helical-ring-85-elder-crusader",
+      "helical-ring-85-elder-hunter",
       "helical-ring-85-elder-redeemer",
       "helical-ring-85-hunter",
       "helical-ring-85-redeemer",
@@ -51425,10 +52321,12 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "hexblast-of-havoc-bonechill",
+      "hexblast-of-havoc-cast-on-melee-kill",
       "hexblast-of-havoc-cast-when-stunned",
       "hexblast-of-havoc-cast-while-channelling",
       "hexblast-of-havoc-chance-to-flee",
       "hexblast-of-havoc-concentrated-effect",
+      "hexblast-of-havoc-cruelty",
       "hexblast-of-havoc-culling-strike",
       "hexblast-of-havoc-decay",
       "hexblast-of-havoc-devour",
@@ -51437,6 +52335,7 @@
       "hexblast-of-havoc-ice-bite",
       "hexblast-of-havoc-ignite-proliferation",
       "hexblast-of-havoc-increased-area-of-effect",
+      "hexblast-of-havoc-intensify",
       "hexblast-of-havoc-penance",
       "hexblast-of-havoc-spell-echo",
       "hexblast-of-havoc-trap",
@@ -51489,6 +52388,7 @@
       "hexpass-support-1-20",
       "hexpass-support-3-20",
       "hexpass-support-3-20c",
+      "hexpass-support-3-23c",
       "hexpass-support-4-20c"
     ],
     "name": "Hexpass Support",
@@ -51770,6 +52670,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Torment2"
+    ],
+    "ninjaExchange": [],
+    "name": "Hinekora\u0027s Hair",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Hinekora\u0027s\\ Hair(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Currency/CurrencyHinekorasLock"
     ],
     "ninjaExchange": [
@@ -51951,6 +52860,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "holy-chainmail-82",
+      "holy-chainmail-82-elder",
       "holy-chainmail-82-shaper",
       "holy-chainmail-83",
       "holy-chainmail-83-crusader",
@@ -52110,6 +53020,7 @@
       "holy-hammers-item-rarity",
       "holy-hammers-knockback",
       "holy-hammers-lethargy",
+      "holy-hammers-life-gain-on-hit",
       "holy-hammers-lifetap",
       "holy-hammers-lightning-penetration",
       "holy-hammers-maim",
@@ -52211,6 +53122,7 @@
       "holy-strike-life-gain-on-hit",
       "holy-strike-life-leech",
       "holy-strike-lifetap",
+      "holy-strike-lightning-penetration",
       "holy-strike-mana-leech",
       "holy-strike-melee-physical-damage",
       "holy-strike-melee-splash",
@@ -52956,6 +53868,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart1"
+    ],
+    "ninjaExchange": [],
+    "name": "Horned Skull",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Horned\\ Skull(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Amulets/Talismans/Talisman2_8"
     ],
     "ninjaExchange": [],
@@ -53205,6 +54126,7 @@
       "hunter-hood-83-elder",
       "hunter-hood-83-hunter",
       "hunter-hood-83-redeemer",
+      "hunter-hood-83-shaper",
       "hunter-hood-84",
       "hunter-hood-84-elder",
       "hunter-hood-84-hunter",
@@ -53494,6 +54416,7 @@
       "hydrosphere-nullification",
       "hydrosphere-overcharge",
       "hydrosphere-penance",
+      "hydrosphere-power-charge-on-critical",
       "hydrosphere-sadism",
       "hydrosphere-spell-echo",
       "hydrosphere-spell-totem",
@@ -53653,6 +54576,7 @@
       "ice-crash-overexertion",
       "ice-crash-power-charge-on-critical",
       "ice-crash-pulverise",
+      "ice-crash-rage",
       "ice-crash-trinity",
       "ice-crash-void-manipulation",
       "ice-crash-volatility",
@@ -53867,7 +54791,9 @@
       "ice-nova-of-frostbolts-sacrifice",
       "ice-nova-of-frostbolts-spellblade",
       "ice-nova-of-frostbolts-summon-phantasm",
+      "ice-nova-of-frostbolts-swift-affliction",
       "ice-nova-of-frostbolts-taxation",
+      "ice-nova-of-frostbolts-trap",
       "ice-nova-of-frostbolts-trinity",
       "ice-nova-of-frostbolts-unleash",
       "ice-nova-of-frostbolts-void-manipulation",
@@ -54251,6 +55177,7 @@
       "ice-spear-of-splitting-spell-totem",
       "ice-spear-of-splitting-spellblade",
       "ice-spear-of-splitting-trap",
+      "ice-spear-of-splitting-unbound-ailments",
       "ice-spear-of-splitting-vile-toxins",
       "ice-spear-of-splitting-volley",
       "ice-spear-of-splitting-1",
@@ -55837,6 +56764,7 @@
       "imperial-maul-83-warlord",
       "imperial-maul-84",
       "imperial-maul-84-crusader",
+      "imperial-maul-84-elder",
       "imperial-maul-84-hunter",
       "imperial-maul-84-shaper",
       "imperial-maul-84-warlord",
@@ -55875,6 +56803,7 @@
       "imperial-skean-82-elder",
       "imperial-skean-82-hunter",
       "imperial-skean-82-shaper",
+      "imperial-skean-82-shaper-elder",
       "imperial-skean-83",
       "imperial-skean-83-crusader",
       "imperial-skean-83-elder",
@@ -56041,7 +56970,8 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireBossKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireBossKey",
+      "Metadata/Items/MapFragments/Primordial/QuestCleansingFireBossKey"
     ],
     "ninjaExchange": [],
     "ninjaStash": [
@@ -56052,7 +56982,6 @@
     ],
     "exchangeId": "incandescent-invitation",
     "name": "Incandescent Invitation",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9DbGVhbnNpbmdGaXJlT3JiUXVlc3Q1Iiwic2NhbGUiOjF9XQ/d5ac505898/CleansingFireOrbQuest5.png",
     "tradeItems": [
       {
         "type": "Incandescent Invitation",
@@ -56157,6 +57086,7 @@
       "incinerate-focused-channelling",
       "incinerate-hextouch",
       "incinerate-hypothermia",
+      "incinerate-ice-bite",
       "incinerate-ignite-proliferation",
       "incinerate-increased-area-of-effect",
       "incinerate-increased-critical-damage",
@@ -56251,6 +57181,7 @@
       "incinerate-of-venting-increased-area-of-effect",
       "incinerate-of-venting-increased-critical-damage",
       "incinerate-of-venting-increased-critical-strikes",
+      "incinerate-of-venting-item-rarity",
       "incinerate-of-venting-knockback",
       "incinerate-of-venting-lightning-penetration",
       "incinerate-of-venting-poverty",
@@ -56790,6 +57721,7 @@
       "infernal-cry-melee-physical-damage",
       "infernal-cry-more-duration",
       "infernal-cry-penance",
+      "infernal-cry-pulverise",
       "infernal-cry-rage",
       "infernal-cry-second-wind",
       "infernal-cry-stun",
@@ -56832,6 +57764,7 @@
       "infernal-legion-support-20-23c",
       "infernal-legion-support-20c",
       "infernal-legion-support-21-20c",
+      "infernal-legion-support-21-23c",
       "infernal-legion-support-21c"
     ],
     "name": "Infernal Legion Support",
@@ -56898,6 +57831,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Infernal\\ Sword(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/InfernalTalc"
+    ],
+    "ninjaExchange": [],
+    "name": "Infernal Talc",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Infernal\\ Talc(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -58469,6 +59411,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNenet2"
+    ],
+    "ninjaExchange": [],
+    "name": "Jamanra, the Legendary Warrior",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Jamanra,\\ the\\ Legendary\\ Warrior(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe9"
     ],
     "ninjaExchange": [],
@@ -58719,6 +59670,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "jingling-spirit-shield-82",
+      "jingling-spirit-shield-82-elder",
       "jingling-spirit-shield-82-hunter",
       "jingling-spirit-shield-82-shaper",
       "jingling-spirit-shield-83",
@@ -58737,6 +59689,7 @@
       "jingling-spirit-shield-85-redeemer",
       "jingling-spirit-shield-85-shaper",
       "jingling-spirit-shield-85-shaper-hunter",
+      "jingling-spirit-shield-85-warlord",
       "jingling-spirit-shield-86",
       "jingling-spirit-shield-86-elder",
       "jingling-spirit-shield-86-hunter",
@@ -58893,6 +59846,7 @@
       "judgement-staff-84",
       "judgement-staff-84-crusader",
       "judgement-staff-84-elder",
+      "judgement-staff-84-hunter",
       "judgement-staff-84-redeemer",
       "judgement-staff-84-shaper",
       "judgement-staff-84-warlord",
@@ -59167,6 +60121,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKarst1"
+    ],
+    "ninjaExchange": [],
+    "name": "Karst\u0027s Lockpicks",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Karst\u0027s\\ Lockpicks(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe16"
     ],
     "ninjaExchange": [],
@@ -59420,6 +60383,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Keeper\u0027s\\ Corruption(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/VaultKeyLeft"
+    ],
+    "ninjaExchange": [],
+    "name": "Key of Devotion",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Key\\ of\\ Devotion(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/VaultKeyRight"
+    ],
+    "ninjaExchange": [],
+    "name": "Key of Strength",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Key\\ of\\ Strength(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -60263,6 +61244,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/KisharaStar"
+    ],
+    "ninjaExchange": [],
+    "name": "Kishara\u0027s Star",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Kishara\u0027s\\ Star(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Helmets/HelmetStrDex11"
     ],
     "ninjaExchange": [],
@@ -60346,6 +61336,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Konu,\\ Maker\\ of\\ Wind(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/DexAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "Kraityn\u0027s Amulet",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Kraityn\u0027s\\ Amulet(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -60474,6 +61473,7 @@
       "lacerate-1-23c",
       "lacerate-20",
       "lacerate-20-20",
+      "lacerate-20-20c",
       "lacerate-20-23c",
       "lacerate-20c",
       "lacerate-21-20c",
@@ -60986,6 +61986,7 @@
       "lancing-steel-destitution",
       "lancing-steel-devour",
       "lancing-steel-disempower",
+      "lancing-steel-efficacy",
       "lancing-steel-encumbrance",
       "lancing-steel-energy-leech",
       "lancing-steel-faster-projectiles",
@@ -61640,6 +62641,7 @@
       "lathi-85",
       "lathi-85-crusader",
       "lathi-85-elder",
+      "lathi-85-elder-hunter",
       "lathi-85-hunter",
       "lathi-85-redeemer",
       "lathi-85-shaper",
@@ -62777,6 +63779,7 @@
     "ninjaStash": [
       "leviathan-greaves-84",
       "leviathan-greaves-84-crusader",
+      "leviathan-greaves-84-crusader-warlord",
       "leviathan-greaves-84-elder",
       "leviathan-greaves-84-elder-crusader",
       "leviathan-greaves-84-hunter",
@@ -63284,6 +64287,7 @@
       "lightning-conduit-disempower",
       "lightning-conduit-elemental-focus",
       "lightning-conduit-elemental-proliferation",
+      "lightning-conduit-encumbrance",
       "lightning-conduit-energy-leech",
       "lightning-conduit-hypothermia",
       "lightning-conduit-increased-area-of-effect",
@@ -63530,6 +64534,7 @@
       "lightning-strike-critical-strike-affliction",
       "lightning-strike-cruelty",
       "lightning-strike-culling-strike",
+      "lightning-strike-damage-on-full-life",
       "lightning-strike-deadly-ailments",
       "lightning-strike-decay",
       "lightning-strike-destitution",
@@ -63691,6 +64696,7 @@
       "lightning-strike-of-arcing-lethargy",
       "lightning-strike-of-arcing-life-gain-on-hit",
       "lightning-strike-of-arcing-life-leech",
+      "lightning-strike-of-arcing-lifetap",
       "lightning-strike-of-arcing-lightning-penetration",
       "lightning-strike-of-arcing-maim",
       "lightning-strike-of-arcing-mana-leech",
@@ -64237,6 +65243,7 @@
       "linden-kite-shield-83",
       "linden-kite-shield-83-elder",
       "linden-kite-shield-83-shaper",
+      "linden-kite-shield-84",
       "linden-kite-shield-85",
       "linden-kite-shield-85-shaper"
     ],
@@ -65139,6 +66146,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/CleansingFireMapDeviceAlteration"
+    ],
+    "ninjaExchange": [],
+    "name": "Luminous Astrolabe",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Luminous\\ Astrolabe(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardLuminousTrove"
     ],
     "ninjaExchange": [
@@ -65905,6 +66921,7 @@
       "magmatic-tower-shield-86-redeemer-warlord",
       "magmatic-tower-shield-86-shaper",
       "magmatic-tower-shield-86-shaper-elder",
+      "magmatic-tower-shield-86-shaper-hunter",
       "magmatic-tower-shield-86-shaper-warlord",
       "magmatic-tower-shield-86-warlord",
       "magmatic-tower-shield-86-warlord-hunter"
@@ -66117,6 +67134,33 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/Organ3"
+    ],
+    "ninjaExchange": [],
+    "name": "Malachai\u0027s Entrails",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Malachai\u0027s\\ Entrails(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/Organ2"
+    ],
+    "ninjaExchange": [],
+    "name": "Malachai\u0027s Heart",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Malachai\u0027s\\ Heart(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/Organ1"
+    ],
+    "ninjaExchange": [],
+    "name": "Malachai\u0027s Lungs",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Malachai\u0027s\\ Lungs(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "malevolence"
     ],
     "ninjaExchange": [],
@@ -66178,6 +67222,15 @@
     "typePattern": "(?\u003C!\\p{L})Maligaro\u0027s\\ Inspiration(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/MaligaroMap"
+    ],
+    "ninjaExchange": [],
+    "name": "Maligaro\u0027s Map",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Maligaro\u0027s\\ Map(?!\\p{L})"
+  },
+  {
     "ninjaExchange": [],
     "name": "Maligaro\u0027s Muse",
     "tradeItems": [
@@ -66187,6 +67240,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Maligaro\u0027s\\ Muse(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/PoisonSpear"
+    ],
+    "ninjaExchange": [],
+    "name": "Maligaro\u0027s Spike",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Maligaro\u0027s\\ Spike(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -66296,6 +67358,7 @@
       "mana-infused-staff-item-rarity",
       "mana-infused-staff-less-duration",
       "mana-infused-staff-life-leech",
+      "mana-infused-staff-lightning-penetration",
       "mana-infused-staff-more-duration",
       "mana-infused-staff-nullification",
       "mana-infused-staff-overcharge",
@@ -66713,7 +67776,8 @@
       "marble-amulet-86-elder",
       "marble-amulet-86-hunter",
       "marble-amulet-86-redeemer",
-      "marble-amulet-86-shaper"
+      "marble-amulet-86-shaper",
+      "marble-amulet-86-warlord"
     ],
     "name": "Marble Amulet",
     "tradeItems": [
@@ -66953,6 +68017,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Masters/PirateTreasureKey"
+    ],
+    "ninjaExchange": [],
+    "name": "Master Key",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Master\\ Key(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistEquipmentLockpicking4"
     ],
     "ninjaExchange": [],
@@ -67112,6 +68185,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft5"
     ],
     "ninjaExchange": [],
@@ -67121,6 +68198,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft5"
     ],
     "ninjaExchange": [],
@@ -67130,6 +68211,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight5"
     ],
     "ninjaExchange": [],
@@ -67139,6 +68224,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight5"
     ],
     "ninjaExchange": [],
@@ -67148,6 +68237,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight5"
     ],
     "ninjaExchange": [],
@@ -67157,6 +68250,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft5"
     ],
     "ninjaExchange": [],
@@ -67166,6 +68263,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas1",
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas2",
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas3",
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas4",
       "Metadata/Items/MapFragments/Maven/MavenMapAtlas5",
       "Metadata/Items/MapFragments/Maven/MavenMapAtlas5New"
     ],
@@ -67249,6 +68350,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft5"
     ],
     "ninjaExchange": [],
@@ -67258,6 +68363,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight5"
     ],
     "ninjaExchange": [],
@@ -67500,6 +68609,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Mechanical\\ Belt(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MedicineSet1"
+    ],
+    "ninjaExchange": [],
+    "name": "Medicine Chest",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Medicine\\ Chest(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -67833,6 +68951,141 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment1_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment I",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ I(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment2_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ II(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment3_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment III",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ III(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment4_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment IV",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ IV(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment8_2"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment IX",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ IX(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment5_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment V",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ V(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment6_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment VI",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ VI(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment7_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment VII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ VII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment8_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment VIII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ VIII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment9_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment X",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ X(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment9_2"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment XI",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ XI(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment9_3"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment XII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ XII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment10_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment XIII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ XIII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment10_2"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment XIV",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ XIV(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment10_3"
+    ],
+    "ninjaExchange": [],
+    "name": "Memory Fragment XV",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Memory\\ Fragment\\ XV(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "zana_influence_memory_of_desire"
     ],
     "ninjaExchange": [],
@@ -68087,6 +69340,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTullina1"
+    ],
+    "ninjaExchange": [],
+    "name": "Merveil\u0027s Wedding Dress",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Merveil\u0027s\\ Wedding\\ Dress(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Maps/MapAtlasMesa",
       "Metadata/Items/Maps/MapWorldsMesa"
     ],
@@ -68259,6 +69521,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Miasmeter"
+    ],
+    "ninjaExchange": [],
+    "name": "Miasmeter",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Miasmeter(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Belts/BeltE1"
     ],
     "ninjaExchange": [],
@@ -68271,6 +69542,7 @@
       "micro-distillery-belt-84-elder",
       "micro-distillery-belt-84-hunter",
       "micro-distillery-belt-85",
+      "micro-distillery-belt-85-hunter",
       "micro-distillery-belt-85-shaper",
       "micro-distillery-belt-86",
       "micro-distillery-belt-86-crusader",
@@ -69065,6 +70337,7 @@
       "molten-strike-chance-to-flee",
       "molten-strike-chance-to-poison",
       "molten-strike-close-combat",
+      "molten-strike-cold-penetration",
       "molten-strike-cold-to-fire",
       "molten-strike-combustion",
       "molten-strike-concentrated-effect",
@@ -69220,9 +70493,11 @@
       "molten-strike-of-the-zenith-endurance-charge-on-melee-stun",
       "molten-strike-of-the-zenith-energy-leech",
       "molten-strike-of-the-zenith-excommunicate",
+      "molten-strike-of-the-zenith-faster-attacks",
       "molten-strike-of-the-zenith-faster-projectiles",
       "molten-strike-of-the-zenith-fire-penetration",
       "molten-strike-of-the-zenith-fork",
+      "molten-strike-of-the-zenith-fortify",
       "molten-strike-of-the-zenith-greater-multiple-projectiles",
       "molten-strike-of-the-zenith-hallow",
       "molten-strike-of-the-zenith-ignite-proliferation",
@@ -69230,6 +70505,9 @@
       "molten-strike-of-the-zenith-impale",
       "molten-strike-of-the-zenith-impotence",
       "molten-strike-of-the-zenith-increased-area-of-effect",
+      "molten-strike-of-the-zenith-increased-critical-damage",
+      "molten-strike-of-the-zenith-increased-critical-strikes",
+      "molten-strike-of-the-zenith-innervate",
       "molten-strike-of-the-zenith-inspiration",
       "molten-strike-of-the-zenith-iron-grip",
       "molten-strike-of-the-zenith-knockback",
@@ -69259,12 +70537,14 @@
       "molten-strike-of-the-zenith-rupture",
       "molten-strike-of-the-zenith-ruthless",
       "molten-strike-of-the-zenith-sadism",
+      "molten-strike-of-the-zenith-slower-projectiles",
       "molten-strike-of-the-zenith-stun",
       "molten-strike-of-the-zenith-summon-phantasm",
       "molten-strike-of-the-zenith-swift-affliction",
       "molten-strike-of-the-zenith-taxation",
       "molten-strike-of-the-zenith-trauma",
       "molten-strike-of-the-zenith-trinity",
+      "molten-strike-of-the-zenith-unbound-ailments",
       "molten-strike-of-the-zenith-vicious-projectiles",
       "molten-strike-of-the-zenith-vile-toxins",
       "molten-strike-of-the-zenith-volatility",
@@ -69380,6 +70660,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Monochrome(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/LunarisOrb"
+    ],
+    "ninjaExchange": [],
+    "name": "Moon Orb",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Moon\\ Orb(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -70540,6 +71829,7 @@
       "nameless-ring-84",
       "nameless-ring-84-crusader",
       "nameless-ring-84-crusader-warlord",
+      "nameless-ring-84-elder",
       "nameless-ring-84-hunter",
       "nameless-ring-84-shaper",
       "nameless-ring-84-warlord",
@@ -70561,6 +71851,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Nameless\\ Ring(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestAdiyah2"
+    ],
+    "ninjaExchange": [],
+    "name": "Nashta\u0027s War Journal",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Nashta\u0027s\\ War\\ Journal(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -70778,6 +72077,7 @@
       "necrotic-armour-86-shaper",
       "necrotic-armour-86-shaper-crusader",
       "necrotic-armour-86-shaper-redeemer",
+      "necrotic-armour-86-shaper-warlord",
       "necrotic-armour-86-warlord"
     ],
     "name": "Necrotic Armour",
@@ -70805,6 +72105,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Needle\\ Horror(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai2"
+    ],
+    "ninjaExchange": [],
+    "name": "Negotiate with the Client",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Negotiate\\ with\\ the\\ Client(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -70961,6 +72270,7 @@
       "nightmare-mace-85-hunter",
       "nightmare-mace-85-redeemer",
       "nightmare-mace-85-shaper",
+      "nightmare-mace-85-shaper-elder",
       "nightmare-mace-85-warlord",
       "nightmare-mace-86",
       "nightmare-mace-86-crusader",
@@ -71512,6 +72822,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/StrAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "Oak\u0027s Amulet",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Oak\u0027s\\ Amulet(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Shields/ShieldDex7"
     ],
     "ninjaExchange": [],
@@ -71630,6 +72949,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Obsidian\\ Eater(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/ObsidianKey"
+    ],
+    "ninjaExchange": [],
+    "name": "Obsidian Key",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Obsidian\\ Key(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -71775,7 +73103,6 @@
     ],
     "exchangeId": "offer",
     "name": "Offering to the Goddess",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9MYWJ5cmludGgiLCJzY2FsZSI6MX1d/24fe6dc261/Labyrinth.png",
     "tradeItems": [
       {
         "type": "Offering to the Goddess",
@@ -71823,6 +73150,7 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "oiled-coat-82",
       "oiled-coat-83",
       "oiled-coat-85",
       "oiled-coat-85-crusader",
@@ -73218,6 +74546,7 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "ornate-quiver-82",
       "ornate-quiver-83",
       "ornate-quiver-83-hunter",
       "ornate-quiver-83-shaper",
@@ -73885,6 +75214,7 @@
       "painted-buckler-83-shaper",
       "painted-buckler-83-warlord",
       "painted-buckler-84",
+      "painted-buckler-84-crusader",
       "painted-buckler-84-hunter",
       "painted-buckler-85",
       "painted-buckler-85-elder",
@@ -74410,6 +75740,7 @@
     "ninjaStash": [
       "pecoraro-82",
       "pecoraro-82-crusader",
+      "pecoraro-82-elder",
       "pecoraro-82-redeemer",
       "pecoraro-82-shaper",
       "pecoraro-82-warlord",
@@ -74633,6 +75964,7 @@
       "penance-brand-of-dissipation-encumbrance",
       "penance-brand-of-dissipation-energy-leech",
       "penance-brand-of-dissipation-faster-casting",
+      "penance-brand-of-dissipation-fire-penetration",
       "penance-brand-of-dissipation-hextouch",
       "penance-brand-of-dissipation-high-impact-mine",
       "penance-brand-of-dissipation-ice-bite",
@@ -75633,6 +76965,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "pernach-82",
+      "pernach-82-elder",
       "pernach-82-hunter",
       "pernach-82-shaper",
       "pernach-83",
@@ -76181,6 +77514,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Pig-Faced\\ Bascinet(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestIsla1"
+    ],
+    "ninjaExchange": [],
+    "name": "Pile of Inexplicable Junk",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Pile\\ of\\ Inexplicable\\ Junk(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -77152,6 +78494,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKarst3"
+    ],
+    "ninjaExchange": [],
+    "name": "Poisoned Lockpick",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Poisoned\\ Lockpick(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "poisonous_concoction"
     ],
     "ninjaExchange": [],
@@ -77170,6 +78521,7 @@
       "poisonous-concoction-critical-strike-affliction",
       "poisonous-concoction-cruelty",
       "poisonous-concoction-culling-strike",
+      "poisonous-concoction-damage-on-full-life",
       "poisonous-concoction-deadly-ailments",
       "poisonous-concoction-decay",
       "poisonous-concoction-destitution",
@@ -77281,6 +78633,7 @@
       "poisonous-concoction-of-bouncing-lethargy",
       "poisonous-concoction-of-bouncing-life-gain-on-hit",
       "poisonous-concoction-of-bouncing-mana-leech",
+      "poisonous-concoction-of-bouncing-mediocrity",
       "poisonous-concoction-of-bouncing-momentum",
       "poisonous-concoction-of-bouncing-multiple-projectiles",
       "poisonous-concoction-of-bouncing-penance",
@@ -77360,7 +78713,8 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireKey",
+      "Metadata/Items/MapFragments/Primordial/QuestCleansingFireKey"
     ],
     "ninjaExchange": [],
     "ninjaStash": [
@@ -77371,7 +78725,6 @@
     ],
     "exchangeId": "polaric-invitation",
     "name": "Polaric Invitation",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9DbGVhbnNpbmdGaXJlT3JiUXVlc3QwIiwic2NhbGUiOjF9XQ/b5b962d0c8/CleansingFireOrbQuest0.png",
     "tradeItems": [
       {
         "type": "Polaric Invitation",
@@ -77788,7 +79141,6 @@
     ],
     "exchangeId": "potent-chaotic-resonator",
     "name": "Potent Chaotic Resonator",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngxQSIsInNjYWxlIjoxfV0/bee1bcfe36/Reroll2x1A.png",
     "tradeItems": [
       {
         "type": "Potent Chaotic Resonator",
@@ -78032,7 +79384,6 @@
     ],
     "exchangeId": "powerful-chaotic-resonator",
     "name": "Powerful Chaotic Resonator",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngyQSIsInNjYWxlIjoxfV0/80b90b6b94/Reroll2x2A.png",
     "tradeItems": [
       {
         "type": "Powerful Chaotic Resonator",
@@ -78782,7 +80133,6 @@
     ],
     "exchangeId": "prime-chaotic-resonator",
     "name": "Prime Chaotic Resonator",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngyQyIsInNjYWxlIjoxfV0/c624d45072/Reroll2x2C.png",
     "tradeItems": [
       {
         "type": "Prime Chaotic Resonator",
@@ -78946,7 +80296,6 @@
     ],
     "exchangeId": "primitive-chaotic-resonator",
     "name": "Primitive Chaotic Resonator",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMXgxQSIsInNjYWxlIjoxfV0/9c7dcd6158/Reroll1x1A.png",
     "tradeItems": [
       {
         "type": "Primitive Chaotic Resonator",
@@ -80747,6 +82096,7 @@
       "rage-vortex-of-berserking-cold-penetration",
       "rage-vortex-of-berserking-combustion",
       "rage-vortex-of-berserking-critical-strike-affliction",
+      "rage-vortex-of-berserking-culling-strike",
       "rage-vortex-of-berserking-damage-on-full-life",
       "rage-vortex-of-berserking-deadly-ailments",
       "rage-vortex-of-berserking-destitution",
@@ -80754,6 +82104,7 @@
       "rage-vortex-of-berserking-efficacy",
       "rage-vortex-of-berserking-elemental-focus",
       "rage-vortex-of-berserking-elemental-proliferation",
+      "rage-vortex-of-berserking-endurance-charge-on-melee-stun",
       "rage-vortex-of-berserking-excommunicate",
       "rage-vortex-of-berserking-faster-attacks",
       "rage-vortex-of-berserking-fire-penetration",
@@ -80763,6 +82114,7 @@
       "rage-vortex-of-berserking-ignite-proliferation",
       "rage-vortex-of-berserking-increased-area-of-effect",
       "rage-vortex-of-berserking-increased-critical-damage",
+      "rage-vortex-of-berserking-increased-critical-strikes",
       "rage-vortex-of-berserking-innervate",
       "rage-vortex-of-berserking-inspiration",
       "rage-vortex-of-berserking-item-rarity",
@@ -80896,6 +82248,7 @@
       "rain-of-arrows-manaforged-arrows",
       "rain-of-arrows-mediocrity",
       "rain-of-arrows-mirage-archer",
+      "rain-of-arrows-momentum",
       "rain-of-arrows-multiple-projectiles",
       "rain-of-arrows-nullification",
       "rain-of-arrows-overcharge",
@@ -81256,6 +82609,7 @@
       "raise-zombie-life-gain-on-hit",
       "raise-zombie-life-leech",
       "raise-zombie-maim",
+      "raise-zombie-mana-leech",
       "raise-zombie-meat-shield",
       "raise-zombie-melee-splash",
       "raise-zombie-minion-damage",
@@ -81365,6 +82719,7 @@
       "raise-zombie-of-slamming-mana-leech",
       "raise-zombie-of-slamming-pulverise",
       "raise-zombie-of-slamming-rupture",
+      "raise-zombie-of-slamming-ruthless",
       "raise-zombie-of-slamming-sadism",
       "raise-zombie-of-slamming-summon-phantasm",
       "raise-zombie-of-slamming-taxation",
@@ -82424,6 +83779,7 @@
       "reave-mana-leech",
       "reave-melee-physical-damage",
       "reave-nightblade",
+      "reave-overcharge",
       "reave-overexertion",
       "reave-physical-to-lightning",
       "reave-pulverise",
@@ -82544,6 +83900,7 @@
       "reave-of-refraction-power-charge-on-critical",
       "reave-of-refraction-pulverise",
       "reave-of-refraction-rage",
+      "reave-of-refraction-rupture",
       "reave-of-refraction-sadism",
       "reave-of-refraction-stun",
       "reave-of-refraction-summon-phantasm",
@@ -83422,6 +84779,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai3"
+    ],
+    "ninjaExchange": [],
+    "name": "Rescue Hana",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Rescue\\ Hana(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Maps/Map2Tier9_4",
       "Metadata/Items/Maps/MapAtlasResidence",
       "Metadata/Items/Maps/MapTier9_4",
@@ -83597,7 +84963,8 @@
       "rhex-talisman-85-shaper-redeemer",
       "rhex-talisman-85-shaper-warlord",
       "rhex-talisman-85-warlord",
-      "rhex-talisman-85-warlord-hunter"
+      "rhex-talisman-85-warlord-hunter",
+      "rhex-talisman-86"
     ],
     "name": "Rhex Talisman",
     "tradeItems": [
@@ -83643,6 +85010,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Rhoa\\ Talisman(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/RibbonSpool"
+    ],
+    "ninjaExchange": [],
+    "name": "Ribbon Spool",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Ribbon\\ Spool(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -83717,6 +85093,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "righteous-fire-of-arcane-devotion-burning-damage",
+      "righteous-fire-of-arcane-devotion-cast-on-melee-kill",
       "righteous-fire-of-arcane-devotion-controlled-destruction",
       "righteous-fire-of-arcane-devotion-second-wind",
       "righteous-fire-of-arcane-devotion-1",
@@ -84263,6 +85640,7 @@
       "rolling-magma-cast-while-channelling",
       "rolling-magma-chain",
       "rolling-magma-chance-to-flee",
+      "rolling-magma-cold-penetration",
       "rolling-magma-cold-to-fire",
       "rolling-magma-combustion",
       "rolling-magma-concentrated-effect",
@@ -84393,6 +85771,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Rosethorn\\ Tincture(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Glyphs/Glyph3"
+    ],
+    "ninjaExchange": [],
+    "name": "Roseus Glyph",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Roseus\\ Glyph(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -85692,7 +87079,8 @@
       "runic-crown-85",
       "runic-crown-85-hunter",
       "runic-crown-85-warlord",
-      "runic-crown-86"
+      "runic-crown-86",
+      "runic-crown-86-warlord"
     ],
     "name": "Runic Crown",
     "tradeItems": [
@@ -86939,6 +88327,7 @@
       "sage-wand-85-crusader",
       "sage-wand-85-elder",
       "sage-wand-85-hunter",
+      "sage-wand-85-redeemer",
       "sage-wand-85-shaper",
       "sage-wand-85-warlord",
       "sage-wand-86",
@@ -87629,6 +89018,7 @@
       "sanguine-raiment-84-warlord",
       "sanguine-raiment-85",
       "sanguine-raiment-85-crusader",
+      "sanguine-raiment-85-crusader-redeemer",
       "sanguine-raiment-85-elder",
       "sanguine-raiment-85-hunter",
       "sanguine-raiment-85-redeemer",
@@ -88703,6 +90093,7 @@
     "ninjaStash": [
       "scornful-herald-support-1",
       "scornful-herald-support-1-20",
+      "scornful-herald-support-1-23c",
       "scornful-herald-support-3-20",
       "scornful-herald-support-3-20c",
       "scornful-herald-support-3-23c",
@@ -89378,7 +90769,8 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyTangleBossKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyTangleBossKey",
+      "Metadata/Items/MapFragments/Primordial/QuestTangleBossKey"
     ],
     "ninjaExchange": [],
     "ninjaStash": [
@@ -89389,7 +90781,6 @@
     ],
     "exchangeId": "screaming-invitation",
     "name": "Screaming Invitation",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9UYW5nbGVkT3JiUXVlc3Q1Iiwic2NhbGUiOjF9XQ/aad87e6738/TangledOrbQuest5.png",
     "tradeItems": [
       {
         "type": "Screaming Invitation",
@@ -89914,6 +91305,24 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/SekhemaFeather"
+    ],
+    "ninjaExchange": [],
+    "name": "Sekhema Feather",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Sekhema\\ Feather(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Sentinel/Controller"
+    ],
+    "ninjaExchange": [],
+    "name": "Sentinel Controller",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Sentinel\\ Controller(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/BodyDexInt13"
     ],
     "ninjaExchange": [],
@@ -90080,6 +91489,7 @@
       "serpentscale-boots-82-shaper",
       "serpentscale-boots-82-warlord",
       "serpentscale-boots-83",
+      "serpentscale-boots-83-crusader",
       "serpentscale-boots-83-elder",
       "serpentscale-boots-83-hunter",
       "serpentscale-boots-83-redeemer",
@@ -90313,6 +91723,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart5"
+    ],
+    "ninjaExchange": [],
+    "name": "Severed Limb",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Severed\\ Limb(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Viscera/VisceraOozeback"
     ],
     "ninjaExchange": [],
@@ -90383,6 +91802,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Sewer\\ Drifter(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SewerKeys"
+    ],
+    "ninjaExchange": [],
+    "name": "Sewer Keys",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Sewer\\ Keys(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -91455,6 +92883,101 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier10_1",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier10_2",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier10_3"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 10)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 10\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier1_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 1)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 1\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier2_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 2)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 2\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier3_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 3)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 3\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier4_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 4)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 4\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier5_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 5)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 5\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier6_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 6)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 6\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier7_1"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 7)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 7\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier8_1",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier8_2"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 8)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 8\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier9_1",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier9_2",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier9_3"
+    ],
+    "ninjaExchange": [],
+    "name": "Shaper\u0027s Orb (Tier 9)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Shaper\u0027s\\ Orb\\ \\(Tier\\ 9\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Maps/MapKeyShaperGuardian"
     ],
     "ninjaExchange": [],
@@ -91742,6 +93265,7 @@
       "shattering-steel-increased-area-of-effect",
       "shattering-steel-increased-critical-damage",
       "shattering-steel-innervate",
+      "shattering-steel-iron-grip",
       "shattering-steel-item-rarity",
       "shattering-steel-life-gain-on-hit",
       "shattering-steel-life-leech",
@@ -92163,6 +93687,7 @@
       "shield-of-light-combustion",
       "shield-of-light-concentrated-effect",
       "shield-of-light-controlled-destruction",
+      "shield-of-light-deadly-ailments",
       "shield-of-light-disempower",
       "shield-of-light-energy-leech",
       "shield-of-light-faster-attacks",
@@ -92287,6 +93812,7 @@
       "shock-nova-cast-on-critical-strike",
       "shock-nova-cast-on-melee-kill",
       "shock-nova-cast-when-damage-taken",
+      "shock-nova-cast-while-channelling",
       "shock-nova-concentrated-effect",
       "shock-nova-controlled-destruction",
       "shock-nova-critical-strike-affliction",
@@ -92352,6 +93878,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "shock-nova-of-procession-added-chaos-damage",
+      "shock-nova-of-procession-added-cold-damage",
       "shock-nova-of-procession-added-lightning-damage",
       "shock-nova-of-procession-arcane-surge",
       "shock-nova-of-procession-archmage",
@@ -92363,6 +93890,7 @@
       "shock-nova-of-procession-cast-while-channelling",
       "shock-nova-of-procession-chance-to-flee",
       "shock-nova-of-procession-cold-penetration",
+      "shock-nova-of-procession-cold-to-fire",
       "shock-nova-of-procession-combustion",
       "shock-nova-of-procession-concentrated-effect",
       "shock-nova-of-procession-constriction",
@@ -92574,6 +94102,7 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "short-bow-83-shaper",
       "short-bow-84"
     ],
     "name": "Short Bow",
@@ -93238,6 +94767,7 @@
       "siege-ballista-culling-strike",
       "siege-ballista-damage-on-full-life",
       "siege-ballista-deadly-ailments",
+      "siege-ballista-decay",
       "siege-ballista-efficacy",
       "siege-ballista-elemental-damage-with-attacks",
       "siege-ballista-elemental-focus",
@@ -93447,6 +94977,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Sigil\\ of\\ Power(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/KitavaKey"
+    ],
+    "ninjaExchange": [],
+    "name": "Sign of Purity",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Sign\\ of\\ Purity(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -93797,6 +95336,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/SilverLocket"
+    ],
+    "ninjaExchange": [],
+    "name": "Silver Locket",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Silver\\ Locket(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Currency/Mushrune11"
     ],
     "ninjaExchange": [
@@ -93916,6 +95464,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "simplex-amulet-82",
+      "simplex-amulet-82-shaper-warlord",
       "simplex-amulet-83",
       "simplex-amulet-83-elder-warlord",
       "simplex-amulet-83-hunter",
@@ -94516,6 +96065,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Slaughter\\ Knife(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestWhakano2"
+    ],
+    "ninjaExchange": [],
+    "name": "Slaver\u0027s Records",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Slaver\u0027s\\ Records(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -95474,6 +97032,7 @@
       "solar-maul-85",
       "solar-maul-85-crusader",
       "solar-maul-85-elder",
+      "solar-maul-85-hunter",
       "solar-maul-85-redeemer",
       "solar-maul-85-shaper",
       "solar-maul-85-warlord",
@@ -95764,6 +97323,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestAdiyah1"
+    ],
+    "ninjaExchange": [],
+    "name": "Solerai\u0027s Spear",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Solerai\u0027s\\ Spear(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "kinetic_shell"
     ],
     "ninjaExchange": [],
@@ -95871,6 +97439,7 @@
       "sorcerer-boots-83-elder",
       "sorcerer-boots-83-hunter",
       "sorcerer-boots-83-redeemer",
+      "sorcerer-boots-83-shaper",
       "sorcerer-boots-83-warlord",
       "sorcerer-boots-84",
       "sorcerer-boots-84-crusader",
@@ -96239,6 +97808,7 @@
       "soulrend-of-reaping-ignite-proliferation",
       "soulrend-of-reaping-immolate",
       "soulrend-of-reaping-increased-critical-strikes",
+      "soulrend-of-reaping-item-rarity",
       "soulrend-of-reaping-lifetap",
       "soulrend-of-reaping-lightning-penetration",
       "soulrend-of-reaping-mediocrity",
@@ -96246,6 +97816,7 @@
       "soulrend-of-reaping-penance",
       "soulrend-of-reaping-physical-to-lightning",
       "soulrend-of-reaping-pierce",
+      "soulrend-of-reaping-pinpoint",
       "soulrend-of-reaping-poverty",
       "soulrend-of-reaping-slower-projectiles",
       "soulrend-of-reaping-spell-echo",
@@ -96312,6 +97883,7 @@
       "soulrend-of-the-spiral-elemental-proliferation",
       "soulrend-of-the-spiral-encumbrance",
       "soulrend-of-the-spiral-energy-leech",
+      "soulrend-of-the-spiral-faster-casting",
       "soulrend-of-the-spiral-faster-projectiles",
       "soulrend-of-the-spiral-fire-penetration",
       "soulrend-of-the-spiral-greater-multiple-projectiles",
@@ -96854,6 +98426,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Spectral\\ Hood(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece3"
+    ],
+    "ninjaExchange": [],
+    "name": "Spectral Infuser",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Spectral\\ Infuser(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -97624,6 +99205,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart10"
+    ],
+    "ninjaExchange": [],
+    "name": "Spiked Limb",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Spiked\\ Limb(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Shields/ShieldStrDex7"
     ],
     "ninjaExchange": [],
@@ -98217,6 +99807,7 @@
       "split-arrow-encumbrance",
       "split-arrow-greater-volley",
       "split-arrow-high-impact-mine",
+      "split-arrow-hypothermia",
       "split-arrow-ice-bite",
       "split-arrow-increased-critical-damage",
       "split-arrow-iron-grip",
@@ -98232,6 +99823,7 @@
       "split-arrow-rupture",
       "split-arrow-slower-projectiles",
       "split-arrow-trap",
+      "split-arrow-vicious-projectiles",
       "split-arrow-void-manipulation",
       "split-arrow-withering-touch",
       "split-arrow-1",
@@ -99630,6 +101222,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/StormSword"
+    ],
+    "ninjaExchange": [],
+    "name": "Storm Blade",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Storm\\ Blade(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "storm_brand"
     ],
     "ninjaExchange": [],
@@ -99647,6 +101248,7 @@
       "storm-brand-cold-penetration",
       "storm-brand-combustion",
       "storm-brand-concentrated-effect",
+      "storm-brand-constriction",
       "storm-brand-controlled-destruction",
       "storm-brand-cruelty",
       "storm-brand-culling-strike",
@@ -99989,6 +101591,7 @@
       "storm-call-iron-will",
       "storm-call-item-rarity",
       "storm-call-lethargy",
+      "storm-call-lifetap",
       "storm-call-lightning-penetration",
       "storm-call-mediocrity",
       "storm-call-more-duration",
@@ -100083,6 +101686,7 @@
       "storm-rain-barrage",
       "storm-rain-bonechill",
       "storm-rain-burning-damage",
+      "storm-rain-cast-on-critical-strike",
       "storm-rain-chance-to-bleed",
       "storm-rain-chance-to-poison",
       "storm-rain-combustion",
@@ -100227,6 +101831,7 @@
       "stormbind-cold-penetration",
       "stormbind-concentrated-effect",
       "stormbind-controlled-destruction",
+      "stormbind-decay",
       "stormbind-efficacy",
       "stormbind-elemental-focus",
       "stormbind-energy-leech",
@@ -100392,6 +101997,7 @@
       "stormrider-boots-84-crusader-redeemer",
       "stormrider-boots-84-elder",
       "stormrider-boots-84-hunter",
+      "stormrider-boots-84-redeemer-hunter",
       "stormrider-boots-85",
       "stormrider-boots-85-crusader",
       "stormrider-boots-85-crusader-hunter",
@@ -100435,6 +102041,15 @@
     "name": "Strand Map",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Strand\\ Map(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart6"
+    ],
+    "ninjaExchange": [],
+    "name": "Strange Limb",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Strange\\ Limb(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -100931,6 +102546,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece2"
+    ],
+    "ninjaExchange": [],
+    "name": "Sulphur Purifier",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Sulphur\\ Purifier(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Maps/MapWorldsSulphurVents"
     ],
     "ninjaExchange": [],
@@ -101116,6 +102740,7 @@
       "summon-carrion-golem-of-hordes-deadly-ailments",
       "summon-carrion-golem-of-hordes-ignite-proliferation",
       "summon-carrion-golem-of-hordes-increased-critical-damage",
+      "summon-carrion-golem-of-hordes-minion-damage",
       "summon-carrion-golem-of-hordes-nullification",
       "summon-carrion-golem-of-hordes-stun",
       "summon-carrion-golem-of-hordes-1",
@@ -101243,6 +102868,7 @@
       "summon-chaos-golem-cast-on-melee-kill",
       "summon-chaos-golem-cast-when-stunned",
       "summon-chaos-golem-cast-while-channelling",
+      "summon-chaos-golem-chance-to-poison",
       "summon-chaos-golem-concentrated-effect",
       "summon-chaos-golem-damage-on-full-life",
       "summon-chaos-golem-decay",
@@ -101251,6 +102877,8 @@
       "summon-chaos-golem-elemental-focus",
       "summon-chaos-golem-energy-leech",
       "summon-chaos-golem-exemplar",
+      "summon-chaos-golem-faster-attacks",
+      "summon-chaos-golem-fresh-meat",
       "summon-chaos-golem-guardians-blessing",
       "summon-chaos-golem-high-impact-mine",
       "summon-chaos-golem-ice-bite",
@@ -101473,6 +103101,7 @@
       "summon-flame-golem-spell-echo",
       "summon-flame-golem-summon-phantasm",
       "summon-flame-golem-unbound-ailments",
+      "summon-flame-golem-volley",
       "summon-flame-golem-1",
       "summon-flame-golem-1-20",
       "summon-flame-golem-1-23c",
@@ -101873,6 +103502,7 @@
       "summon-holy-relic-of-conviction-trap",
       "summon-holy-relic-of-conviction-unbound-ailments",
       "summon-holy-relic-of-conviction-vile-toxins",
+      "summon-holy-relic-of-conviction-void-manipulation",
       "summon-holy-relic-of-conviction-1",
       "summon-holy-relic-of-conviction-1-20",
       "summon-holy-relic-of-conviction-1-23c",
@@ -102045,6 +103675,7 @@
       "summon-lightning-golem-exemplar",
       "summon-lightning-golem-greater-multiple-projectiles",
       "summon-lightning-golem-ignite-proliferation",
+      "summon-lightning-golem-increased-area-of-effect",
       "summon-lightning-golem-increased-critical-damage",
       "summon-lightning-golem-increased-critical-strikes",
       "summon-lightning-golem-infernal-legion",
@@ -102125,6 +103756,8 @@
       "summon-lightning-golem-of-hordes-poverty",
       "summon-lightning-golem-of-hordes-summon-phantasm",
       "summon-lightning-golem-of-hordes-taxation",
+      "summon-lightning-golem-of-hordes-trap",
+      "summon-lightning-golem-of-hordes-vile-toxins",
       "summon-lightning-golem-of-hordes-1",
       "summon-lightning-golem-of-hordes-1-20",
       "summon-lightning-golem-of-hordes-20",
@@ -102543,6 +104176,7 @@
       "summon-reaper-of-revenants-innervate",
       "summon-reaper-of-revenants-maim",
       "summon-reaper-of-revenants-mana-leech",
+      "summon-reaper-of-revenants-mediocrity",
       "summon-reaper-of-revenants-overcharge",
       "summon-reaper-of-revenants-penance",
       "summon-reaper-of-revenants-physical-to-lightning",
@@ -102551,6 +104185,7 @@
       "summon-reaper-of-revenants-sadism",
       "summon-reaper-of-revenants-swift-affliction",
       "summon-reaper-of-revenants-trap",
+      "summon-reaper-of-revenants-void-manipulation",
       "summon-reaper-of-revenants-withering-touch",
       "summon-reaper-of-revenants-1",
       "summon-reaper-of-revenants-1-20",
@@ -102683,6 +104318,10 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "summon-skeletons-of-archers-added-fire-damage",
+      "summon-skeletons-of-archers-cold-penetration",
+      "summon-skeletons-of-archers-mana-leech",
+      "summon-skeletons-of-archers-taxation",
       "summon-skeletons-of-archers-1",
       "summon-skeletons-of-archers-1-20",
       "summon-skeletons-of-archers-20",
@@ -102711,6 +104350,15 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "summon-skeletons-of-mages-blind",
+      "summon-skeletons-of-mages-chain",
+      "summon-skeletons-of-mages-culling-strike",
+      "summon-skeletons-of-mages-deadly-ailments",
+      "summon-skeletons-of-mages-fork",
+      "summon-skeletons-of-mages-greater-multiple-projectiles",
+      "summon-skeletons-of-mages-greater-volley",
+      "summon-skeletons-of-mages-multiple-projectiles",
+      "summon-skeletons-of-mages-swift-affliction",
       "summon-skeletons-of-mages-1",
       "summon-skeletons-of-mages-1-20",
       "summon-skeletons-of-mages-1-23c",
@@ -102936,6 +104584,7 @@
       "summon-stone-golem-knockback",
       "summon-stone-golem-lethargy",
       "summon-stone-golem-lightning-penetration",
+      "summon-stone-golem-maim",
       "summon-stone-golem-mana-leech",
       "summon-stone-golem-mediocrity",
       "summon-stone-golem-melee-splash",
@@ -102949,6 +104598,7 @@
       "summon-stone-golem-sadism",
       "summon-stone-golem-second-wind",
       "summon-stone-golem-spell-echo",
+      "summon-stone-golem-spell-totem",
       "summon-stone-golem-stun",
       "summon-stone-golem-summon-phantasm",
       "summon-stone-golem-taxation",
@@ -103201,6 +104851,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Sun\\ Leather(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/SolarisOrb"
+    ],
+    "ninjaExchange": [],
+    "name": "Sun Orb",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Sun\\ Orb(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -106175,6 +107834,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestGianna2"
+    ],
+    "ninjaExchange": [],
+    "name": "Templar Uniforms",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Templar\\ Uniforms(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Maps/Map2Tier6_1",
       "Metadata/Items/Maps/MapAtlasTemple",
       "Metadata/Items/Maps/MapTier6_1",
@@ -106205,11 +107873,13 @@
       "temporal-chains-constriction",
       "temporal-chains-cursed-ground",
       "temporal-chains-diminishment",
+      "temporal-chains-disempower",
       "temporal-chains-efficacy",
       "temporal-chains-encumbrance",
       "temporal-chains-faster-casting",
       "temporal-chains-hex-bloom",
       "temporal-chains-hextouch",
+      "temporal-chains-increased-area-of-effect",
       "temporal-chains-inspiration",
       "temporal-chains-intensify",
       "temporal-chains-lethargy",
@@ -106636,6 +108306,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/SpikeSealKey"
+    ],
+    "ninjaExchange": [],
+    "name": "Thaumetic Emblem",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Thaumetic\\ Emblem(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistEquipmentDemolition4"
     ],
     "ninjaExchange": [],
@@ -106647,6 +108326,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Thaumetic\\ Flashpowder(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SulphiteFlask"
+    ],
+    "ninjaExchange": [],
+    "name": "Thaumetic Sulphite",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Thaumetic\\ Sulphite(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -106738,6 +108426,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})The\\ All-seeing\\ Eye(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/CombinedAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "The Apex",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Apex(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -107074,6 +108771,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act6/BlackFlag"
+    ],
+    "ninjaExchange": [],
+    "name": "The Black Flag",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Black\\ Flag(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheBlazingFire"
     ],
     "ninjaExchange": [
@@ -107114,6 +108820,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestWhakano3"
+    ],
+    "ninjaExchange": [],
+    "name": "The Blood Idol",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Blood\\ Idol(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheBody"
     ],
     "ninjaExchange": [
@@ -107151,6 +108866,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})The\\ Bones(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNenet1"
+    ],
+    "ninjaExchange": [],
+    "name": "The Book of Jamanra",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Book\\ of\\ Jamanra(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -108304,6 +110028,24 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/DaressoGem"
+    ],
+    "ninjaExchange": [],
+    "name": "The Eye of Desire",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Eye\\ of\\ Desire(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/KaomGem"
+    ],
+    "ninjaExchange": [],
+    "name": "The Eye of Fury",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Eye\\ of\\ Fury(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheEyeOfTerror"
     ],
     "ninjaExchange": [
@@ -108966,6 +110708,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})The\\ Harvester(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart8"
+    ],
+    "ninjaExchange": [],
+    "name": "The Head of Vruun",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Head\\ of\\ Vruun(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -109737,6 +111488,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/MavenMapDeviceAlteration"
+    ],
+    "ninjaExchange": [],
+    "name": "The Maven\u0027s Beacon",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Maven\u0027s\\ Beacon(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/MapFragments/CurrencyMavenKey"
     ],
     "ninjaExchange": [
@@ -109875,6 +111635,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})The\\ Miracle(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Sanctum/SanctumKeyQuest"
+    ],
+    "ninjaExchange": [],
+    "name": "The Mortinomicon Exitio Immortalis",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Mortinomicon\\ Exitio\\ Immortalis(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -110783,6 +112552,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperKey"
+    ],
+    "ninjaExchange": [],
+    "name": "The Shaper\u0027s Key",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Shaper\u0027s\\ Key(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Maps/MapAtlasShapersRealm",
       "Metadata/Items/Maps/MapWorldsShapersRealm"
     ],
@@ -111030,6 +112808,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/AvariusStaff"
+    ],
+    "ninjaExchange": [],
+    "name": "The Staff of Purity",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Staff\\ of\\ Purity(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheStandoff"
     ],
     "ninjaExchange": [
@@ -111237,6 +113024,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Teardrop"
+    ],
+    "ninjaExchange": [],
+    "name": "The Teardrop",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Teardrop(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheThaumaturgist"
     ],
     "ninjaExchange": [
@@ -111254,6 +113050,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})The\\ Thaumaturgist(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNiles1"
+    ],
+    "ninjaExchange": [],
+    "name": "The Thought Extractor",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Thought\\ Extractor(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -111477,6 +113282,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestIsla3"
+    ],
+    "ninjaExchange": [],
+    "name": "The Unbreakable",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Unbreakable(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheUndaunted"
     ],
     "ninjaExchange": [
@@ -111652,6 +113466,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})The\\ Void(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai4"
+    ],
+    "ninjaExchange": [],
+    "name": "The Vox Twins",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})The\\ Vox\\ Twins(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -112623,6 +114446,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTibbs2"
+    ],
+    "ninjaExchange": [],
+    "name": "Tibbs\u0027 Wealth",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Tibbs\u0027\\ Wealth(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw11"
     ],
     "ninjaExchange": [],
@@ -113255,6 +115087,7 @@
       "titan-greaves-82",
       "titan-greaves-82-crusader",
       "titan-greaves-82-elder",
+      "titan-greaves-82-elder-hunter",
       "titan-greaves-82-hunter",
       "titan-greaves-82-redeemer",
       "titan-greaves-82-shaper",
@@ -113546,6 +115379,15 @@
     "name": "Titanium Valdo\u0027s Rest Watchstone",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Titanium\\ Valdo\u0027s\\ Rest\\ Watchstone(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/TolmanBracelet"
+    ],
+    "ninjaExchange": [],
+    "name": "Tolman\u0027s Bracelet",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Tolman\u0027s\\ Bracelet(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -113913,6 +115755,7 @@
       "tornado-shot-locus-mine",
       "tornado-shot-maim",
       "tornado-shot-mana-leech",
+      "tornado-shot-manaforged-arrows",
       "tornado-shot-mediocrity",
       "tornado-shot-mirage-archer",
       "tornado-shot-momentum",
@@ -114291,6 +116134,15 @@
     "name": "Touch Of God",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Touch\\ Of\\ God(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/TowerKey"
+    ],
+    "ninjaExchange": [],
+    "name": "Tower Key",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Tower\\ Key(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -114850,6 +116702,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/Ingredient1"
+    ],
+    "ninjaExchange": [],
+    "name": "Trarthan Powder",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Trarthan\\ Powder(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Scarabs/ScarabMercenaries1"
     ],
     "ninjaExchange": [],
@@ -115143,6 +117004,7 @@
       "trinity-support-20-23c",
       "trinity-support-20c",
       "trinity-support-21-20c",
+      "trinity-support-21-23c",
       "trinity-support-21c"
     ],
     "name": "Trinity Support",
@@ -115235,6 +117097,7 @@
       "triumphant-lamellar-84-redeemer",
       "triumphant-lamellar-85",
       "triumphant-lamellar-85-crusader",
+      "triumphant-lamellar-85-crusader-redeemer",
       "triumphant-lamellar-85-elder",
       "triumphant-lamellar-85-hunter",
       "triumphant-lamellar-85-redeemer",
@@ -115270,6 +117133,15 @@
     "name": "Tropical Island Map",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Tropical\\ Island\\ Map(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Torment1"
+    ],
+    "ninjaExchange": [],
+    "name": "Tukohama\u0027s Tooth",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Tukohama\u0027s\\ Tooth(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -115326,6 +117198,15 @@
     "name": "Tul\u0027s Pure Breachstone",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Tul\u0027s\\ Pure\\ Breachstone(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTullina2"
+    ],
+    "ninjaExchange": [],
+    "name": "Tullina\u0027s Engagement Ring",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Tullina\u0027s\\ Engagement\\ Ring(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -115500,6 +117381,7 @@
       "twilight-blade-82-shaper",
       "twilight-blade-83",
       "twilight-blade-83-elder",
+      "twilight-blade-83-hunter",
       "twilight-blade-83-redeemer",
       "twilight-blade-83-shaper",
       "twilight-blade-83-warlord",
@@ -115808,6 +117690,7 @@
       "two-toned-boots-85-hunter",
       "two-toned-boots-85-redeemer",
       "two-toned-boots-85-redeemer-hunter",
+      "two-toned-boots-85-redeemer-warlord",
       "two-toned-boots-85-shaper",
       "two-toned-boots-85-shaper-elder",
       "two-toned-boots-85-shaper-hunter",
@@ -116800,7 +118683,8 @@
       "vaal-absolution-20-20c",
       "vaal-absolution-20-23c",
       "vaal-absolution-20c",
-      "vaal-absolution-21-20c"
+      "vaal-absolution-21-20c",
+      "vaal-absolution-21c"
     ],
     "name": "Vaal Absolution",
     "tradeItems": [
@@ -117056,6 +118940,7 @@
       "vaal-blade-vortex-faster-casting",
       "vaal-blade-vortex-fire-penetration",
       "vaal-blade-vortex-increased-area-of-effect",
+      "vaal-blade-vortex-life-leech",
       "vaal-blade-vortex-physical-to-lightning",
       "vaal-blade-vortex-unbound-ailments",
       "vaal-blade-vortex-1c",
@@ -117989,6 +119874,7 @@
     "ninjaStash": [
       "vaal-lightning-arrow-blind",
       "vaal-lightning-arrow-damage-on-full-life",
+      "vaal-lightning-arrow-hypothermia",
       "vaal-lightning-arrow-increased-critical-damage",
       "vaal-lightning-arrow-item-rarity",
       "vaal-lightning-arrow-mirage-archer",
@@ -118568,6 +120454,7 @@
       "vaal-smite-endurance-charge-on-melee-stun",
       "vaal-smite-increased-area-of-effect",
       "vaal-smite-increased-critical-damage",
+      "vaal-smite-increased-critical-strikes",
       "vaal-smite-item-rarity",
       "vaal-smite-lightning-penetration",
       "vaal-smite-more-duration",
@@ -118607,7 +120494,8 @@
       "vaal-spark-elemental-proliferation",
       "vaal-spark-1c",
       "vaal-spark-20-20c",
-      "vaal-spark-20c"
+      "vaal-spark-20c",
+      "vaal-spark-21-20c"
     ],
     "name": "Vaal Spark",
     "tradeItems": [
@@ -118676,6 +120564,7 @@
       "vaal-spirit-shield-86-hunter",
       "vaal-spirit-shield-86-redeemer",
       "vaal-spirit-shield-86-shaper",
+      "vaal-spirit-shield-86-shaper-warlord",
       "vaal-spirit-shield-86-warlord"
     ],
     "name": "Vaal Spirit Shield",
@@ -118765,7 +120654,6 @@
     ],
     "exchangeId": "vaal-temple-map",
     "name": "Vaal Temple Map",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJzY2FsZSI6MSwibXViIjpmYWxzZSwibWIiOmZhbHNlLCJtbSI6ZmFsc2UsIm1uIjoyNH1d/1458b31659/VaalTemple3.png",
     "tradeItems": [
       {
         "type": "Vaal Temple Map",
@@ -118846,6 +120734,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Vaal\\ Volcanic\\ Fissure(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Torment3"
+    ],
+    "ninjaExchange": [],
+    "name": "Valako\u0027s Jaw",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Valako\u0027s\\ Jaw(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -119067,6 +120964,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/DominusKey"
+    ],
+    "ninjaExchange": [],
+    "name": "Vault Key",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Vault\\ Key(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Maps/MapAtlasVault",
       "Metadata/Items/Maps/MapWorldsVault"
     ],
@@ -119144,6 +121050,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Veiled\\ Scarab(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BossAllflameDeepwater"
+    ],
+    "ninjaExchange": [],
+    "name": "Velka\u0027s Allflame",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Velka\u0027s\\ Allflame(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -120351,6 +122266,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNiles2"
+    ],
+    "ninjaExchange": [],
+    "name": "Viridi\u0027s Finger",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Viridi\u0027s\\ Finger(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Jewels/JewelDex"
     ],
     "ninjaExchange": [],
@@ -120396,6 +122320,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Virulent\\ Spider(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Hellscape/VisceraCauldron"
+    ],
+    "ninjaExchange": [],
+    "name": "Viscera Cauldron",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Viscera\\ Cauldron(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -120586,6 +122519,7 @@
       "void-axe-83-shaper",
       "void-axe-83-warlord",
       "void-axe-84",
+      "void-axe-84-crusader",
       "void-axe-84-elder",
       "void-axe-84-hunter",
       "void-axe-84-redeemer",
@@ -120633,6 +122567,7 @@
       "void-fangs-85-hunter",
       "void-fangs-86",
       "void-fangs-86-elder",
+      "void-fangs-86-elder-hunter",
       "void-fangs-86-hunter"
     ],
     "name": "Void Fangs",
@@ -120718,6 +122653,7 @@
       "void-sceptre-85-warlord",
       "void-sceptre-86",
       "void-sceptre-86-crusader",
+      "void-sceptre-86-crusader-redeemer",
       "void-sceptre-86-elder",
       "void-sceptre-86-hunter",
       "void-sceptre-86-redeemer",
@@ -120790,6 +122726,7 @@
       "void-sphere-cast-on-critical-strike",
       "void-sphere-cast-while-channelling",
       "void-sphere-chance-to-poison",
+      "void-sphere-combustion",
       "void-sphere-concentrated-effect",
       "void-sphere-constriction",
       "void-sphere-controlled-destruction",
@@ -120933,7 +122870,6 @@
     ],
     "exchangeId": "voidborn-reliquary-key",
     "name": "Voidborn Reliquary Key",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Db3NtaWNDb3JlU3VwcG9ydGVyVmF1bHRLZXkiLCJzY2FsZSI6MX1d/1f2d34a36d/CosmicCoreSupporterVaultKey.png",
     "tradeItems": [
       {
         "type": "Voidborn Reliquary Key",
@@ -121288,9 +123224,11 @@
       "volcanic-fissure-of-snaking-deadly-ailments",
       "volcanic-fissure-of-snaking-devour",
       "volcanic-fissure-of-snaking-disempower",
+      "volcanic-fissure-of-snaking-elemental-damage-with-attacks",
       "volcanic-fissure-of-snaking-elemental-proliferation",
       "volcanic-fissure-of-snaking-endurance-charge-on-melee-stun",
       "volcanic-fissure-of-snaking-energy-leech",
+      "volcanic-fissure-of-snaking-excommunicate",
       "volcanic-fissure-of-snaking-faster-attacks",
       "volcanic-fissure-of-snaking-fire-penetration",
       "volcanic-fissure-of-snaking-fist-of-war",
@@ -121323,6 +123261,7 @@
       "volcanic-fissure-of-snaking-withering-touch",
       "volcanic-fissure-of-snaking-1",
       "volcanic-fissure-of-snaking-1-20",
+      "volcanic-fissure-of-snaking-1-23c",
       "volcanic-fissure-of-snaking-20",
       "volcanic-fissure-of-snaking-20-20",
       "volcanic-fissure-of-snaking-20-20c",
@@ -122097,6 +124036,7 @@
       "wall-of-force-constriction",
       "wall-of-force-faster-casting",
       "wall-of-force-inspiration",
+      "wall-of-force-lethargy",
       "wall-of-force-lifetap",
       "wall-of-force-more-duration",
       "wall-of-force-second-wind",
@@ -122108,6 +124048,7 @@
       "wall-of-force-20-20",
       "wall-of-force-20-20c",
       "wall-of-force-20-23c",
+      "wall-of-force-20c",
       "wall-of-force-21-20c",
       "wall-of-force-21-23c",
       "wall-of-force-21c"
@@ -122360,6 +124301,7 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "war-sword-85-shaper",
       "war-sword-86-elder"
     ],
     "name": "War Sword",
@@ -122467,6 +124409,7 @@
       "warlock-boots-86-elder",
       "warlock-boots-86-elder-crusader",
       "warlock-boots-86-elder-hunter",
+      "warlock-boots-86-elder-redeemer",
       "warlock-boots-86-elder-warlord",
       "warlock-boots-86-hunter",
       "warlock-boots-86-redeemer",
@@ -123225,10 +125168,14 @@
       "whirling-blades-cast-on-melee-kill",
       "whirling-blades-chance-to-poison",
       "whirling-blades-cold-penetration",
+      "whirling-blades-cold-to-fire",
+      "whirling-blades-controlled-blaze",
       "whirling-blades-culling-strike",
       "whirling-blades-damage-on-full-life",
       "whirling-blades-devour",
+      "whirling-blades-disempower",
       "whirling-blades-elemental-damage-with-attacks",
+      "whirling-blades-encumbrance",
       "whirling-blades-endurance-charge-on-melee-stun",
       "whirling-blades-energy-leech",
       "whirling-blades-excommunicate",
@@ -123247,6 +125194,7 @@
       "whirling-blades-life-leech",
       "whirling-blades-lifetap",
       "whirling-blades-lightning-penetration",
+      "whirling-blades-maim",
       "whirling-blades-mana-leech",
       "whirling-blades-melee-physical-damage",
       "whirling-blades-momentum",
@@ -123352,7 +125300,9 @@
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyEssenceGreed1"
     ],
-    "ninjaExchange": [],
+    "ninjaExchange": [
+      "whispering-essence-of-greed"
+    ],
     "scout": [
       11892
     ],
@@ -123729,6 +125679,7 @@
       "wild-strike-of-extremes-behead",
       "wild-strike-of-extremes-bloodlust",
       "wild-strike-of-extremes-bloodthirst",
+      "wild-strike-of-extremes-chain",
       "wild-strike-of-extremes-chance-to-poison",
       "wild-strike-of-extremes-close-combat",
       "wild-strike-of-extremes-cold-penetration",
@@ -123740,6 +125691,7 @@
       "wild-strike-of-extremes-devour",
       "wild-strike-of-extremes-diminishment",
       "wild-strike-of-extremes-efficacy",
+      "wild-strike-of-extremes-elemental-damage-with-attacks",
       "wild-strike-of-extremes-elemental-proliferation",
       "wild-strike-of-extremes-excommunicate",
       "wild-strike-of-extremes-fire-penetration",
@@ -123748,6 +125700,7 @@
       "wild-strike-of-extremes-immolate",
       "wild-strike-of-extremes-increased-area-of-effect",
       "wild-strike-of-extremes-increased-critical-strikes",
+      "wild-strike-of-extremes-innervate",
       "wild-strike-of-extremes-inspiration",
       "wild-strike-of-extremes-iron-grip",
       "wild-strike-of-extremes-item-rarity",
@@ -124110,6 +126063,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/WingsOfVastiri"
+    ],
+    "ninjaExchange": [],
+    "name": "Wings of Vastiri",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Wings\\ of\\ Vastiri(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardWintersEmbrace"
     ],
     "ninjaExchange": [
@@ -124455,6 +126417,7 @@
       "wolf-alpha-talisman-83",
       "wolf-alpha-talisman-84",
       "wolf-alpha-talisman-85",
+      "wolf-alpha-talisman-85-crusader",
       "wolf-alpha-talisman-85-elder",
       "wolf-alpha-talisman-85-hunter",
       "wolf-alpha-talisman-85-shaper-crusader",
@@ -125018,7 +126981,8 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyTangleKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyTangleKey",
+      "Metadata/Items/MapFragments/Primordial/QuestTangleKey"
     ],
     "ninjaExchange": [],
     "ninjaStash": [
@@ -125029,7 +126993,6 @@
     ],
     "exchangeId": "writhing-invitation",
     "name": "Writhing Invitation",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9UYW5nbGVkT3JiUXVlc3QwIiwic2NhbGUiOjF9XQ/7a2f21c33e/TangledOrbQuest0.png",
     "tradeItems": [
       {
         "type": "Writhing Invitation",
@@ -129566,11 +131529,14 @@
       "vaal-blight-blight-of-contagion-faster-casting",
       "vaal-blight-blight-of-contagion-focused-channelling",
       "vaal-blight-blight-of-contagion-less-duration",
+      "vaal-blight-blight-of-contagion-swift-affliction",
+      "vaal-blight-blight-of-contagion-void-manipulation",
       "vaal-blight-blight-of-contagion-1c",
       "vaal-blight-blight-of-contagion-20-20c",
       "vaal-blight-blight-of-contagion-20-23c",
       "vaal-blight-blight-of-contagion-20c",
       "vaal-blight-blight-of-contagion-21-20c",
+      "vaal-blight-blight-of-contagion-21-23c",
       "vaal-blight-blight-of-contagion-21c"
     ],
     "name": "Vaal Blight",
@@ -129672,6 +131638,7 @@
     ],
     "ninjaExchange": [],
     "ninjaStash": [
+      "vaal-cyclone-cyclone-of-tumult-bloodthirst",
       "vaal-cyclone-cyclone-of-tumult-cast-on-critical-strike",
       "vaal-cyclone-cyclone-of-tumult-concentrated-effect",
       "vaal-cyclone-cyclone-of-tumult-deadly-ailments",
@@ -136862,6 +138829,7 @@
       "UniqueQuiver8"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver6",
       "Metadata/Items/Quivers/Quiver6"
     ],
     "ninjaExchange": [],
@@ -136897,6 +138865,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver6",
       "Metadata/Items/Quivers/Quiver6"
     ],
     "ninjaExchange": [],
@@ -138234,6 +140203,9 @@
       "Metadata/Items/Armours/Shields/ShieldDemigods"
     ],
     "ninjaExchange": [],
+    "ninjaStash": [
+      "demigods-beacon-golden-flame"
+    ],
     "scout": [
       6351
     ],
@@ -139549,6 +141521,7 @@
       "UniqueQuiver3"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver12",
       "Metadata/Items/Quivers/Quiver12",
       "Metadata/Items/Quivers/Quiver14"
     ],
@@ -140914,6 +142887,7 @@
       "UniqueTalisman5"
     ],
     "baseItemIds": [
+      "Metadata/Items/Amulets/Talismans/Talisman4",
       "Metadata/Items/Amulets/Talismans/Talisman4"
     ],
     "ninjaExchange": [],
@@ -143592,6 +145566,7 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "foulborn-gruthkuls-pelt-attack-damage-no-warcries-wyrmscale-doublet",
+      "foulborn-gruthkuls-pelt-attack-damage-no-warcries-wyrmscale-doublet-5l",
       "foulborn-gruthkuls-pelt-attack-damage-no-warcries-wyrmscale-doublet-6l",
       "foulborn-gruthkuls-pelt-attack-damage-wyrmscale-doublet",
       "foulborn-gruthkuls-pelt-attack-damage-wyrmscale-doublet-5l",
@@ -144750,6 +146725,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver8",
       "Metadata/Items/Quivers/Quiver8"
     ],
     "ninjaExchange": [],
@@ -144791,6 +146767,7 @@
       "UniqueQuiver6"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver8",
       "Metadata/Items/Quivers/Quiver8"
     ],
     "ninjaExchange": [],
@@ -146351,7 +148328,8 @@
     "ninjaExchange": [],
     "ninjaStash": [
       "kingmaker-despot-axe",
-      "kingmaker-despot-axe-5l"
+      "kingmaker-despot-axe-5l",
+      "kingmaker-despot-axe-6l"
     ],
     "scout": [
       9717
@@ -149858,6 +151836,7 @@
       "UniqueTalisman1"
     ],
     "baseItemIds": [
+      "Metadata/Items/Amulets/Talismans/Talisman1_1",
       "Metadata/Items/Amulets/Talismans/Talisman1_1"
     ],
     "ninjaExchange": [],
@@ -155204,6 +157183,7 @@
       "UniqueQuiver7x_"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver13",
       "Metadata/Items/Quivers/Quiver13"
     ],
     "ninjaExchange": [],
@@ -156061,6 +158041,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver7",
       "Metadata/Items/Quivers/Quiver7"
     ],
     "ninjaExchange": [],
@@ -157055,10 +159036,12 @@
       "screams-of-the-desiccated-gloom-impenetrable",
       "screams-of-the-desiccated-gloom-massive",
       "screams-of-the-desiccated-gloom-replenishing",
+      "screams-of-the-desiccated-gloom-resistance",
       "screams-of-the-desiccated-greater-freezing",
       "screams-of-the-desiccated-greater-freezing-impenetrable",
       "screams-of-the-desiccated-greater-freezing-massive",
       "screams-of-the-desiccated-greater-freezing-replenishing",
+      "screams-of-the-desiccated-greater-freezing-resistance",
       "screams-of-the-desiccated-greater-shocking",
       "screams-of-the-desiccated-greater-shocking-impenetrable",
       "screams-of-the-desiccated-greater-shocking-massive",
@@ -158900,6 +160883,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver13",
+      "Metadata/Items/Quivers/Quiver13",
       "Metadata/Items/Quivers/Quiver14"
     ],
     "ninjaExchange": [],
@@ -159688,6 +161672,7 @@
       "UniqueQuiver18"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver11",
       "Metadata/Items/Quivers/Quiver11"
     ],
     "ninjaExchange": [],
@@ -162997,6 +164982,7 @@
       "UniqueQuiver13"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver9",
       "Metadata/Items/Quivers/Quiver9"
     ],
     "ninjaExchange": [],
@@ -165122,6 +167108,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver9",
       "Metadata/Items/Quivers/Quiver9"
     ],
     "ninjaExchange": [],
@@ -167094,6 +169081,7 @@
       "UniqueJewel1"
     ],
     "baseItemIds": [
+      "Metadata/Items/Jewels/JewelInt",
       "Metadata/Items/Jewels/JewelInt"
     ],
     "ninjaExchange": [],

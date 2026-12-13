@@ -53,6 +53,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Sanctum/SanctumKeyQuest"
+    ],
+    "ninjaExchange": [],
+    "name": "Mortinomicon Exitio Immortalis",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})Mortinomicon\\ Exitio\\ Immortalis(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "piety_reverse_cleave"
     ],
     "ninjaExchange": [],
@@ -1762,6 +1771,33 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestGianna1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u00AB\u0411\u0435\u0437\u044B\u043C\u044F\u043D\u043D\u0430\u044F \u043F\u044C\u0435\u0441\u0430\u00BB",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u00AB\u0411\u0435\u0437\u044B\u043C\u044F\u043D\u043D\u0430\u044F\\ \u043F\u044C\u0435\u0441\u0430\u00BB(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u00AB\u041E, \u0432\u0435\u0447\u043D\u044B\u0435\u00BB",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u00AB\u041E,\\ \u0432\u0435\u0447\u043D\u044B\u0435\u00BB(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKarst2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u00AB\u041F\u043E\u0446\u0435\u043B\u0443\u0439 \u043D\u0430 \u043D\u043E\u0447\u044C\u00BB",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u00AB\u041F\u043E\u0446\u0435\u043B\u0443\u0439\\ \u043D\u0430\\ \u043D\u043E\u0447\u044C\u00BB(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistFinalObjective7"
     ],
     "ninjaExchange": [],
@@ -1859,6 +1895,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0410\u0434\u0430\u043C\u0430\u043D\u0442\u0438\u0435\u0432\u044B\u0439\\ \u0449\u0438\u0442\\ \u0434\u0443\u0445\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0410\u0434\u043C\u0438\u0440\u0430\u043B \u0414\u0430\u0440\u043D\u0430\u0443",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0410\u0434\u043C\u0438\u0440\u0430\u043B\\ \u0414\u0430\u0440\u043D\u0430\u0443(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -1988,7 +2033,6 @@
     "ninjaExchange": [],
     "exchangeId": "potent-chaotic-resonator",
     "name": "\u0410\u043A\u0442\u0438\u0432\u043D\u044B\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngxQSIsInNjYWxlIjoxfV0/bee1bcfe36/Reroll2x1A.png",
     "tradeItems": [
       {
         "type": "\u0410\u043A\u0442\u0438\u0432\u043D\u044B\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
@@ -2096,6 +2140,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0410\u043B\u0445\u0438\u043C\u0438\u0447\u0435\u0441\u043A\u0430\u044F\\ \u0447\u0430\u0448\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestVinderi1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0410\u043B\u0445\u0438\u043C\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u043F\u0440\u0438\u043F\u0430\u0441\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0410\u043B\u0445\u0438\u043C\u0438\u0447\u0435\u0441\u043A\u0438\u0435\\ \u043F\u0440\u0438\u043F\u0430\u0441\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece4"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0410\u043B\u0445\u0438\u043C\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u043E\u0431\u043C\u0435\u043D\u043D\u0438\u043A",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0410\u043B\u0445\u0438\u043C\u0438\u0447\u0435\u0441\u043A\u0438\u0439\\ \u043E\u0431\u043C\u0435\u043D\u043D\u0438\u043A(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2233,6 +2295,33 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0410\u043C\u0443\u043B\u0435\u0442-\u0430\u0441\u0442\u0440\u043E\u043B\u044F\u0431\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/IntAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0410\u043C\u0443\u043B\u0435\u0442 \u0410\u043B\u0438\u0440\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0410\u043C\u0443\u043B\u0435\u0442\\ \u0410\u043B\u0438\u0440\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/StrAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0410\u043C\u0443\u043B\u0435\u0442 \u0414\u0443\u0431\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0410\u043C\u0443\u043B\u0435\u0442\\ \u0414\u0443\u0431\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/DexAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0410\u043C\u0443\u043B\u0435\u0442 \u041A\u0440\u0430\u0439\u0442\u0438\u043D\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0410\u043C\u0443\u043B\u0435\u0442\\ \u041A\u0440\u0430\u0439\u0442\u0438\u043D\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -2474,6 +2563,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0410\u043D\u0438\u043C\u0430\u0442\u0440\u043E\u043D\\ \u043A\u0430\u0440\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/AnkhOfEternity"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0410\u043D\u043A\u0445 \u0412\u0435\u0447\u043D\u043E\u0441\u0442\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0410\u043D\u043A\u0445\\ \u0412\u0435\u0447\u043D\u043E\u0441\u0442\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -4162,6 +4260,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai4"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0411\u043B\u0438\u0437\u043D\u0435\u0446\u044B \u0412\u043E\u043A\u0441",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0411\u043B\u0438\u0437\u043D\u0435\u0446\u044B\\ \u0412\u043E\u043A\u0441(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Currency/CurrencyDelveCraftingQuality"
     ],
     "ninjaExchange": [],
@@ -4504,7 +4611,6 @@
     "ninjaExchange": [],
     "exchangeId": "divine-vessel",
     "name": "\u0411\u043E\u0436\u0435\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 \u0441\u043E\u0441\u0443\u0434",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TaW5GbGFza0VtcHR5Iiwic2NhbGUiOjF9XQ/3a2d49608a/SinFlaskEmpty.png",
     "tradeItems": [
       {
         "type": "\u0411\u043E\u0436\u0435\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 \u0441\u043E\u0441\u0443\u0434",
@@ -5016,6 +5122,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/TolmanBracelet"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0411\u0440\u0430\u0441\u043B\u0435\u0442 \u0422\u043E\u043B\u043C\u0430\u043D\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0411\u0440\u0430\u0441\u043B\u0435\u0442\\ \u0422\u043E\u043B\u043C\u0430\u043D\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardBrothersStash"
     ],
     "ninjaExchange": [],
@@ -5485,6 +5600,16 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus1",
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus1B"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0411\u0443\u043C\u0430\u0433\u0438 \u0430\u0434\u043C\u0438\u0440\u0430\u043B\u0430 \u0414\u0430\u0440\u043D\u0430\u0443",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0411\u0443\u043C\u0430\u0433\u0438\\ \u0430\u0434\u043C\u0438\u0440\u0430\u043B\u0430\\ \u0414\u0430\u0440\u043D\u0430\u0443(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "volatile_dead_alt_y"
     ],
     "ninjaExchange": [],
@@ -5599,6 +5724,33 @@
     "name": "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0441\u043D\u0430\u0440\u044F\u0434 \u0410\u0432\u0430\u0440\u0438\u044F",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u0411\u044B\u0441\u0442\u0440\u044B\u0439\\ \u0441\u043D\u0430\u0440\u044F\u0434\\ \u0410\u0432\u0430\u0440\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Busts/Bust2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0411\u044E\u0441\u0442 \u0413\u0430\u044F \u0421\u0435\u043D\u0442\u0430\u0440\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0411\u044E\u0441\u0442\\ \u0413\u0430\u044F\\ \u0421\u0435\u043D\u0442\u0430\u0440\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Busts/Bust1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0411\u044E\u0441\u0442 \u0413\u0435\u043A\u0442\u043E\u0440\u0430 \u0422\u0438\u0442\u0443\u0446\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0411\u044E\u0441\u0442\\ \u0413\u0435\u043A\u0442\u043E\u0440\u0430\\ \u0422\u0438\u0442\u0443\u0446\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Busts/Bust3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0411\u044E\u0441\u0442 \u041C\u0430\u0440\u043A\u0430 \u041B\u044C\u0432\u0438\u043D\u043E\u0433\u043E \u0433\u043B\u0430\u0437\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0411\u044E\u0441\u0442\\ \u041C\u0430\u0440\u043A\u0430\\ \u041B\u044C\u0432\u0438\u043D\u043E\u0433\u043E\\ \u0433\u043B\u0430\u0437\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -6138,6 +6290,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0412\u0435\u0440\u0445\u043E\u043B\u0430\u0437(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BanditAmulets/CombinedAmulet"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u0435\u0440\u0445\u0443\u0448\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u0435\u0440\u0445\u0443\u0448\u043A\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -8286,6 +8447,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Torment2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u043E\u043B\u043E\u0441 \u0425\u0438\u043D\u0435\u043A\u043E\u0440\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u043E\u043B\u043E\u0441\\ \u0425\u0438\u043D\u0435\u043A\u043E\u0440\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/AnimalCharms/DexAnimalCharm"
     ],
     "ninjaExchange": [],
@@ -8349,6 +8519,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0412\u043E\u043B\u0448\u0435\u0431\u043D\u0430\u044F\\ \u0441\u0435\u0442\u044C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SulphiteFlask"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u043E\u043B\u0448\u0435\u0431\u043D\u0430\u044F \u0441\u043E\u043B\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u043E\u043B\u0448\u0435\u0431\u043D\u0430\u044F\\ \u0441\u043E\u043B\u044C(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -8423,6 +8602,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0412\u043E\u043B\u0448\u0435\u0431\u043D\u044B\u0439\\ \u043F\u043E\u0440\u043E\u0445(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SpikeSealKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u043E\u043B\u0448\u0435\u0431\u043D\u044B\u0439 \u0441\u0438\u043C\u0432\u043E\u043B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u043E\u043B\u0448\u0435\u0431\u043D\u044B\u0439\\ \u0441\u0438\u043C\u0432\u043E\u043B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -9049,6 +9237,25 @@
     "typePattern": "(?\u003C!\\p{L})\u0412\u0441\u0435\u0432\u0438\u0434\u044F\u0449\u0435\u0435\\ \u043E\u043A\u043E(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/AllFlameLantern1",
+      "Metadata/Items/QuestItems/AllFlameLanternDeepwater"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u0441\u0435\u043F\u043B\u0430\u043C\u0435\u043D\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u0441\u0435\u043F\u043B\u0430\u043C\u0435\u043D\u044C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/BossAllflameDeepwater"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u0441\u0435\u043F\u043B\u0430\u043C\u0435\u043D\u044C \u0412\u0435\u043B\u043A\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u0441\u0435\u043F\u043B\u0430\u043C\u0435\u043D\u044C\\ \u0412\u0435\u043B\u043A\u0438(?!\\p{L})"
+  },
+  {
     "ninjaExchange": [],
     "name": "\u0412\u0441\u0435\u044F\u0434\u043D\u044B\u0439 \u0433\u0440\u0438\u0444",
     "tradeItems": [
@@ -9086,6 +9293,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0412\u0441\u043F\u044B\u0448\u0435\u0447\u043D\u044B\u0439\\ \u043A\u043B\u0438\u043D\u043E\u043A(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestAdiyah3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u0441\u0442\u0440\u0435\u0442\u044C\u0442\u0435 \u041D\u0430\u0448\u0442\u0443 \u043B\u0438\u0446\u043E\u043C \u043A \u043B\u0438\u0446\u0443",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u0441\u0442\u0440\u0435\u0442\u044C\u0442\u0435\\ \u041D\u0430\u0448\u0442\u0443\\ \u043B\u0438\u0446\u043E\u043C\\ \u043A\\ \u043B\u0438\u0446\u0443(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -9278,6 +9494,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0412\u044B\u0436\u0438\u0432\u0448\u0438\u0439(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0412\u044B\u0437\u0432\u043E\u043B\u0438\u0442\u0435 \u0425\u0430\u043D\u0443",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0412\u044B\u0437\u0432\u043E\u043B\u0438\u0442\u0435\\ \u0425\u0430\u043D\u0443(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -10117,6 +10342,15 @@
     "typePattern": "(?\u003C!\\p{L})\u0413\u043B\u0430\u0437\u0430\\ \u0440\u0430\u0437\u0443\u043C\u0430(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/TemplarCourtKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0413\u043B\u0430\u0437\u0430 \u0444\u0430\u043D\u0430\u0442\u0438\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0413\u043B\u0430\u0437\u0430\\ \u0444\u0430\u043D\u0430\u0442\u0438\u043A\u0430(?!\\p{L})"
+  },
+  {
     "ninjaExchange": [],
     "name": "\u0413\u043B\u0430\u0437\u043E\u0445\u0432\u0430\u0442",
     "tradeItems": [
@@ -10126,6 +10360,33 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0413\u043B\u0430\u0437\u043E\u0445\u0432\u0430\u0442(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Glyphs/Glyph2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0413\u043B\u0438\u0444 \u2014 \u0437\u0435\u043B\u0451\u043D\u0430\u044F \u0440\u0430\u043A\u043E\u0432\u0438\u043D\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0413\u043B\u0438\u0444\\ \u2014\\ \u0437\u0435\u043B\u0451\u043D\u0430\u044F\\ \u0440\u0430\u043A\u043E\u0432\u0438\u043D\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Glyphs/Glyph3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0413\u043B\u0438\u0444 \u2014 \u043A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043A\u043E\u0432\u0438\u043D\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0413\u043B\u0438\u0444\\ \u2014\\ \u043A\u0440\u0430\u0441\u043D\u0430\u044F\\ \u0440\u0430\u043A\u043E\u0432\u0438\u043D\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Glyphs/Glyph1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0413\u043B\u0438\u0444 \u2014 \u0441\u0438\u043D\u044F\u044F \u0440\u0430\u043A\u043E\u0432\u0438\u043D\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0413\u043B\u0438\u0444\\ \u2014\\ \u0441\u0438\u043D\u044F\u044F\\ \u0440\u0430\u043A\u043E\u0432\u0438\u043D\u0430(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -10455,6 +10716,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0413\u043E\u043B\u043E\u0432\u0430\\ \u041F\u043E\u0440\u0430\u0431\u043E\u0442\u0438\u0442\u0435\u043B\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart8"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0413\u043E\u043B\u043E\u0432\u0430 \u0420\u0443\u0443\u043D\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0413\u043E\u043B\u043E\u0432\u0430\\ \u0420\u0443\u0443\u043D\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -11442,6 +11712,15 @@
     "typePattern": "(?\u003C!\\p{L})\u0413\u0440\u0443\u0431\u044B\u0439\\ \u0447\u0443\u044F\u0449\u0438\u0439\\ \u0430\u043C\u0443\u043B\u0435\u0442(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestIsla1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0413\u0440\u0443\u0434\u0430 \u043D\u0435\u043F\u043E\u043D\u044F\u0442\u043D\u043E\u0433\u043E \u0445\u043B\u0430\u043C\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0413\u0440\u0443\u0434\u0430\\ \u043D\u0435\u043F\u043E\u043D\u044F\u0442\u043D\u043E\u0433\u043E\\ \u0445\u043B\u0430\u043C\u0430(?!\\p{L})"
+  },
+  {
     "ninjaExchange": [],
     "name": "\u0413\u0440\u044F\u0437\u0435\u0432\u043E\u0439 \u043D\u043E\u0440\u043E\u0432\u0438\u043A",
     "tradeItems": [
@@ -11493,6 +11772,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0414\u0430\u0433\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTibbs1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0414\u0430\u043D\u043D\u044B\u0435 \u043F\u0435\u0440\u0435\u043F\u0438\u0441\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0414\u0430\u043D\u043D\u044B\u0435\\ \u043F\u0435\u0440\u0435\u043F\u0438\u0441\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -14239,6 +14527,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestHuck2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0416\u0435\u0442\u043E\u043D \u0418\u043D\u043E\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0416\u0435\u0442\u043E\u043D\\ \u0418\u043D\u043E\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "animate_weapon",
       "animate_weapon_trigger"
     ],
@@ -14297,6 +14594,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0416\u0438\u0432\u043E\u0435\\ \u043E\u0440\u0443\u0436\u0438\u0435\\ \u043E\u0442\u0440\u0430\u0436\u0435\u043D\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/TangleMapDeviceAlteration"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0416\u0438\u0432\u043E\u0439 \u043A\u043E\u043C\u043F\u0430\u0441",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0416\u0438\u0432\u043E\u0439\\ \u043A\u043E\u043C\u043F\u0430\u0441(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -14415,6 +14721,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0416\u0440\u0438\u0446\u0430\\ \u041B\u0443\u043D\u0430\u0440\u0438\u0441(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestAdiyah2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0416\u0443\u0440\u043D\u0430\u043B \u0432\u043E\u0435\u043D\u043D\u044B\u0445 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0439 \u041D\u0430\u0448\u0442\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0416\u0443\u0440\u043D\u0430\u043B\\ \u0432\u043E\u0435\u043D\u043D\u044B\u0445\\ \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0439\\ \u041D\u0430\u0448\u0442\u044B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -14638,6 +14953,15 @@
     "name": "\u0417\u0430\u0433\u0430\u0434\u043E\u0447\u043D\u0430\u044F \u043A\u043E\u0440\u043E\u0431\u043A\u0430",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u0417\u0430\u0433\u0430\u0434\u043E\u0447\u043D\u0430\u044F\\ \u043A\u043E\u0440\u043E\u0431\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestIsla2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u0430\u0433\u0430\u0434\u043E\u0447\u043D\u044B\u0435 \u0447\u0435\u0440\u0442\u0435\u0436\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u0430\u0433\u0430\u0434\u043E\u0447\u043D\u044B\u0435\\ \u0447\u0435\u0440\u0442\u0435\u0436\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -14868,6 +15192,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/BottledStorm"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u0430\u043A\u0443\u043F\u043E\u0440\u0435\u043D\u043D\u0430\u044F \u0431\u0443\u0440\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u0430\u043A\u0443\u043F\u043E\u0440\u0435\u043D\u043D\u0430\u044F\\ \u0431\u0443\u0440\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "mtx_disguise"
     ],
     "ninjaExchange": [],
@@ -14971,6 +15304,15 @@
     "name": "\u0417\u0430\u043F\u0435\u0447\u0430\u0442\u0430\u043D\u043D\u0430\u044F \u0441\u0444\u0435\u0440\u0430 \u0411\u0435\u0441\u0442\u0438\u0430\u0440\u0438\u044F",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u0417\u0430\u043F\u0435\u0447\u0430\u0442\u0430\u043D\u043D\u0430\u044F\\ \u0441\u0444\u0435\u0440\u0430\\ \u0411\u0435\u0441\u0442\u0438\u0430\u0440\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestWhakano2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u0430\u043F\u0438\u0441\u0438 \u0440\u0430\u0431\u043E\u0442\u043E\u0440\u0433\u043E\u0432\u0446\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u0430\u043F\u0438\u0441\u0438\\ \u0440\u0430\u0431\u043E\u0442\u043E\u0440\u0433\u043E\u0432\u0446\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -15126,6 +15468,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0417\u0430\u043F\u0440\u0435\u0442\u043D\u0430\u044F\\ \u0442\u0430\u0442\u0443\u0438\u0440\u043E\u0432\u043A\u0430\\ \u041E\u0445\u043E\u0442\u043D\u0438\u0446\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece5"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u0430\u043F\u0440\u0435\u0442\u043D\u044B\u0435 \u0437\u0430\u043F\u0438\u0441\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u0430\u043F\u0440\u0435\u0442\u043D\u044B\u0435\\ \u0437\u0430\u043F\u0438\u0441\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -16261,6 +16612,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/KisharaStar"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u0432\u0435\u0437\u0434\u0430 \u041A\u0438\u0448\u0430\u0440\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u0432\u0435\u0437\u0434\u0430\\ \u041A\u0438\u0448\u0430\u0440\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistEquipmentEngineering2"
     ],
     "ninjaExchange": [],
@@ -16653,6 +17013,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/RedBanner"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u043D\u0430\u043C\u044F \u0414\u0435\u0448\u0440\u0435\u0442",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u043D\u0430\u043C\u044F\\ \u0414\u0435\u0448\u0440\u0435\u0442(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "war_banner"
     ],
     "ninjaExchange": [],
@@ -16757,6 +17126,27 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0417\u043E\u043B\u043E\u0442\u0430\u044F\\ \u043C\u0430\u0441\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/GoldenHand"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u043E\u043B\u043E\u0442\u0430\u044F \u0440\u0443\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u043E\u043B\u043E\u0442\u0430\u044F\\ \u0440\u0443\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/GoldenPages/Page1",
+      "Metadata/Items/QuestItems/GoldenPages/Page2",
+      "Metadata/Items/QuestItems/GoldenPages/Page3",
+      "Metadata/Items/QuestItems/GoldenPages/Page4"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u043E\u043B\u043E\u0442\u0430\u044F \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u043E\u043B\u043E\u0442\u0430\u044F\\ \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -17429,6 +17819,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Torment1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0417\u0443\u0431 \u0422\u0443\u043A\u043E\u0445\u0430\u043C\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0417\u0443\u0431\\ \u0422\u0443\u043A\u043E\u0445\u0430\u043C\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace5"
     ],
     "ninjaExchange": [],
@@ -17633,12 +18032,12 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyTangleKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyTangleKey",
+      "Metadata/Items/MapFragments/Primordial/QuestTangleKey"
     ],
     "ninjaExchange": [],
     "exchangeId": "writhing-invitation",
     "name": "\u0418\u0437\u0432\u0438\u0432\u0430\u044E\u0449\u0435\u0435\u0441\u044F \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9UYW5nbGVkT3JiUXVlc3QwIiwic2NhbGUiOjF9XQ/7a2f21c33e/TangledOrbQuest0.png",
     "tradeItems": [
       {
         "type": "\u0418\u0437\u0432\u0438\u0432\u0430\u044E\u0449\u0435\u0435\u0441\u044F \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
@@ -17646,6 +18045,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0418\u0437\u0432\u0438\u0432\u0430\u044E\u0449\u0435\u0435\u0441\u044F\\ \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNiles1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0418\u0437\u0432\u043B\u0435\u043A\u0430\u0442\u0435\u043B\u044C \u043C\u044B\u0441\u043B\u0435\u0439",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0418\u0437\u0432\u043B\u0435\u043A\u0430\u0442\u0435\u043B\u044C\\ \u043C\u044B\u0441\u043B\u0435\u0439(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -19569,6 +19977,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/Calendar"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044C \u0441\u0443\u0434\u044C\u0431\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044C\\ \u0441\u0443\u0434\u044C\u0431\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Boots/BootsDexInt3"
     ],
     "ninjaExchange": [],
@@ -20033,6 +20450,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/PoisonSkillGem"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0430\u043C\u0435\u043D\u044C \u043C\u043E\u0440\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0430\u043C\u0435\u043D\u044C\\ \u043C\u043E\u0440\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Incursion/IncursionKey"
     ],
     "ninjaExchange": [],
@@ -20310,6 +20736,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u0430\u0440\u0442\u0430\\ \u0412\u0430\u043B\u0434\u043E(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/MaligaroMap"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0430\u0440\u0442\u0430 \u041C\u0430\u043B\u0438\u0433\u0430\u0440\u043E",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0430\u0440\u0442\u0430\\ \u041C\u0430\u043B\u0438\u0433\u0430\u0440\u043E(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -22033,7 +22468,6 @@
     "ninjaExchange": [],
     "exchangeId": "vaal-temple-map",
     "name": "\u041A\u0430\u0440\u0442\u0430 \u0445\u0440\u0430\u043C\u0430 \u0432\u0430\u0430\u043B",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJzY2FsZSI6MSwibXViIjpmYWxzZSwibWIiOmZhbHNlLCJtbSI6ZmFsc2UsIm1uIjoyNH1d/1458b31659/VaalTemple3.png",
     "tradeItems": [
       {
         "type": "\u041A\u0430\u0440\u0442\u0430 \u0445\u0440\u0430\u043C\u0430 \u0432\u0430\u0430\u043B",
@@ -22257,6 +22691,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u0430\u0442\u0430\u043B\u0438\u0437\u0430\u0442\u043E\u0440\\ \u043F\u0440\u0430\u0432\u0448\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/RibbonSpool"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0430\u0442\u0443\u0448\u043A\u0430 \u0434\u043B\u044F \u043B\u0435\u043D\u0442",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0430\u0442\u0443\u0448\u043A\u0430\\ \u0434\u043B\u044F\\ \u043B\u0435\u043D\u0442(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -22600,6 +23043,15 @@
     "typePattern": "(?\u003C!\\p{L})\u041A\u0438\u043D\u0436\u0430\u043B\\ \u044D\u0437\u043E\u043C\u0438\u0442\u0430(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/Ingredient2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0438\u0441\u043B\u043E\u0442\u0430 \u0432\u0430\u0441\u0438\u043B\u0438\u0441\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0438\u0441\u043B\u043E\u0442\u0430\\ \u0432\u0430\u0441\u0438\u043B\u0438\u0441\u043A\u0430(?!\\p{L})"
+  },
+  {
     "ninjaExchange": [],
     "name": "\u041A\u0438\u0441\u043B\u043E\u0442\u043D\u044B\u0439 \u043F\u043E\u043B\u0437\u0443\u043D",
     "tradeItems": [
@@ -22930,6 +23382,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/StormSword"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u0438\u043D\u043E\u043A \u0431\u0443\u0440\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u0438\u043D\u043E\u043A\\ \u0431\u0443\u0440\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/OneHandSword20"
     ],
     "ninjaExchange": [],
@@ -23188,6 +23649,24 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Masters/PirateTreasureKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u044E\u0447 \u041C\u0430\u0441\u0442\u0435\u0440\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\\ \u041C\u0430\u0441\u0442\u0435\u0440\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u044E\u0447 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/MapFragments/CurrencyProphecyFragment1",
       "Metadata/Items/MapFragments/ProphecyFragment1"
     ],
@@ -23357,7 +23836,6 @@
     "ninjaExchange": [],
     "exchangeId": "voidborn-reliquary-key",
     "name": "\u041A\u043B\u044E\u0447 \u043E\u0442 \u041F\u0443\u0441\u0442\u043E\u0442\u043D\u043E\u0433\u043E \u0440\u0435\u043B\u0438\u043A\u0432\u0430\u0440\u0438\u044F",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Db3NtaWNDb3JlU3VwcG9ydGVyVmF1bHRLZXkiLCJzY2FsZSI6MX1d/1f2d34a36d/CosmicCoreSupporterVaultKey.png",
     "tradeItems": [
       {
         "type": "\u041A\u043B\u044E\u0447 \u043E\u0442 \u041F\u0443\u0441\u0442\u043E\u0442\u043D\u043E\u0433\u043E \u0440\u0435\u043B\u0438\u043A\u0432\u0430\u0440\u0438\u044F",
@@ -23448,12 +23926,57 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/TowerKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u044E\u0447 \u043E\u0442 \u0431\u0430\u0448\u043D\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\\ \u043E\u0442\\ \u0431\u0430\u0448\u043D\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Labyrinth/BronzeKey"
     ],
     "ninjaExchange": [],
     "name": "\u041A\u043B\u044E\u0447 \u043E\u0442 \u0441\u043E\u043A\u0440\u043E\u0432\u0438\u0449\u043D\u0438\u0446\u044B",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\\ \u043E\u0442\\ \u0441\u043E\u043A\u0440\u043E\u0432\u0438\u0449\u043D\u0438\u0446\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/DominusKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u044E\u0447 \u043E\u0442 \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\\ \u043E\u0442\\ \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/VaultKeyRight"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u044E\u0447 \u0441\u0438\u043B\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\\ \u0441\u0438\u043B\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/VaultKeyLeft"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u044E\u0447 \u0441\u043B\u0443\u0436\u0435\u043D\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\\ \u0441\u043B\u0443\u0436\u0435\u043D\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SewerKeys"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043B\u044E\u0447\u0438 \u043E\u0442 \u043A\u0430\u043D\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u044E\u0447\u0438\\ \u043E\u0442\\ \u043A\u0430\u043D\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -23568,6 +24091,102 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043B\u0451\u043F\u0430\u043D\u044B\u0439\\ \u0440\u0435\u043C\u0435\u043D\u044C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNenet1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043D\u0438\u0433\u0430 \u042F\u043C\u0430\u043D\u0440\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043D\u0438\u0433\u0430\\ \u042F\u043C\u0430\u043D\u0440\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SkillBooks/DelevelBook"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043D\u0438\u0433\u0430 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043D\u0438\u0433\u0430\\ \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecAlira",
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecEramir",
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecKraityn",
+      "Metadata/Items/QuestItems/SkillBooks/BanditRespecOak"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043D\u0438\u0433\u0430 \u043F\u0435\u0440\u0435\u043C\u0435\u043D",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043D\u0438\u0433\u0430\\ \u043F\u0435\u0440\u0435\u043C\u0435\u043D(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Book-a10q4",
+      "Metadata/Items/QuestItems/Act6/Book-a6q4",
+      "Metadata/Items/QuestItems/Act9/Book-a9q4",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q8"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043D\u0438\u0433\u0430 \u0440\u0430\u0441\u043A\u0430\u044F\u043D\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043D\u0438\u0433\u0430\\ \u0440\u0430\u0441\u043A\u0430\u044F\u043D\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Book-a10q3",
+      "Metadata/Items/QuestItems/Act10/Book-a10q6",
+      "Metadata/Items/QuestItems/Act4/Book-a4q6",
+      "Metadata/Items/QuestItems/Act5/Book-a5q3",
+      "Metadata/Items/QuestItems/Act5/Book-a5q7",
+      "Metadata/Items/QuestItems/Act6/Book-a6q3",
+      "Metadata/Items/QuestItems/Act6/Book-a6q6",
+      "Metadata/Items/QuestItems/Act6/Book-a6q7",
+      "Metadata/Items/QuestItems/Act7/Book-a7q1",
+      "Metadata/Items/QuestItems/Act7/Book-a7q3",
+      "Metadata/Items/QuestItems/Act7/Book-a7q6",
+      "Metadata/Items/QuestItems/Act7/Book-a7q9",
+      "Metadata/Items/QuestItems/Act8/Book-a8q4",
+      "Metadata/Items/QuestItems/Act8/Book-a8q6",
+      "Metadata/Items/QuestItems/Act8/Book-a8q7",
+      "Metadata/Items/QuestItems/Act9/Book-a9q2",
+      "Metadata/Items/QuestItems/Act9/Book-a9q5",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q6",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q7",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a1q9",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a2q5",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q11v0",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q11v1",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q11v2",
+      "Metadata/Items/QuestItems/SkillBooks/Book-a3q9",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_1",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_2",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_3",
+      "Metadata/Items/QuestItems/SkillBooks/Descent2_4"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043D\u0438\u0433\u0430 \u0443\u043C\u0435\u043D\u0438\u0439",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043D\u0438\u0433\u0430\\ \u0443\u043C\u0435\u043D\u0438\u0439(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookBlackStar",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookCleansingFire",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookElder",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookFirstMemoryBoss",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookInfiniteHunger",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookMaven",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookSecondMemoryBoss",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookTangle",
+      "Metadata/Items/QuestItems/SkillBooks/AtlasSkillBookThirdMemoryBoss"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043D\u0438\u0433\u0430 \u0443\u043C\u0435\u043D\u0438\u0439 \u0410\u0442\u043B\u0430\u0441\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043D\u0438\u0433\u0430\\ \u0443\u043C\u0435\u043D\u0438\u0439\\ \u0410\u0442\u043B\u0430\u0441\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -24940,6 +25559,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart9"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u0438 \u041F\u043E\u0432\u0435\u043B\u0438\u0442\u0435\u043B\u044F \u0420\u0430\u0437\u043B\u043E\u043C\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u0438\\ \u041F\u043E\u0432\u0435\u043B\u0438\u0442\u0435\u043B\u044F\\ \u0420\u0430\u0437\u043B\u043E\u043C\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Viscera/VisceraVaalOverseer"
     ],
     "ninjaExchange": [],
@@ -24951,6 +25579,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C\\ \u0432\u0430\u0430\u043B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestVinderi2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0411\u043E\u043C\u0431\u0430 \u0412\u0438\u043D\u0434\u0435\u0440\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0411\u043E\u043C\u0431\u0430\\ \u0412\u0438\u043D\u0434\u0435\u0440\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -24968,6 +25605,42 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKurai3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0412\u044B\u0437\u0432\u043E\u043B\u0435\u043D\u0438\u0435",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0412\u044B\u0437\u0432\u043E\u043B\u0435\u043D\u0438\u0435(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestHuck1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0413\u0434\u0435 \u043D\u0430\u0439\u0442\u0438 \u0418\u043D\u043E\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0413\u0434\u0435\\ \u043D\u0430\u0439\u0442\u0438\\ \u0418\u043D\u043E\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestAdiyah1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0414\u0435\u043B\u043E \u0447\u0435\u0441\u0442\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0414\u0435\u043B\u043E\\ \u0447\u0435\u0441\u0442\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestFaustus1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0417\u0430\u043F\u0438\u0441\u0438 \u0430\u0434\u043C\u0438\u0440\u0430\u043B\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0417\u0430\u043F\u0438\u0441\u0438\\ \u0430\u0434\u043C\u0438\u0440\u0430\u043B\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractLibrary"
     ],
     "ninjaExchange": [],
@@ -24979,6 +25652,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0417\u0430\u043F\u0440\u0435\u0442\u043D\u0430\u044F\\ \u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestNenet1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041A\u043D\u0438\u0433\u0430 \u042F\u043C\u0430\u043D\u0440\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041A\u043D\u0438\u0433\u0430\\ \u042F\u043C\u0430\u043D\u0440\u044B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -24996,6 +25678,33 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestGianna2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041B\u0443\u0447\u0448\u0438\u0435 \u043A\u043E\u0441\u0442\u044E\u043C\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041B\u0443\u0447\u0448\u0438\u0435\\ \u043A\u043E\u0441\u0442\u044E\u043C\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKarst2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041C\u0435\u0441\u0442\u044C \u041A\u0430\u0440\u0441\u0442\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041C\u0435\u0441\u0442\u044C\\ \u041A\u0430\u0440\u0441\u0442\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestFaustus2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041D\u0430\u0445\u043E\u0434\u043A\u0438 \u0434\u043B\u044F \u0424\u0438\u0434\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041D\u0430\u0445\u043E\u0434\u043A\u0438\\ \u0434\u043B\u044F\\ \u0424\u0438\u0434\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractMansion"
     ],
     "ninjaExchange": [],
@@ -25007,6 +25716,69 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041E\u0441\u043E\u0431\u043D\u044F\u043A(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestHuck2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041E\u0441\u0442\u0430\u043D\u043A\u0438 \u0418\u043D\u043E\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041E\u0441\u0442\u0430\u043D\u043A\u0438\\ \u0418\u043D\u043E\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestWhakano1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041E\u0442\u043C\u0435\u0441\u0442\u043A\u0430 \u043F\u043E\u0440\u0430\u0431\u043E\u0442\u0438\u0442\u0435\u043B\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041E\u0442\u043C\u0435\u0441\u0442\u043A\u0430\\ \u043F\u043E\u0440\u0430\u0431\u043E\u0442\u0438\u0442\u0435\u043B\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKurai2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u0435\u0440\u0435\u0433\u043E\u0432\u043E\u0440\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u0435\u0440\u0435\u0433\u043E\u0432\u043E\u0440\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestWhakano2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u043E \u0431\u0443\u043C\u0430\u0436\u043D\u043E\u043C\u0443 \u0441\u043B\u0435\u0434\u0443",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u043E\\ \u0431\u0443\u043C\u0430\u0436\u043D\u043E\u043C\u0443\\ \u0441\u043B\u0435\u0434\u0443(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKarst3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u043E \u0437\u0430\u0441\u043B\u0443\u0433\u0430\u043C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u043E\\ \u0437\u0430\u0441\u043B\u0443\u0433\u0430\u043C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestAdiyah2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u043E\u0434 \u0447\u0443\u0436\u0438\u043C \u0444\u043B\u0430\u0433\u043E\u043C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u043E\u0434\\ \u0447\u0443\u0436\u0438\u043C\\ \u0444\u043B\u0430\u0433\u043E\u043C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKurai1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u043E\u0434\u0430\u0440\u043E\u043A \u0425\u0430\u0439\u0440\u0440\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u043E\u0434\u0430\u0440\u043E\u043A\\ \u0425\u0430\u0439\u0440\u0440\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -25024,6 +25796,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTibbs1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u043E\u0438\u0441\u043A \u041E\u043F\u0430\u043B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u043E\u0438\u0441\u043A\\ \u041E\u043F\u0430\u043B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractMines"
     ],
     "ninjaExchange": [],
@@ -25035,6 +25816,51 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u0440\u0438\u0442\u043E\u043D\\ \u043A\u043E\u043D\u0442\u0440\u0430\u0431\u0430\u043D\u0434\u0438\u0441\u0442\u043E\u0432(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractTutorial"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u0440\u043E\u0431\u043D\u043E\u0435 \u0434\u0435\u043B\u043E",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u0440\u043E\u0431\u043D\u043E\u0435\\ \u0434\u0435\u043B\u043E(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestIsla1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u0440\u043E\u0442\u043E\u0442\u0438\u043F\u044B \u0410\u0439\u043B\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u0440\u043E\u0442\u043E\u0442\u0438\u043F\u044B\\ \u0410\u0439\u043B\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTullina2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u0440\u043E\u0449\u0430\u043D\u0438\u0435",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u0440\u043E\u0449\u0430\u043D\u0438\u0435(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestGianna1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u041F\u044C\u0435\u0441\u0430 \u0431\u0435\u0437 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u041F\u044C\u0435\u0441\u0430\\ \u0431\u0435\u0437\\ \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestNiles1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0420\u0430\u0446\u0438\u043E\u043D\u0430\u043B\u044C\u043D\u044B\u0439 \u043F\u043E\u0434\u0445\u043E\u0434",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0420\u0430\u0446\u0438\u043E\u043D\u0430\u043B\u044C\u043D\u044B\u0439\\ \u043F\u043E\u0434\u0445\u043E\u0434(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -25052,6 +25878,42 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestNiles2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0420\u044F\u0434\u043E\u0432\u043E\u0439 \u043E\u0431\u0440\u0430\u0437\u0435\u0446",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0420\u044F\u0434\u043E\u0432\u043E\u0439\\ \u043E\u0431\u0440\u0430\u0437\u0435\u0446(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTibbs2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0421\u0430\u043C\u043E\u0446\u0432\u0435\u0442\u044B \u041E\u043F\u0430\u043B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0421\u0430\u043C\u043E\u0446\u0432\u0435\u0442\u044B\\ \u041E\u043F\u0430\u043B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestTullina1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0421\u0432\u0430\u0434\u0435\u0431\u043D\u043E\u0435 \u043F\u043B\u0430\u0442\u044C\u0435",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0421\u0432\u0430\u0434\u0435\u0431\u043D\u043E\u0435\\ \u043F\u043B\u0430\u0442\u044C\u0435(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestVinderi1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0421\u043F\u0438\u0441\u043E\u043A \u043F\u043E\u043A\u0443\u043F\u043E\u043A",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0421\u043F\u0438\u0441\u043E\u043A\\ \u043F\u043E\u043A\u0443\u043F\u043E\u043A(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractRobotTunnels"
     ],
     "ninjaExchange": [],
@@ -25066,6 +25928,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestKarst1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0423\u043A\u0440\u0430\u0434\u0435\u043D\u043D\u044B\u0435 \u043E\u0442\u043C\u044B\u0447\u043A\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0423\u043A\u0440\u0430\u0434\u0435\u043D\u043D\u044B\u0435\\ \u043E\u0442\u043C\u044B\u0447\u043A\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistContractReliquary"
     ],
     "ninjaExchange": [],
@@ -25077,6 +25948,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0425\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0435(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestContracts/HeistContractQuestIsla2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442: \u0427\u0435\u0440\u0442\u0435\u0436\u0438 \u0410\u0439\u043B\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0442\u0440\u0430\u043A\u0442:\\ \u0427\u0435\u0440\u0442\u0435\u0436\u0438\\ \u0410\u0439\u043B\u044B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -25169,6 +26049,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043D\u0443,\\ \u0413\u043E\u043D\u0438\u0442\u0435\u043B\u044C\\ \u0432\u0435\u0442\u0440\u043E\u0432(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestAdiyah1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u043E\u043F\u044C\u0451 \u0421\u043E\u043B\u0435\u0440\u0430\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u043E\u043F\u044C\u0451\\ \u0421\u043E\u043B\u0435\u0440\u0430\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -26463,12 +27352,12 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyTangleBossKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyTangleBossKey",
+      "Metadata/Items/MapFragments/Primordial/QuestTangleBossKey"
     ],
     "ninjaExchange": [],
     "exchangeId": "screaming-invitation",
     "name": "\u041A\u0440\u0438\u0447\u0430\u0449\u0435\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9UYW5nbGVkT3JiUXVlc3Q1Iiwic2NhbGUiOjF9XQ/aad87e6738/TangledOrbQuest5.png",
     "tradeItems": [
       {
         "type": "\u041A\u0440\u0438\u0447\u0430\u0449\u0435\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
@@ -26552,6 +27441,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Hellscape/BloodCrucible"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0440\u043E\u0432\u0430\u0432\u044B\u0439 \u0433\u043E\u0440\u043D",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0440\u043E\u0432\u0430\u0432\u044B\u0439\\ \u0433\u043E\u0440\u043D(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/ItemisedCorpses/DemonBossMid"
     ],
     "ninjaExchange": [],
@@ -26563,6 +27461,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u0440\u043E\u0432\u0430\u0432\u044B\u0439\\ \u0434\u0435\u043C\u043E\u043D(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestWhakano3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0440\u043E\u0432\u0430\u0432\u044B\u0439 \u0438\u0434\u043E\u043B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0440\u043E\u0432\u0430\u0432\u044B\u0439\\ \u0438\u0434\u043E\u043B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -27097,6 +28004,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041A\u0440\u044B\u043B\u0430\u0442\u044B\u0439\\ \u0441\u0443\u043B\u044C\u0444\u0438\u0442\u043E\u0432\u044B\u0439\\ \u0441\u043A\u0430\u0440\u0430\u0431\u0435\u0439(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/WingsOfVastiri"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041A\u0440\u044B\u043B\u044C\u044F \u0412\u0430\u0441\u0442\u0438\u0440\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041A\u0440\u044B\u043B\u044C\u044F\\ \u0412\u0430\u0441\u0442\u0438\u0440\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -28192,6 +29108,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestHuck1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041B\u0438\u0447\u043D\u044B\u0435 \u0434\u0435\u043B\u0430 \u0427\u0451\u0440\u043D\u043E\u0439 \u0441\u0442\u0440\u0430\u0436\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041B\u0438\u0447\u043D\u044B\u0435\\ \u0434\u0435\u043B\u0430\\ \u0427\u0451\u0440\u043D\u043E\u0439\\ \u0441\u0442\u0440\u0430\u0436\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheCheater"
     ],
     "ninjaExchange": [],
@@ -28715,6 +29640,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/CleansingFireMapDeviceAlteration"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041B\u0443\u0447\u0438\u0441\u0442\u0430\u044F \u0430\u0441\u0442\u0440\u043E\u043B\u044F\u0431\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041B\u0443\u0447\u0438\u0441\u0442\u0430\u044F\\ \u0430\u0441\u0442\u0440\u043E\u043B\u044F\u0431\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Shields/ShieldStr17"
     ],
     "ninjaExchange": [],
@@ -28810,6 +29744,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041B\u0451\u0433\u043A\u0430\u044F\\ \u043F\u0440\u043E\u0433\u0443\u043B\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/Organ1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041B\u0451\u0433\u043A\u0438\u0435 \u041C\u0430\u043B\u0430\u0445\u0430\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041B\u0451\u0433\u043A\u0438\u0435\\ \u041C\u0430\u043B\u0430\u0445\u0430\u044F(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -29344,6 +30287,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041C\u0430\u0442\u044C\\ \u0440\u043E\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act11/MavenMapDeviceAlteration"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041C\u0430\u044F\u043A \u041C\u0435\u0439\u0432\u0435\u043D",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041C\u0430\u044F\u043A\\ \u041C\u0435\u0439\u0432\u0435\u043D(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -30241,6 +31193,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Miasmeter"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041C\u0438\u0430\u0437\u043C\u0435\u0442\u0440",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041C\u0438\u0430\u0437\u043C\u0435\u0442\u0440(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Belts/BeltE1"
     ],
     "ninjaExchange": [],
@@ -31076,7 +32037,6 @@
     "ninjaExchange": [],
     "exchangeId": "powerful-chaotic-resonator",
     "name": "\u041C\u043E\u0449\u043D\u044B\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngyQSIsInNjYWxlIjoxfV0/80b90b6b94/Reroll2x2A.png",
     "tradeItems": [
       {
         "type": "\u041C\u043E\u0449\u043D\u044B\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
@@ -31343,6 +32303,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041D\u0430\\ \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u043B\\ \u0441\u0443\u0434\u044C\u0431\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041D\u0430\u0431\u0430\u0442 \u043C\u0435\u0440\u0442\u0432\u0435\u0446\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041D\u0430\u0431\u0430\u0442\\ \u043C\u0435\u0440\u0442\u0432\u0435\u0446\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -32268,6 +33237,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestIsla3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041D\u0435\u0440\u0443\u0448\u0438\u043C\u044B\u0439",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041D\u0435\u0440\u0443\u0448\u0438\u043C\u044B\u0439(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/ItemisedCorpses/HydraLow"
     ],
     "ninjaExchange": [],
@@ -32947,6 +33925,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart7"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041D\u0435\u0447\u0435\u0441\u0442\u0438\u0432\u0430\u044F \u0440\u0443\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041D\u0435\u0447\u0435\u0441\u0442\u0438\u0432\u0430\u044F\\ \u0440\u0443\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Currency/CurrencyMutatedAddModToRare"
     ],
     "ninjaExchange": [],
@@ -33518,6 +34505,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestWhakano1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0435\u0440\u0435\u0433 \u0425\u0430\u043F\u0438\u0445\u0430\u043F\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0435\u0440\u0435\u0433\\ \u0425\u0430\u043F\u0438\u0445\u0430\u043F\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Gloves/GlovesStrRitual1"
     ],
     "ninjaExchange": [],
@@ -33924,6 +34920,150 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTullina2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u0443\u0447\u0430\u043B\u044C\u043D\u043E\u0435 \u043A\u043E\u043B\u044C\u0446\u043E \u0422\u0443\u043B\u043B\u0438\u043D\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u0443\u0447\u0430\u043B\u044C\u043D\u043E\u0435\\ \u043A\u043E\u043B\u044C\u0446\u043E\\ \u0422\u0443\u043B\u043B\u0438\u043D\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment1_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 I",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ I(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment2_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 II",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ II(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment3_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 III",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ III(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment4_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 IV",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ IV(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment8_2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 IX",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ IX(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment5_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 V",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ V(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment6_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 VI",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ VI(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment7_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 VII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ VII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment8_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 VIII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ VIII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment9_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 X",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ X(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment9_2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 XI",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ XI(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment9_3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 XII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ XII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment10_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 XIII",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ XIII(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment10_2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 XIV",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ XIV(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/ShaperMemoryFragments/ShaperMemoryFragment10_3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0440\u044B\u0432\u043E\u043A \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 XV",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0440\u044B\u0432\u043E\u043A\\ \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439\\ XV(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Currency/CurrencyIdentificationShard"
     ],
     "ninjaExchange": [],
@@ -33962,6 +35102,15 @@
     "name": "\u041E\u0431\u0441\u0438\u0434\u0438\u0430\u043D\u043E\u0432\u044B\u0439 \u0427\u0430\u0441\u043E\u0432\u043E\u0439-\u043F\u0430\u043D\u0434\u0435\u043C\u043E\u043D\u0438\u0439",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0441\u0438\u0434\u0438\u0430\u043D\u043E\u0432\u044B\u0439\\ \u0427\u0430\u0441\u043E\u0432\u043E\u0439-\u043F\u0430\u043D\u0434\u0435\u043C\u043E\u043D\u0438\u0439(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/ObsidianKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0431\u0441\u0438\u0434\u0438\u0430\u043D\u043E\u0432\u044B\u0439 \u043A\u043B\u044E\u0447",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0431\u0441\u0438\u0434\u0438\u0430\u043D\u043E\u0432\u044B\u0439\\ \u043A\u043B\u044E\u0447(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -34921,6 +36070,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/GreustNecklace"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0436\u0435\u0440\u0435\u043B\u044C\u0435 \u0413\u0440\u0443\u0441\u0442\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0436\u0435\u0440\u0435\u043B\u044C\u0435\\ \u0413\u0440\u0443\u0441\u0442\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheLake"
     ],
     "ninjaExchange": [],
@@ -34975,6 +36133,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041E\u043A\u0430\u043C\u0435\u043D\u0435\u043B\u0430\u044F\\ \u043A\u0440\u043E\u0432\u044C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/DaressoGem"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u043A\u043E \u0436\u0435\u043B\u0430\u043D\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u043A\u043E\\ \u0436\u0435\u043B\u0430\u043D\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act6/KaruiEye"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u043A\u043E \u0437\u0430\u0432\u043E\u0435\u0432\u0430\u0442\u0435\u043B\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u043A\u043E\\ \u0437\u0430\u0432\u043E\u0435\u0432\u0430\u0442\u0435\u043B\u044F(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -35051,6 +36227,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041E\u043A\u043E\\ \u0443\u0436\u0430\u0441\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/KaomGem"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u043A\u043E \u044F\u0440\u043E\u0441\u0442\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u043A\u043E\\ \u044F\u0440\u043E\u0441\u0442\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -36181,12 +37366,12 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/AtlasMemory/CurrencyIgnoranceKey"
+      "Metadata/Items/MapFragments/AtlasMemory/CurrencyIgnoranceKey",
+      "Metadata/Items/MapFragments/AtlasMemory/QuestIgnoranceKey"
     ],
     "ninjaExchange": [],
     "exchangeId": "echo-of-loneliness",
     "name": "\u041E\u0442\u0433\u043E\u043B\u043E\u0441\u043E\u043A \u043E\u0434\u0438\u043D\u043E\u0447\u0435\u0441\u0442\u0432\u0430",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9JZ25vcmFuY2VCb3NzTWVtb3J5S2V5Iiwic2NhbGUiOjF9XQ/f297c3c619/IgnoranceBossMemoryKey.png",
     "tradeItems": [
       {
         "type": "\u041E\u0442\u0433\u043E\u043B\u043E\u0441\u043E\u043A \u043E\u0434\u0438\u043D\u043E\u0447\u0435\u0441\u0442\u0432\u0430",
@@ -36197,12 +37382,12 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/AtlasMemory/CurrencyBenevolenceKey"
+      "Metadata/Items/MapFragments/AtlasMemory/CurrencyBenevolenceKey",
+      "Metadata/Items/MapFragments/AtlasMemory/QuestBenevolenceKey"
     ],
     "ninjaExchange": [],
     "exchangeId": "echo-of-reverence",
     "name": "\u041E\u0442\u0433\u043E\u043B\u043E\u0441\u043E\u043A \u043F\u043E\u0447\u0438\u0442\u0430\u043D\u0438\u044F",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9CZW5ldm9sZW5jZUJvc3NNZW1vcnlLZXkiLCJzY2FsZSI6MX1d/ca22192d81/BenevolenceBossMemoryKey.png",
     "tradeItems": [
       {
         "type": "\u041E\u0442\u0433\u043E\u043B\u043E\u0441\u043E\u043A \u043F\u043E\u0447\u0438\u0442\u0430\u043D\u0438\u044F",
@@ -36213,12 +37398,12 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/AtlasMemory/CurrencyFearKey"
+      "Metadata/Items/MapFragments/AtlasMemory/CurrencyFearKey",
+      "Metadata/Items/MapFragments/AtlasMemory/QuestFearKey"
     ],
     "ninjaExchange": [],
     "exchangeId": "echo-of-trauma",
     "name": "\u041E\u0442\u0433\u043E\u043B\u043E\u0441\u043E\u043A \u0442\u0440\u0430\u0432\u043C\u044B",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BbmdlckJvc3NNZW1vcnlLZXkiLCJzY2FsZSI6MX1d/dd51600b23/AngerBossMemoryKey.png",
     "tradeItems": [
       {
         "type": "\u041E\u0442\u0433\u043E\u043B\u043E\u0441\u043E\u043A \u0442\u0440\u0430\u0432\u043C\u044B",
@@ -36250,6 +37435,15 @@
     "name": "\u041E\u0442\u043C\u0449\u0435\u043D\u0438\u0435",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u041E\u0442\u043C\u0449\u0435\u043D\u0438\u0435(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKarst1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0442\u043C\u044B\u0447\u043A\u0438 \u041A\u0430\u0440\u0441\u0442\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0442\u043C\u044B\u0447\u043A\u0438\\ \u041A\u0430\u0440\u0441\u0442\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -36325,6 +37519,15 @@
     "typePattern": "(?\u003C!\\p{L})\u041E\u0442\u0440\u0430\u0432\u043B\u0435\u043D\u043D\u0430\u044F\\ \u0432\u0435\u0440\u0430(?!\\p{L})"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKarst3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0442\u0440\u0430\u0432\u043B\u0435\u043D\u043D\u0430\u044F \u043E\u0442\u043C\u044B\u0447\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0442\u0440\u0430\u0432\u043B\u0435\u043D\u043D\u0430\u044F\\ \u043E\u0442\u043C\u044B\u0447\u043A\u0430(?!\\p{L})"
+  },
+  {
     "ninjaExchange": [],
     "name": "\u041E\u0442\u0440\u0430\u0432\u043B\u0435\u043D\u043D\u044B\u0439 \u0430\u0440\u0430\u0445\u043D\u0438\u0434",
     "tradeItems": [
@@ -36396,6 +37599,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041E\u0442\u0441\u0435\u0447\u0451\u043D\u043D\u0430\u044F\\ \u0433\u043E\u043B\u043E\u0432\u0430\\ \u0440\u043E\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart5"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0442\u0441\u0435\u0447\u0451\u043D\u043D\u0430\u044F \u043A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0442\u0441\u0435\u0447\u0451\u043D\u043D\u0430\u044F\\ \u043A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -36600,6 +37812,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041E\u0447\u0435\u0440\u0435\u0434\u044C\\ \u0437\u0430\u043B\u043F\u043E\u0432(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041E\u0447\u0438\u0441\u0442\u0438\u0442\u0435\u043B\u044C \u0441\u0435\u0440\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041E\u0447\u0438\u0441\u0442\u0438\u0442\u0435\u043B\u044C\\ \u0441\u0435\u0440\u044B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -37305,6 +38526,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestKurai2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u0435\u0440\u0435\u0433\u043E\u0432\u043E\u0440\u0438\u0442\u0435 \u0441 \u043A\u043B\u0438\u0435\u043D\u0442\u043E\u043C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u0435\u0440\u0435\u0433\u043E\u0432\u043E\u0440\u0438\u0442\u0435\\ \u0441\\ \u043A\u043B\u0438\u0435\u043D\u0442\u043E\u043C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "graft_skill_esh_jolt_buff"
     ],
     "ninjaExchange": [],
@@ -37537,6 +38767,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041F\u0435\u0440\u043E\\ \u0431\u0435\u043B\u043E\u0433\u043E\\ \u0440\u043E\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/SekhemaFeather"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u0435\u0440\u043E \u0441\u0435\u0445\u0435\u043C\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u0435\u0440\u043E\\ \u0441\u0435\u0445\u0435\u043C\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNiles2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u0435\u0440\u0441\u0442 \u0412\u0438\u0440\u0438\u0434\u0438",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u0435\u0440\u0441\u0442\\ \u0412\u0438\u0440\u0438\u0434\u0438(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -42737,7 +43985,6 @@
     "ninjaExchange": [],
     "exchangeId": "offer",
     "name": "\u041F\u043E\u0434\u043D\u043E\u0448\u0435\u043D\u0438\u0435 \u0431\u043E\u0433\u0438\u043D\u0435",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9MYWJ5cmludGgiLCJzY2FsZSI6MX1d/24fe6dc261/Labyrinth.png",
     "tradeItems": [
       {
         "type": "\u041F\u043E\u0434\u043D\u043E\u0448\u0435\u043D\u0438\u0435 \u0431\u043E\u0433\u0438\u043D\u0435",
@@ -43519,12 +44766,12 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireKey",
+      "Metadata/Items/MapFragments/Primordial/QuestCleansingFireKey"
     ],
     "ninjaExchange": [],
     "exchangeId": "polaric-invitation",
     "name": "\u041F\u043E\u043B\u044F\u0440\u043D\u043E\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9DbGVhbnNpbmdGaXJlT3JiUXVlc3QwIiwic2NhbGUiOjF9XQ/b5b962d0c8/CleansingFireOrbQuest0.png",
     "tradeItems": [
       {
         "type": "\u041F\u043E\u043B\u044F\u0440\u043D\u043E\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
@@ -44102,6 +45349,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/AvariusStaff"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u043E\u0441\u043E\u0445 \u0427\u0438\u0441\u0442\u043E\u0442\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u043E\u0441\u043E\u0445\\ \u0427\u0438\u0441\u0442\u043E\u0442\u044B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/Staff17"
     ],
     "ninjaExchange": [],
@@ -44278,6 +45534,15 @@
     "name": "\u041F\u043E\u0442\u0440\u0435\u0432\u043E\u0436\u0435\u043D\u043D\u044B\u0439 \u0440\u044B\u0446\u0430\u0440\u044C",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u041F\u043E\u0442\u0440\u0435\u0432\u043E\u0436\u0435\u043D\u043D\u044B\u0439\\ \u0440\u044B\u0446\u0430\u0440\u044C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/Organ3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u043E\u0442\u0440\u043E\u0445\u0430 \u041C\u0430\u043B\u0430\u0445\u0430\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u043E\u0442\u0440\u043E\u0445\u0430\\ \u041C\u0430\u043B\u0430\u0445\u0430\u044F(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -45051,7 +46316,6 @@
     "ninjaExchange": [],
     "exchangeId": "prime-chaotic-resonator",
     "name": "\u041F\u0440\u0435\u0432\u043E\u0441\u0445\u043E\u0434\u043D\u044B\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngyQyIsInNjYWxlIjoxfV0/c624d45072/Reroll2x2C.png",
     "tradeItems": [
       {
         "type": "\u041F\u0440\u0435\u0432\u043E\u0441\u0445\u043E\u0434\u043D\u044B\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
@@ -45429,7 +46693,6 @@
     "ninjaExchange": [],
     "exchangeId": "fine-delirium-orb",
     "name": "\u041F\u0440\u0435\u043A\u0440\u0430\u0441\u043D\u0430\u044F \u0441\u0444\u0435\u0440\u0430 \u0414\u0435\u043B\u0438\u0440\u0438\u0443\u043C\u0430",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0vRGVsaXJpdW1PcmJDdXJyZW5jeSIsInNjYWxlIjoxfV0/a0ccb93233/DeliriumOrbCurrency.png",
     "tradeItems": [
       {
         "type": "\u041F\u0440\u0435\u043A\u0440\u0430\u0441\u043D\u0430\u044F \u0441\u0444\u0435\u0440\u0430 \u0414\u0435\u043B\u0438\u0440\u0438\u0443\u043C\u0430",
@@ -45590,6 +46853,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas1",
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas2",
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas3",
+      "Metadata/Items/MapFragments/Maven/MavenMapAtlas4",
       "Metadata/Items/MapFragments/Maven/MavenMapAtlas5",
       "Metadata/Items/MapFragments/Maven/MavenMapAtlas5New"
     ],
@@ -45615,6 +46882,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopLeft5"
     ],
     "ninjaExchange": [],
@@ -45634,6 +46905,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideTopRight5"
     ],
     "ninjaExchange": [],
@@ -45643,6 +46918,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideTopRight5"
     ],
     "ninjaExchange": [],
@@ -45652,6 +46931,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomRight5"
     ],
     "ninjaExchange": [],
@@ -45661,6 +46944,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapOutsideBottomLeft5"
     ],
     "ninjaExchange": [],
@@ -45689,6 +46976,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomLeft5"
     ],
     "ninjaExchange": [],
@@ -45708,6 +46999,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideBottomRight5"
     ],
     "ninjaExchange": [],
@@ -45717,6 +47012,10 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft1",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft2",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft3",
+      "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft4",
       "Metadata/Items/MapFragments/Maven/MavenMapInsideTopLeft5"
     ],
     "ninjaExchange": [],
@@ -45978,6 +47277,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439\\ \u043C\u0435\u0447(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Deepwater/DeepwaterUpgradePiece3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u043D\u0430\u0433\u043D\u0435\u0442\u0430\u0442\u0435\u043B\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439\\ \u043D\u0430\u0433\u043D\u0435\u0442\u0430\u0442\u0435\u043B\u044C(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -47181,6 +48489,15 @@
     "name": "\u041F\u0440\u0438\u043A\u0430\u0437 \u044F\u0440\u043E\u0441\u0442\u0438",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u041F\u0440\u0438\u043A\u0430\u0437\\ \u044F\u0440\u043E\u0441\u0442\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestFaustus2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u0440\u0438\u043A\u0430\u0437\u044B \u0444\u043B\u043E\u0442\u0443",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u0440\u0438\u043A\u0430\u0437\u044B\\ \u0444\u043B\u043E\u0442\u0443(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -48513,7 +49830,6 @@
     "ninjaExchange": [],
     "exchangeId": "primitive-chaotic-resonator",
     "name": "\u041F\u0440\u043E\u0441\u0442\u0435\u0439\u0448\u0438\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMXgxQSIsInNjYWxlIjoxfV0/9c7dcd6158/Reroll1x1A.png",
     "tradeItems": [
       {
         "type": "\u041F\u0440\u043E\u0441\u0442\u0435\u0439\u0448\u0438\u0439 \u0445\u0430\u043E\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0440\u0435\u0437\u043E\u043D\u0430\u0442\u043E\u0440",
@@ -48747,6 +50063,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041F\u0443\u0433\u0430\u044E\u0449\u0438\u0439\\ \u043C\u043E\u043B\u043E\u0442(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Sentinel/Controller"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u0443\u043B\u044C\u0442 \u0443\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u0443\u043B\u044C\u0442\\ \u0443\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -48995,6 +50320,15 @@
     "name": "\u041F\u044B\u043B\u0430\u044E\u0449\u0438\u0439 \u0441\u0432\u0435\u0442",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u041F\u044B\u043B\u0430\u044E\u0449\u0438\u0439\\ \u0441\u0432\u0435\u0442(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/InfernalTalc"
+    ],
+    "ninjaExchange": [],
+    "name": "\u041F\u044B\u043B\u0430\u044E\u0449\u0438\u0439 \u0442\u0430\u043B\u044C\u043A",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u041F\u044B\u043B\u0430\u044E\u0449\u0438\u0439\\ \u0442\u0430\u043B\u044C\u043A(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -51286,6 +52620,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0420\u043E\u0433\u0430\u0442\u044B\u0439 \u0447\u0435\u0440\u0435\u043F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0420\u043E\u0433\u0430\u0442\u044B\u0439\\ \u0447\u0435\u0440\u0435\u043F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardBirthOfTheThree"
     ],
     "ninjaExchange": [],
@@ -51575,6 +52918,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act6/BestelsManuscript"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0420\u0443\u043A\u043E\u043F\u0438\u0441\u044C \u0411\u0435\u0441\u0442\u0435\u043B\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043A\u043E\u043F\u0438\u0441\u044C\\ \u0411\u0435\u0441\u0442\u0435\u043B\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Viscera/VisceraVenarius"
     ],
     "ninjaExchange": [],
@@ -51586,6 +52938,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043A\u043E\u043F\u0438\u0441\u044C\\ \u0412\u0435\u043D\u0430\u0440\u0438\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0420\u0443\u043A\u043E\u0440\u043E\u0442",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043A\u043E\u0440\u043E\u0442(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -53139,6 +54500,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTibbs2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0431\u0435\u0440\u0435\u0436\u0435\u043D\u0438\u044F \u0422\u0438\u0431\u0431\u0441\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0431\u0435\u0440\u0435\u0436\u0435\u043D\u0438\u044F\\ \u0422\u0438\u0431\u0431\u0441\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "convocation"
     ],
     "ninjaExchange": [],
@@ -53159,6 +54529,15 @@
     "name": "\u0421\u0431\u043E\u0440 \u0434\u0443\u0448 \u0432\u0430\u0430\u043B",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u0421\u0431\u043E\u0440\\ \u0434\u0443\u0448\\ \u0432\u0430\u0430\u043B(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestTullina1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0432\u0430\u0434\u0435\u0431\u043D\u043E\u0435 \u043F\u043B\u0430\u0442\u044C\u0435 \u041C\u0435\u0440\u0432\u0435\u0439\u043B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0432\u0430\u0434\u0435\u0431\u043D\u043E\u0435\\ \u043F\u043B\u0430\u0442\u044C\u0435\\ \u041C\u0435\u0440\u0432\u0435\u0439\u043B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -53190,6 +54569,21 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0421\u0432\u0435\u0442\u043B\u043E\u0435\\ \u0438\u0441\u043A\u043E\u043F\u0430\u0435\u043C\u043E\u0435(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/Firefly1",
+      "Metadata/Items/QuestItems/Act7/Firefly2",
+      "Metadata/Items/QuestItems/Act7/Firefly3",
+      "Metadata/Items/QuestItems/Act7/Firefly4",
+      "Metadata/Items/QuestItems/Act7/Firefly5",
+      "Metadata/Items/QuestItems/Act7/Firefly6",
+      "Metadata/Items/QuestItems/Act7/Firefly7"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0432\u0435\u0442\u043B\u044F\u0447\u043E\u043A",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0432\u0435\u0442\u043B\u044F\u0447\u043E\u043A(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -53903,6 +55297,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act4/Organ2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0435\u0440\u0434\u0446\u0435 \u041C\u0430\u043B\u0430\u0445\u0430\u044F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0435\u0440\u0434\u0446\u0435\\ \u041C\u0430\u043B\u0430\u0445\u0430\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheKingsHeart"
     ],
     "ninjaExchange": [],
@@ -54039,6 +55442,15 @@
     "name": "\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u044B\u0439 \u043A\u043B\u044E\u0447",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u044B\u0439\\ \u043A\u043B\u044E\u0447(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/SilverLocket"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u044B\u0439 \u043C\u0435\u0434\u0430\u043B\u044C\u043E\u043D",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u044B\u0439\\ \u043C\u0435\u0434\u0430\u043B\u044C\u043E\u043D(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -54220,6 +55632,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0436\u0430\u0442\u044B\u0439 \u0447\u0435\u0440\u0435\u043F",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0436\u0430\u0442\u044B\u0439\\ \u0447\u0435\u0440\u0435\u043F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Amulets/Talismans/Talisman2_5"
     ],
     "ninjaExchange": [],
@@ -54269,6 +55690,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0421\u0438\u043B\u043E\u0432\u0430\u044F\\ \u0441\u0442\u0435\u043D\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/KitavaKey"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0438\u043C\u0432\u043E\u043B \u0427\u0438\u0441\u0442\u043E\u0442\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0438\u043C\u0432\u043E\u043B\\ \u0427\u0438\u0441\u0442\u043E\u0442\u044B(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -54390,12 +55820,12 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireBossKey"
+      "Metadata/Items/MapFragments/Primordial/CurrencyCleansingFireBossKey",
+      "Metadata/Items/MapFragments/Primordial/QuestCleansingFireBossKey"
     ],
     "ninjaExchange": [],
     "exchangeId": "incandescent-invitation",
     "name": "\u0421\u0438\u044F\u044E\u0449\u0435\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9DbGVhbnNpbmdGaXJlT3JiUXVlc3Q1Iiwic2NhbGUiOjF9XQ/d5ac505898/CleansingFireOrbQuest5.png",
     "tradeItems": [
       {
         "type": "\u0421\u0438\u044F\u044E\u0449\u0435\u0435 \u043F\u0440\u0438\u0433\u043B\u0430\u0448\u0435\u043D\u0438\u0435",
@@ -56175,6 +57605,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Teardrop"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u043B\u0435\u0437\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u043B\u0435\u0437\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Currency/CurrencyImprint"
     ],
     "ninjaExchange": [],
@@ -56195,6 +57634,15 @@
     "name": "\u0421\u043B\u0435\u043F\u044F\u0449\u0430\u044F \u0430\u0443\u0440\u0430",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u0421\u043B\u0435\u043F\u044F\u0449\u0430\u044F\\ \u0430\u0443\u0440\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Fairgraves/Fruit"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u043B\u0438\u0432\u0430 \u0422\u0438\u0442\u0443\u0441\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u043B\u0438\u0432\u0430\\ \u0422\u0438\u0442\u0443\u0441\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -57988,6 +59436,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Fairgraves/Decanter"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u043E\u0441\u0443\u0434 \u0434\u0443\u0445\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u043E\u0441\u0443\u0434\\ \u0434\u0443\u0445\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "graft_skill_tul_tornado_projectile"
     ],
     "ninjaExchange": [],
@@ -58328,6 +59785,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0421\u043F\u0438\u0440\u0430\u043B\u044C\u043D\u044B\u0439\\ \u0440\u0430\u0437\u0440\u044B\u0432\\ \u0434\u0443\u0448\u0438(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart4"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u043F\u043B\u0435\u0442\u0435\u043D\u0438\u0435 \u043A\u043E\u0433\u0442\u0435\u0439",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u043F\u043B\u0435\u0442\u0435\u043D\u0438\u0435\\ \u043A\u043E\u0433\u0442\u0435\u0439(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -59019,6 +60485,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart6"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0442\u0440\u0430\u043D\u043D\u0430\u044F \u043A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0442\u0440\u0430\u043D\u043D\u0430\u044F\\ \u043A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheStrategist"
     ],
     "ninjaExchange": [],
@@ -59315,6 +60790,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/MedicineSet1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0443\u0434\u043E\u0432\u0430\u044F \u0430\u043F\u0442\u0435\u0447\u043A\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0443\u0434\u043E\u0432\u0430\u044F\\ \u0430\u043F\u0442\u0435\u0447\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardFatefulMeeting"
     ],
     "ninjaExchange": [],
@@ -59581,7 +61065,6 @@
     "ninjaExchange": [],
     "exchangeId": "delirium-orb",
     "name": "\u0421\u0444\u0435\u0440\u0430 \u0414\u0435\u043B\u0438\u0440\u0438\u0443\u043C\u0430",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0vRGVsaXJpdW1PcmJHZW5lcmljIiwic2NhbGUiOjF9XQ/ea58fed29d/DeliriumOrbGeneric.png",
     "tradeItems": [
       {
         "type": "\u0421\u0444\u0435\u0440\u0430 \u0414\u0435\u043B\u0438\u0440\u0438\u0443\u043C\u0430",
@@ -59589,6 +61072,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0414\u0435\u043B\u0438\u0440\u0438\u0443\u043C\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTierTo16"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0414\u0440\u0435\u0432\u043D\u0435\u0433\u043E",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0414\u0440\u0435\u0432\u043D\u0435\u0433\u043E(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/LunarisOrb"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u041B\u0443\u043D\u044B",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u041B\u0443\u043D\u044B(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -59621,6 +61122,110 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u041F\u0440\u043E\u0431\u0443\u0434\u0438\u0442\u0435\u043B\u044F(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier10_1",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier10_2",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier10_3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 10)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 10\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier1_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 1)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 1\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier2_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 2)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 2\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier3_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 3)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 3\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier4_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 4)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 4\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier5_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 5)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 5\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier6_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 6)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 6\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier7_1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 7)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 7\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier8_1",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier8_2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 8)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 8\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier9_1",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier9_2",
+      "Metadata/Items/QuestItems/MapUpgrades/MapUpgradeTier9_3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F (\u0443\u0440\u043E\u0432\u0435\u043D\u044C 9)",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u0437\u0434\u0430\u0442\u0435\u043B\u044F\\ \\(\u0443\u0440\u043E\u0432\u0435\u043D\u044C\\ 9\\)(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act8/SolarisOrb"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0421\u0444\u0435\u0440\u0430 \u0421\u043E\u043B\u043D\u0446\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0421\u0444\u0435\u0440\u0430\\ \u0421\u043E\u043B\u043D\u0446\u0430(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -62851,6 +64456,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act9/Ingredient1"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0422\u0435\u0440\u0430\u0442\u043D\u043E\u0432\u0430\u044F \u043F\u044B\u043B\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0422\u0435\u0440\u0430\u0442\u043D\u043E\u0432\u0430\u044F\\ \u043F\u044B\u043B\u044C(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Heist/HeistEquipmentDemolition2"
     ],
     "ninjaExchange": [],
@@ -62945,6 +64559,15 @@
     "name": "\u0422\u0435\u0441\u0442\u043E\u0432\u044B\u0439 \u043C\u043E\u0449\u043D\u044B\u0439 \u0443\u0434\u0430\u0440",
     "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u0422\u0435\u0441\u0442\u043E\u0432\u044B\u0439\\ \u043C\u043E\u0449\u043D\u044B\u0439\\ \u0443\u0434\u0430\u0440(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Hellscape/DreamFurnace"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0422\u0438\u0433\u0435\u043B\u044C \u0433\u0440\u0451\u0437",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0422\u0438\u0433\u0435\u043B\u044C\\ \u0433\u0440\u0451\u0437(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -65834,6 +67457,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestGianna2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0423\u043D\u0438\u0444\u043E\u0440\u043C\u0430 \u0436\u0440\u0435\u0446\u043E\u0432",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0423\u043D\u0438\u0444\u043E\u0440\u043C\u0430\\ \u0436\u0440\u0435\u0446\u043E\u0432(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/MicrotransactionCurrency/GiftBox1x1",
       "Metadata/Items/MicrotransactionCurrency/GiftBox1x2",
       "Metadata/Items/MicrotransactionCurrency/GiftBox1x3",
@@ -66491,7 +68123,6 @@
     "ninjaExchange": [],
     "exchangeId": "hydra",
     "name": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u0413\u0438\u0434\u0440\u044B",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRIeWRyYSIsInNjYWxlIjoxfV0/975dcd6b1c/FragmentHydra.png",
     "tradeItems": [
       {
         "type": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u0413\u0438\u0434\u0440\u044B",
@@ -66508,7 +68139,6 @@
     "ninjaExchange": [],
     "exchangeId": "minot",
     "name": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u041C\u0438\u043D\u043E\u0442\u0430\u0432\u0440\u0430",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRNaW5vdGF1ciIsInNjYWxlIjoxfV0/e976236f7a/FragmentMinotaur.png",
     "tradeItems": [
       {
         "type": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u041C\u0438\u043D\u043E\u0442\u0430\u0432\u0440\u0430",
@@ -66525,7 +68155,6 @@
     "ninjaExchange": [],
     "exchangeId": "phoenix",
     "name": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u0424\u0435\u043D\u0438\u043A\u0441\u0430",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRQaG9lbml4Iiwic2NhbGUiOjF9XQ/3091d971ad/FragmentPhoenix.png",
     "tradeItems": [
       {
         "type": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u0424\u0435\u043D\u0438\u043A\u0441\u0430",
@@ -66542,7 +68171,6 @@
     "ninjaExchange": [],
     "exchangeId": "chimer",
     "name": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u0425\u0438\u043C\u0435\u0440\u044B",
-    "image": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRDaGltZXJhIiwic2NhbGUiOjF9XQ/191b838e55/FragmentChimera.png",
     "tradeItems": [
       {
         "type": "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u0425\u0438\u043C\u0435\u0440\u044B",
@@ -66756,6 +68384,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0424\u0440\u0430\u043D\u0442\u043E\u0432\u0430\u0442\u044B\u0439\\ \u0436\u0430\u043A\u0435\u0442(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestVinderi2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0424\u0443\u043C\u0430\u0440\u043E\u043B\u044C\u043D\u044B\u0439 \u0434\u0451\u0433\u043E\u0442\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0424\u0443\u043C\u0430\u0440\u043E\u043B\u044C\u043D\u044B\u0439\\ \u0434\u0451\u0433\u043E\u0442\u044C(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -67845,6 +69482,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act5/Torment3"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0427\u0435\u043B\u044E\u0441\u0442\u044C \u0412\u0430\u043B\u0430\u043A\u043E",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0427\u0435\u043B\u044E\u0441\u0442\u044C\\ \u0412\u0430\u043B\u0430\u043A\u043E(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheArenaChampion"
     ],
     "ninjaExchange": [],
@@ -68198,6 +69844,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Hellscape/VisceraCauldron"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0427\u0440\u0435\u0432\u044F\u043D\u043E\u0439 \u0447\u0430\u043D",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0427\u0440\u0435\u0432\u044F\u043D\u043E\u0439\\ \u0447\u0430\u043D(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/DivinationCards/DivinationCardTheMiracle"
     ],
     "ninjaExchange": [],
@@ -68392,6 +70047,24 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0427\u0451\u0440\u043D\u044B\u0439\\ \u0441\u043A\u043E\u0440\u043F\u0438\u043E\u043D(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act6/BlackFlag"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0427\u0451\u0440\u043D\u044B\u0439 \u0444\u043B\u0430\u0433",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0427\u0451\u0440\u043D\u044B\u0439\\ \u0444\u043B\u0430\u0433(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Act7/BlackVenom"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0427\u0451\u0440\u043D\u044B\u0439 \u044F\u0434",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0427\u0451\u0440\u043D\u044B\u0439\\ \u044F\u0434(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -68819,6 +70492,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/PoisonSpear"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0428\u0438\u043F \u041C\u0430\u043B\u0438\u0433\u0430\u0440\u043E",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0428\u0438\u043F\\ \u041C\u0430\u043B\u0438\u0433\u0430\u0440\u043E(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace3"
     ],
     "ninjaExchange": [],
@@ -68830,6 +70512,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u0428\u0438\u043F\u0430\u0441\u0442\u0430\u044F\\ \u0434\u0443\u0431\u0438\u043D\u043A\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/QuestItems/Chayula/BodyPart10"
+    ],
+    "ninjaExchange": [],
+    "name": "\u0428\u0438\u043F\u0430\u0441\u0442\u0430\u044F \u043A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u0428\u0438\u043F\u0430\u0441\u0442\u0430\u044F\\ \u043A\u043E\u043D\u0435\u0447\u043D\u043E\u0441\u0442\u044C(?!\\p{L})"
   },
   {
     "ninjaExchange": [],
@@ -70059,6 +71750,15 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/QuestItems/Act10/Potion"
+    ],
+    "ninjaExchange": [],
+    "name": "\u042D\u043B\u0438\u043A\u0441\u0438\u0440 \u0441\u043E\u0431\u043B\u0430\u0437\u043D\u0430",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u042D\u043B\u0438\u043A\u0441\u0438\u0440\\ \u0441\u043E\u0431\u043B\u0430\u0437\u043D\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Shields/ShieldDexE1"
     ],
     "ninjaExchange": [],
@@ -70409,6 +72109,15 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u042F\u0439\u0446\u0435\u0432\u043E\u0439\\ \u043C\u0435\u0448\u043E\u043A\\ \u0430\u0440\u0430\u0445\u043D\u0438\u0434\u0430(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Heist/QuestItems/HeistFinalObjectiveQuestNenet2"
+    ],
+    "ninjaExchange": [],
+    "name": "\u042F\u043C\u0430\u043D\u0440\u0430, \u043B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0439 \u0432\u043E\u0438\u043D",
+    "tradeItems": [],
+    "typePattern": "(?\u003C!\\p{L})\u042F\u043C\u0430\u043D\u0440\u0430,\\ \u043B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0439\\ \u0432\u043E\u0438\u043D(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -75241,6 +76950,7 @@
       "UniqueJewel1"
     ],
     "baseItemIds": [
+      "Metadata/Items/Jewels/JewelInt",
       "Metadata/Items/Jewels/JewelInt"
     ],
     "ninjaExchange": [],
@@ -77789,6 +79499,7 @@
       "UniqueQuiver6"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver8",
       "Metadata/Items/Quivers/Quiver8"
     ],
     "ninjaExchange": [],
@@ -78066,6 +79777,7 @@
       "UniqueTalisman5"
     ],
     "baseItemIds": [
+      "Metadata/Items/Amulets/Talismans/Talisman4",
       "Metadata/Items/Amulets/Talismans/Talisman4"
     ],
     "ninjaExchange": [],
@@ -79843,6 +81555,7 @@
       "UniqueQuiver13"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver9",
       "Metadata/Items/Quivers/Quiver9"
     ],
     "ninjaExchange": [],
@@ -82265,6 +83978,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver7",
       "Metadata/Items/Quivers/Quiver7"
     ],
     "ninjaExchange": [],
@@ -86366,6 +88080,7 @@
       "UniqueQuiver7x_"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver13",
       "Metadata/Items/Quivers/Quiver13"
     ],
     "ninjaExchange": [],
@@ -88230,6 +89945,7 @@
       "UniqueTalisman1"
     ],
     "baseItemIds": [
+      "Metadata/Items/Amulets/Talismans/Talisman1_1",
       "Metadata/Items/Amulets/Talismans/Talisman1_1"
     ],
     "ninjaExchange": [],
@@ -92960,6 +94676,7 @@
       "UniqueQuiver8"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver6",
       "Metadata/Items/Quivers/Quiver6"
     ],
     "ninjaExchange": [],
@@ -96327,6 +98044,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver12",
+      "Metadata/Items/Quivers/Quiver12",
       "Metadata/Items/Quivers/Quiver14"
     ],
     "ninjaExchange": [],
@@ -96905,6 +98623,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver6",
       "Metadata/Items/Quivers/Quiver6"
     ],
     "ninjaExchange": [],
@@ -97272,6 +98991,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver9",
       "Metadata/Items/Quivers/Quiver9"
     ],
     "ninjaExchange": [],
@@ -100039,6 +101759,7 @@
       "UniqueQuiver18"
     ],
     "baseItemIds": [
+      "Metadata/Items/Quivers/Quiver11",
       "Metadata/Items/Quivers/Quiver11"
     ],
     "ninjaExchange": [],
@@ -100131,6 +101852,7 @@
       "UniqueShieldStr2"
     ],
     "baseItemIds": [
+      "Metadata/Items/Armours/Shields/ShieldStr6",
       "Metadata/Items/Armours/Shields/ShieldStr6"
     ],
     "ninjaExchange": [],
@@ -102098,6 +103820,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver13",
+      "Metadata/Items/Quivers/Quiver13",
       "Metadata/Items/Quivers/Quiver14"
     ],
     "ninjaExchange": [],
@@ -102382,6 +104105,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Quivers/Quiver14",
+      "Metadata/Items/Quivers/Quiver8",
       "Metadata/Items/Quivers/Quiver8"
     ],
     "ninjaExchange": [],

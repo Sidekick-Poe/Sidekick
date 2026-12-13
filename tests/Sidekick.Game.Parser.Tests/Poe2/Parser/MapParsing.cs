@@ -22,7 +22,7 @@ It neither blooms nor withers.
 Right click this item then left click an Endgame World Area to apply it.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.MapFragments, actual.ItemClass.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Sacred Bloom", actual.TradeItem?.Type);
         actual.AssertHasNinjaExchange("sacred-bloom");

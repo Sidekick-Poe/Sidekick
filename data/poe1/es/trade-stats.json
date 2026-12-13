@@ -23817,7 +23817,7 @@
   },
   {
     "id": "explicit.pseudo_timeless_jewel_ahuana",
-    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl"
+    "text": "Ba\u00F1ada en la sangre de # sacrificados en el nombre de Mazcotl"
   },
   {
     "id": "explicit.pseudo_timeless_jewel_akoya",
@@ -24966,10 +24966,6 @@
   {
     "id": "explicit.stat_1169165579",
     "text": "El \u00E1rea est\u00E1 habitada por puercoespines"
-  },
-  {
-    "id": "explicit.stat_1169502663",
-    "text": "Otorga la habilidad Congelaci\u00F3n de nivel #"
   },
   {
     "id": "explicit.stat_1169552613",
@@ -30121,10 +30117,6 @@
   },
   {
     "id": "explicit.stat_1871805225",
-    "text": "\u002B#% de probabilidad sobrepasante de que los remanentes tengan un modificador de sufijo adicional"
-  },
-  {
-    "id": "explicit.stat_1871805225",
     "text": "\u002B#% a la probabilidad sobrepasante de que los remanentes de tus mapas tengan un modificador de sufijo adicional"
   },
   {
@@ -32346,6 +32338,10 @@
   {
     "id": "explicit.stat_2232609651",
     "text": "#% de probabilidad de no generar nivel de alerta al abrir un cofre usando antitaumaturgia"
+  },
+  {
+    "id": "explicit.stat_2232902307",
+    "text": "Ganas # de furia con cada golpe con hachas o espadas"
   },
   {
     "id": "explicit.stat_2233120145",
@@ -54716,6 +54712,10 @@
     "text": "#% de probabilidad de no generar nivel de alerta al abrir un cofre usando antitaumaturgia"
   },
   {
+    "id": "fractured.stat_2232902307",
+    "text": "Ganas # de furia con cada golpe con hachas o espadas"
+  },
+  {
     "id": "fractured.stat_2233272527",
     "text": "1 de las habilidades pasivas agregadas es Repetidor"
   },
@@ -61020,10 +61020,6 @@
     "text": "#% de probabilidad de envenenar con armas cuerpo a cuerpo"
   },
   {
-    "id": "implicit.stat_1169502663",
-    "text": "Otorga la habilidad Congelaci\u00F3n de nivel #"
-  },
-  {
     "id": "implicit.stat_1170174456",
     "text": "Duraci\u00F3n de las cargas de aguante aumentada un #%"
   },
@@ -61728,10 +61724,6 @@
     "text": "Fervor"
   },
   {
-    "id": "implicit.stat_1522386771",
-    "text": "Los modificadores a la cantidad de objetos afectar\u00E1n a la cantidad de recompensas que arroje al encuentro al #% de su valor"
-  },
-  {
     "id": "implicit.stat_1523888729",
     "text": "Activa Impacto ardiente de nivel # al infligir un golpe cuerpo a cuerpo con esta arma"
   },
@@ -62378,10 +62370,6 @@
   {
     "id": "implicit.stat_1871765599",
     "text": "#% de probabilidad de evitar ser electrocutado"
-  },
-  {
-    "id": "implicit.stat_1871805225",
-    "text": "\u002B#% de probabilidad sobrepasante de que los remanentes tengan un modificador de sufijo adicional"
   },
   {
     "id": "implicit.stat_1871805225",
@@ -68412,10 +68400,6 @@
     "text": "Regeneras un #% de vida por segundo por cada carga de aguante"
   },
   {
-    "id": "implicit.stat_989948703",
-    "text": "Los modificadores a la cantidad de objetos afectan a la cantidad de recompensas que arroja el jefe al #% de su valor"
-  },
-  {
     "id": "implicit.stat_990219738",
     "text": "Da\u00F1o de Rayo aumentado un #% por cada 10 de Inteligencia"
   },
@@ -71177,7 +71161,7 @@
   },
   {
     "id": "pseudo.pseudo_map_conversion_scarab",
-    "text": "#% chance for dropped Maps to convert to Threads"
+    "text": "#% de probabilidad de que los mapas que caigan se conviertan en hilos"
   },
   {
     "id": "pseudo.pseudo_map_conversion_shaper_map",
@@ -71201,7 +71185,7 @@
   },
   {
     "id": "pseudo.pseudo_map_more_scarab_drops",
-    "text": "More Threads: #%"
+    "text": "M\u00E1s hilos: #%"
   },
   {
     "id": "pseudo.pseudo_map_quality_cards",
@@ -71221,7 +71205,7 @@
   },
   {
     "id": "pseudo.pseudo_map_quality_scarabs",
-    "text": "Quality (Threads): #%"
+    "text": "Calidad (hilos): #%"
   },
   {
     "id": "pseudo.pseudo_number_of_affix_mods",
@@ -71427,12 +71411,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#1",
-    "text": "Has Room: Royal Forge (Tier 2)",
+    "text": "Tiene la sala: Forja real (grado 2)",
     "optionText": "Sala abierta"
   },
   {
     "id": "pseudo.pseudo_temple_boss_fire_2#2",
-    "text": "Has Room: Royal Forge (Tier 2)",
+    "text": "Tiene la sala: Forja real (grado 2)",
     "optionText": "Sala cerrada"
   },
   {
@@ -71457,12 +71441,12 @@
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#1",
-    "text": "Has Room: Grand Reactor (Tier 2)",
+    "text": "Tiene la sala: Gran reactor (grado 2)",
     "optionText": "Sala abierta"
   },
   {
     "id": "pseudo.pseudo_temple_boss_lightning_2#2",
-    "text": "Has Room: Grand Reactor (Tier 2)",
+    "text": "Tiene la sala: Gran reactor (grado 2)",
     "optionText": "Sala cerrada"
   },
   {
@@ -71917,32 +71901,32 @@
   },
   {
     "id": "pseudo.pseudo_temple_queens_chambers_1#1",
-    "text": "Has Room: Cradle of Creation (Tier 1)",
+    "text": "Tiene la sala: Cuna de la creaci\u00F3n (grado 1)",
     "optionText": "Sala abierta"
   },
   {
     "id": "pseudo.pseudo_temple_queens_chambers_1#2",
-    "text": "Has Room: Cradle of Creation (Tier 1)",
+    "text": "Tiene la sala: Cuna de la creaci\u00F3n (grado 1)",
     "optionText": "Sala cerrada"
   },
   {
     "id": "pseudo.pseudo_temple_queens_chambers_2#1",
-    "text": "Has Room: Cradle of Creation (Tier 2)",
+    "text": "Tiene la sala: Cuna de la creaci\u00F3n (grado 2)",
     "optionText": "Sala abierta"
   },
   {
     "id": "pseudo.pseudo_temple_queens_chambers_2#2",
-    "text": "Has Room: Cradle of Creation (Tier 2)",
+    "text": "Tiene la sala: Cuna de la creaci\u00F3n (grado 2)",
     "optionText": "Sala cerrada"
   },
   {
     "id": "pseudo.pseudo_temple_queens_chambers_3#1",
-    "text": "Has Room: Cradle of Creation (Tier 3)",
+    "text": "Tiene la sala: Cuna de la creaci\u00F3n (grado 3)",
     "optionText": "Sala abierta"
   },
   {
     "id": "pseudo.pseudo_temple_queens_chambers_3#2",
-    "text": "Has Room: Cradle of Creation (Tier 3)",
+    "text": "Tiene la sala: Cuna de la creaci\u00F3n (grado 3)",
     "optionText": "Sala cerrada"
   },
   {

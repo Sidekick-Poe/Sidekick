@@ -34675,14 +34675,6 @@
     "pattern": "^([-0-9,.]\u002B)%\\ Basisdefensive\\ Durchschnittswert$"
   },
   {
-    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.pseudo_timeless_jewel_ahuana"
-    ],
-    "pattern": "^Bathed\\ in\\ the\\ blood\\ of\\ ([-0-9,.]\u002B)\\ sacrificed\\ in\\ the\\ name\\ of\\ Mazcotl$"
-  },
-  {
     "text": "Bedeckt Gegner bei Treffer mit Asche",
     "lines": 1,
     "tradeIds": [
@@ -44277,6 +44269,14 @@
       "pseudo.pseudo_map_conversion_conqueror_map"
     ],
     "pattern": "^([-0-9,.]\u002B)%\\ Chance,\\ dass\\ fallen\\ gelassene\\ Karten\\ in\\ Eroberer-Karten\\ umgewandelt\\ werden$"
+  },
+  {
+    "text": "#% Chance, dass fallen gelassene Karten in F\u00E4den umgewandelt werden",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_conversion_scarab"
+    ],
+    "pattern": "^([-0-9,.]\u002B)%\\ Chance,\\ dass\\ fallen\\ gelassene\\ Karten\\ in\\ F\u00E4den\\ umgewandelt\\ werden$"
   },
   {
     "text": "#% Chance, dass fallen gelassene Karten in Sch\u00F6pfer-Karten umgewandelt werden",
@@ -56272,7 +56272,10 @@
   {
     "text": "Erhaltet # Rausch bei Treffer mit \u00C4xten und Schwertern",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
+    ],
     "pattern": "^Erhaltet\\ ([-0-9,.]\u002B)\\ Rausch\\ bei\\ Treffer\\ mit\\ \u00C4xten\\ und\\ Schwertern$"
   },
   {
@@ -80294,6 +80297,14 @@
     "pattern": "^Gebadet\\ im\\ Blut\\ der\\ ([-0-9,.]\u002B),\\ die\\ im\\ Namen\\ von\\ Doryani\\ geopfert\\ wurden$"
   },
   {
+    "text": "Gebadet im Blut der #, die im Namen von Mazcotl geopfert wurden",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
+    "pattern": "^Gebadet\\ im\\ Blut\\ der\\ ([-0-9,.]\u002B),\\ die\\ im\\ Namen\\ von\\ Mazcotl\\ geopfert\\ wurden$"
+  },
+  {
     "text": "Gebadet im Blut der #, die im Namen von Xibaqua geopfert wurden",
     "lines": 1,
     "tradeIds": [
@@ -85476,33 +85487,25 @@
   {
     "text": "Gegenstandsmenge erh\u00F6ht die Menge von Belohnungen, die vom Boss gelassen werden",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Gegenstandsmenge\\ erh\u00F6ht\\ die\\ Menge\\ von\\ Belohnungen,\\ die\\ vom\\ Boss\\ gelassen\\ werden$"
   },
   {
     "text": "Gegenstandsmenge erh\u00F6ht die Menge von Belohnungen, die vom Boss gelassen werden, um #% ihres Werts",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Gegenstandsmenge\\ erh\u00F6ht\\ die\\ Menge\\ von\\ Belohnungen,\\ die\\ vom\\ Boss\\ gelassen\\ werden,\\ um\\ ([-0-9,.]\u002B)%\\ ihres\\ Werts$"
   },
   {
     "text": "Gegenstandsmenge erh\u00F6ht die Menge von Belohnungen, die von Begegnungen fallen gelassen werden",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Gegenstandsmenge\\ erh\u00F6ht\\ die\\ Menge\\ von\\ Belohnungen,\\ die\\ von\\ Begegnungen\\ fallen\\ gelassen\\ werden$"
   },
   {
     "text": "Gegenstandsmenge erh\u00F6ht die Menge von Belohnungen, die von Begegnungen fallen gelassen werden, um #% ihres Werts",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Gegenstandsmenge\\ erh\u00F6ht\\ die\\ Menge\\ von\\ Belohnungen,\\ die\\ von\\ Begegnungen\\ fallen\\ gelassen\\ werden,\\ um\\ ([-0-9,.]\u002B)%\\ ihres\\ Werts$"
   },
   {
@@ -89150,10 +89153,11 @@
   },
   {
     "text": "Gew\u00E4hrt Schneidende K\u00E4lte Stufe #",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1169502663",
-      "implicit.stat_1169502663"
+      "explicit.effect_2455845502",
+      "implicit.effect_2455845502"
     ],
     "pattern": "^Gew\u00E4hrt\\ Schneidende\\ K\u00E4lte\\ Stufe\\ ([-0-9,.]\u002B)$"
   },
@@ -91276,32 +91280,6 @@
     "pattern": "^Haltungs-Fertigkeiten\\ haben\\ \\\u002B([-0-9,.]\u002B)\\ Sekunden\\ zur\\ Abklingzeit$"
   },
   {
-    "text": "Has Room: Cradle of Creation",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_queens_chambers_1#1",
-      "pseudo.pseudo_temple_queens_chambers_2#1",
-      "pseudo.pseudo_temple_queens_chambers_3#1"
-    ],
-    "pattern": "^Cradle\\ of\\ Creation(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Grand Reactor",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_lightning_2#1"
-    ],
-    "pattern": "^Grand\\ Reactor(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Royal Forge",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_fire_2#1"
-    ],
-    "pattern": "^Royal\\ Forge(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
     "text": "Hass",
     "lines": 1,
     "tradeIds": [
@@ -92281,6 +92259,14 @@
     "pattern": "^Glanzvolle\\ Hallen(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
+    "text": "Hat Raum: Gro\u00DFer Reaktor",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_lightning_2#1"
+    ],
+    "pattern": "^Gro\u00DFer\\ Reaktor(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
     "text": "Hat Raum: Gruben",
     "lines": 1,
     "tradeIds": [
@@ -92455,6 +92441,14 @@
       "pseudo.pseudo_temple_breeding_room_3#1"
     ],
     "pattern": "^Kriegssaal(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "Hat Raum: K\u00F6nigliche Schmiede",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_fire_2#1"
+    ],
+    "pattern": "^K\u00F6nigliche\\ Schmiede(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "Hat Raum: Labor der Splitterforschung",
@@ -92735,6 +92729,16 @@
       "pseudo.pseudo_temple_armour_room_1#1"
     ],
     "pattern": "^Werkstatt\\ des\\ R\u00FCstungsschmieds(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "Hat Raum: Wiege der Sch\u00F6pfung",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_queens_chambers_1#1",
+      "pseudo.pseudo_temple_queens_chambers_2#1",
+      "pseudo.pseudo_temple_queens_chambers_3#1"
+    ],
+    "pattern": "^Wiege\\ der\\ Sch\u00F6pfung(?:\\ \\([^\\)]\u002B\\))?"
   },
   {
     "text": "Hat Rostiger Hammer",
@@ -112199,6 +112203,23 @@
     "pattern": "^Mehr\\ Fluch-Modifikatoren$"
   },
   {
+    "text": "Mehr F\u00E4den: #%",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_more_scarab_drops"
+    ],
+    "pattern": "^(?:weniger|Weniger)\\ F\u00E4den:\\ ([-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Mehr F\u00E4den: #%",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_more_scarab_drops"
+    ],
+    "pattern": "^Mehr\\ F\u00E4den:\\ ([-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Mehr Gemmen-Modifikatoren",
     "negate": true,
     "lines": 1,
@@ -115375,14 +115396,6 @@
     "pattern": "^Monstertreffern\\ kann\\ nicht\\ ausgewichen\\ werden$"
   },
   {
-    "text": "More Threads: #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_more_scarab_drops"
-    ],
-    "pattern": "^More\\ Threads:\\ ([-0-9,.]\u002B)%$"
-  },
-  {
     "text": "Multiplikator f\u00FCr Schaden \u00FCber Zeit",
     "lines": 1,
     "tradeIds": [
@@ -118277,14 +118290,6 @@
     "pattern": "^Pulverisieren$"
   },
   {
-    "text": "Quality : #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_quality_scarabs"
-    ],
-    "pattern": "^Quality\\ :\\ ([-0-9,.]\u002B)%$"
-  },
-  {
     "text": "Qualit\u00E4t erh\u00F6ht nicht den physischen Schaden",
     "lines": 1,
     "tradeIds": [
@@ -118327,7 +118332,8 @@
       "pseudo.pseudo_map_quality_cards",
       "pseudo.pseudo_map_quality_currency",
       "pseudo.pseudo_map_quality_pack_size",
-      "pseudo.pseudo_map_quality_rarity"
+      "pseudo.pseudo_map_quality_rarity",
+      "pseudo.pseudo_map_quality_scarabs"
     ],
     "pattern": "^Qualit\u00E4t\\ :\\ ([-0-9,.]\u002B)%$"
   },
@@ -155157,14 +155163,6 @@
       "fractured.stat_1563396443"
     ],
     "pattern": "^([-0-9,.]\u002B)\\ bis\\ ([-0-9,.]\u002B)\\ zus\u00E4tzlicher\\ physischer\\ Schaden\\nSpieler\\ und\\ ihre\\ Kreaturen\\ haben\\ ([-0-9,.]\u002B)\\ bis\\ ([-0-9,.]\u002B)\\ zus\u00E4tzlichen\\ physischen\\ Schaden$"
-  },
-  {
-    "text": "#% chance for dropped Maps to convert to Threads",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_conversion_scarab"
-    ],
-    "pattern": "^([-0-9,.]\u002B)%\\ chance\\ for\\ dropped\\ Maps\\ to\\ convert\\ to\\ Threads$"
   },
   {
     "text": "#% der Lebensregeneration werden auch auf den Energieschild angewendet",
@@ -203801,15 +203799,6 @@
       "implicit.stat_2495041954"
     ],
     "pattern": "^\u00DCberw\u00E4ltigt\\ ([-0-9,.]\u002B)%\\ physische\\ Schadensminderung$"
-  },
-  {
-    "text": "\u002B#% \u00FCbertreffende Chance, dass Relikte einen zus\u00E4tzlichen Suffix-Modifikator haben",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1871805225",
-      "implicit.stat_1871805225"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ \u00FCbertreffende\\ Chance,\\ dass\\ Relikte\\ einen\\ zus\u00E4tzlichen\\ Suffix-Modifikator\\ haben$"
   },
   {
     "text": "\u002B#% \u00FCbertreffende Chance, dass Relikte in Euren Karten einen zus\u00E4tzlichen Suffix-Modifikator haben",

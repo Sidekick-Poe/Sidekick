@@ -35054,9 +35054,19 @@
     "pattern": "^Banhado\\ no\\ sangue\\ de\\ ([-0-9,.]\u002B)\\ sacrificados\\ em\\ nome\\ de\\ Doryani\\nPassivas\\ no\\ raio\\ s\u00E3o\\ Conquistadas\\ pelos\\ Vaal$"
   },
   {
+    "text": "Banhado no sangue de # sacrificados em nome de Mazcotl",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
+    "pattern": "^Banhado\\ no\\ sangue\\ de\\ ([-0-9,.]\u002B)\\ sacrificados\\ em\\ nome\\ de\\ Mazcotl$"
+  },
+  {
     "text": "Banhado no sangue de # sacrificados em nome de Mazcotl\nPassivas no raio s\u00E3o Conquistadas pelos Vaal",
     "lines": 2,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.pseudo_timeless_jewel_ahuana"
+    ],
     "pattern": "^Banhado\\ no\\ sangue\\ de\\ ([-0-9,.]\u002B)\\ sacrificados\\ em\\ nome\\ de\\ Mazcotl\\nPassivas\\ no\\ raio\\ s\u00E3o\\ Conquistadas\\ pelos\\ Vaal$"
   },
   {
@@ -35255,14 +35265,6 @@
       "explicit.stat_1544417021"
     ],
     "pattern": "^Bateria\\ Anci\u00E3\\ durante\\ o\\ Efeito$"
-  },
-  {
-    "text": "Bathed in the blood of # sacrificed in the name of Mazcotl",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.pseudo_timeless_jewel_ahuana"
-    ],
-    "pattern": "^Bathed\\ in\\ the\\ blood\\ of\\ ([-0-9,.]\u002B)\\ sacrificed\\ in\\ the\\ name\\ of\\ Mazcotl$"
   },
   {
     "text": "Ba\u00FAs Escavados t\u00EAm #% de chance de conter o dobro de itens",
@@ -45701,10 +45703,7 @@
   {
     "text": "Concede a habilidade Enregelamento de n\u00EDvel #",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1169502663",
-      "implicit.stat_1169502663"
-    ],
+    "tradeIds": [],
     "pattern": "^Concede\\ a\\ habilidade\\ Enregelamento\\ de\\ n\u00EDvel\\ ([-0-9,.]\u002B)$"
   },
   {
@@ -91850,14 +91849,21 @@
   },
   {
     "text": "Ganhe # de F\u00FAria no Acerto com Machados",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
+    ],
     "pattern": "^Ganhe\\ ([-0-9,.]\u002B)\\ de\\ F\u00FAria\\ no\\ Acerto\\ com\\ Machados$"
   },
   {
     "text": "Ganhe # de F\u00FAria no Acerto com Machados ou Espadas",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2232902307",
+      "fractured.stat_2232902307"
+    ],
     "pattern": "^Ganhe\\ ([-0-9,.]\u002B)\\ de\\ F\u00FAria\\ no\\ Acerto\\ com\\ Machados\\ ou\\ Espadas$"
   },
   {
@@ -109367,32 +109373,6 @@
     "pattern": "^Habitantes\\ naturais\\ desta\\ \u00E1rea\\ foram\\ removidos$"
   },
   {
-    "text": "Has Room: Cradle of Creation",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_queens_chambers_1#1",
-      "pseudo.pseudo_temple_queens_chambers_2#1",
-      "pseudo.pseudo_temple_queens_chambers_3#1"
-    ],
-    "pattern": "^Cradle\\ of\\ Creation(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Grand Reactor",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_lightning_2#1"
-    ],
-    "pattern": "^Grand\\ Reactor(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
-    "text": "Has Room: Royal Forge",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_temple_boss_fire_2#1"
-    ],
-    "pattern": "^Royal\\ Forge(?:\\ \\([^\\)]\u002B\\))?"
-  },
-  {
     "text": "Hidrosfera causa dano aumentado em #%",
     "lines": 1,
     "tradeIds": [
@@ -125362,6 +125342,23 @@
     "pattern": "^Mais\\ Moedas:\\ ([-0-9,.]\u002B)%$"
   },
   {
+    "text": "Mais Segmentos: #%",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_more_scarab_drops"
+    ],
+    "pattern": "^(?:menos|Menos)\\ Segmentos:\\ ([-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Mais Segmentos: #%",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_more_scarab_drops"
+    ],
+    "pattern": "^Mais\\ Segmentos:\\ ([-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Mais #% de chance de golpe cr\u00EDtico contra inimigos que n\u00E3o estiverem em vida baixa",
     "lines": 1,
     "tradeIds": [],
@@ -128679,33 +128676,25 @@
   {
     "text": "Modificadores de quantidade de itens afetam a quantidade de recompensas largadas pelo chefe",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Modificadores\\ de\\ quantidade\\ de\\ itens\\ afetam\\ a\\ quantidade\\ de\\ recompensas\\ largadas\\ pelo\\ chefe$"
   },
   {
     "text": "Modificadores de quantidade de itens afetam a quantidade de recompensas largadas pelo chefe em #% de seu valor",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_989948703"
-    ],
+    "tradeIds": [],
     "pattern": "^Modificadores\\ de\\ quantidade\\ de\\ itens\\ afetam\\ a\\ quantidade\\ de\\ recompensas\\ largadas\\ pelo\\ chefe\\ em\\ ([-0-9,.]\u002B)%\\ de\\ seu\\ valor$"
   },
   {
     "text": "Modificadores de quantidade de itens afetar\u00E3o a quantidade de encontros de recompensas largadas",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Modificadores\\ de\\ quantidade\\ de\\ itens\\ afetar\u00E3o\\ a\\ quantidade\\ de\\ encontros\\ de\\ recompensas\\ largadas$"
   },
   {
     "text": "Modificadores de quantidade de itens afetar\u00E3o a quantidade de encontros de recompensas largadas em #% de seu valor",
     "lines": 1,
-    "tradeIds": [
-      "implicit.stat_1522386771"
-    ],
+    "tradeIds": [],
     "pattern": "^Modificadores\\ de\\ quantidade\\ de\\ itens\\ afetar\u00E3o\\ a\\ quantidade\\ de\\ encontros\\ de\\ recompensas\\ largadas\\ em\\ ([-0-9,.]\u002B)%\\ de\\ seu\\ valor$"
   },
   {
@@ -133274,14 +133263,6 @@
       "pseudo.pseudo_ritual_unique_monsters"
     ],
     "pattern": "^Monstros\\ \u00FAnicos\\ :\\ ([-0-9,.]\u002B)$"
-  },
-  {
-    "text": "More Threads: #%",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_more_scarab_drops"
-    ],
-    "pattern": "^More\\ Threads:\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "Morte C\u00E1ustica de Lacaio",
@@ -140306,6 +140287,32 @@
     "pattern": "^Possui\\ ([-0-9,.]\u002B)\\ Encaixes\\ Brancos$"
   },
   {
+    "text": "Possui Sala: Ber\u00E7o da Cria\u00E7\u00E3o",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_queens_chambers_1#1",
+      "pseudo.pseudo_temple_queens_chambers_2#1",
+      "pseudo.pseudo_temple_queens_chambers_3#1"
+    ],
+    "pattern": "^Ber\u00E7o\\ da\\ Cria\u00E7\u00E3o(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "Possui Sala: Forja Real",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_fire_2#1"
+    ],
+    "pattern": "^Forja\\ Real(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
+    "text": "Possui Sala: Grande Reator",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_temple_boss_lightning_2#1"
+    ],
+    "pattern": "^Grande\\ Reator(?:\\ \\([^\\)]\u002B\\))?"
+  },
+  {
     "text": "Possui Sal\u00E3o: Adega",
     "lines": 1,
     "tradeIds": [
@@ -143775,17 +143782,10 @@
       "pseudo.pseudo_map_quality_cards",
       "pseudo.pseudo_map_quality_currency",
       "pseudo.pseudo_map_quality_pack_size",
-      "pseudo.pseudo_map_quality_rarity"
-    ],
-    "pattern": "^Qualidade\\ :\\ ([-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Quality : #%",
-    "lines": 1,
-    "tradeIds": [
+      "pseudo.pseudo_map_quality_rarity",
       "pseudo.pseudo_map_quality_scarabs"
     ],
-    "pattern": "^Quality\\ :\\ ([-0-9,.]\u002B)%$"
+    "pattern": "^Qualidade\\ :\\ ([-0-9,.]\u002B)%$"
   },
   {
     "text": "Quando 90% da dura\u00E7\u00E3o do seu feiti\u00E7o expira em um inimigo, consome 1 alma por cada poder dele",
@@ -178796,14 +178796,6 @@
     "pattern": "^([-0-9,.]\u002B)%\\ aumenta\\ o\\ Dano\\ M\u00E1gico\\ enquanto\\ voc\u00EA\\ possuir\\ F\u00FAria\\ Arcana$"
   },
   {
-    "text": "#% chance for dropped Maps to convert to Threads",
-    "lines": 1,
-    "tradeIds": [
-      "pseudo.pseudo_map_conversion_scarab"
-    ],
-    "pattern": "^([-0-9,.]\u002B)%\\ chance\\ for\\ dropped\\ Maps\\ to\\ convert\\ to\\ Threads$"
-  },
-  {
     "text": "#% da Armadura \u00E9 aplicada ao Dano de Fogo, Gelo e Raio sofridos dos Acertos",
     "lines": 1,
     "tradeIds": [
@@ -188605,6 +188597,14 @@
     "pattern": "^([-0-9,.]\u002B)%\\ de\\ chance\\ de\\ os\\ lacaios\\ serem\\ criados\\ com\\ cargas\\ de\\ frenesi\\ m\u00E1ximas$"
   },
   {
+    "text": "#% de chance de os mapas obtidos serem convertidos em Segmentos",
+    "lines": 1,
+    "tradeIds": [
+      "pseudo.pseudo_map_conversion_scarab"
+    ],
+    "pattern": "^([-0-9,.]\u002B)%\\ de\\ chance\\ de\\ os\\ mapas\\ obtidos\\ serem\\ convertidos\\ em\\ Segmentos$"
+  },
+  {
     "text": "#% de chance de os monstros mortos largarem um Pergaminho de Sabedoria adicional",
     "lines": 1,
     "tradeIds": [
@@ -189761,15 +189761,6 @@
       "implicit.stat_1871805225"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ de\\ chance\\ superior\\ de\\ os\\ vest\u00EDgios\\ em\\ seus\\ mapas\\ terem\\ 1\\ modificador\\ de\\ sufixo\\ adicional$"
-  },
-  {
-    "text": "\u002B#% de chance superior de os vest\u00EDgios terem 1 modificador de sufixo adicional",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1871805225",
-      "implicit.stat_1871805225"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ de\\ chance\\ superior\\ de\\ os\\ vest\u00EDgios\\ terem\\ 1\\ modificador\\ de\\ sufixo\\ adicional$"
   },
   {
     "text": "\u002B# de custo de mana total de habilidades",
