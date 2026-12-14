@@ -89,6 +89,7 @@ public abstract class BaseWindow : Window
             saveCancellation?.Cancel();
             Hide();
             IsPlaced = false;
+            PlacedPosition = null;
 
             // The page that requested a size is no longer shown; the next page requests its own size.
             RequestedSizeOwner = null;
@@ -273,7 +274,8 @@ public abstract class BaseWindow : Window
             var position = savedPosition ?? new PixelPoint(
                 workingArea.X + (workingArea.Width - pixelWidth) / 2,
                 workingArea.Y + (workingArea.Height - pixelHeight) / 2);
-            Position = ClampToScreen(screen, position, pixelWidth, pixelHeight);
+            PlacedPosition = ClampToScreen(screen, position, pixelWidth, pixelHeight);
+            Position = PlacedPosition.Value;
         }
 
         // Remember the placement we just applied, so that it is not saved again unless the user changes it.
@@ -393,6 +395,12 @@ public abstract class BaseWindow : Window
     private WindowPlacement? lastSavedPlacement;
 
     private bool IsPlaced { get; set; }
+
+    /// <summary>
+    /// The position the window was last placed at, or null from closing until it is placed again. On X11, Position only
+    /// returns a new value once the window manager has applied it.
+    /// </summary>
+    protected PixelPoint? PlacedPosition { get; set; }
 
     private record WindowPlacement(double Width, double Height, int X, int Y);
 
