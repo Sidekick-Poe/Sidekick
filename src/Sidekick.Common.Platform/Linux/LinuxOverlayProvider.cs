@@ -1,0 +1,49 @@
+using System.Runtime.Versioning;
+using Sidekick.Common.Platform.Linux.Wayland;
+using Sidekick.Common.Platform.Linux.X11;
+
+namespace Sidekick.Common.Platform.Linux;
+
+/// <summary>
+/// The overlay opens without focus, and KDE keeps a focused fullscreen game above it unless the overlay is one of the
+/// game's dialogs. A game in Proton's Wayland mode has no X11 window to be a dialog of, so the overlay becomes an
+/// on-screen display instead.
+/// </summary>
+[SupportedOSPlatform(PlatformNames.Linux)]
+public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider processProvider) : IOverlayProvider
+{
+    /// <inheritdoc/>
+    public bool IsGameAboveWindows => processProvider.IsWaylandGameInFocus;
+
+    /// <inheritdoc/>
+    public bool StackAboveGame(nint handle, string? handleDescriptor)
+    {
+        var window = GetX11Window(handle, handleDescriptor);
+        if (window == 0)
+        {
+            return false;
+        }
+
+        x11.SetTransientFor(window, processProvider.GameWindow);
+
+        var isOnScreenDisplay = processProvider.IsWaylandGameInFocus;
+        x11.SetOnScreenDisplay(window, isOnScreenDisplay);
+        return isOnScreenDisplay;
+    }
+
+    /// <inheritdoc/>
+    public void StackNormally(nint handle, string? handleDescriptor)
+    {
+        var window = GetX11Window(handle, handleDescriptor);
+        if (window != 0)
+        {
+            x11.SetOnScreenDisplay(window, false);
+        }
+    }
+
+    /// <inheritdoc/>
+    /// <remarks>On Wayland, the global hook has no mouse position and reports clicks at 0, 0.</remarks>
+    public bool IsMousePositionKnown(int x, int y) => !(WaylandSession.IsActive && x == 0 && y == 0);
+
+    private static nint GetX11Window(nint handle, string? handleDescriptor) => handleDescriptor == "XID" ? handle : 0;
+}
