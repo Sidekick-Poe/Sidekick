@@ -82,6 +82,7 @@ public static class PlatformOrchestrator
 
         RegisterBrowserProvider(services);
         RegisterFolderProvider(services);
+        RegisterOverlayProvider(services);
 
         RegisterLinuxDependencies(services);
 
@@ -149,6 +150,18 @@ public static class PlatformOrchestrator
         else if (OperatingSystem.IsLinux())
         {
             services.TryAddSingleton<IFolderProvider, LinuxFolderProvider>();
+        }
+    }
+
+    private static void RegisterOverlayProvider(IServiceCollection services)
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            services.TryAddSingleton<IOverlayProvider, Windows.WindowsOverlayProvider>();
+        }
+        else if (OperatingSystem.IsLinux())
+        {
+            services.TryAddSingleton<IOverlayProvider, LinuxOverlayProvider>();
         }
     }
 
