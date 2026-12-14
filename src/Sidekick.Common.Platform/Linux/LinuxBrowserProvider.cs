@@ -1,6 +1,5 @@
 using System.Runtime.Versioning;
 using Microsoft.Extensions.Logging;
-using Sidekick.Common.Browser;
 
 namespace Sidekick.Common.Platform.Linux;
 
@@ -8,17 +7,29 @@ namespace Sidekick.Common.Platform.Linux;
 /// Opens URLs through <see cref="XdgOpen"/>, so the browser doesn't inherit the AppImage's bundled libraries.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
-public class LinuxBrowserProvider(ILogger<BrowserProvider> logger) : BrowserProvider(logger)
+public class LinuxBrowserProvider(ILogger<LinuxBrowserProvider> logger) : IBrowserProvider
 {
     /// <inheritdoc />
-    protected override void Start(string url)
-    {
-        if (!XdgOpen.IsAvailable)
-        {
-            base.Start(url);
-            return;
-        }
+    public Uri SidekickWebsite => new("https://sidekick-poe.github.io/");
 
-        XdgOpen.Start(url);
+    /// <inheritdoc />
+    public Uri GitHubRepository => new("https://github.com/Sidekick-Poe/Sidekick");
+
+    /// <inheritdoc />
+    public Uri DiscordServer => new("https://discord.gg/R9HyCpV");
+
+    /// <inheritdoc />
+    public void OpenUri(Uri uri)
+    {
+        logger.LogInformation("[Browser] Opening: {uri}", uri.AbsoluteUri);
+
+        try
+        {
+            XdgOpen.Start(uri.AbsoluteUri);
+        }
+        catch (Exception ex)
+        {
+            logger.LogError(ex, "[Browser] Failed to open URL: {uri}", uri.AbsoluteUri);
+        }
     }
 }

@@ -11,7 +11,6 @@ using Sidekick.Avalonia.Controls;
 using Sidekick.Avalonia.Localization;
 using Sidekick.Avalonia.Services;
 using Sidekick.Common;
-using Sidekick.Common.Browser;
 using Sidekick.Common.Dialogs;
 using Sidekick.Common.Platform;
 using Sidekick.Common.Platform.Linux;

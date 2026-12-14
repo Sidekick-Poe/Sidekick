@@ -6,7 +6,7 @@ This file documents the architectural decisions and coding conventions for the S
 
 The solution is organized into three layers:
 
-- **`Sidekick.Common`** — Shared abstractions and interfaces only. No implementations. Contains interfaces (`IProcessProvider`, `IClipboardProvider`, etc.), base types, extension methods on `IServiceCollection`, and cross-cutting concerns (cache, browser, folder providers).
+- **`Sidekick.Common`** — Shared abstractions and interfaces only. No implementations. Contains interfaces (`IProcessProvider`, `IClipboardProvider`, etc.), base types, extension methods on `IServiceCollection`, and cross-cutting concerns (cache). Interfaces of services that differ per platform (`IBrowserProvider`, `IFolderProvider`, etc.) live in its `Platform/` folder.
 - **`Sidekick.Common.*`** — Infrastructure implementations. Platform-specific code (Windows/Linux), settings, dialogs, database, and UI abstractions live here. Each project extends `Sidekick.Common` with concrete implementations.
 - **`Sidekick.Game.*`** — Domain logic. Item parsing, trade filters, price checking, and game-specific providers.
 - **`Sidekick.Apis.*`** — External API clients. Each API (PoeWiki, PoeNinja, PoePriceInfo, etc.) has its own project to keep dependencies isolated.
@@ -36,6 +36,8 @@ When a service behaves differently on each platform, define an interface and pro
 - **`IHotkeyBlocker`** — On Windows, `WindowsHotkeyBlocker` is a no-op (the global hook blocks hotkeys). On Linux, `LinuxHotkeyBlocker` uses `X11Connection` to grab keys while the game has focus.
 - Both implementations extend `IInitializableService` for async startup.
 - The orchestrator registers the correct implementation based on the platform.
+- When one platform needs a different implementation of an existing service, move the current implementation into the other platform's folder (e.g. `Windows/`), add the new one in its own folder, keep the interface in `Sidekick.Common/Platform/`, and register by platform in the orchestrator. Moving existing code is fine.
+- Don't inherit from another platform's implementation, don't add `protected virtual` hooks to override it, and don't use `services.Replace`. Each implementation stands alone and implements the interface.
 
 ### Platform Orchestration
 

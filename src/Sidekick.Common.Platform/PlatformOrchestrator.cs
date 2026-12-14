@@ -1,7 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
-using Sidekick.Common.Browser;
-using Sidekick.Common.Folder;
 using System.Runtime.Versioning;
 using Sidekick.Common.Platform.Clipboard;
 using Sidekick.Common.Platform.GameLogs;
@@ -82,8 +80,10 @@ public static class PlatformOrchestrator
         services.AddSidekickInitializableService<IInputProvider, InputProvider>();
         services.TryAddSingleton<IGameLogProvider, GameLogProvider>();
 
+        RegisterBrowserProvider(services);
+        RegisterFolderProvider(services);
+
         RegisterLinuxDependencies(services);
-        RegisterLinuxOpeners(services);
 
         return services;
     }
@@ -128,15 +128,28 @@ public static class PlatformOrchestrator
         }
     }
 
-    /// <summary>
-    /// Sidekick.Common registers the shared browser and folder providers first, so the Linux ones replace them.
-    /// </summary>
-    private static void RegisterLinuxOpeners(IServiceCollection services)
+    private static void RegisterBrowserProvider(IServiceCollection services)
     {
-        if (!OperatingSystem.IsLinux()) return;
+        if (OperatingSystem.IsWindows())
+        {
+            services.TryAddSingleton<IBrowserProvider, Windows.WindowsBrowserProvider>();
+        }
+        else if (OperatingSystem.IsLinux())
+        {
+            services.TryAddSingleton<IBrowserProvider, LinuxBrowserProvider>();
+        }
+    }
 
-        services.Replace(ServiceDescriptor.Singleton<IBrowserProvider, LinuxBrowserProvider>());
-        services.Replace(ServiceDescriptor.Singleton<IFolderProvider, LinuxFolderProvider>());
+    private static void RegisterFolderProvider(IServiceCollection services)
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            services.TryAddSingleton<IFolderProvider, Windows.WindowsFolderProvider>();
+        }
+        else if (OperatingSystem.IsLinux())
+        {
+            services.TryAddSingleton<IFolderProvider, LinuxFolderProvider>();
+        }
     }
 
     private static void RegisterLinuxDependencies(IServiceCollection services)

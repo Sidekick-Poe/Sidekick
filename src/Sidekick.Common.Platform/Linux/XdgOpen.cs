@@ -21,15 +21,21 @@ public static class XdgOpen
     private static readonly string[] AppImageOnlyVariables = ["APPIMAGE", "ARGV0", "OWD", "GDK_BACKEND", "GTK_THEME"];
 
     /// <summary>
-    /// Gets a value indicating whether xdg-open is installed. Without it, callers keep using .NET's shell execute.
-    /// </summary>
-    public static bool IsAvailable => PathHelper.IsAvailable("xdg-open");
-
-    /// <summary>
-    /// Opens the target with the default program. Outside an AppImage, only WAYLAND_DISPLAY is changed.
+    /// Opens the target with the default program, from the home folder and with the real WAYLAND_DISPLAY when it is known.
+    /// Without xdg-open, falls back to .NET's shell execute, which tries other openers too.
     /// </summary>
     public static void Start(string target)
     {
+        if (!PathHelper.IsAvailable("xdg-open"))
+        {
+            using var _ = Process.Start(new ProcessStartInfo
+            {
+                FileName = target,
+                UseShellExecute = true,
+            });
+            return;
+        }
+
         var startInfo = new ProcessStartInfo("xdg-open")
         {
             UseShellExecute = false,
@@ -38,8 +44,11 @@ public static class XdgOpen
         };
         startInfo.ArgumentList.Add(target);
 
-        // Avalonia replaces WAYLAND_DISPLAY with a fake value, see WaylandSession.
-        startInfo.Environment["WAYLAND_DISPLAY"] = WaylandSession.Display;
+        // Avalonia replaces WAYLAND_DISPLAY with a fake value, see WaylandSession. The web host never reads the real one.
+        if (WaylandSession.Display != null)
+        {
+            startInfo.Environment["WAYLAND_DISPLAY"] = WaylandSession.Display;
+        }
 
         var appDir = Environment.GetEnvironmentVariable("APPDIR");
         if (!string.IsNullOrEmpty(appDir))

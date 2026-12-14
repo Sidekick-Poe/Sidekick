@@ -1,6 +1,5 @@
 using System.Runtime.Versioning;
 using Microsoft.Extensions.Logging;
-using Sidekick.Common.Folder;
 
 namespace Sidekick.Common.Platform.Linux;
 
@@ -8,17 +7,24 @@ namespace Sidekick.Common.Platform.Linux;
 /// Opens folders through <see cref="XdgOpen"/>, so the file manager doesn't inherit the AppImage's bundled libraries.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
-public class LinuxFolderProvider(ILogger<FolderProvider> logger) : FolderProvider(logger)
+public class LinuxFolderProvider(ILogger<LinuxFolderProvider> logger) : IFolderProvider
 {
     /// <inheritdoc />
-    protected override void Start(string path)
+    public void OpenDataFolderPath()
     {
-        if (!XdgOpen.IsAvailable)
-        {
-            base.Start(path);
-            return;
-        }
+        OpenFolder(SidekickPaths.GetDataFilePath());
+    }
 
-        XdgOpen.Start(path);
+    /// <inheritdoc />
+    public void OpenFolder(string path)
+    {
+        try
+        {
+            XdgOpen.Start(path);
+        }
+        catch (Exception e)
+        {
+            logger.LogError(e, "[Folder] Failed to open the folder {Path}.", path);
+        }
     }
 }
