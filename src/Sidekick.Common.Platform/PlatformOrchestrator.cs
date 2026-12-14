@@ -1,7 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using System.Runtime.Versioning;
-using SharpHook.Data;
 using SharpHook.Providers;
 using Sidekick.Common.Platform.Clipboard;
 using Sidekick.Common.Platform.GameLogs;
@@ -63,9 +62,9 @@ public static class PlatformOrchestrator
 
         WaylandSession.Initialize();
 
-        // SharpHook 8 uses libinput on Wayland, which needs read access to /dev/input. XRecord goes through XWayland like
-        // before SharpHook 8. Must run before anything loads the SharpHook backend, which locks the mode.
-        UioHookProvider.Instance.SetLinuxMode(LinuxMode.XRecord);
+        // Must run before anything loads the SharpHook backend, which locks the mode.
+        var hookMode = LinuxHookMode.FromEnvironment(Environment.GetEnvironmentVariable(LinuxHookMode.EnvironmentVariable));
+        UioHookProvider.Instance.SetLinuxMode(hookMode);
     }
 
     /// <summary>
