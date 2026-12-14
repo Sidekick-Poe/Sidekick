@@ -7,27 +7,6 @@ namespace Sidekick.Common;
 /// </summary>
 public class SidekickConfiguration
 {
-    private bool isXselPackageMissing;
-
-    /// <summary>
-    /// Occurs when a relevant flag or state within the application configuration changes.
-    /// </summary>
-    public event Action? FlagChanged;
-
-    /// <summary>
-    /// Gets or sets a value indicating whether the xsel package is missing.
-    /// Linux only.
-    /// </summary>
-    public bool IsXselPackageMissing
-    {
-        get => isXselPackageMissing;
-        set
-        {
-            isXselPackageMissing = value;
-            FlagChanged?.Invoke();
-        }
-    }
-
     /// <summary>
     ///     Gets or sets a list of initializable services.
     /// </summary>
