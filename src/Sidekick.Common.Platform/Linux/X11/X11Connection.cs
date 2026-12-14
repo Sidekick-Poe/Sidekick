@@ -11,7 +11,7 @@ public readonly record struct X11Key(nint KeySymbol, uint Modifiers);
 
 /// <summary>
 /// Sidekick's own connection to the X11 display (XWayland on Wayland sessions), with a thread for its events. It
-/// follows the active window, reads window properties and grabs keys. It knows nothing about the game or hotkeys:
+/// follows the active window, reads window properties and the held modifiers, and grabs keys. It knows nothing about the game or hotkeys:
 /// <see cref="LinuxProcessProvider"/> and <see cref="LinuxHotkeyBlocker"/> decide what to do with it.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
@@ -383,6 +383,27 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
             var keycode = Xlib.XKeysymToKeycode(display, key.KeySymbol);
             return keycode != 0 && grabbedKeys.ContainsKey((keycode, key.Modifiers));
         }
+    }
+
+    /// <summary>
+    /// Gets the modifiers (Shift, Ctrl, Alt, Meta) held right now, as X11 modifier masks. XQueryPointer returns the core
+    /// modifier state without needing XKB. Without a display it returns 0, so nothing is left out of simulated keys.
+    /// </summary>
+    public uint GetHeldModifiers()
+    {
+        uint mask;
+        lock (sync)
+        {
+            if (display == 0)
+            {
+                return 0;
+            }
+
+            Xlib.XQueryPointer(display, root, out _, out _, out _, out _, out _, out _, out mask);
+        }
+
+        Wake();
+        return mask & KeyModifiers;
     }
 
     /// <summary>

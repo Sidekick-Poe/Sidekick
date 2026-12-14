@@ -666,7 +666,7 @@ public class InputProvider
 
         try
         {
-            foreach (var stroke in keyStrokes)
+            foreach (var stroke in hotkeyBlocker.RemoveHeldModifiers(keyStrokes))
             {
                 logger.LogDebug("[Keyboard] Sending " + stroke);
 

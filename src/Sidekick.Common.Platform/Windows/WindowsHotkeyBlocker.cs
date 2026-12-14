@@ -19,4 +19,7 @@ public class WindowsHotkeyBlocker : IHotkeyBlocker
     public void Resume()
     {
     }
+
+    /// <inheritdoc/>
+    public IReadOnlyCollection<string> RemoveHeldModifiers(IReadOnlyCollection<string> keyStrokes) => keyStrokes;
 }

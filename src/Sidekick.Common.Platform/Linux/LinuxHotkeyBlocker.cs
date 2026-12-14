@@ -13,7 +13,8 @@ namespace Sidekick.Common.Platform.Linux;
 /// <summary>
 /// Keeps Sidekick's hotkeys from reaching the game on Linux, where the global hook can only watch keys. While the game
 /// has focus, the hotkeys (and Ctrl+scroll when stash scrolling is on) are grabbed through X11. A grabbed key that no
-/// handler uses at that moment, like Esc with no overlay open, still goes to the game.
+/// handler uses at that moment, like Esc with no overlay open, still goes to the game. The modifiers the user still holds
+/// are left out of simulated keys, see <see cref="RemoveHeldModifiers"/>.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 public class LinuxHotkeyBlocker(
@@ -193,6 +194,17 @@ public class LinuxHotkeyBlocker(
             Interlocked.Decrement(ref suspendCount);
             ApplyGrabs();
         });
+    }
+
+    /// <summary>
+    /// With XTest, a simulated modifier release also releases the modifier the user holds, so after a simulated Ctrl+C
+    /// the hotkey pressed again with Ctrl still held, like Ctrl+D on the next item, arrives without Ctrl.
+    /// </summary>
+    public IReadOnlyCollection<string> RemoveHeldModifiers(IReadOnlyCollection<string> keyStrokes)
+    {
+        var held = x11.GetHeldModifiers();
+        var heldModifiers = ModifierMap.Where(modifier => (held & modifier.Mask) != 0).Select(modifier => modifier.Name.TrimEnd('+')).ToList();
+        return HeldModifiers.Remove(keyStrokes, heldModifiers);
     }
 
     private void ApplyGrabs()
