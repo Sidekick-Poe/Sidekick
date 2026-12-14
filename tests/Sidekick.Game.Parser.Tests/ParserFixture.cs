@@ -2,6 +2,7 @@ using Bunit;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
+using Moq;
 using Sidekick.Apis.Common;
 using Sidekick.Game.Parser.Tests.Mocks;
 using Sidekick.Apis.Poe.Trade;
@@ -10,6 +11,7 @@ using Sidekick.Apis.PoeWiki;
 using Sidekick.Common;
 using Sidekick.Common.Database;
 using Sidekick.Common.Initialization;
+using Sidekick.Common.Platform;
 using Sidekick.Common.Settings;
 using Sidekick.Game.Parser.Filters.AutoSelect;
 using Sidekick.Game.Parser.Items;
@@ -59,6 +61,9 @@ public abstract class ParserFixture : IAsyncLifetime
 
         // Override the Trade API client in tests to always use local fallback data files
         TestContext.Services.AddSingleton<ISettingsService, TestSettingsService>();
+
+        // The browser provider is registered per OS by the platform layer, which the parser tests don't load.
+        TestContext.Services.AddSingleton(new Mock<IBrowserProvider>().Object);
 
         RegisterServices(TestContext.Services);
 

@@ -1,4 +1,4 @@
-namespace Sidekick.Common.Folder;
+namespace Sidekick.Common.Platform;
 
 public interface IFolderProvider
 {

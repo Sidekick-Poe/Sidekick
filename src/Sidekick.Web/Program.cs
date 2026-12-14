@@ -1,6 +1,5 @@
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Sidekick.Common;
-using Sidekick.Common.Browser;
 using Sidekick.Common.Platform;
 using Sidekick.Common.Ui.Views;
 using Sidekick.Web;

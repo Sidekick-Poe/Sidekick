@@ -1,10 +1,8 @@
 using System.Reflection;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
-using Sidekick.Common.Browser;
 using Sidekick.Common.Cache;
 using Sidekick.Common.Debugging;
-using Sidekick.Common.Folder;
 using Sidekick.Common.Initialization;
 using Sidekick.Common.Platform.Input;
 
@@ -20,10 +18,8 @@ public static class ServiceCollectionExtensions
     {
         _applicationType = applicationType;
 
-        services.TryAddSingleton<IBrowserProvider, BrowserProvider>();
         services.TryAddSingleton<ICacheProvider, CacheProvider>();
         services.TryAddSingleton<IScopedCacheProvider, ScopedCacheProvider>();
-        services.TryAddSingleton<IFolderProvider, FolderProvider>();
         services.TryAddSingleton<DebugService>();
 
         services.Configure<SidekickConfiguration>(configuration =>

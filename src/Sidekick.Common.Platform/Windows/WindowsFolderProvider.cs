@@ -1,15 +1,22 @@
 using System.Diagnostics;
+using System.Runtime.Versioning;
 using Microsoft.Extensions.Logging;
 
-namespace Sidekick.Common.Folder;
+namespace Sidekick.Common.Platform.Windows;
 
-public class FolderProvider(ILogger<FolderProvider> logger) : IFolderProvider
+/// <summary>
+/// Opens folders with Windows' shell, which starts File Explorer.
+/// </summary>
+[SupportedOSPlatform(PlatformNames.Windows)]
+public class WindowsFolderProvider(ILogger<WindowsFolderProvider> logger) : IFolderProvider
 {
+    /// <inheritdoc />
     public void OpenDataFolderPath()
     {
         OpenFolder(SidekickPaths.GetDataFilePath());
     }
 
+    /// <inheritdoc />
     public void OpenFolder(string path)
     {
         try

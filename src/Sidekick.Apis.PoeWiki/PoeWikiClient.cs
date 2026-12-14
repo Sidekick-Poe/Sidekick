@@ -5,8 +5,8 @@ using Microsoft.Extensions.Logging;
 using Sidekick.Apis.PoeWiki.Api;
 using Sidekick.Apis.PoeWiki.Extensions;
 using Sidekick.Apis.PoeWiki.Models;
-using Sidekick.Common.Browser;
 using Sidekick.Common.Cache;
+using Sidekick.Common.Platform;
 using Sidekick.Game;
 using Sidekick.Game.Parser.Items;
 

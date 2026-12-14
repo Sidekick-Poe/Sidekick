@@ -80,6 +80,9 @@ public static class PlatformOrchestrator
         services.AddSidekickInitializableService<IInputProvider, InputProvider>();
         services.TryAddSingleton<IGameLogProvider, GameLogProvider>();
 
+        RegisterBrowserProvider(services);
+        RegisterFolderProvider(services);
+
         RegisterLinuxDependencies(services);
 
         return services;
@@ -122,6 +125,30 @@ public static class PlatformOrchestrator
         else if (OperatingSystem.IsWindows())
         {
             services.AddSidekickInitializableService<IHotkeyBlocker, Windows.WindowsHotkeyBlocker>();
+        }
+    }
+
+    private static void RegisterBrowserProvider(IServiceCollection services)
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            services.TryAddSingleton<IBrowserProvider, Windows.WindowsBrowserProvider>();
+        }
+        else if (OperatingSystem.IsLinux())
+        {
+            services.TryAddSingleton<IBrowserProvider, LinuxBrowserProvider>();
+        }
+    }
+
+    private static void RegisterFolderProvider(IServiceCollection services)
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            services.TryAddSingleton<IFolderProvider, Windows.WindowsFolderProvider>();
+        }
+        else if (OperatingSystem.IsLinux())
+        {
+            services.TryAddSingleton<IFolderProvider, LinuxFolderProvider>();
         }
     }
 
