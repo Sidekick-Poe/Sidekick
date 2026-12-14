@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Avalonia.Controls;
 using Sidekick.Avalonia.Controls;
 using Sidekick.Common.Platform;
 using Sidekick.Common.Settings;
@@ -24,6 +25,7 @@ public partial class OverlayWindow : BaseWindow
         InitializeComponent();
         Deactivated += OverlayWindow_Deactivated;
         Activated += OverlayWindow_Activated;
+        PositionChanged += OverlayWindow_PositionChanged;
 
         inputProvider = ServiceProvider.GetRequiredService<IInputProvider>();
         inputProvider.OnMouseDown += InputProvider_OnMouseDown;
@@ -51,6 +53,7 @@ public partial class OverlayWindow : BaseWindow
                 Hide();
                 ShowAboveGame();
                 Position = position;
+                PlacedPosition = position;
             }
 
             if (IsVisible)
@@ -83,6 +86,20 @@ public partial class OverlayWindow : BaseWindow
         {
             overlayProvider.StackNormally(handle.Handle, handle.HandleDescriptor);
         }
+    }
+
+    /// <summary>
+    /// While the window manager keeps the overlay above the game, it places the overlay itself when it is shown and
+    /// whenever its size changes, and the user can't move it, so the overlay is moved back to where it was placed.
+    /// </summary>
+    private void OverlayWindow_PositionChanged(object? sender, PixelPointEventArgs e)
+    {
+        if (!isPinnedAboveGame || PlacedPosition is not { } position || Position == position)
+        {
+            return;
+        }
+
+        Position = position;
     }
 
     /// <summary>
