@@ -23,11 +23,6 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
     private volatile bool isWaylandGameActive;
 
     /// <summary>
-    /// Raised when the game gains or loses focus, on the X11 connection's or the session bus thread.
-    /// </summary>
-    public event Action? GameFocusChanged;
-
-    /// <summary>
     /// Gets the game's X11 window while it has focus, or 0. A game in Proton's Wayland mode has no X11 window.
     /// </summary>
     public nint GameWindow { get; private set; }
@@ -119,8 +114,6 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
 
             logger.LogDebug("[ProcessProvider] Path of Exile focused: {Focused}.", isGameActive);
         }
-
-        GameFocusChanged?.Invoke();
     }
 
     private bool IsGameWindow(nint window)

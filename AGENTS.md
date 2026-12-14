@@ -24,17 +24,16 @@ The platform layer (`Sidekick.Common.Platform`) provides OS-specific implementat
 
 ### Platform Isolation
 
-- **Windows-only code** lives in `Sidekick.Common.Platform/Windows/`. This includes P/Invoke wrappers (`DllImport/`) and Windows-specific implementations (`Processes/ProcessProvider.cs`, `WindowsHotkeyBlocker.cs`, `WindowsOverlayProvider.cs`).
-- **Linux-only code** lives in `Sidekick.Common.Platform/Linux/`. This includes `WaylandSession`, `WaylandClipboard`, `ProcessProvider`, `LinuxHotkeyBlocker`, `LinuxOverlayProvider`, `LinuxDependencyChecker`, and the `X11/` subfolder.
-- **X11 wrapper isolation** — All X11 interactions are encapsulated in `Linux/X11/`: `X11Connection.cs` (display connection, key grabs, window tracking, held modifiers), `Xlib.cs` (P/Invoke wrappers for libX11), and `Libc.cs` (P/Invoke wrappers for libc functions like poll, pipe, setenv). The X11 layer is pure — it knows nothing about Sidekick's hotkey format or the game. Sidekick-specific services (`LinuxHotkeyBlocker`, `LinuxOverlayProvider`, `ProcessProvider`) depend on `X11Connection`, not on raw X11 calls. Hotkey text to X11 key symbol mapping lives inside `LinuxHotkeyBlocker`, not in the X11 layer.
+- **Windows-only code** lives in `Sidekick.Common.Platform/Windows/`. This includes P/Invoke wrappers (`DllImport/`) and Windows-specific implementations (`Processes/WindowsProcessProvider.cs`, `WindowsHotkeyBlocker.cs`, `WindowsOverlayProvider.cs`).
+- **Linux-only code** lives in `Sidekick.Common.Platform/Linux/`. This includes `LinuxProcessProvider`, `LinuxHotkeyBlocker`, `LinuxOverlayProvider`, `LinuxDependencyChecker`, and the `X11/` and `Wayland/` (`WaylandSession`, `WaylandClipboard`) subfolders.
+- **X11 wrapper isolation** — All X11 interactions are encapsulated in `Linux/X11/`: `X11Connection.cs` (display connection, window tracking, held modifiers), `Xlib.cs` (P/Invoke wrappers for libX11), and `Libc.cs` (P/Invoke wrappers for libc functions like poll, pipe, setenv). The X11 layer is pure — it knows nothing about Sidekick's hotkey format or the game. Sidekick-specific services (`LinuxHotkeyBlocker`, `LinuxOverlayProvider`, `LinuxProcessProvider`) depend on `X11Connection`, not on raw X11 calls. Hotkey modifier names to X11 modifier mask mapping lives inside `LinuxHotkeyBlocker`, not in the X11 layer.
 - **Cross-platform code** lives at the root of the platform layer or in feature-specific folders (`Clipboard/`, `Input/`, `GameLogs/`, `Interprocess/`).
 - **Never scatter platform-specific code** across the shared abstractions project (`Sidekick.Common`). If a type is Linux-only or Windows-only, it belongs in `Sidekick.Common.Platform`.
 
 ### Platform-Specific Service Pattern
 
 When a service behaves differently on each platform, define an interface and provide platform-specific implementations:
-- **`IHotkeyBlocker`** — On Windows, `WindowsHotkeyBlocker` is a no-op (the global hook blocks hotkeys). On Linux, `LinuxHotkeyBlocker` uses `X11Connection` to grab keys while the game has focus, and leaves the modifiers the user still holds out of simulated keys.
-- Both implementations extend `IInitializableService` for async startup.
+- **`IHotkeyBlocker`** — On Windows, `WindowsHotkeyBlocker` is a no-op (the global hook blocks hotkeys). On Linux, nothing blocks the hotkeys (the hook can only watch keys); `LinuxHotkeyBlocker` leaves the modifiers the user still holds out of simulated keys. It needs no startup, so it isn't an `IInitializableService`.
 - **`IOverlayProvider`** — Keeps the overlay above the game. On Windows, `WindowsOverlayProvider` is a no-op (the overlay's Topmost does it). On Linux, `LinuxOverlayProvider` uses `X11Connection` to mark the overlay as one of the game's dialogs, or as a KDE on-screen display when the game is a native Wayland window. It needs no startup, so it isn't an `IInitializableService`.
 - The orchestrator registers the correct implementation based on the platform.
 - When one platform needs a different implementation of an existing service, move the current implementation into the other platform's folder (e.g. `Windows/`), add the new one in its own folder, keep the interface in `Sidekick.Common/Platform/`, and register by platform in the orchestrator. Moving existing code is fine.
@@ -46,7 +45,7 @@ All platform detection, initialization, and service selection is centralized in 
 
 - **`PlatformOrchestrator.Initialize()`** — Call this once at the start of `Program.Main`, before building the app. It performs all platform-specific startup (e.g., setting environment variables for native libraries on Linux, initializing the Wayland session, selecting SharpHook's Linux backend, which has to happen before any SharpHook call). It's a no-op on non-Linux platforms.
 - **`PlatformOrchestrator.AddSidekickCommonPlatform()`** — Registers all platform-specific services in DI. There is no separate `StartupExtensions.cs` in the platform layer.
-- Use `PlatformOrchestrator.IsWindows`, `PlatformOrchestrator.IsLinux`, or `PlatformOrchestrator.IsKdeWayland` for platform checks.
+- Use `PlatformOrchestrator.IsWindows` or `PlatformOrchestrator.IsLinux` for platform checks.
 - Avoid inline `OperatingSystem.IsLinux()` checks in registration code — delegate to the orchestrator.
 
 ### Platform Attribute Marking
@@ -59,8 +58,8 @@ Mark platform-specific types with `[SupportedOSPlatform]` so the build catches u
 ### X11 vs Wayland Boundary
 
 The clipboard layer abstracts X11 and Wayland behind `ISystemClipboard`:
-- `TextCopyClipboard` is cross-platform (Windows + X11 via xsel).
-- `WaylandClipboard` is Linux-only and isolated in `Linux/`.
+- `TextCopyClipboard` is the default (Windows, and Linux via xsel), unless `WaylandClipboard` applies.
+- `WaylandClipboard` is Linux-only (`Linux/Wayland/`), used only on KDE Wayland when wl-clipboard is installed.
 - `ClipboardProvider` orchestrates clipboard operations without knowing about X11 or Wayland details.
 
 ## Coding Style
@@ -117,9 +116,8 @@ The clipboard layer abstracts X11 and Wayland behind `ISystemClipboard`:
 ### Initializable Services
 
 Services that implement `IInitializableService` are initialized during startup in a defined order. Key examples:
-- **`IProcessProvider`** — Must initialize before `IInputProvider` and `IHotkeyBlocker` because they depend on focus state.
+- **`IProcessProvider`** — Must initialize before `IInputProvider`, which reads the focus state on each key.
 - **`IInputProvider`** — Sets up global keyboard/mouse hooks via SharpHook.
-- **`IHotkeyBlocker`** — On Linux, grabs hotkeys through X11 after the game gains focus; on Windows, does nothing.
 - **`KeybindHandler`** — Abstract base class for keybind handlers; implements `IInputHandler` (which extends `IInitializableService`) and reads keybinds from settings.
 
 ### Keybind Handler Pattern
