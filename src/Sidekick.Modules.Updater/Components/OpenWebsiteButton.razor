@@ -1,3 +1,4 @@
+@using Sidekick.Common
 @using Sidekick.Common.Platform
 @using Sidekick.Common.Ui.Localization
 
@@ -10,7 +11,7 @@
 
     public void OpenWebsite()
     {
-        BrowserProvider.OpenUri(BrowserProvider.SidekickWebsite);
+        BrowserProvider.OpenUri(SidekickUrls.SidekickWebsite);
     }
 
 }

@@ -182,7 +182,7 @@ public partial class App : Application
             Command = new SimpleCommand(() =>
             {
                 var browserProvider = RequiredServerAppHost.Application.Services.GetRequiredService<IBrowserProvider>();
-                browserProvider.OpenUri(browserProvider.SidekickWebsite);
+                browserProvider.OpenUri(SidekickUrls.SidekickWebsite);
             }),
         };
 

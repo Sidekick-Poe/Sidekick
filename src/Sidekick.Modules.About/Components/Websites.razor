@@ -1,4 +1,5 @@
 @using Microsoft.Extensions.Localization
+@using Sidekick.Common
 @using Sidekick.Common.Platform
 @using Sidekick.Common.Ui.Forms
 @using Sidekick.Common.Ui.Buttons
@@ -8,14 +9,14 @@
 <FormFieldset Legend="@Resources.Websites" Class="flex flex-col justify-start">
     <div class="flex items-center gap-3">
         <TextBase>@Resources.Official_Website</TextBase>
-        <ButtonLink OnClick="@(() => BrowserProvider.OpenUri(BrowserProvider.SidekickWebsite))"
-                    Class="text-sm text-neutral-400">@BrowserProvider.SidekickWebsite</ButtonLink>
+        <ButtonLink OnClick="@(() => BrowserProvider.OpenUri(SidekickUrls.SidekickWebsite))"
+                    Class="text-sm text-neutral-400">@SidekickUrls.SidekickWebsite</ButtonLink>
     </div>
 
     <div class="flex items-center gap-3">
         <TextBase>@Resources.GitHub_Repository</TextBase>
-        <ButtonLink OnClick="@(() => BrowserProvider.OpenUri(BrowserProvider.GitHubRepository))"
-                    Class="text-sm text-neutral-400">@BrowserProvider.GitHubRepository</ButtonLink>
+        <ButtonLink OnClick="@(() => BrowserProvider.OpenUri(SidekickUrls.GitHubRepository))"
+                    Class="text-sm text-neutral-400">@SidekickUrls.GitHubRepository</ButtonLink>
     </div>
 </FormFieldset>
 

@@ -1,4 +1,5 @@
 @using Microsoft.Extensions.Localization
+@using Sidekick.Common
 @using Sidekick.Common.Platform
 @using Sidekick.Common.Ui.Forms
 @using Sidekick.Common.Ui.Buttons
@@ -8,8 +9,8 @@
 <FormFieldset Legend="@Resources.Community" Class="flex flex-col justify-start">
     <div class="flex items-center gap-3">
         <TextBase>@Resources.Discord_Server</TextBase>
-        <ButtonLink OnClick="@(() => BrowserProvider.OpenUri(BrowserProvider.DiscordServer))"
-                    Class="text-sm text-neutral-400">@BrowserProvider.DiscordServer</ButtonLink>
+        <ButtonLink OnClick="@(() => BrowserProvider.OpenUri(SidekickUrls.DiscordServer))"
+                    Class="text-sm text-neutral-400">@SidekickUrls.DiscordServer</ButtonLink>
     </div>
 </FormFieldset>
 
