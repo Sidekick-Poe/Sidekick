@@ -44,7 +44,7 @@ When a service behaves differently on each platform, define an interface and pro
 
 All platform detection, initialization, and service selection is centralized in `PlatformOrchestrator`:
 
-- **`PlatformOrchestrator.Initialize()`** — Call this once at the start of `Program.Main`, before building the app. It performs all platform-specific startup (e.g., setting environment variables for native libraries on Linux, initializing the Wayland session). It's a no-op on non-Linux platforms.
+- **`PlatformOrchestrator.Initialize()`** — Call this once at the start of `Program.Main`, before building the app. It performs all platform-specific startup (e.g., setting environment variables for native libraries on Linux, initializing the Wayland session, selecting SharpHook's Linux backend, which has to happen before any SharpHook call). It's a no-op on non-Linux platforms.
 - **`PlatformOrchestrator.AddSidekickCommonPlatform()`** — Registers all platform-specific services in DI. There is no separate `StartupExtensions.cs` in the platform layer.
 - Use `PlatformOrchestrator.IsWindows`, `PlatformOrchestrator.IsLinux`, or `PlatformOrchestrator.IsKdeWayland` for platform checks.
 - Avoid inline `OperatingSystem.IsLinux()` checks in registration code — delegate to the orchestrator.
