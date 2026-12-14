@@ -19,7 +19,7 @@ public class AvaloniaViewLocator(
 
     /// <summary>
     /// Window visibility, kept up to date on the UI thread, so <see cref="IsOpened"/> answers from any thread without
-    /// waiting on the UI thread. Hotkey checks run from the keyboard hook and, on Linux, while the keyboard is frozen.
+    /// waiting on the UI thread. Hotkey checks run from the keyboard hook.
     /// </summary>
     private volatile bool isStandardVisible;
 

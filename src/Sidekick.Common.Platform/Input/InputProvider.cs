@@ -661,9 +661,6 @@ public class InputProvider
             Hook.KeyPressed -= OnKeyPressed;
         }
 
-        // On Linux, the hotkeys are grabbed while the game has focus, which would also catch these simulated keys.
-        var suspended = hotkeyBlocker.Suspend(keyStrokes);
-
         try
         {
             foreach (var stroke in hotkeyBlocker.RemoveHeldModifiers(keyStrokes))
@@ -700,11 +697,6 @@ public class InputProvider
         }
         finally
         {
-            if (suspended)
-            {
-                hotkeyBlocker.Resume();
-            }
-
             if (Hook != null)
             {
                 Hook.KeyPressed += OnKeyPressed;

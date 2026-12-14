@@ -70,7 +70,7 @@ public class PriceCheckItemKeybindHandler
         if (text == null)
         {
             // Copy failures on Linux usually come from the setup (like KDE's Remote Control permission), so the page explains them.
-            // While the Linux key grabs are turned off (see LinuxHotkeyBlocker), the game already received the key there.
+            // The global hook can't block the key on Linux, so the game already received it.
             if (OperatingSystem.IsLinux())
             {
                 viewLocator.Open(SidekickViewType.Overlay, "/item/copy-failed");

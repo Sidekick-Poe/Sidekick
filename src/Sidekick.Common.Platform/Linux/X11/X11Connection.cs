@@ -5,40 +5,18 @@ using Microsoft.Extensions.Logging;
 namespace Sidekick.Common.Platform.Linux.X11;
 
 /// <summary>
-/// A key to grab: an X11 key symbol and the modifiers held with it.
-/// </summary>
-public readonly record struct X11Key(nint KeySymbol, uint Modifiers);
-
-/// <summary>
 /// Sidekick's own connection to the X11 display (XWayland on Wayland sessions), with a thread for its events. It
-/// follows the active window, reads window properties and the held modifiers, and grabs keys. It knows nothing about the game or hotkeys:
-/// <see cref="LinuxProcessProvider"/> and <see cref="LinuxHotkeyBlocker"/> decide what to do with it.
+/// follows the active window, reads window properties and the held modifiers, and marks the overlay window. It knows
+/// nothing about the game or hotkeys: <see cref="LinuxProcessProvider"/>, <see cref="LinuxHotkeyBlocker"/> and
+/// <see cref="LinuxOverlayProvider"/> decide what to do with it.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
 {
     /// <summary>
-    /// X11 request codes, to tell grab failures apart from other errors.
-    /// </summary>
-    private const byte GrabButtonRequest = 28;
-    private const byte GrabKeyRequest = 33;
-
-    /// <summary>
     /// The predefined WM_NAME atom, the window title in Latin-1.
     /// </summary>
     private const nint WmNameAtom = 39;
-
-    /// <summary>
-    /// How long a grabbed key waits for the decision whether it is used. The keyboard is frozen meanwhile, and some
-    /// checks can be slow. Past this, the key goes on to the window that has focus.
-    /// </summary>
-    private static readonly TimeSpan GrabDecisionTimeout = TimeSpan.FromMilliseconds(50);
-
-    /// <summary>
-    /// Lock state, NumLock and their combination change the modifier state of a key press, so every grab is made once
-    /// for each of them.
-    /// </summary>
-    private static readonly uint[] IgnoredModifiers = [0, Xlib.LockMask, Xlib.Mod2Mask, Xlib.LockMask | Xlib.Mod2Mask];
 
     private const uint KeyModifiers = Xlib.ShiftMask | Xlib.ControlMask | Xlib.Mod1Mask | Xlib.Mod4Mask;
 
@@ -53,8 +31,6 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
     private static X11Connection? errorHandlerOwner;
 
     private readonly Lock sync = new();
-
-    private readonly Dictionary<(int Keycode, uint Modifiers), X11Key> grabbedKeys = [];
 
     private readonly int[] wakePipe = [-1, -1];
 
@@ -77,15 +53,10 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
     private volatile bool disposed;
 
     /// <summary>
-    /// Set when the event loop stopped on an error. Nothing would answer a grabbed key then, so nothing is grabbed again.
+    /// Set when the event loop stopped on an error. Nothing reads the wake pipe then, so <see cref="Wake"/> stops
+    /// writing to it.
     /// </summary>
     private volatile bool loopStopped;
-
-    private int grabErrors;
-
-    private Func<X11Key, bool>? isKeyUsed;
-
-    private Func<bool>? isScrollUsed;
 
     /// <summary>
     /// Raised on the connection's thread when another window gets focus, with its id, or 0 when no X11 window has
@@ -288,104 +259,6 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
     }
 
     /// <summary>
-    /// Grabs keys on the whole display, replacing the previous grabs. The X server then waits for
-    /// <paramref name="keyUsed"/> on each press: a used key is kept from the window that has focus, any other goes on to it.
-    /// </summary>
-    /// <param name="keys">The keys to grab.</param>
-    /// <param name="grabCtrlScroll">Whether to also grab Ctrl+scroll, decided by <paramref name="scrollUsed"/>.</param>
-    /// <param name="keyUsed">Whether a grabbed key press is used.</param>
-    /// <param name="scrollUsed">Whether a grabbed Ctrl+scroll is used.</param>
-    public void SetGrabs(IEnumerable<X11Key> keys, bool grabCtrlScroll, Func<X11Key, bool> keyUsed, Func<bool> scrollUsed)
-    {
-        lock (sync)
-        {
-            if (display == 0 || loopStopped || disposed)
-            {
-                return;
-            }
-
-            UngrabAll();
-            isKeyUsed = keyUsed;
-            isScrollUsed = scrollUsed;
-            grabErrors = 0;
-
-            foreach (var key in keys)
-            {
-                var keycode = Xlib.XKeysymToKeycode(display, key.KeySymbol);
-                if (keycode == 0)
-                {
-                    logger.LogDebug("[X11] The keyboard layout has no key for the key symbol {KeySymbol:x}.", key.KeySymbol);
-                    continue;
-                }
-
-                grabbedKeys[(keycode, key.Modifiers)] = key;
-                foreach (var ignored in IgnoredModifiers)
-                {
-                    Xlib.XGrabKey(display, keycode, key.Modifiers | ignored, root, false, Xlib.GrabModeAsync, Xlib.GrabModeSync);
-                }
-            }
-
-            if (grabCtrlScroll)
-            {
-                foreach (var button in new[] { Xlib.Button4, Xlib.Button5 })
-                {
-                    foreach (var ignored in IgnoredModifiers)
-                    {
-                        Xlib.XGrabButton(display, button, Xlib.ControlMask | ignored, root, false, Xlib.ButtonPressMask | Xlib.ButtonReleaseMask, Xlib.GrabModeSync, Xlib.GrabModeAsync, 0, 0);
-                    }
-                }
-            }
-
-            // Grab errors arrive asynchronously; XSync makes them reach the error handler now.
-            Xlib.XSync(display, false);
-            if (grabErrors > 0)
-            {
-                logger.LogWarning("[X11] {Count} grabs failed, another program already uses some of these key combinations.", grabErrors);
-            }
-
-            logger.LogDebug("[X11] Grabbed {Count} keys.", grabbedKeys.Count);
-        }
-
-        Wake();
-    }
-
-    /// <summary>
-    /// Releases every grab.
-    /// </summary>
-    public void ClearGrabs()
-    {
-        lock (sync)
-        {
-            if (display == 0)
-            {
-                return;
-            }
-
-            UngrabAll();
-            Xlib.XSync(display, false);
-        }
-
-        Wake();
-    }
-
-    /// <summary>
-    /// Gets a value indicating whether this key is grabbed.
-    /// </summary>
-    public bool IsGrabbed(X11Key key)
-    {
-        lock (sync)
-        {
-            if (display == 0)
-            {
-                return false;
-            }
-
-            var keycode = Xlib.XKeysymToKeycode(display, key.KeySymbol);
-            return keycode != 0 && grabbedKeys.ContainsKey((keycode, key.Modifiers));
-        }
-    }
-
-    /// <summary>
     /// Gets the modifiers (Shift, Ctrl, Alt, Meta) held right now, as X11 modifier masks. XQueryPointer returns the core
     /// modifier state without needing XKB. Without a display it returns 0, so nothing is left out of simulated keys.
     /// </summary>
@@ -404,26 +277,6 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
 
         Wake();
         return mask & KeyModifiers;
-    }
-
-    /// <summary>
-    /// Ends the keyboard grab that is active while the user still holds a grabbed key. Simulated keys would otherwise
-    /// go to Sidekick instead of the window that has focus.
-    /// </summary>
-    public void ReleaseActiveKeyboardGrab()
-    {
-        lock (sync)
-        {
-            if (display == 0)
-            {
-                return;
-            }
-
-            Xlib.XUngrabKeyboard(display, 0);
-            Xlib.XSync(display, false);
-        }
-
-        Wake();
     }
 
     private void Run()
@@ -481,14 +334,8 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
         }
         catch (Exception ex)
         {
-            // Without the loop, nobody answers the synchronous grabs, which would freeze the keyboard.
-            logger.LogError(ex, "[X11] The event loop stopped, releasing the grabs.");
-            lock (sync)
-            {
-                loopStopped = true;
-                UngrabAll();
-                Xlib.XSync(display, false);
-            }
+            logger.LogError(ex, "[X11] The event loop stopped, the active window is no longer followed.");
+            loopStopped = true;
         }
         finally
         {
@@ -516,14 +363,6 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
                 ActiveWindow = window;
                 return true;
 
-            case Xlib.KeyPress:
-                OnGrabbedKey(xEvent);
-                return false;
-
-            case Xlib.ButtonPress:
-                OnGrabbedScroll();
-                return false;
-
             default:
                 return false;
         }
@@ -539,52 +378,6 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
         {
             logger.LogError(ex, "[X11] A listener failed on an active window change.");
         }
-    }
-
-    /// <summary>
-    /// Answers a grabbed key press: kept from the focused window when it is used, given back otherwise.
-    /// </summary>
-    private void OnGrabbedKey(nint xEvent)
-    {
-        var keycode = Marshal.ReadInt32(xEvent, Xlib.EventOffsets.InputKeycodeOrButton);
-        var modifiers = (uint)Marshal.ReadInt32(xEvent, Xlib.EventOffsets.InputState) & KeyModifiers;
-        var check = isKeyUsed;
-
-        var used = check != null
-                   && grabbedKeys.TryGetValue((keycode, modifiers), out var key)
-                   && Decide(() => check(key), "a grabbed key");
-        Xlib.XAllowEvents(display, used ? Xlib.AsyncKeyboard : Xlib.ReplayKeyboard, 0);
-    }
-
-    private void OnGrabbedScroll()
-    {
-        var check = isScrollUsed;
-        var used = check != null && Decide(check, "Ctrl+scroll");
-        Xlib.XAllowEvents(display, used ? Xlib.AsyncPointer : Xlib.ReplayPointer, 0);
-    }
-
-    /// <summary>
-    /// Runs a check for a grabbed input within <see cref="GrabDecisionTimeout"/>, since the input stays frozen until
-    /// it answers. A check that fails or is too slow counts as unused, so the input goes on to the focused window.
-    /// </summary>
-    private bool Decide(Func<bool> check, string input)
-    {
-        try
-        {
-            var task = Task.Run(check);
-            if (task.Wait(GrabDecisionTimeout))
-            {
-                return task.Result;
-            }
-
-            logger.LogWarning("[X11] Checking {Input} took too long, it goes to the focused window.", input);
-        }
-        catch (Exception ex)
-        {
-            logger.LogWarning(ex, "[X11] Could not check {Input}.", input);
-        }
-
-        return false;
     }
 
     /// <summary>
@@ -633,13 +426,6 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
         }
     }
 
-    private void UngrabAll()
-    {
-        Xlib.XUngrabKey(display, Xlib.AnyKey, Xlib.AnyModifier, root);
-        Xlib.XUngrabButton(display, Xlib.AnyButton, Xlib.AnyModifier, root);
-        grabbedKeys.Clear();
-    }
-
     /// <summary>
     /// Wakes the event loop to read events that a call outside the loop pulled into Xlib's queue. Under the lock, so
     /// Dispose can't close the pipe in between.
@@ -656,8 +442,8 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
     }
 
     /// <summary>
-    /// Handles X11 errors on Sidekick's own connection (a grab taken by another program, a window closed while being
-    /// read) and passes every other error to the handler that was there before, Avalonia's.
+    /// Handles X11 errors on Sidekick's own connection (like a window closed while being read) and passes every other
+    /// error to the handler that was there before, Avalonia's.
     /// </summary>
     private void InstallErrorHandler()
     {
@@ -678,12 +464,6 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
             return previousErrorHandler?.Invoke(errorDisplay, errorEvent) ?? 0;
         }
 
-        var request = Marshal.ReadByte(errorEvent, Xlib.ErrorOffsets.RequestCode);
-        if (request is GrabKeyRequest or GrabButtonRequest)
-        {
-            owner.grabErrors++;
-        }
-
         return 0;
     }
 
@@ -701,17 +481,11 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
 
         lock (sync)
         {
-            if (display != 0)
+            // A thread that is still running may use the display, so it stays open until the process exits.
+            if (display != 0 && stopped)
             {
-                UngrabAll();
-                Xlib.XSync(display, false);
-
-                // A thread that is still running may use the display, so it stays open until the process exits.
-                if (stopped)
-                {
-                    Xlib.XCloseDisplay(display);
-                    display = 0;
-                }
+                Xlib.XCloseDisplay(display);
+                display = 0;
             }
 
             if (!stopped)

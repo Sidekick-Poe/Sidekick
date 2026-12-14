@@ -115,6 +115,7 @@ public static class PlatformOrchestrator
         }
         else if (OperatingSystem.IsLinux())
         {
+            services.TryAddSingleton<Linux.X11.X11Connection>();
             services.TryAddSingleton<KWinFocusWatcher>();
             services.AddSidekickInitializableService<IProcessProvider, LinuxProcessProvider>();
             services.TryAddSingleton<LinuxProcessProvider>(serviceProvider =>
@@ -126,12 +127,11 @@ public static class PlatformOrchestrator
     {
         if (OperatingSystem.IsLinux())
         {
-            services.TryAddSingleton<Linux.X11.X11Connection>();
-            services.AddSidekickInitializableService<IHotkeyBlocker, Linux.LinuxHotkeyBlocker>();
+            services.TryAddSingleton<IHotkeyBlocker, Linux.LinuxHotkeyBlocker>();
         }
         else if (OperatingSystem.IsWindows())
         {
-            services.AddSidekickInitializableService<IHotkeyBlocker, Windows.WindowsHotkeyBlocker>();
+            services.TryAddSingleton<IHotkeyBlocker, Windows.WindowsHotkeyBlocker>();
         }
     }
 
