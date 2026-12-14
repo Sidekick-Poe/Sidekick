@@ -26,14 +26,14 @@ The platform layer (`Sidekick.Common.Platform`) provides OS-specific implementat
 
 - **Windows-only code** lives in `Sidekick.Common.Platform/Windows/`. This includes P/Invoke wrappers (`DllImport/`) and Windows-specific implementations (`Processes/ProcessProvider.cs`, `WindowsHotkeyBlocker.cs`, `WindowsOverlayProvider.cs`).
 - **Linux-only code** lives in `Sidekick.Common.Platform/Linux/`. This includes `WaylandSession`, `WaylandClipboard`, `ProcessProvider`, `LinuxHotkeyBlocker`, `LinuxOverlayProvider`, `LinuxDependencyChecker`, and the `X11/` subfolder.
-- **X11 wrapper isolation** — All X11 interactions are encapsulated in `Linux/X11/`: `X11Connection.cs` (display connection, key grabs, window tracking), `Xlib.cs` (P/Invoke wrappers for libX11), and `Libc.cs` (P/Invoke wrappers for libc functions like poll, pipe, setenv). The X11 layer is pure — it knows nothing about Sidekick's hotkey format or the game. Sidekick-specific services (`LinuxHotkeyBlocker`, `LinuxOverlayProvider`, `ProcessProvider`) depend on `X11Connection`, not on raw X11 calls. Hotkey text to X11 key symbol mapping lives inside `LinuxHotkeyBlocker`, not in the X11 layer.
+- **X11 wrapper isolation** — All X11 interactions are encapsulated in `Linux/X11/`: `X11Connection.cs` (display connection, key grabs, window tracking, held modifiers), `Xlib.cs` (P/Invoke wrappers for libX11), and `Libc.cs` (P/Invoke wrappers for libc functions like poll, pipe, setenv). The X11 layer is pure — it knows nothing about Sidekick's hotkey format or the game. Sidekick-specific services (`LinuxHotkeyBlocker`, `LinuxOverlayProvider`, `ProcessProvider`) depend on `X11Connection`, not on raw X11 calls. Hotkey text to X11 key symbol mapping lives inside `LinuxHotkeyBlocker`, not in the X11 layer.
 - **Cross-platform code** lives at the root of the platform layer or in feature-specific folders (`Clipboard/`, `Input/`, `GameLogs/`, `Interprocess/`).
 - **Never scatter platform-specific code** across the shared abstractions project (`Sidekick.Common`). If a type is Linux-only or Windows-only, it belongs in `Sidekick.Common.Platform`.
 
 ### Platform-Specific Service Pattern
 
 When a service behaves differently on each platform, define an interface and provide platform-specific implementations:
-- **`IHotkeyBlocker`** — On Windows, `WindowsHotkeyBlocker` is a no-op (the global hook blocks hotkeys). On Linux, `LinuxHotkeyBlocker` uses `X11Connection` to grab keys while the game has focus.
+- **`IHotkeyBlocker`** — On Windows, `WindowsHotkeyBlocker` is a no-op (the global hook blocks hotkeys). On Linux, `LinuxHotkeyBlocker` uses `X11Connection` to grab keys while the game has focus, and leaves the modifiers the user still holds out of simulated keys.
 - Both implementations extend `IInitializableService` for async startup.
 - **`IOverlayProvider`** — Keeps the overlay above the game. On Windows, `WindowsOverlayProvider` is a no-op (the overlay's Topmost does it). On Linux, `LinuxOverlayProvider` uses `X11Connection` to mark the overlay as one of the game's dialogs, or as a KDE on-screen display when the game is a native Wayland window. It needs no startup, so it isn't an `IInitializableService`.
 - The orchestrator registers the correct implementation based on the platform.

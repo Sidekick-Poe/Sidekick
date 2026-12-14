@@ -4,7 +4,7 @@ using System.Runtime.Versioning;
 namespace Sidekick.Common.Platform.Linux.X11;
 
 /// <summary>
-/// P/Invoke wrappers for libX11 functions used to follow the active window and grab hotkeys. Window, Atom, KeySym and
+/// P/Invoke wrappers for libX11 functions used to follow the active window, read the held modifiers and grab hotkeys. Window, Atom, KeySym and
 /// Time are C longs in Xlib, so they are nint here (Sidekick only runs on 64-bit Linux).
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
@@ -114,6 +114,9 @@ internal static class Xlib
 
     [DllImport(LibX11)]
     public static extern int XUngrabKeyboard(nint display, nint time);
+
+    [DllImport(LibX11)]
+    public static extern bool XQueryPointer(nint display, nint window, out nint rootReturn, out nint childReturn, out int rootX, out int rootY, out int windowX, out int windowY, out uint mask);
 
     [DllImport(LibX11)]
     public static extern int XAllowEvents(nint display, int eventMode, nint time);
