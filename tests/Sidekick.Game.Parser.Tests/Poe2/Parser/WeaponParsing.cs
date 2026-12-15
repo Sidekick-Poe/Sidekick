@@ -56,7 +56,7 @@ Requirements:
 Level: 72
 Dex: 125 (augmented)
 --------
-Sockets: S S 
+Sockets: S S
 --------
 Item Level: 76
 --------
@@ -512,6 +512,56 @@ Adds 3(2-4) to 7(5-7) Fire Damage
         Assert.Equal(6, actual.Properties.PhysicalDamage?.Min);
         Assert.Equal(9, actual.Properties.PhysicalDamage?.Max);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Fire Damage", 3, 7);
+    }
+
+    [Fact]
+    public void EmpyreanContraption()
+    {
+        var actual = parser.ParseItem(
+        @"Item Class: Traps
+Rarity: Rare
+Empyrean Contraption
+Hook Trap
+--------
+Quality: +8% (augmented)
+Physical Damage: 82-134 (augmented)
+Lightning Damage: 6-118 (lightning)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.70
+--------
+Requires: Level 76, 87 Dex, 87 Int
+--------
+Sockets: S S
+--------
+Item Level: 82
+--------
+{ Implicit Modifier }
+Snares targets Hit
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Prefix Modifier ""Shocking"" (Tier: 4) — Damage, Elemental, Lightning, Attack }
+Adds 6(1-8) to 118(117-149) Lightning Damage
+{ Prefix Modifier ""Conqueror's"" (Tier: 3) — Damage, Physical, Attack }
+59(55-64)% increased Physical Damage
++126(124-149) to Accuracy Rating
+{ Prefix Modifier ""Burnished"" (Tier: 8) — Damage, Physical, Attack }
+Adds 8(5-8) to 11(9-14) Physical Damage
+{ Suffix Modifier ""of the Desperate"" (Tier: 1) — Mana, Physical, Attack }
+Leeches 8.21(8-8.9)% of Physical Damage as Mana
+{ Suffix Modifier ""of Siphoning"" (Tier: 3) — Mana }
+Gain 21(21-27) Mana per enemy killed
+{ Suffix Modifier ""of Pyrotechnics"" (Tier: 1) }
++5 to Level of all Trap Skills
+");
+
+        Assert.Equal(ItemClass.Trap, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
+        Assert.Equal("Empyrean Contraption", actual.Name);
+        Assert.Equal("Hook Trap", actual.TradeItem?.Type);
+        Assert.Equal(82, actual.Properties.ItemLevel);
+
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "# to Level of all Trap Skills", 5);
     }
 
     [Fact]
