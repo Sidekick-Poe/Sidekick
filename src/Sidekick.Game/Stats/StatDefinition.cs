@@ -1,4 +1,4 @@
-using System.Text.Json.Serialization;
+﻿using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
 
 namespace Sidekick.Game.Stats;
@@ -14,6 +14,9 @@ public class StatDefinition
     public double? Value { get; set; }
 
     public int Lines { get; set; }
+
+    [JsonPropertyName("recipe")]
+    public List<string>? AnnointRecipeIngredientIds { get; set; }
 
     public List<string>? TradeIds { get; set; }
 

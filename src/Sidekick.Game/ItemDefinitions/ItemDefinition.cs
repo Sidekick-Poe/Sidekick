@@ -21,36 +21,36 @@ public class ItemDefinition
     [JsonPropertyName("scout")]
     public List<int>? ScoutItemIds { get; set; }
 
-    public string? ExchangeId { get; set; }
+    public string? TradeStaticId { get; set; }
 
-    public string? Name { get; init; }
+    public required string Name { get; init; }
 
-    public string? Image { get; init; }
+    public string? Image { get; set; }
 
     public List<TradeItem>? TradeItems { get; init; }
 
     [JsonIgnore]
-    public Regex? NamePattern { get; init; }
+    public Regex? NamePattern { get; set; }
 
     [JsonPropertyName("namePattern")]
     public string? NamePatternValue
     {
         get { return NamePattern?.ToString(); }
-        init { NamePattern = value == null ? null : new Regex(value); }
+        set { NamePattern = value == null ? null : new Regex(value); }
     }
 
     [JsonIgnore]
-    public Regex? TypePattern { get; init; }
+    public Regex? TypePattern { get; set; }
 
     [JsonPropertyName("typePattern")]
     public string? TypePatternValue
     {
         get { return TypePattern?.ToString(); }
-        init { TypePattern = value == null ? null : new Regex(value); }
+        set { TypePattern = value == null ? null : new Regex(value); }
     }
 
     [JsonIgnore]
-    public bool IsUnique => UniqueIds?.Any() ?? false;
+    public bool IsUnique => (UniqueIds?.Any() ?? false) || (TradeItems?.Any(x=>x.IsUnique) ?? false);
 
     [JsonIgnore]
     public List<BaseItemDefinition> BaseItems { get; set; } = [];
@@ -80,6 +80,6 @@ public class ItemDefinition
     /// <inheritdoc />
     public override string ToString()
     {
-        return Name ?? string.Empty;
+        return Name;
     }
 }

@@ -1,18 +1,18 @@
-namespace Sidekick.Game.Ninja;
+﻿namespace Sidekick.Game.Ninja;
 
 public class NinjaExchangeItem
 {
-    public bool Active { get; set; }
+    public bool Active { get; init; }
 
     public required string DetailsId { get; init; }
 
     public required string Type { get; init; }
 
-    public string? Url { get; set; }
+    public string? Url { get; init; }
 
-    public string? Name { get; set; }
+    public string? Name { get; init; }
 
-    public string? TradeId { get; set; }
+    public string? TradeId { get; init; }
 
     public override string ToString()
     {

@@ -1,24 +1,24 @@
-namespace Sidekick.Game.Scout;
+﻿namespace Sidekick.Game.Scout;
 
 public class ScoutItem
 {
-    public required int ItemId { get; set; }
+    public required int ItemId { get; init; }
 
-    public string? CategoryApiId { get; set; }
+    public string? CategoryApiId { get; init; }
 
-    public string? Type { get; set; }
+    public string? Type { get; init; }
 
-    public string? Text { get; set; }
+    public string? Text { get; init; }
 
-    public string? Name { get; set; }
+    public string? Name { get; init; }
 
-    public string? ApiId { get; set; }
+    public string? ApiId { get; init; }
 
-    public string? BaseItemTypeId { get; set; }
+    public string? BaseItemTypeId { get; init; }
 
-    public string? IconUrl { get; set; }
+    public string? IconUrl { get; init; }
 
-    public bool IsCurrency { get; set; }
+    public bool IsCurrency { get; init; }
 
     public override string ToString() => Text ?? Name ?? Type ?? "";
 }
