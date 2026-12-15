@@ -7,7 +7,7 @@ namespace Sidekick.Common.Platform.Linux.Wayland;
 /// <summary>
 /// Follows the focused window on KDE through a small KWin script. Through XWayland, Sidekick only sees X11 windows, so
 /// it can't tell a game in Proton's Wayland mode from any other native Wayland window. The script calls Sidekick on the
-/// session bus each time the focus changes.
+/// session bus each time the focus changes, and first removes the shortcuts of <see cref="KdeShortcuts"/>.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMethodHandler, IDisposable
@@ -27,6 +27,10 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
 
     private const string ScriptTemplate = """
         function report(window) {
+            // Also runs when Sidekick crashed, so its hotkeys never stay blocked in other windows.
+            for (var i = 0; i < {shortcuts}; i++) {
+                callDBus("org.kde.kglobalaccel", "/kglobalaccel", "org.kde.KGlobalAccel", "unregister", "{component}", "{action}" + i);
+            }
             callDBus("{service}", "{path}", "{interface}", "{method}",
                 window ? String(window.resourceClass) : "",
                 window ? String(window.caption) : "",
@@ -87,6 +91,9 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
             {
                 await writer.WriteAsync(ScriptTemplate
                     .Replace("{service}", bus.UniqueName)
+                    .Replace("{shortcuts}", KdeShortcuts.MaxShortcuts.ToString())
+                    .Replace("{component}", KdeShortcuts.Component)
+                    .Replace("{action}", KdeShortcuts.ActionPrefix)
                     .Replace("{path}", ObjectPath)
                     .Replace("{interface}", InterfaceName)
                     .Replace("{method}", MethodName));

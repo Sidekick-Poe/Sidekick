@@ -127,7 +127,9 @@ public static class PlatformOrchestrator
     {
         if (OperatingSystem.IsLinux())
         {
+            services.TryAddSingleton<KdeShortcuts>();
             services.TryAddSingleton<IHotkeyBlocker, Linux.LinuxHotkeyBlocker>();
+            services.AddSidekickInitializableService<KdeHotkeyService>();
         }
         else if (OperatingSystem.IsWindows())
         {
