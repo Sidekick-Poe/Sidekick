@@ -13,4 +13,6 @@ public class TradeItem
 
     [JsonPropertyName("disc")]
     public string? Discriminator { get; init; }
+
+    public bool IsUnique { get; init; }
 }

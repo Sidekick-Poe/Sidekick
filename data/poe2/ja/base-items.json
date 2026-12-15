@@ -504,22 +504,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Currency/CurrencyIncursionWeaponOrArmourQualityLow",
-    "itemClassId": "StackableCurrency",
-    "name": "[DNT] Not Shown To Players",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Currency/CurrencyIncursionWeaponOrArmourQualityMid",
-    "itemClassId": "StackableCurrency",
-    "name": "[DNT] Not Shown To Players",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/Currency/CurrencyIncursionWeaponOrArmourQualityHigh",
     "itemClassId": "StackableCurrency",
     "name": "\u30F4\u30A1\u30FC\u30EB\u93A7\u935B\u51B6\u306E\u30A4\u30F3\u30D5\u30E5\u30FC\u30B6\u30FC",
@@ -571,38 +555,6 @@
     "id": "Metadata/Items/Currency/CurrencyIncursionVaalIncubator",
     "itemClassId": "IncubatorStackable",
     "name": "\u30F4\u30A1\u30FC\u30EB\u30B5\u30A4\u30D5\u30A9\u30CA\u30FC",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Currency/CurrencyIncursionBetterGemQuality",
-    "itemClassId": "StackableCurrency",
-    "name": "[DNT] Incursion Gemcutter\u0027s Prism (not visible to players)",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Currency/CurrencyIncursionAddModToRareEquipment",
-    "itemClassId": "StackableCurrency",
-    "name": "[DNT] Not Shown To Players",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Currency/CurrencyIncursionUpgradeMagicToRareEquipment",
-    "itemClassId": "StackableCurrency",
-    "name": "[DNT] Not Shown To Players",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Currency/CurrencyIncursionUpgradeToRareEquipment",
-    "itemClassId": "StackableCurrency",
-    "name": "[DNT] Not Shown To Players",
     "req": {
       "lvl": 1
     }
@@ -5462,134 +5414,6 @@
     "name": "\u30EC\u30A4\u30F4\u30F3\u30BF\u30C3\u30C1\u30B7\u30E3\u30FC\u30C9",
     "req": {
       "lvl": 65
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier1",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A21)",
-    "req": {
-      "lvl": 58
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier2",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A22)",
-    "req": {
-      "lvl": 66
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier3",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A23)",
-    "req": {
-      "lvl": 67
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier4",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A24)",
-    "req": {
-      "lvl": 68
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier5",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A25)",
-    "req": {
-      "lvl": 69
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier6",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A26)",
-    "req": {
-      "lvl": 70
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier7",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A27)",
-    "req": {
-      "lvl": 71
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier8",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A28)",
-    "req": {
-      "lvl": 72
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier9",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A29)",
-    "req": {
-      "lvl": 73
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier10",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A210)",
-    "req": {
-      "lvl": 74
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier11",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A211)",
-    "req": {
-      "lvl": 75
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier12",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A212)",
-    "req": {
-      "lvl": 76
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier13",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A213)",
-    "req": {
-      "lvl": 77
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier14",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A214)",
-    "req": {
-      "lvl": 78
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier15",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A215)",
-    "req": {
-      "lvl": 79
-    }
-  },
-  {
-    "id": "Metadata/Items/Maps/MapKeyTier16",
-    "itemClassId": "Map",
-    "name": "\u30A6\u30A7\u30A4\u30B9\u30C8\u30FC\u30F3 (\u30C6\u30A3\u30A216)",
-    "req": {
-      "lvl": 80
     }
   },
   {
@@ -11465,86 +11289,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Halfsword",
-    "req": {
-      "lvl": 67,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Flat Blade",
-    "req": {
-      "lvl": 72,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Siphoning Sword",
-    "req": {
-      "lvl": 77,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Rider Blade",
-    "req": {
-      "lvl": 78,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Molten Blade",
-    "req": {
-      "lvl": 79,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Reaper Sword",
-    "req": {
-      "lvl": 77,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Carved Blade",
-    "req": {
-      "lvl": 75,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8Endgame",
-    "itemClassId": "One Hand Sword",
-    "name": "[DNT] Coveted Blade",
-    "req": {
-      "lvl": 78,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
     "itemClassId": "Two Hand Sword",
     "name": "\u8150\u98DF\u3057\u305F\u30ED\u30F3\u30B0\u30BD\u30FC\u30C9",
@@ -11668,86 +11412,6 @@
     "name": "\u7279\u5927\u5263",
     "req": {
       "lvl": 65,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Ancient Longsword",
-    "req": {
-      "lvl": 67,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Ferric Greatsword",
-    "req": {
-      "lvl": 72,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Holy Greatblade",
-    "req": {
-      "lvl": 77,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Wide Greatsword",
-    "req": {
-      "lvl": 78,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Crested Greatsword",
-    "req": {
-      "lvl": 79,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Jagged Greatsword",
-    "req": {
-      "lvl": 77,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Carved Greatsword",
-    "req": {
-      "lvl": 75,
-      "dex": 63,
-      "str": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8Endgame",
-    "itemClassId": "Two Hand Sword",
-    "name": "[DNT] Midnight Greatsword",
-    "req": {
-      "lvl": 78,
       "dex": 63,
       "str": 63
     }
@@ -11880,86 +11544,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Callous Hatchet",
-    "req": {
-      "lvl": 67,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Catcher Axe",
-    "req": {
-      "lvl": 72,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Aged Axe",
-    "req": {
-      "lvl": 77,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe4Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Towering Axe",
-    "req": {
-      "lvl": 78,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe5Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Vagabond Axe",
-    "req": {
-      "lvl": 79,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe6Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Moonlight Axe",
-    "req": {
-      "lvl": 77,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe7Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Hacking Hatchet",
-    "req": {
-      "lvl": 75,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe8Endgame",
-    "itemClassId": "One Hand Axe",
-    "name": "[DNT] Ritualistic Axe",
-    "req": {
-      "lvl": 78,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1",
     "itemClassId": "Two Hand Axe",
     "name": "\u5272\u308A\u5927\u65A7",
@@ -12082,86 +11666,6 @@
     "name": "\u90AA\u60AA\u306A\u5927\u65A7",
     "req": {
       "lvl": 65,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Dividing Greataxe",
-    "req": {
-      "lvl": 67,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Feathersteel Halberd",
-    "req": {
-      "lvl": 72,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Grimhold Axe",
-    "req": {
-      "lvl": 77,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Notched Greataxe",
-    "req": {
-      "lvl": 78,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe5Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Intricate Greataxe",
-    "req": {
-      "lvl": 79,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe6Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Violent Greataxe",
-    "req": {
-      "lvl": 77,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe7Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Severing Halberd",
-    "req": {
-      "lvl": 75,
-      "dex": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe8Endgame",
-    "itemClassId": "Two Hand Axe",
-    "name": "[DNT] Clawed Greataxe",
-    "req": {
-      "lvl": 78,
       "dex": 36,
       "str": 89
     }
@@ -12833,86 +12337,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Crystalline Dagger",
-    "req": {
-      "lvl": 67,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Hag Knife",
-    "req": {
-      "lvl": 72,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Prominent Dagger",
-    "req": {
-      "lvl": 77,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Carving Knife",
-    "req": {
-      "lvl": 78,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Crescent Dagger",
-    "req": {
-      "lvl": 79,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Intricade Knife",
-    "req": {
-      "lvl": 77,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Midnight Dagger",
-    "req": {
-      "lvl": 75,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
-    "itemClassId": "Dagger",
-    "name": "[DNT] Ritualistic Dagger",
-    "req": {
-      "lvl": 78,
-      "dex": 63,
-      "int": 63
-    }
-  },
-  {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1",
     "itemClassId": "Warstaff",
     "name": "\u5DFB\u304D\u5E03\u306E\u30AF\u30A9\u30FC\u30BF\u30FC\u30B9\u30BF\u30C3\u30D5",
@@ -13162,86 +12586,6 @@
     "name": "\u6DF1\u6DF5\u306E\u30D5\u30EC\u30A4\u30EB",
     "req": {
       "lvl": 65,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Slivered Flail",
-    "req": {
-      "lvl": 67,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Shackled Flail",
-    "req": {
-      "lvl": 72,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Righteous Flail",
-    "req": {
-      "lvl": 77,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail4Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Ferric Flail",
-    "req": {
-      "lvl": 78,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail5Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Twofold Flail",
-    "req": {
-      "lvl": 79,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail6Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Winding Flail",
-    "req": {
-      "lvl": 77,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail7Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Boulder Flail",
-    "req": {
-      "lvl": 75,
-      "int": 36,
-      "str": 89
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail8Endgame",
-    "itemClassId": "Flail",
-    "name": "[DNT] Banded Flail",
-    "req": {
-      "lvl": 78,
       "int": 36,
       "str": 89
     }
@@ -13538,15 +12882,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique2",
-    "itemClassId": "Staff",
-    "name": "[DNT] Cragbreaker Staff",
-    "req": {
-      "lvl": 11,
-      "int": 23
-    }
-  },
-  {
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3",
     "itemClassId": "Staff",
     "name": "\u53CD\u5C04\u306E\u30B9\u30BF\u30C3\u30D5",
@@ -13559,15 +12894,6 @@
     "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4",
     "itemClassId": "Staff",
     "name": "\u6B62\u307E\u308A\u6728\u306E\u30B9\u30BF\u30C3\u30D5",
-    "req": {
-      "lvl": 65,
-      "int": 114
-    }
-  },
-  {
-    "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique5",
-    "itemClassId": "Staff",
-    "name": "[DNT] Driftwood Oar",
     "req": {
       "lvl": 65,
       "int": 114
@@ -32008,30 +31334,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1Verisium",
-    "itemClassId": "Shield",
-    "name": "[DNT-UNUSED] Venerable Defender",
-    "prop": {
-      "ar": {
-        "min": 107,
-        "max": 107
-      },
-      "ev": {
-        "min": 97,
-        "max": 97
-      },
-      "ward": {
-        "min": 51,
-        "max": 51
-      }
-    },
-    "req": {
-      "lvl": 62,
-      "dex": 64,
-      "str": 64
-    }
-  },
-  {
     "id": "Metadata/Items/Armours/Shields/FourShieldStrInt1Verisium",
     "itemClassId": "Shield",
     "name": "\u30EB\u30FC\u30F3\u30D5\u30A9\u30FC\u30B8\u306E\u5BB6\u7D0B\u306E\u30AF\u30EC\u30B9\u30C8\u30B7\u30FC\u30EB\u30C9",
@@ -36915,14 +36217,6 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act1/ScarecrowDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Scarecrow Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act1/SpiritDraught1",
     "itemClassId": "QuestItem",
     "name": "\u30B8\u30A7\u30E0\u306B\u4FB5\u3055\u308C\u305F\u982D\u84CB\u9AA8",
@@ -36939,22 +36233,6 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act1/GuillotineExecutionerDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Guillotine Executioner Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act1/GargoyleGolemDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Gargoyle Golem Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act2/AncientGateKey",
     "itemClassId": "QuestItem",
     "name": "\u30F4\u30A1\u30B9\u30C6\u30A3\u30EA\u306E\u89D2\u7B1B",
@@ -36966,14 +36244,6 @@
     "id": "Metadata/Items/QuestItems/Gallows/Act2/SerpentClanCasterBossDrop",
     "itemClassId": "QuestItem",
     "name": "\u7279\u5316\u306E\u66F8",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act2/BoneCultistShieldBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Bone Cultist Shield Boss Drop",
     "req": {
       "lvl": 1
     }
@@ -37099,22 +36369,6 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act3/DredgeFiendShamanBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Dredge Fiend Shaman Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act3/QuadrillaBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Quadrilla Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act3/QuadrillaSkillBook",
     "itemClassId": "QuestItem",
     "name": "\u7279\u5316\u306E\u66F8",
@@ -37126,14 +36380,6 @@
     "id": "Metadata/Items/QuestItems/Gallows/Act3/BogWitchSkillBook",
     "itemClassId": "QuestItem",
     "name": "\u7279\u5316\u306E\u66F8",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act3/ViperNapuatziDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Viper Napuatzi Drop",
     "req": {
       "lvl": 1
     }
@@ -37299,14 +36545,6 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act3/EelMonsterBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Eel Monster Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act3/VaalForgermasterHammer",
     "itemClassId": "QuestItem",
     "name": "\u30AB\u30DE\u30B5\u306E\u30CF\u30F3\u30DE\u30FC",
@@ -37387,22 +36625,6 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act3/VaalSunWorshipperBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Vaal Sun Worshipper Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act3/VaalBloodPriestessBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Vaal Blood Priestess Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act3/SacrificialHeart",
     "itemClassId": "QuestItem",
     "name": "\u751F\u8D04\u306E\u5FC3\u81D3",
@@ -37422,30 +36644,6 @@
     "id": "Metadata/Items/QuestItems/Gallows/Act4/BoatCharter",
     "itemClassId": "QuestItem",
     "name": "\u8239\u306E\u5951\u7D04\u66F8",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/PrecursorCore",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Precursor Core",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/PrecursorStaff",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Precursor Staff",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/PrecursorBlade",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Precursor Blade",
     "req": {
       "lvl": 1
     }
@@ -37507,14 +36705,6 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/SpearHead",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Spear Head",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act4/PrisonerRegeneratingLiver",
     "itemClassId": "QuestItem",
     "name": "\u6C38\u7652\u306E\u809D\u81D3",
@@ -37547,14 +36737,6 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/ShipwreckBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Shipwreck Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act4/GreatWhiteOneDrop",
     "itemClassId": "QuestItem",
     "name": "\u9BAB\u306E\u30D2\u30EC",
@@ -37579,41 +36761,9 @@
     }
   },
   {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/SudokuBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Sudoku Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/QuestItems/Gallows/Act4/YamaBossSkillBook",
     "itemClassId": "QuestItem",
     "name": "\u7279\u5316\u306E\u66F8",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/ChattersawDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Chattersaw Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/TwilightOrderGuardBoss",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Twilight Order Guard Boss",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act4/FountainStatueBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Fountain Statue Boss Drop",
     "req": {
       "lvl": 1
     }
@@ -37822,102 +36972,6 @@
     "id": "Metadata/Items/QuestItems/Gallows/Incursion/AtziriBossVaultKey",
     "itemClassId": "InstanceLocalItem",
     "name": "\u30A2\u30C3\u30C4\u30A3\u30EA\u306E\u30E1\u30C0\u30EA\u30AA\u30F3",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/CyclopsBossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Cyclops Boss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/FallenGodMinibossDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Fallen God Miniboss Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/ImperialGraveyardKnightDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Imperial Graveyard Knight Drop",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/LibraryBookDrop",
-    "itemClassId": "QuestItem",
-    "name": "[DNT] Dominus Library Book",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/BlightedCoreBombComponent",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Blighted Core Bomb Component",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/BlightedCoreBomb",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Blighted Core Bomb",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/BlackMarketWine",
-    "itemClassId": "QuestItem",
-    "name": "[DNT-UNUSED] Black Market Wine",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/DominusDoorKey1",
-    "itemClassId": "InstanceLocalItem",
-    "name": "[DNT-UNUSED] Golden Sceptre",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/DominusDoorKey2",
-    "itemClassId": "InstanceLocalItem",
-    "name": "[DNT-UNUSED] Golden Palette",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/DominusDoorKey3",
-    "itemClassId": "InstanceLocalItem",
-    "name": "[DNT-UNUSED] Golden Tome",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/DominusDoorKey4",
-    "itemClassId": "InstanceLocalItem",
-    "name": "[DNT-UNUSED] Golden Lyre",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/QuestItems/Gallows/Act5/DominusSecretPassageKey",
-    "itemClassId": "InstanceLocalItem",
-    "name": "[DNT-UNUSED] Golden Crown",
     "req": {
       "lvl": 1
     }
@@ -38496,22 +37550,6 @@
     "name": "\u30B9\u30DA\u30EB\u30C8\u30FC\u30C6\u30E0",
     "req": {
       "lvl": 23
-    }
-  },
-  {
-    "id": "Metadata/Items/Gems/SkillGemMetaBowTotem",
-    "itemClassId": "Meta Skill Gem",
-    "name": "[DNT-UNUSED] Meta Bow Totem",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Currency/BindSpectreToken",
-    "itemClassId": "SkillGemToken",
-    "name": "[DNT-UNUSED] Bind Spectre Token",
-    "req": {
-      "lvl": 1
     }
   },
   {
@@ -39366,14 +38404,6 @@
     "id": "Metadata/Items/Gems/SupportGemNovaProjectiles",
     "itemClassId": "Support Skill Gem",
     "name": "\u30CE\u30F4\u30A1\u306E\u6295\u5C04\u7269 I",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gems/SupportGemSpiralProjectiles",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT-UNUSED] Spiral Projectiles I",
     "req": {
       "lvl": 1
     }
@@ -40995,38 +40025,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite",
-    "itemClassId": "Meta Skill Gem",
-    "name": "[DNT] Meta Ranged Attack on Ignite",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnShock",
-    "itemClassId": "Meta Skill Gem",
-    "name": "[DNT] Meta Ranged Attack on Shock",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnFreeze",
-    "itemClassId": "Meta Skill Gem",
-    "name": "[DNT] Meta Ranged Attack on Freeze",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SkillGemAscendancyMetaArcaneArchery",
-    "itemClassId": "Meta Skill Gem",
-    "name": "[DNT-UNUSED] Arcane Archery",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/Gem/SkillGemAscendanyMetaDeadeyeMarks",
     "itemClassId": "Meta Skill Gem",
     "name": "\u30B3\u30FC\u30EB\u30B7\u30E7\u30C3\u30C8",
@@ -41678,22 +40676,6 @@
     "id": "Metadata/Items/Gems/SkillGemCastCurseOnBlock",
     "itemClassId": "Meta Skill Gem",
     "name": "\u30D6\u30ED\u30C3\u30AF\u6642\u546A\u3044",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemIronWill",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT-UNUSED] Iron Will",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemIronGrip",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT-UNUSED] Iron Grip",
     "req": {
       "lvl": 1
     }
@@ -42819,14 +41801,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Gem/SupportGemTitanicArrows",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT-UNUSED] Titanic Arrows",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/Gem/SupportGemShockingLeap",
     "itemClassId": "Support Skill Gem",
     "name": "\u611F\u96FB\u30B8\u30E3\u30F3\u30D7",
@@ -43043,14 +42017,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Gem/SupportGemTimerot",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT-UNUSED] Timerot",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/Gem/SupportGemPunchThrough",
     "itemClassId": "Support Skill Gem",
     "name": "\u6B63\u62F3\u72D9\u6483",
@@ -43203,14 +42169,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Gem/SupportGemSpectralPalm",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT-UNUSED] Spectral Palm",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
     "id": "Metadata/Items/Gem/SupportGemVolatilePower",
     "itemClassId": "Support Skill Gem",
     "name": "\u30DC\u30E9\u30BF\u30A4\u30EB\u30D1\u30EF\u30FC",
@@ -43310,14 +42268,6 @@
     "id": "Metadata/Items/Gem/SupportGemSingleOutTwo",
     "itemClassId": "Support Skill Gem",
     "name": "\u6B7B\u306E\u546A\u5370 II",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemTekarusSnare",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Tekaru\u0027s Snare",
     "req": {
       "lvl": 1
     }
@@ -43462,30 +42412,6 @@
     "id": "Metadata/Items/Gem/SupportGemLivingLightningTwo",
     "itemClassId": "Support Skill Gem",
     "name": "\u30EA\u30D3\u30F3\u30B0\u30E9\u30A4\u30C8\u30CB\u30F3\u30B0 II",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemStoneSlamAegis",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Stone Slam Aegis",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemTotemicAegis",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Totemic Aegis",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemFromTheGrave",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] From the Grave",
     "req": {
       "lvl": 1
     }
@@ -43843,14 +42769,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Gem/SupportGemTangmazuLineage",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Tangmazu Lineage",
-    "req": {
-      "lvl": 65
-    }
-  },
-  {
     "id": "Metadata/Items/Gem/SupportGemMorganasTempest",
     "itemClassId": "Support Skill Gem",
     "name": "\u30E2\u30EB\u30AC\u30CA\u306E\u30C6\u30F3\u30DA\u30B9\u30C8",
@@ -43883,25 +42801,9 @@
     }
   },
   {
-    "id": "Metadata/Items/Gem/SupportGemArbitersCalling",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Arbiters Calling",
-    "req": {
-      "lvl": 65
-    }
-  },
-  {
     "id": "Metadata/Items/Gem/SupportGemUhtredsRite",
     "itemClassId": "Support Skill Gem",
     "name": "\u30A6\u30FC\u30C8\u30EC\u30C9\u306E\u5100\u5F0F",
-    "req": {
-      "lvl": 65
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemWendigosAuthority",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Wendigos Authority",
     "req": {
       "lvl": 65
     }
@@ -43926,14 +42828,6 @@
     "id": "Metadata/Items/Gem/SupportGemTangmazusThurible",
     "itemClassId": "Support Skill Gem",
     "name": "\u30BF\u30F3\u30B0\u30DE\u30BA\u306E\u9999\u7089",
-    "req": {
-      "lvl": 65
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemWendigosPareidolia",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Wendigo\u0027s Pareidolia",
     "req": {
       "lvl": 65
     }
@@ -44003,14 +42897,6 @@
     }
   },
   {
-    "id": "Metadata/Items/Gem/SupportGemVoranasTouch",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Vorana\u0027s Touch",
-    "req": {
-      "lvl": 65
-    }
-  },
-  {
     "id": "Metadata/Items/Gem/SupportGemStyrnsMountain",
     "itemClassId": "Support Skill Gem",
     "name": "\u30B9\u30BF\u30FC\u30F3\u306E\u5C71",
@@ -44046,22 +42932,6 @@
     "id": "Metadata/Items/Gem/SupportGemMorrigansInsight",
     "itemClassId": "Support Skill Gem",
     "name": "\u30E2\u30EA\u30AC\u30F3\u306E\u6D1E\u5BDF",
-    "req": {
-      "lvl": 65
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemMhachasGuidance",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Mhacha\u0027s Guidance",
-    "req": {
-      "lvl": 65
-    }
-  },
-  {
-    "id": "Metadata/Items/Gem/SupportGemGreybeardsFuse",
-    "itemClassId": "Support Skill Gem",
-    "name": "[DNT] Greybeard\u0027s Fuse",
     "req": {
       "lvl": 65
     }
@@ -45230,14 +44100,6 @@
     "id": "Metadata/Items/MicrotransactionCurrency/MicrotransactionTencentEventCoin4",
     "itemClassId": "StackableCurrency",
     "name": "\u30EC\u30C3\u30C9\u30D1\u30B1\u30C3\u30C8",
-    "req": {
-      "lvl": 1
-    }
-  },
-  {
-    "id": "Metadata/Items/Currency/CurrencyConvertStrongboxToNormal",
-    "itemClassId": "StackableCurrency",
-    "name": "[DNT-UNUSED] Box Scour",
     "req": {
       "lvl": 1
     }
@@ -51325,16 +50187,6 @@
     "name": "\u30B0\u30E9\u30A6\u30F3\u30C9\u30B9\u30E9\u30E0"
   },
   {
-    "id": "vaal_ground_slam_spiked",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Ground Slam"
-  },
-  {
-    "id": "cleave",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Cleave"
-  },
-  {
     "id": "table_charge",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C6\u30FC\u30D6\u30EB\u30C1\u30E3\u30FC\u30B8"
@@ -51378,16 +50230,6 @@
     "id": "double_strike",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C0\u30D6\u30EB\u30B9\u30C8\u30E9\u30A4\u30AF"
-  },
-  {
-    "id": "vaal_double_strike_two",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Double Strike"
-  },
-  {
-    "id": "elemental_hit",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Elemental Hit"
   },
   {
     "id": "dual_strike",
@@ -51680,11 +50522,6 @@
     "name": "\u30A2\u30A4\u30B9\u30B9\u30C8\u30FC\u30E0"
   },
   {
-    "id": "vaal_new_lightning_strike",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Lightning Strike"
-  },
-  {
     "id": "tempest_shield",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C6\u30F3\u30DA\u30B9\u30C8\u30B7\u30FC\u30EB\u30C9"
@@ -51850,11 +50687,6 @@
     "name": "\u30DC\u30FC\u30EB\u30E9\u30A4\u30C8\u30CB\u30F3\u30B0"
   },
   {
-    "id": "expanding_fire_cone",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Incinerate"
-  },
-  {
     "id": "vaal_cyclone",
     "itemClassId": "Active Skill Gem",
     "name": "\u30F4\u30A1\u30FC\u30EB\u30B5\u30A4\u30AF\u30ED\u30F3"
@@ -51863,16 +50695,6 @@
     "id": "cyclone_channelled",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B5\u30A4\u30AF\u30ED\u30F3"
-  },
-  {
-    "id": "reave",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Reave"
-  },
-  {
-    "id": "vaal_reave",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Reave"
   },
   {
     "id": "smoke_mine",
@@ -52055,11 +50877,6 @@
     "name": "\u30B3\u30F3\u30BB\u30AF\u30EC\u30FC\u30C8"
   },
   {
-    "id": "lightning_tendrils_channelled",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Lightning Tendrils"
-  },
-  {
     "id": "kinetic_blast",
     "itemClassId": "Active Skill Gem",
     "name": "\u30AD\u30CD\u30C6\u30A3\u30C3\u30AF\u30D6\u30E9\u30B9\u30C8"
@@ -52140,11 +50957,6 @@
     "name": "\u8FEB\u6483\u30B9\u30AD\u30EB"
   },
   {
-    "id": "piety_reverse_cleave",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Piety Reverse Cleave"
-  },
-  {
     "id": "bladefall",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D6\u30EC\u30FC\u30C9\u30D5\u30A9\u30FC\u30EB"
@@ -52190,16 +51002,6 @@
     "name": "\u30A2\u30FC\u30B9\u30AF\u30A8\u30A4\u30AF"
   },
   {
-    "id": "vaal_earthquake",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Earthquake"
-  },
-  {
-    "id": "vaal_earthquake_footstep",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Earthquake"
-  },
-  {
     "id": "contagion",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B3\u30F3\u30C6\u30FC\u30B8\u30E7\u30F3"
@@ -52238,26 +51040,6 @@
     "id": "frost_bolt_nova",
     "itemClassId": "Active Skill Gem",
     "name": "\u30F4\u30A9\u30FC\u30C6\u30C3\u30AF\u30B9"
-  },
-  {
-    "id": "blight_channel",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Blight"
-  },
-  {
-    "id": "vaal_blight",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Blight"
-  },
-  {
-    "id": "charged_attack_channel",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Blade Flurry"
-  },
-  {
-    "id": "vaal_charged_attack",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Blade Flurry"
   },
   {
     "id": "face_last_target",
@@ -52370,11 +51152,6 @@
     "name": "\u30B9\u30D1\u30A4\u30E9\u30EA\u30F3\u30B0\u30B3\u30F3\u30B9\u30D4\u30E9\u30B7\u30FC"
   },
   {
-    "id": "charged_dash_aim",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Charged Dash"
-  },
-  {
     "id": "triggered_corrupting_cry",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B3\u30E9\u31F7\u309A\u30C6\u30C3\u30C9\u30AF\u30E9\u30A4"
@@ -52445,21 +51222,6 @@
     "name": "\u30B3\u30F3\u30BB\u30AF\u30EC\u30A4\u30C6\u30C3\u30C9\u30D1\u30B9"
   },
   {
-    "id": "smite",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Smite"
-  },
-  {
-    "id": "vaal_smite",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Smite"
-  },
-  {
-    "id": "virulent_arrow",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Scourge Arrow"
-  },
-  {
     "id": "rain_of_spores",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C8\u30AD\u30B7\u30C3\u30AF\u30EC\u30A4\u30F3"
@@ -52515,19 +51277,9 @@
     "name": "\u30C7\u30FC\u30E2\u30F3\u30FB\u30D3\u30FC\u30B9\u30C8\u53EC\u559A"
   },
   {
-    "id": "storm_brand",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Storm Brand"
-  },
-  {
     "id": "feast_of_flesh",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D5\u30A3\u30FC\u30B9\u30C8\u30AA\u30D6\u30D5\u30EC\u30C3\u30B7\u30E5"
-  },
-  {
-    "id": "armageddon_brand",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Armageddon Brand"
   },
   {
     "id": "soulrend",
@@ -52570,11 +51322,6 @@
     "name": "\u30D6\u30EC\u30FC\u30C9\u30B9\u30C8\u30FC\u30E0"
   },
   {
-    "id": "blood_sand_stance",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Blood and Sand"
-  },
-  {
     "id": "blood_spears",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D1\u30FC\u30D5\u30A9\u30EC\u30A4\u30C8"
@@ -52593,11 +51340,6 @@
     "id": "gore_shockwave",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B4\u30A2\u30B7\u30E7\u30C3\u30AF\u30A6\u30A7\u30FC\u30D6"
-  },
-  {
-    "id": "blood_sand_armour",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Flesh and Stone"
   },
   {
     "id": "slice_and_dice",
@@ -52675,19 +51417,9 @@
     "name": "\u30B9\u30CA\u30A4\u30D7"
   },
   {
-    "id": "arcanist_brand",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Arcanist Brand"
-  },
-  {
     "id": "infernal_cry",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A4\u30F3\u30D5\u30A1\u30FC\u30CA\u30EB\u30AF\u30E9\u30A4"
-  },
-  {
-    "id": "brandsurge",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Brandsurge"
   },
   {
     "id": "seismic_cry",
@@ -52710,24 +51442,9 @@
     "name": "\u30DC\u30EB\u30AB\u30CB\u30C3\u30AF\u30A8\u30E9\u30D7\u30B7\u30E7\u30F3"
   },
   {
-    "id": "penance_brand",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Penance Brand"
-  },
-  {
-    "id": "winter_brand",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Wintertide Brand"
-  },
-  {
     "id": "earthshatter",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30FC\u30B9\u30B7\u30E3\u30C3\u30BF\u30FC"
-  },
-  {
-    "id": "do_nothing",
-    "itemClassId": "Active Skill Gem",
-    "name": "???"
   },
   {
     "id": "crackling_lance",
@@ -52748,11 +51465,6 @@
     "id": "flame_wall",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D5\u30EC\u30A4\u30E0\u30A6\u30A9\u30FC\u30EB"
-  },
-  {
-    "id": "call_of_steel",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Call of Steel"
   },
   {
     "id": "doom_blast",
@@ -52788,11 +51500,6 @@
     "id": "ancestral_warrior_totem",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30F3\u30BB\u30B9\u30C8\u30E9\u30EB\u30A6\u30A9\u30FC\u30EA\u30A2\u30FC\u30C8\u30FC\u30C6\u30E0"
-  },
-  {
-    "id": "summon_meta_totem_axes",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Summon Slam Totem"
   },
   {
     "id": "summon_meta_totem_spell",
@@ -52868,11 +51575,6 @@
     "id": "blade_trap",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D6\u30EC\u30FC\u30C9\u30C8\u30E9\u30C3\u30D7"
-  },
-  {
-    "id": "forbidden_rite",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Forbidden Rite"
   },
   {
     "id": "manabond",
@@ -52985,11 +51687,6 @@
     "name": "\u30DD\u30EA\u30E2\u30FC\u30D5"
   },
   {
-    "id": "vaal_cleave",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Vaal Cleave"
-  },
-  {
     "id": "rapid_assault",
     "itemClassId": "Active Skill Gem",
     "name": "\u30E9\u30D4\u30C3\u30C9\u30A2\u30B5\u30EB\u30C8"
@@ -53013,11 +51710,6 @@
     "id": "whirling_slash",
     "itemClassId": "Active Skill Gem",
     "name": "\u30EF\u30FC\u30EA\u30F3\u30B0\u30B9\u30E9\u30C3\u30B7\u30E5"
-  },
-  {
-    "id": "whirlwind_spear",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Whirlwind Spear"
   },
   {
     "id": "spearfield",
@@ -53140,16 +51832,6 @@
     "name": "\u30B9\u30C8\u30FC\u30E0\u30D6\u30E9\u30B9\u30C8\u30DC\u30EB\u30C8\u88C5\u586B"
   },
   {
-    "id": "axe_chop",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Axe Chop"
-  },
-  {
-    "id": "axe_slash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Axe Slash"
-  },
-  {
     "id": "whirling_assault",
     "itemClassId": "Active Skill Gem",
     "name": "\u30EF\u30FC\u30EA\u30F3\u30B0\u30A2\u30B5\u30EB\u30C8"
@@ -53165,11 +51847,6 @@
     "name": "\u30A8\u30B9\u30B1\u30FC\u30D7\u30B7\u30E7\u30C3\u30C8"
   },
   {
-    "id": "energy_release",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Energy Release"
-  },
-  {
     "id": "supercharged_slam",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B9\u30FC\u30D1\u30FC\u30C1\u30E3\u30FC\u30B8\u30C9\u30B9\u30E9\u30E0"
@@ -53178,26 +51855,6 @@
     "id": "wind_blast",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A6\u30A3\u30F3\u30C9\u30D6\u30E9\u30B9\u30C8"
-  },
-  {
-    "id": "evasive_strike",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Evasive Strike"
-  },
-  {
-    "id": "blade_dance",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Blade Dance"
-  },
-  {
-    "id": "claw_rake",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Claw Rake"
-  },
-  {
-    "id": "spinning_flail",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Spinning Flail"
   },
   {
     "id": "volcanic_fissure",
@@ -53213,11 +51870,6 @@
     "id": "frozen_sweep",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D5\u30ED\u30FC\u30BA\u30F3\u30B9\u30A6\u30A3\u30FC\u30D7"
-  },
-  {
-    "id": "axe_execute",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Axe Execute"
   },
   {
     "id": "vaal_volcanic_fissure",
@@ -53250,26 +51902,6 @@
     "name": "\u30AF\u30A4\u30C3\u30AF\u30B9\u30C6\u30C3\u30D7"
   },
   {
-    "id": "axe_leaping_chop",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Axe Leaping Chop"
-  },
-  {
-    "id": "axe_whirling_slash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Axe Whirling Slash"
-  },
-  {
-    "id": "axe_raised_chop",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Axe Raised Chop"
-  },
-  {
-    "id": "axe_heavy_cleave",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Axe Heavy Cleave"
-  },
-  {
     "id": "weapon_granted_firebolt",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D5\u30A1\u30A4\u30E4\u30FC\u30DC\u30EB\u30C8"
@@ -53295,34 +51927,14 @@
     "name": "\u30B3\u30A4\u30EA\u30F3\u30B0\u30DC\u30EB\u30C8"
   },
   {
-    "id": "palm_strike_placeholder",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Palm Strike"
-  },
-  {
     "id": "glacial_cascade_attack",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B0\u30EC\u30A4\u30B7\u30E3\u30EB\u30AB\u30B9\u30B1\u30FC\u30C9"
   },
   {
-    "id": "storm_blade",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Storm Blade"
-  },
-  {
-    "id": "self_arcane_surge_placeholder",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] A placeholder self-buff"
-  },
-  {
     "id": "wave_of_frost",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A6\u30A7\u30FC\u30D6\u30AA\u30D6\u30D5\u30ED\u30B9\u30C8"
-  },
-  {
-    "id": "sword_lunge",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Sword Lunge"
   },
   {
     "id": "rapid_shot_default",
@@ -53415,11 +52027,6 @@
     "name": "\u30AC\u30EB\u30D0\u30CB\u30C3\u30AF\u30B7\u30E3\u30FC\u30C9\u88C5\u586B"
   },
   {
-    "id": "quarterstaff_storm_strike",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Storm Strike"
-  },
-  {
     "id": "ice_strike",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30A4\u30B9\u30B9\u30C8\u30E9\u30A4\u30AF"
@@ -53435,51 +52042,6 @@
     "name": "\u30D2\u30BA\u30D5\u30A9\u30A6\u30EB\u30A8\u30DE\u30FC\u30B8\u30A7\u30F3\u30B9"
   },
   {
-    "id": "crushing_earth",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Crushing Earth"
-  },
-  {
-    "id": "fungal_terrain",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Fungal Terrain"
-  },
-  {
-    "id": "flame_slice",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Flame Slice"
-  },
-  {
-    "id": "ring_of_blades",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Ring of Blades"
-  },
-  {
-    "id": "triple_slash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Triple Slash Combo"
-  },
-  {
-    "id": "combo_knife_throw",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Combo Knife Throw"
-  },
-  {
-    "id": "hyper_slash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Hyper Slash"
-  },
-  {
-    "id": "shadow_dash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Shadow Dash"
-  },
-  {
-    "id": "shadow_ambush",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Shadow Ambush"
-  },
-  {
     "id": "staff_burning_nova",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D0\u30FC\u30CB\u30F3\u30B0\u30CE\u30F4\u30A1"
@@ -53488,11 +52050,6 @@
     "id": "artillery_ballista",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30FC\u30C6\u30A3\u30E9\u30EA\u30FC\u30D0\u30EA\u30B9\u30BF"
-  },
-  {
-    "id": "shield_bash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Shield Bash"
   },
   {
     "id": "mana_tempest",
@@ -53508,11 +52065,6 @@
     "id": "new_new_arctic_armour",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30FC\u30AF\u30C6\u30A3\u30C3\u30AF\u30A2\u30FC\u30DE\u30FC"
-  },
-  {
-    "id": "channelled_lightning",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Lightning Tendrils"
   },
   {
     "id": "meditate",
@@ -53545,16 +52097,6 @@
     "name": "\u30CF\u30A4\u30A8\u30CA\u30B3\u30F3\u30D1\u30CB\u30AA\u30F3"
   },
   {
-    "id": "new_blood_rage",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Blood Rage"
-  },
-  {
-    "id": "spinning_throw",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Spinning Throw"
-  },
-  {
     "id": "shattering_palm",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B7\u30E3\u30C3\u30BF\u30EA\u30F3\u30B0\u30D1\u30FC\u30E0"
@@ -53563,11 +52105,6 @@
     "id": "spiral_volley",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B9\u30D1\u30A4\u30E9\u30EB\u30DC\u30EC\u30FC"
-  },
-  {
-    "id": "pestilent_slash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Pestilent Slash"
   },
   {
     "id": "mist_raven_dive_bomb",
@@ -53583,41 +52120,6 @@
     "id": "companion_bear_maul",
     "itemClassId": "Active Skill Gem",
     "name": "\u30E2\u30FC\u30EB"
-  },
-  {
-    "id": "ice_path",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Ice Path"
-  },
-  {
-    "id": "shadow_thief_slash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Shadow Thief Slash"
-  },
-  {
-    "id": "leaping_axe_catch",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Leaping Axe Catch"
-  },
-  {
-    "id": "plunging_blade",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Plunging Blade"
-  },
-  {
-    "id": "wolf_howl",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Howl"
-  },
-  {
-    "id": "spiral_throw",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Spiral Throw"
-  },
-  {
-    "id": "heat_seeking_arrow",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Heat Seeking Arrow"
   },
   {
     "id": "wolf_pounce",
@@ -53638,11 +52140,6 @@
     "id": "player_melee",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C7\u30D5\u30A9\u30EB\u30C8\u30A2\u30BF\u30C3\u30AF"
-  },
-  {
-    "id": "electric_fence_arrow",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Electric Fence Arrow"
   },
   {
     "id": "bear_rampage",
@@ -53765,26 +52262,6 @@
     "name": "\u30D0\u30A4\u30F3\u30C9\u30B9\u30DA\u30AF\u30BF\u30FC"
   },
   {
-    "id": "shield_phalanx",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Shield Phalanx"
-  },
-  {
-    "id": "shield_phalanx_bash",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Shield Phalanx Bash"
-  },
-  {
-    "id": "dominating_aura",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Dominating Aura"
-  },
-  {
-    "id": "shroud",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Shroud"
-  },
-  {
     "id": "unload_ammo",
     "itemClassId": "Active Skill Gem",
     "name": "\u57FA\u672C\u30DC\u30EB\u30C8"
@@ -53843,16 +52320,6 @@
     "id": "pain_offering",
     "itemClassId": "Active Skill Gem",
     "name": "\u30DA\u30A4\u30F3\u30AA\u30D5\u30A1\u30EA\u30F3\u30B0"
-  },
-  {
-    "id": "dark_offering",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Dark Offering"
-  },
-  {
-    "id": "grave_offering",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Grave Offering"
   },
   {
     "id": "command_minion",
@@ -54260,11 +52727,6 @@
     "name": "\u30D5\u30A1\u30A4\u30E4\u30EA\u30A3\u30C7\u30B9"
   },
   {
-    "id": "enforced_walking",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] enforced_walking"
-  },
-  {
     "id": "twister",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C4\u30A4\u30B9\u30BF\u30FC"
@@ -54278,11 +52740,6 @@
     "id": "knockback_wave",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A6\u30A3\u30F3\u30C9\u30A6\u30A7\u30FC\u30D6"
-  },
-  {
-    "id": "spear_wind_vortex",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Spear Wind Vortex"
   },
   {
     "id": "elemental_siphon",
@@ -54418,11 +52875,6 @@
     "id": "hammer_of_the_gods",
     "itemClassId": "Active Skill Gem",
     "name": "\u30CF\u30F3\u30DE\u30FC\u30AA\u30D6\u30B4\u30C3\u30BA"
-  },
-  {
-    "id": "hammer_of_ngamahu",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Hammer of Ngamahu"
   },
   {
     "id": "living_bomb_player",
@@ -54570,11 +53022,6 @@
     "name": "\u96FB\u6D41\u306E\u546A\u5370"
   },
   {
-    "id": "witch_hunter_mark",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Witch Hunter Mark"
-  },
-  {
     "id": "unbound_avatar",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30F3\u30D0\u30A6\u30F3\u30C9\u30A2\u30D0\u30BF\u30FC"
@@ -54583,11 +53030,6 @@
     "id": "hand_of_chayula",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C1\u30E3\u30E6\u30E9\u306E\u624B"
-  },
-  {
-    "id": "freezing_word",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED]\u30D5\u30EA\u30FC\u30B8\u30F3\u30B0\u30EF\u30FC\u30C9"
   },
   {
     "id": "triggered_freezing_word_explosion",
@@ -54735,16 +53177,6 @@
     "name": "\u30D5\u30EA\u30FC\u30B8\u30F3\u30B0\u30B5\u30EB\u30F4\u30A9"
   },
   {
-    "id": "triggered_gas_cloud",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Gas Cloud"
-  },
-  {
-    "id": "triggered_detonation",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Detonation"
-  },
-  {
     "id": "berserk",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D0\u30FC\u30B5\u30FC\u30AF"
@@ -54840,26 +53272,6 @@
     "name": "\u30DB\u30ED\u30A6\u30EC\u30BE\u30CA\u30F3\u30B9"
   },
   {
-    "id": "meta_ranged_attack_on_ignite",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Ranged Attack on Ignite"
-  },
-  {
-    "id": "meta_ranged_attack_on_shock",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Ranged Attack on Shock"
-  },
-  {
-    "id": "meta_ranged_attack_on_freeze",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Ranged Attack on Freeze"
-  },
-  {
-    "id": "meta_arcane_archery",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Arcane Archery"
-  },
-  {
     "id": "meta_deadeye_marks",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B3\u30FC\u30EB\u30B7\u30E7\u30C3\u30C8"
@@ -54893,11 +53305,6 @@
     "id": "triggered_spiked_gauntlets",
     "itemClassId": "Active Skill Gem",
     "name": "\u30AF\u30A4\u30EB\u30D0\u30FC\u30B9\u30C8"
-  },
-  {
-    "id": "triggered_titanic_arrows",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] Titanic Arrows"
   },
   {
     "id": "triggered_volcanic_eruption",
@@ -54963,11 +53370,6 @@
     "id": "parry",
     "itemClassId": "Active Skill Gem",
     "name": "\u30D1\u30EA\u30A3"
-  },
-  {
-    "id": "red_queens_visage",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Red Queen\u0027s Visage"
   },
   {
     "id": "fangs_of_frost",
@@ -55093,11 +53495,6 @@
     "id": "gemini_surge",
     "itemClassId": "Active Skill Gem",
     "name": "\u30B8\u30A7\u30E0\u4E8C\u30B5\u30FC\u30B8"
-  },
-  {
-    "id": "tree_whip",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Whip"
   },
   {
     "id": "rend",
@@ -55305,11 +53702,6 @@
     "name": "\u30EA\u30D3\u30F3\u30B0\u30DC\u30EB\u30C8"
   },
   {
-    "id": "triggered_support_from_the_grave_ice_fragment",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] From the Grave Ice Fragment"
-  },
-  {
     "id": "triggered_support_frozen_spite_ice_fragment",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30A4\u30B9\u30D5\u30E9\u30B0\u30E1\u30F3\u30C8"
@@ -55333,11 +53725,6 @@
     "id": "triggered_fissure_on_landing",
     "itemClassId": "Active Skill Gem",
     "name": "\u30AF\u30EC\u30FC\u30BF\u30FC"
-  },
-  {
-    "id": "triggered_miniature_bell",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Small Bell"
   },
   {
     "id": "triggered_detonate_dead_on_landing",
@@ -55380,19 +53767,9 @@
     "name": "\u30B3\u30DE\u30F3\u30C9: {0}"
   },
   {
-    "id": "lightless_stalker_gaze",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Dark Visions"
-  },
-  {
     "id": "lightless_stalker",
     "itemClassId": "Active Skill Gem",
     "name": "\u30E9\u30A4\u30C8\u30EC\u30B9\u30B9\u30C8\u30FC\u30AB\u30FC"
-  },
-  {
-    "id": "lightless_stalker_arc_beam",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Haunting Chain"
   },
   {
     "id": "toxic_domain",
@@ -55440,11 +53817,6 @@
     "name": "\u30C9\u30A5\u30FC\u30C9\u30EA\u306E\u30C0\u30FC\u30AF\u30C7\u30B6\u30A4\u30F3"
   },
   {
-    "id": "the_flawed_edict",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] The Flawed Edict"
-  },
-  {
     "id": "apply_rimeshield",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30A4\u30B9\u30A2\u30FC\u30DE\u30FC"
@@ -55475,34 +53847,14 @@
     "name": "\u30D2\u30BA\u30B0\u30EC\u30FC\u30D6\u30B3\u30DE\u30F3\u30C9"
   },
   {
-    "id": "summon_undead_companion",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Companion: {0}"
-  },
-  {
     "id": "abyssal_apparition",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30D3\u30B5\u30EB\u30A2\u30D1\u30EA\u30B7\u30E7\u30F3"
   },
   {
-    "id": "bear_landslide",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Landslide"
-  },
-  {
-    "id": "primal_avatar_quadrilla_slam",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Primal Quadrilla Slam"
-  },
-  {
     "id": "triggered_creeping_chill",
     "itemClassId": "Active Skill Gem",
     "name": "\u30AF\u30EA\u30FC\u30D4\u30F3\u30B0\u30C1\u30EB"
-  },
-  {
-    "id": "triggered_atziris_call",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Atziri\u0027s Storm"
   },
   {
     "id": "mtx_severed_arm_slap",
@@ -55615,19 +53967,9 @@
     "name": "\u30A2\u30CB\u30D2\u30EC\u30FC\u30B7\u30E7\u30F3"
   },
   {
-    "id": "savage_snare",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Savage Snare"
-  },
-  {
     "id": "dangerous_resolve",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C7\u30C3\u30C9\u30EA\u30FC\u30EA\u30BD\u30EB\u30D6"
-  },
-  {
-    "id": "totemic_aegis",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED]  totemic aegis"
   },
   {
     "id": "triggered_spark_empower",
@@ -55673,11 +54015,6 @@
     "id": "azmerian_swarm",
     "itemClassId": "Active Skill Gem",
     "name": "\u30A2\u30BA\u30E1\u30EA\u30B9\u30A6\u30A9\u30FC\u30E0"
-  },
-  {
-    "id": "mist_raven_companion_swoop",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT-UNUSED] mist_raven_companion_swoop"
   },
   {
     "id": "harbinger_of_madness",
@@ -55798,16 +54135,6 @@
     "id": "triskelion_cascade",
     "itemClassId": "Active Skill Gem",
     "name": "\u30C8\u30EA\u30B9\u30B1\u30EA\u30AA\u30F3\u30AB\u30B9\u30B1\u30FC\u30C9"
-  },
-  {
-    "id": "internecine_draw_reservation",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Internecine Draw"
-  },
-  {
-    "id": "internecine_draw_cycle",
-    "itemClassId": "Active Skill Gem",
-    "name": "[DNT] Cycle Conflict"
   },
   {
     "id": "skyfall",

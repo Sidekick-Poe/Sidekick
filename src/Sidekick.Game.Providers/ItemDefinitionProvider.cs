@@ -65,9 +65,9 @@ public class ItemDefinitionProvider(
                 }
             }
 
-            if (definition.ExchangeId != null)
+            if (definition.TradeStaticId != null)
             {
-                InvariantDictionary.TryAdd(definition.ExchangeId, definition);
+                InvariantDictionary.TryAdd(definition.TradeStaticId, definition);
             }
         }
 

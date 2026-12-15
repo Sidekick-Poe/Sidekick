@@ -12,7 +12,6 @@ using Sidekick.Game.Parser.Stats;
 using Sidekick.Game.Providers;
 using Sidekick.Game.Providers.Languages;
 using Sidekick.Game.Stats;
-using Sidekick.Game.StatsInvariant;
 using Sidekick.Game.TradeStats;
 using TradeFilter=Sidekick.Game.Parser.Filters.Types.TradeFilter;
 
@@ -27,7 +26,7 @@ public class StatParser
     GameTextProvider gameTextProvider
 ) : IInitializableService
 {
-    public StatsInvariantDetails InvariantDetails { get; private set; } = new();
+    public InvariantStatDetails InvariantDetails { get; private set; } = new();
 
     private Dictionary<StatCategory, List<StatDefinition>> Definitions { get; set; } = [];
     private List<StatDefinition> InvariantDefinitions { get; set; } = [];
@@ -63,7 +62,7 @@ public class StatParser
             ? definitions
             : await dataProvider.Read<List<StatDefinition>>(game, GameDataType.Stats, currentGameLanguage.InvariantLanguage);
 
-        InvariantDetails = await dataProvider.Read<StatsInvariantDetails>(game, GameDataType.StatsInvariant, currentGameLanguage.InvariantLanguage);
+        InvariantDetails = await dataProvider.Read<InvariantStatDetails>(game, GameDataType.StatsInvariant, currentGameLanguage.InvariantLanguage);
     }
 
     public Stat? ParseInvariant(StatCategory category, string? line)

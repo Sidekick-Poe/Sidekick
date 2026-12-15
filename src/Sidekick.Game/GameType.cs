@@ -1,4 +1,5 @@
 using Sidekick.Game.Enums;
+
 namespace Sidekick.Game;
 
 public enum GameType : byte
