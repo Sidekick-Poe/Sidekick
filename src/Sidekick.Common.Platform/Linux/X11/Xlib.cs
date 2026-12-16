@@ -4,9 +4,9 @@ using System.Runtime.Versioning;
 namespace Sidekick.Common.Platform.Linux.X11;
 
 /// <summary>
-/// P/Invoke wrappers for libX11 functions used to follow the active window, read window properties and the held
-/// modifiers, and mark the overlay window. Window and Atom are C longs in Xlib, so they are nint here (Sidekick only runs
-/// on 64-bit Linux).
+/// P/Invoke wrappers for libX11 functions used to follow the active window, read window properties, the held modifiers
+/// and the keyboard layout, and mark the overlay window. Window, Atom and KeySym are C longs in Xlib, so they are nint
+/// here (Sidekick only runs on 64-bit Linux).
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 internal static class Xlib
@@ -80,6 +80,9 @@ internal static class Xlib
 
     [DllImport(LibX11)]
     public static extern bool XQueryPointer(nint display, nint window, out nint rootReturn, out nint childReturn, out int rootX, out int rootY, out int windowX, out int windowY, out uint mask);
+
+    [DllImport(LibX11)]
+    public static extern nint XkbKeycodeToKeysym(nint display, uint keycode, int group, int level);
 
     [DllImport(LibX11)]
     public static extern int XPending(nint display);

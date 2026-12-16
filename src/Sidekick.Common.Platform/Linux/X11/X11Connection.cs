@@ -6,9 +6,10 @@ namespace Sidekick.Common.Platform.Linux.X11;
 
 /// <summary>
 /// Sidekick's own connection to the X11 display (XWayland on Wayland sessions), with a thread for its events. It
-/// follows the active window, reads window properties and the held modifiers, and marks the overlay window. It knows
-/// nothing about the game or hotkeys: <see cref="LinuxProcessProvider"/>, <see cref="LinuxHotkeyBlocker"/> and
-/// <see cref="LinuxOverlayProvider"/> decide what to do with it.
+/// follows the active window, reads window properties, the held modifiers and the keyboard layout, and marks the overlay
+/// window. It knows nothing about the game or hotkeys: <see cref="LinuxProcessProvider"/>,
+/// <see cref="LinuxHotkeyBlocker"/>, <see cref="KdeHotkeyService"/> and <see cref="LinuxOverlayProvider"/> decide what to
+/// do with it.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
@@ -277,6 +278,29 @@ public sealed class X11Connection(ILogger<X11Connection> logger) : IDisposable
 
         Wake();
         return mask & KeyModifiers;
+    }
+
+    /// <summary>
+    /// Gets the symbol a key has in the current keyboard layout, without modifiers, or 0 without a display.
+    /// </summary>
+    /// <param name="keycode">The X11 keycode, which depends on the place of the key and not on the layout.</param>
+    public uint GetKeySymbol(int keycode)
+    {
+        uint symbol;
+        lock (sync)
+        {
+            if (display == 0)
+            {
+                return 0;
+            }
+
+            // Bits 13 and 14 of the state are the active layout, when the user has more than one.
+            Xlib.XQueryPointer(display, root, out _, out _, out _, out _, out _, out _, out var state);
+            symbol = (uint)Xlib.XkbKeycodeToKeysym(display, (uint)keycode, (int)(state >> 13) & 3, 0);
+        }
+
+        Wake();
+        return symbol;
     }
 
     private void Run()
