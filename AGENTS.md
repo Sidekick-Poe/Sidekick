@@ -196,6 +196,17 @@ Use `SidekickApplicationType.SupportsKeybinds()` and `SupportsAuthentication()` 
 - Linux dependency checking lives in `Linux/LinuxDependencyChecker.cs` in `Sidekick.Common.Platform` — it checks for `xsel` and WebKitGTK, and generates install commands for Arch, Debian/Ubuntu, and Fedora. The `LinuxDependenciesWindow` in Avalonia displays the missing dependencies with copy buttons for the install commands.
 - Native methods for platform-specific operations are split by library: Windows P/Invokes live in `Windows/DllImport/` (`User32.cs`, `EventLoop.cs`, `Dwmapi.cs`), while Linux native P/Invokes are in `Linux/X11/` (`Xlib.cs` for libX11 and `Libc.cs` for libc functions like poll, pipe, read, write, close, setenv). `PathHelper` at the root of the platform layer provides cross-platform PATH searching using `Path.PathSeparator`.
 
+## Release Workflow Recovery
+
+The release workflow (`.github/workflows/release.yml`) normally uses Release Drafter to prepare a draft. If its `Release - Notes` step fails while fetching a commit comparison (for example, `Comparison.diff: not_available`), use version-matched manual notes instead of repeatedly retrying the same comparison:
+
+1. Read the intended version from the workflow's `Version` step. Create `.github/release-notes/v<version>.txt` on the branch that will be used to dispatch the release (for example, `.github/release-notes/v2026.12.5.txt`). The filename must match the version output exactly, and the file must contain non-empty Markdown release notes.
+2. Curate the complete notes for the release range from merged PR metadata. Include the PRs that should ship and omit only the unwanted PR; do not move the comparison baseline past a PR in the middle of the range, since that also drops earlier changes.
+3. Commit the notes file, then dispatch the release workflow for that same branch. Confirm the `Version` step still reports the version used in the filename. The workflow checks for that exact file, creates a draft from it, and skips Release Drafter; without a matching file, the normal Release Drafter path remains in effect.
+4. Do not create a draft manually before dispatching. `Release - Delete unpublished` runs first and deletes unpublished drafts; the workflow then creates the manual-notes draft and the Windows/Linux build jobs upload their assets to it. Review the notes and assets, then publish the release when ready.
+
+Keep manual notes version-specific: a file for one version does not change note generation for later versions, which continue to use Release Drafter unless their own matching notes file is present.
+
 ## Git and Commits
 
 - Do not initiate commits unless explicitly requested.

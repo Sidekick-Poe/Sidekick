@@ -1,0 +1,17 @@
+# Changes
+
+## Bug Fixes
+
+- Fixed `+level` to traps not being parsed, and updated stat data across languages and games. @leMicin (#1457)
+- Fixed hotkeys also reaching the game on KDE Wayland. @powerfulqa (#1458)
+- Fixed Space not closing the overlay in Proton’s Wayland mode on KDE. @powerfulqa (#1459)
+
+## Maintenance
+
+- Removed the unused Linux hotkey grab code. @powerfulqa (#1453)
+- Removed the unused `xsel` warning banner. @powerfulqa (#1454)
+- Updated game data files. @leMicin (#1455)
+
+# Contributors
+
+@leMicin, @powerfulqa

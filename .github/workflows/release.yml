@@ -12,8 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       version: ${{ steps.version.outputs.version }}
-      release_id: ${{ steps.notes.outputs.id }}
-      release_body: ${{ steps.notes.outputs.body }}
+      release_id: ${{ steps.manual-notes.outputs.id || steps.notes.outputs.id }}
+      release_body: ${{ steps.manual-notes.outputs.body || steps.notes.outputs.body }}
     steps:
       - name: Git - Checkout
         uses: actions/checkout@v7
@@ -32,8 +32,41 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
+      - name: Release - Manual notes
+        id: manual-notes
+        if: ${{ hashFiles(format('.github/release-notes/v{0}.txt', steps.version.outputs.version)) != '' }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          tag="v${VERSION}"
+          notes_file=".github/release-notes/${tag}.txt"
+
+          if [[ ! -s "$notes_file" ]]; then
+            echo "::error::Manual release notes file is empty: $notes_file"
+            exit 1
+          fi
+
+          gh release create "$tag" \
+            --draft \
+            --title "Sidekick $tag" \
+            --target "$GITHUB_SHA" \
+            --notes-file "$notes_file"
+
+          release_id="$(gh api "repos/${GITHUB_REPOSITORY}/releases/tags/${tag}" --jq .id)"
+          printf 'id=%s\n' "$release_id" >> "$GITHUB_OUTPUT"
+
+          delimiter="$(openssl rand -hex 16)"
+          {
+            printf 'body<<%s\n' "$delimiter"
+            cat "$notes_file"
+            printf '\n%s\n' "$delimiter"
+          } >> "$GITHUB_OUTPUT"
+
       - name: Release - Notes
         id: notes
+        if: ${{ hashFiles(format('.github/release-notes/v{0}.txt', steps.version.outputs.version)) == '' }}
         uses: release-drafter/release-drafter@v7
         env:
           GITHUB_TOKEN: ${{ github.token }}
