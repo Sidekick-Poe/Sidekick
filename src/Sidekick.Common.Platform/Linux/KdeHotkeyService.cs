@@ -24,6 +24,7 @@ public class KdeHotkeyService(
     KdeShortcuts shortcuts,
     KWinFocusWatcher kwinFocusWatcher,
     X11Connection x11,
+    LinuxOverlayProvider overlayProvider,
     IInputProvider inputProvider,
     IServiceProvider serviceProvider,
     IOptions<SidekickConfiguration> configuration,
@@ -87,7 +88,8 @@ public class KdeHotkeyService(
 
         foreach (var hotkey in handlers.SelectMany(handler => handler.Keybinds.OfType<string>().Where(handler.IsValid)))
         {
-            if (QtKeys.FromHotkey(hotkey, x11.GetKeySymbol) is { } key)
+            // Space would only close an overlay the user can't see when the game covers it, so the game keeps the key then.
+            if (QtKeys.FromHotkey(hotkey, x11.GetKeySymbol) is { } key && !(key == QtKeys.Space && overlayProvider.IsBelowGame))
             {
                 keys.TryAdd(key, hotkey);
             }
@@ -103,7 +105,7 @@ public class KdeHotkeyService(
             var validHandlers = handlers.Where(handler => handler.Keybinds.Contains(hotkey) && handler.IsValid(hotkey)).ToList();
             if (validHandlers.Count == 0)
             {
-                // Out of use since the last focus change, like the close key once the overlay is closed. Gives it back to the game.
+                // Out of use since the last update, like the close key when the overlay just closed. Gives it back to the game.
                 await UpdateAsync();
                 return;
             }

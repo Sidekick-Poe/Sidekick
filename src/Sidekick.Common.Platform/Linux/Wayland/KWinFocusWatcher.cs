@@ -7,7 +7,8 @@ namespace Sidekick.Common.Platform.Linux.Wayland;
 /// <summary>
 /// Follows the focused window on KDE through a small KWin script. Through XWayland, Sidekick only sees X11 windows, so
 /// it can't tell a game in Proton's Wayland mode from any other native Wayland window. The script calls Sidekick on the
-/// session bus each time the focus changes, and first removes the shortcuts of <see cref="KdeShortcuts"/>.
+/// session bus each time the focus changes or a Sidekick window opens or closes, and first removes the shortcuts of
+/// <see cref="KdeShortcuts"/>.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMethodHandler, IDisposable
@@ -36,7 +37,15 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
                 window ? String(window.caption) : "",
                 window ? String(window.pid) : "0");
         }
+        // The overlay opens and closes without changing the focus, and its close key is only blocked while it is open.
+        function reportOwnWindow(window) {
+            if (window.pid == {pid}) {
+                report(workspace.activeWindow);
+            }
+        }
         workspace.windowActivated.connect(report);
+        workspace.windowAdded.connect(reportOwnWindow);
+        workspace.windowRemoved.connect(reportOwnWindow);
         report(workspace.activeWindow);
         """;
 
@@ -51,7 +60,7 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
     private volatile KWinActiveWindow? activeWindow;
 
     /// <summary>
-    /// Raised when the focused window changes, on the session bus thread.
+    /// Raised when the focused window changes, and when a Sidekick window opens or closes, on the session bus thread.
     /// </summary>
     public event Action? ActiveWindowChanged;
 
@@ -91,6 +100,7 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
             {
                 await writer.WriteAsync(ScriptTemplate
                     .Replace("{service}", bus.UniqueName)
+                    .Replace("{pid}", Environment.ProcessId.ToString())
                     .Replace("{shortcuts}", KdeShortcuts.MaxShortcuts.ToString())
                     .Replace("{component}", KdeShortcuts.Component)
                     .Replace("{action}", KdeShortcuts.ActionPrefix)

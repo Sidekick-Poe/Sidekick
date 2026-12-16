@@ -8,6 +8,11 @@ namespace Sidekick.Common.Platform.Linux.Wayland;
 /// </remarks>
 public static class QtKeys
 {
+    /// <summary>
+    /// The Qt key code of Space, the only single key KDE may block.
+    /// </summary>
+    public const int Space = 0x20;
+
     private const int Shift = 0x02000000;
 
     private const int Ctrl = 0x04000000;
@@ -40,8 +45,9 @@ public static class QtKeys
     private static readonly HashSet<string> SentKeys = ["A", "C", "F", "V"];
 
     /// <summary>
-    /// Gets the Qt key code of a hotkey KDE can block, or null when the hotkey must keep reaching the game. Only
-    /// combinations with Ctrl, Alt or Meta are blocked: the game uses single keys, like Esc and Space, when Sidekick doesn't.
+    /// Gets the Qt key code of a hotkey KDE can block, or null when the hotkey must keep reaching the game. Single
+    /// keys are left to the game, except Space, the default close key: by default, KDE doesn't pass it to the hook while a
+    /// native Wayland game has focus.
     /// </summary>
     /// <param name="hotkey">The hotkey, like "Ctrl+D".</param>
     /// <param name="getKeySymbol">Gets the X11 symbol an X11 keycode has in the user's keyboard layout. KDE goes by the
@@ -66,9 +72,14 @@ public static class QtKeys
         }
 
         var key = parts[^1];
-        if ((modifiers & ~Shift) == 0 || ((modifiers & Ctrl) != 0 && SentKeys.Contains(key)))
+        if ((modifiers == 0 && key != "Space") || modifiers == Shift || ((modifiers & Ctrl) != 0 && SentKeys.Contains(key)))
         {
             return null;
+        }
+
+        if (key == "Space")
+        {
+            return modifiers | Space;
         }
 
         var row = KeyRows.FirstOrDefault(row => key.Length == 1 && row.Keys.Contains(key));

@@ -14,15 +14,20 @@ public class QtKeysTests
     [InlineData("Ctrl+Alt+D", 0x0C000044)]
     [InlineData("Alt+1", 0x08000031)]
     [InlineData("Ctrl+F5", 0x05000034)]
-    public void BlocksCombinations(string hotkey, int expected) => Assert.Equal(expected, QtKeys.FromHotkey(hotkey, _ => 0));
+    [InlineData("Space", 0x20)]
+    [InlineData("Ctrl+Space", 0x04000020)]
+    [InlineData("Alt+Space", 0x08000020)]
+    public void BlocksCombinationsAndSpace(string hotkey, int expected) => Assert.Equal(expected, QtKeys.FromHotkey(hotkey, _ => 0));
 
     [Theory]
     [InlineData(null)]
     [InlineData("")]
     [InlineData("Esc")]
-    [InlineData("Space")]
     [InlineData("F5")]
+    [InlineData("Q")]
+    [InlineData("1")]
     [InlineData("Shift+D")]
+    [InlineData("Shift+Space")]
     [InlineData("Ctrl+F")]
     [InlineData("Ctrl+C")]
     [InlineData("Ctrl+Shift+C")]
