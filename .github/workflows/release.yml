@@ -12,7 +12,6 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       version: ${{ steps.version.outputs.version }}
-      release_id: ${{ steps.manual-notes.outputs.id || steps.notes.outputs.id }}
       release_body: ${{ steps.manual-notes.outputs.body || steps.notes.outputs.body }}
     steps:
       - name: Git - Checkout
@@ -53,9 +52,6 @@ jobs:
             --title "Sidekick $tag" \
             --target "$GITHUB_SHA" \
             --notes-file "$notes_file"
-
-          release_id="$(gh api "repos/${GITHUB_REPOSITORY}/releases/tags/${tag}" --jq .id)"
-          printf 'id=%s\n' "$release_id" >> "$GITHUB_OUTPUT"
 
           delimiter="$(openssl rand -hex 16)"
           {
