@@ -32,6 +32,8 @@ Game focus and hotkey behavior still depends on the active desktop session's X11
 
 The first time you price check, KDE asks whether Sidekick can control input devices ("Remote Control"). Sidekick needs this to copy the item from the game, so click **Allow** (check "Always allow" to not be asked again). If you clicked **Deny** or closed the prompt, restart Sidekick to be asked again.
 
+If you start the game with `PROTON_ENABLE_WAYLAND=1` (normally needed for HDR), Ctrl + wheel over the inventory may not change stash tabs. KDE doesn't pass the mouse wheel to Sidekick in that mode, so Sidekick has to read it from the mouse itself (in `/dev/input`), which most distributions don't allow by default. If it doesn't work for you, start the game without `PROTON_ENABLE_WAYLAND=1`, or use Ctrl + wheel over the stash, where the game changes the tabs itself.
+
 ## Development
 We accept most PR and ideas. If you want a feature included, create an issue and we will discuss it. We are also available on [Discord](https://discord.gg/R9HyCpV).
 #### Running the code:

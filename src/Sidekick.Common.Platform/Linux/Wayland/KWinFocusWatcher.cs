@@ -8,7 +8,7 @@ namespace Sidekick.Common.Platform.Linux.Wayland;
 /// Follows the focused window on KDE through a small KWin script. Through XWayland, Sidekick only sees X11 windows, so
 /// it can't tell a game in Proton's Wayland mode from any other native Wayland window. The script calls Sidekick on the
 /// session bus each time the focus changes or a Sidekick window opens or closes, and first removes the shortcuts of
-/// <see cref="KdeShortcuts"/>.
+/// <see cref="KdeShortcuts"/>. It also reports when the cursor enters or leaves the inventory area of the focused window.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMethodHandler, IDisposable
@@ -26,6 +26,8 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
 
     private const string MethodName = "ActiveWindowChanged";
 
+    private const string CursorMethodName = "CursorOverInventoryChanged";
+
     private const string ScriptTemplate = """
         function report(window) {
             // Also runs when Sidekick crashed, so its hotkeys never stay blocked in other windows.
@@ -36,6 +38,24 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
                 window ? String(window.resourceClass) : "",
                 window ? String(window.caption) : "",
                 window ? String(window.pid) : "0");
+            reportCursor();
+        }
+        // The inventory is at the right edge of the picture, 370 wide when the game is 600 high. In a window wider than
+        // 2.4:1, the game puts black bars on both sides of the picture.
+        var wasOverInventory = false;
+        function reportCursor() {
+            var isOverInventory = false;
+            if (workspace.activeWindow) {
+                var area = workspace.activeWindow.clientGeometry;
+                var cursor = workspace.cursorPos;
+                var right = area.x + area.width - Math.max(0, area.width - area.height * 2.4) / 2;
+                isOverInventory = cursor.x >= right - area.height * 370 / 600 && cursor.x < right
+                    && cursor.y >= area.y && cursor.y < area.y + area.height;
+            }
+            if (isOverInventory !== wasOverInventory) {
+                wasOverInventory = isOverInventory;
+                callDBus("{service}", "{path}", "{interface}", "{cursorMethod}", isOverInventory);
+            }
         }
         // The overlay opens and closes without changing the focus, and its close key is only blocked while it is open.
         function reportOwnWindow(window) {
@@ -46,6 +66,7 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
         workspace.windowActivated.connect(report);
         workspace.windowAdded.connect(reportOwnWindow);
         workspace.windowRemoved.connect(reportOwnWindow);
+        workspace.cursorPosChanged.connect(reportCursor);
         report(workspace.activeWindow);
         """;
 
@@ -59,6 +80,8 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
 
     private volatile KWinActiveWindow? activeWindow;
 
+    private volatile bool isCursorOverInventory;
+
     /// <summary>
     /// Raised when the focused window changes, and when a Sidekick window opens or closes, on the session bus thread.
     /// </summary>
@@ -68,6 +91,12 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
     /// Gets the focused window, or null until KWin reports it, and on desktops other than KDE.
     /// </summary>
     public KWinActiveWindow? ActiveWindow => activeWindow;
+
+    /// <summary>
+    /// Gets a value indicating whether the cursor is where the game shows the inventory, if the focused window is the game.
+    /// Also true while the inventory is closed. False until KWin reports it, and on desktops other than KDE.
+    /// </summary>
+    public bool IsCursorOverInventory => isCursorOverInventory;
 
     string IPathMethodHandler.Path => ObjectPath;
 
@@ -106,7 +135,8 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
                     .Replace("{action}", KdeShortcuts.ActionPrefix)
                     .Replace("{path}", ObjectPath)
                     .Replace("{interface}", InterfaceName)
-                    .Replace("{method}", MethodName));
+                    .Replace("{method}", MethodName)
+                    .Replace("{cursorMethod}", CursorMethodName));
             }
 
             await UnloadScriptAsync(bus);
@@ -134,7 +164,9 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
     ValueTask IPathMethodHandler.HandleMethodAsync(MethodContext context)
     {
         var request = context.Request;
-        if (request.InterfaceAsString != InterfaceName || request.MemberAsString != MethodName || request.SignatureAsString != "sss")
+        var isWindow = request.MemberAsString == MethodName && request.SignatureAsString == "sss";
+        var isCursor = request.MemberAsString == CursorMethodName && request.SignatureAsString == "b";
+        if (request.InterfaceAsString != InterfaceName || (!isWindow && !isCursor))
         {
             context.ReplyUnknownMethodError();
             return default;
@@ -147,6 +179,13 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
         }
 
         var reader = request.GetBodyReader();
+        if (isCursor)
+        {
+            isCursorOverInventory = reader.ReadBool();
+            Reply(context);
+            return default;
+        }
+
         var windowClass = reader.ReadString();
         var title = reader.ReadString();
         _ = long.TryParse(reader.ReadString(), out var processId);
@@ -163,13 +202,17 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
             logger.LogError(e, "[KWin] Error handling the focused window.");
         }
 
+        Reply(context);
+        return default;
+    }
+
+    private static void Reply(MethodContext context)
+    {
         if (!context.NoReplyExpected)
         {
             using var writer = context.CreateReplyWriter(null);
             context.Reply(writer.CreateMessage());
         }
-
-        return default;
     }
 
     private static Task<string> GetNameOwnerAsync(DBusConnection bus, string name)
@@ -228,5 +271,6 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
 
         bus.Dispose();
         activeWindow = null;
+        isCursorOverInventory = false;
     }
 }
