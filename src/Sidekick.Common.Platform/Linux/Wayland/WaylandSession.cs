@@ -24,17 +24,42 @@ public static class WaylandSession
     public static bool IsKde { get; private set; }
 
     /// <summary>
-    /// Saves WAYLAND_DISPLAY and the desktop. Must run before Avalonia starts: its X11 backend replaces WAYLAND_DISPLAY
+    /// Saves the Wayland display and the desktop. Must run before Avalonia starts: its X11 backend replaces WAYLAND_DISPLAY
     /// with a fake display so GTK does not use Wayland, and wl-clipboard inherits that fake value.
     /// </summary>
     public static void Initialize()
     {
-        var display = Environment.GetEnvironmentVariable("WAYLAND_DISPLAY");
+        var runtimeDirectory = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR");
+        var display = FindDisplay(Environment.GetEnvironmentVariable("WAYLAND_DISPLAY"), runtimeDirectory);
         Display = OperatingSystem.IsLinux() && !string.IsNullOrEmpty(display) ? display : null;
 
         // XDG_CURRENT_DESKTOP can list several names, separated by colons.
         var desktops = Environment.GetEnvironmentVariable("XDG_CURRENT_DESKTOP")?.Split(':') ?? [];
         IsKde = IsActive && desktops.Contains("KDE", StringComparer.OrdinalIgnoreCase);
     }
-}
 
+    /// <summary>
+    /// Returns the given display. When that is the path of a socket that doesn't exist, returns the first display in the
+    /// runtime directory instead, or null when there is none. The in-app update starts the new version with the fake
+    /// display Avalonia gave the old one.
+    /// </summary>
+    public static string? FindDisplay(string? display, string? runtimeDirectory)
+    {
+        if (!Path.IsPathRooted(display) || File.Exists(display))
+        {
+            return display;
+        }
+
+        if (!Directory.Exists(runtimeDirectory))
+        {
+            return null;
+        }
+
+        // The default options skip a directory that can't be read instead of throwing, which would stop Sidekick from starting.
+        var socket = Directory.EnumerateFiles(runtimeDirectory, "wayland-*", new EnumerationOptions())
+            .Where(path => !path.EndsWith(".lock", StringComparison.Ordinal))
+            .Order(StringComparer.Ordinal)
+            .FirstOrDefault();
+        return Path.GetFileName(socket);
+    }
+}
