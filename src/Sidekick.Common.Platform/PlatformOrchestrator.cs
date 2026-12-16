@@ -9,6 +9,7 @@ using Sidekick.Common.Platform.Interprocess;
 using Sidekick.Common.Platform.Linux;
 using Sidekick.Common.Platform.Linux.Dependencies;
 using Sidekick.Common.Platform.Linux.Wayland;
+using Sidekick.Common.Platform.Linux.WebKit;
 using WaylandClipboard = Sidekick.Common.Platform.Linux.Wayland.WaylandClipboard;
 
 namespace Sidekick.Common.Platform;
@@ -47,8 +48,8 @@ public static class PlatformOrchestrator
 
     /// <summary>
     /// Performs platform-specific initialization before the application starts.
-    /// On Linux, this sets environment variables for native libraries, initializes the Wayland session and selects the
-    /// backend SharpHook uses for the keyboard and mouse hooks.
+    /// On Linux, this sets environment variables for native libraries, initializes the Wayland session, selects the
+    /// backend SharpHook uses for the keyboard and mouse hooks and makes sure .NET sees when a program it started ended.
     /// Call this once at the very beginning of <c>Program.Main</c>, before building the app.
     /// </summary>
     public static void Initialize()
@@ -65,6 +66,9 @@ public static class PlatformOrchestrator
         // Must run before anything loads the SharpHook backend, which locks the mode.
         var hookMode = LinuxHookMode.FromEnvironment(Environment.GetEnvironmentVariable(LinuxHookMode.EnvironmentVariable));
         UioHookProvider.Instance.SetLinuxMode(hookMode);
+
+        // Must run before anything starts another program.
+        GLibChildWatch.Start();
     }
 
     /// <summary>
