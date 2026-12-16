@@ -43,7 +43,7 @@ When a service behaves differently on each platform, define an interface and pro
 
 All platform detection, initialization, and service selection is centralized in `PlatformOrchestrator`:
 
-- **`PlatformOrchestrator.Initialize()`** — Call this once at the start of `Program.Main`, before building the app. It performs all platform-specific startup (e.g., setting environment variables for native libraries on Linux, initializing the Wayland session, selecting SharpHook's Linux backend, which has to happen before any SharpHook call). It's a no-op on non-Linux platforms.
+- **`PlatformOrchestrator.Initialize()`** — Call this once at the start of `Program.Main`, before building the app. It performs all platform-specific startup (e.g., setting environment variables for native libraries on Linux, initializing the Wayland session, selecting SharpHook's Linux backend, which has to happen before any SharpHook call, and keeping GLib's SIGCHLD handler installed (`GLibChildWatch`), which has to happen before any process is started). It's a no-op on non-Linux platforms.
 - **`PlatformOrchestrator.AddSidekickCommonPlatform()`** — Registers all platform-specific services in DI. There is no separate `StartupExtensions.cs` in the platform layer.
 - Use `PlatformOrchestrator.IsWindows` or `PlatformOrchestrator.IsLinux` for platform checks.
 - Avoid inline `OperatingSystem.IsLinux()` checks in registration code — delegate to the orchestrator.
@@ -194,7 +194,7 @@ Use `SidekickApplicationType.SupportsKeybinds()` and `SupportsAuthentication()` 
 - `Sidekick.Avalonia` hosts the Blazor UI via Avalonia WebView. `Program.cs` calls `PlatformOrchestrator.Initialize()` at the start of `Main` to perform all platform-specific setup (e.g., setting `WEBKIT_DISABLE_DMABUF_RENDERER` on Linux and initializing the Wayland session).
 - `PlatformOrchestrator.Initialize()` is the single entry point for platform startup. Call it before building the app. It's a no-op on non-Linux platforms.
 - Linux dependency checking lives in `Linux/LinuxDependencyChecker.cs` in `Sidekick.Common.Platform` — it checks for `xsel` and WebKitGTK, and generates install commands for Arch, Debian/Ubuntu, and Fedora. The `LinuxDependenciesWindow` in Avalonia displays the missing dependencies with copy buttons for the install commands.
-- Native methods for platform-specific operations are split by library: Windows P/Invokes live in `Windows/DllImport/` (`User32.cs`, `EventLoop.cs`, `Dwmapi.cs`), while Linux native P/Invokes are in `Linux/X11/` (`Xlib.cs` for libX11 and `Libc.cs` for libc functions like poll, pipe, read, write, close, setenv). `PathHelper` at the root of the platform layer provides cross-platform PATH searching using `Path.PathSeparator`.
+- Native methods for platform-specific operations are split by library: Windows P/Invokes live in `Windows/DllImport/` (`User32.cs`, `EventLoop.cs`, `Dwmapi.cs`), while Linux native P/Invokes are in `Linux/X11/` (`Xlib.cs` for libX11 and `Libc.cs` for libc functions like poll, pipe, read, write, close, setenv) and `Linux/WebKit/` (GLib and WebKitGTK). `PathHelper` at the root of the platform layer provides cross-platform PATH searching using `Path.PathSeparator`.
 
 ## Release Workflow Recovery
 
