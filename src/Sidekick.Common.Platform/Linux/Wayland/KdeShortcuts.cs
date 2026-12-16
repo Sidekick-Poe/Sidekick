@@ -7,7 +7,7 @@ namespace Sidekick.Common.Platform.Linux.Wayland;
 /// <summary>
 /// Registers keys as KDE global shortcuts. KWin keeps those from every window, also from a game in Proton's Wayland
 /// mode, which X11 key grabs can't do. KDE keeps a shortcut when its owner crashes, so the script of
-/// <see cref="KWinFocusWatcher"/> removes them on every focus change.
+/// <see cref="KWinFocusWatcher"/> removes them on every focus change and when a Sidekick window opens or closes.
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
 public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable

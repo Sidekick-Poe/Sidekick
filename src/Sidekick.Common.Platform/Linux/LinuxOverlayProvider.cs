@@ -12,12 +12,23 @@ namespace Sidekick.Common.Platform.Linux;
 [SupportedOSPlatform(PlatformNames.Linux)]
 public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider processProvider) : IOverlayProvider
 {
+    private volatile bool isBelowGame;
+
     /// <inheritdoc/>
     public bool IsGameAboveWindows => processProvider.IsWaylandGameInFocus;
+
+    /// <summary>
+    /// Gets a value indicating whether the game covers the overlay once it has focus again, since the user clicked the
+    /// overlay or it opened while another window had focus. It stays open behind the game then.
+    /// </summary>
+    public bool IsBelowGame => isBelowGame;
 
     /// <inheritdoc/>
     public bool StackAboveGame(nint handle, string? handleDescriptor)
     {
+        var isOnScreenDisplay = processProvider.IsWaylandGameInFocus;
+        isBelowGame = !isOnScreenDisplay && processProvider.GameWindow == 0;
+
         var window = GetX11Window(handle, handleDescriptor);
         if (window == 0)
         {
@@ -25,8 +36,6 @@ public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider proces
         }
 
         x11.SetTransientFor(window, processProvider.GameWindow);
-
-        var isOnScreenDisplay = processProvider.IsWaylandGameInFocus;
         x11.SetOnScreenDisplay(window, isOnScreenDisplay);
         return isOnScreenDisplay;
     }
@@ -34,6 +43,7 @@ public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider proces
     /// <inheritdoc/>
     public void StackNormally(nint handle, string? handleDescriptor)
     {
+        isBelowGame = true;
         var window = GetX11Window(handle, handleDescriptor);
         if (window != 0)
         {

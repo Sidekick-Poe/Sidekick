@@ -170,6 +170,8 @@ public static class PlatformOrchestrator
         else if (OperatingSystem.IsLinux())
         {
             services.TryAddSingleton<IOverlayProvider, LinuxOverlayProvider>();
+            services.TryAddSingleton<LinuxOverlayProvider>(serviceProvider =>
+                (LinuxOverlayProvider)serviceProvider.GetRequiredService<IOverlayProvider>());
         }
     }
 
