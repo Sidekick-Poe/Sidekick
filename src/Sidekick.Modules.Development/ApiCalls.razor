@@ -1,0 +1,18 @@
+@using Sidekick.Apis.Poe.Account.Leagues
+@using Sidekick.Common.Ui.Forms
+@using Sidekick.Common.Ui.Buttons
+
+<FormFieldset Legend="Account API Calls">
+    <ButtonPrimary OnClick="GetLeagues">Get leagues</ButtonPrimary>
+</FormFieldset>
+
+@inject LeagueService LeagueService
+
+@code {
+
+    private async Task GetLeagues()
+    {
+        await LeagueService.GetLeagues();
+    }
+
+}

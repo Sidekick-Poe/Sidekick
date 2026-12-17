@@ -2,9 +2,7 @@
 @using Microsoft.Extensions.Options
 @using Sidekick.Apis.Poe.Account.Clients
 @using Sidekick.Common
-@using Sidekick.Common.Settings
 @using Sidekick.Common.Ui.Api
-@using Sidekick.Game
 @using Sidekick.Modules.Wealth.Authentication
 @using Sidekick.Modules.Wealth.Components
 @using Sidekick.Modules.Wealth.Tabs
@@ -20,12 +18,6 @@
         </div>
     </LeftContent>
     <ChildContent>
-        @if (Game == GameType.Poe2)
-        {
-            <AlertError>@Resources.Not_Supported_Game</AlertError>
-            return;
-        }
-
         @if (!Configuration.Value.ApplicationType.SupportsKeybinds() || !Configuration.Value.ApplicationType.SupportsAuthentication())
         {
             <AlertError>@Resources.Not_Supported</AlertError>
@@ -57,18 +49,7 @@
 </LayoutMenu>
 
 @inject IStringLocalizer<WealthResources> Resources
-@inject ISettingsService SettingsService
 @inject IOptions<SidekickConfiguration> Configuration
 
 @code {
-
-    private GameType Game { get; set; }
-
-    protected override async Task OnInitializedAsync()
-    {
-        Game = await SettingsService.GetGameAsync();
-
-        await base.OnInitializedAsync();
-    }
-
 }
