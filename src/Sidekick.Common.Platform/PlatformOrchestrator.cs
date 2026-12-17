@@ -64,8 +64,7 @@ public static class PlatformOrchestrator
         WaylandSession.Initialize();
 
         // Must run before anything loads the SharpHook backend, which locks the mode.
-        var hookMode = LinuxHookMode.FromEnvironment(Environment.GetEnvironmentVariable(LinuxHookMode.EnvironmentVariable));
-        UioHookProvider.Instance.SetLinuxMode(hookMode);
+        UioHookProvider.Instance.SetLinuxMode(LinuxHookMode.Initialize());
 
         // Must run before anything starts another program.
         GLibChildWatch.Start();

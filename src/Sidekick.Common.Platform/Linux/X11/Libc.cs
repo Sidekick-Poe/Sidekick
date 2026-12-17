@@ -23,6 +23,25 @@ internal static class Libc
     public static extern int setenv(string name, string value, int overwrite);
 
     /// <summary>
+    /// Checks whether the user may read or write a file, including the access the desktop session grants, without opening it.
+    /// </summary>
+    /// <param name="path">The file to check.</param>
+    /// <param name="mode"><see cref="R_OK"/> or <see cref="W_OK"/>.</param>
+    /// <returns>0 when the access is allowed.</returns>
+    [DllImport(LibraryName, SetLastError = true)]
+    public static extern int access(string path, int mode);
+
+    /// <summary>
+    /// Read access, for <see cref="access"/>.
+    /// </summary>
+    public const int R_OK = 4;
+
+    /// <summary>
+    /// Write access, for <see cref="access"/>.
+    /// </summary>
+    public const int W_OK = 2;
+
+    /// <summary>
     /// Waits for I/O events on one or more file descriptors, blocking until at least one fd is ready or the timeout expires.
     /// Used to wait for X11 events without busy-spinning.
     /// </summary>

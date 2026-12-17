@@ -38,8 +38,7 @@ public class KdeWheelService(
     public Task Initialize()
     {
         // SharpHook's libinput backend sees the wheel itself.
-        var hookMode = LinuxHookMode.FromEnvironment(Environment.GetEnvironmentVariable(LinuxHookMode.EnvironmentVariable));
-        if (WaylandSession.IsKde && hookMode == LinuxMode.XRecord && configuration.Value.ApplicationType.SupportsKeybinds())
+        if (WaylandSession.IsKde && LinuxHookMode.Mode == LinuxMode.XRecord && configuration.Value.ApplicationType.SupportsKeybinds())
         {
             kwinFocusWatcher.ActiveWindowChanged += StartReading;
             StartReading();
