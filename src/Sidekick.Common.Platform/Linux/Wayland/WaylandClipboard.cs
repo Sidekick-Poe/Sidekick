@@ -64,34 +64,45 @@ public class WaylandClipboard(ILogger<WaylandClipboard> logger) : ISystemClipboa
     }
 
     /// <inheritdoc/>
+    /// <remarks>
+    /// Throws when wl-copy fails, like xsel does: the clipboard would keep its previous text, and a price check would
+    /// show that item. The callers log the exception.
+    /// </remarks>
     public async Task SetText(string? text)
     {
+        // wl-copy keeps a background process that serves the text until the clipboard changes. Its output is not
+        // redirected, since that process would keep the pipes open and the wait below would never end.
+        var startInfo = CreateStartInfo("wl-copy", ["--type", "text/plain;charset=utf-8"]);
+        startInfo.RedirectStandardInput = true;
+
+        using var process = Process.Start(startInfo) ?? throw new InvalidOperationException("wl-copy did not start.");
+
         try
         {
-            // wl-copy keeps a background process that serves the text until the clipboard changes. Its output is not
-            // redirected, since that process would keep the pipes open and the wait below would never end.
-            var startInfo = CreateStartInfo("wl-copy", ["--type", "text/plain;charset=utf-8"]);
-            startInfo.RedirectStandardInput = true;
-
-            using var process = Process.Start(startInfo);
-            if (process == null)
-            {
-                return;
-            }
-
             await process.StandardInput.WriteAsync(text ?? string.Empty);
             process.StandardInput.Close();
+        }
+        catch (IOException)
+        {
+            // wl-copy exited before it read the text, like when it can't create its temporary folder. Its exit code
+            // below says so.
+        }
 
-            using var timeout = new CancellationTokenSource(CommandTimeout);
+        using var timeout = new CancellationTokenSource(CommandTimeout);
+        try
+        {
             await WaitForExit(process, timeout.Token);
         }
-        catch (OperationCanceledException)
+        catch (OperationCanceledException ex)
         {
-            logger.LogWarning("[Clipboard] wl-copy did not answer within {Timeout} ms.", CommandTimeout.TotalMilliseconds);
+            throw new InvalidOperationException($"wl-copy did not answer within {CommandTimeout.TotalMilliseconds} ms.", ex);
         }
-        catch (Exception ex)
+
+        // A failure before the text reaches the clipboard, like a missing temporary folder, exits with 1 and leaves the
+        // previous text in place.
+        if (process.ExitCode != 0)
         {
-            logger.LogError(ex, "[Clipboard] Failed to set the text value to the clipboard with wl-copy.");
+            throw new InvalidOperationException($"wl-copy failed with exit code {process.ExitCode}.");
         }
     }
 
