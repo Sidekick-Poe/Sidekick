@@ -133,6 +133,13 @@ public class WaylandClipboard(ILogger<WaylandClipboard> logger) : ISystemClipboa
         // Avalonia replaces WAYLAND_DISPLAY with a fake value, see WaylandSession.
         startInfo.Environment["WAYLAND_DISPLAY"] = WaylandSession.Display;
 
+        // wl-copy and wl-paste come from the system, so they must not load the AppImage's older libraries.
+        var appDir = Environment.GetEnvironmentVariable("APPDIR");
+        if (!string.IsNullOrEmpty(appDir))
+        {
+            XdgOpen.RemoveAppImageVariables(startInfo.Environment, appDir);
+        }
+
         return startInfo;
     }
 }
