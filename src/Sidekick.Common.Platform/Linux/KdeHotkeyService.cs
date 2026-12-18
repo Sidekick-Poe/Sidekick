@@ -50,7 +50,7 @@ public class KdeHotkeyService(
         try
         {
             handlers = configuration.Value.InputHandlers.Select(serviceProvider.GetRequiredService).OfType<KeybindHandler>().ToList();
-            hookSeesBlockedKeys = LinuxHookMode.FromEnvironment(Environment.GetEnvironmentVariable(LinuxHookMode.EnvironmentVariable)) != LinuxMode.XRecord;
+            hookSeesBlockedKeys = LinuxHookMode.Mode != LinuxMode.XRecord;
             await shortcuts.ConnectAsync(hotkey => _ = Task.Run(() => OnPressedAsync(hotkey)));
             kwinFocusWatcher.ActiveWindowChanged += () => _ = UpdateAsync();
             await UpdateAsync();

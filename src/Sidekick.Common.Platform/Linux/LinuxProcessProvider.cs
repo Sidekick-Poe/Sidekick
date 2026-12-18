@@ -42,6 +42,12 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
 
     public async Task Initialize()
     {
+        // The hook mode is picked in PlatformOrchestrator.Initialize, before there is a logger.
+        if (LinuxHookMode.IsLibinputUnusable)
+        {
+            logger.LogWarning("[ProcessProvider] {Variable}=libinput needs read access to a keyboard in /dev/input and write access to /dev/uinput, so Sidekick uses XRecord, as without the variable.", LinuxHookMode.EnvironmentVariable);
+        }
+
         x11.ActiveWindowChanged += OnActiveWindowChanged;
         kwinFocusWatcher.ActiveWindowChanged += UpdateFocus;
         x11.Start();
