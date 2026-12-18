@@ -26,3 +26,23 @@ jobs:
 
     - name: .NET - Test
       run: dotnet test --no-build -c Release --verbosity normal
+
+  tests-linux:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Git - Checkout
+      uses: actions/checkout@v7
+
+    - name: .NET - Setup
+      uses: actions/setup-dotnet@v6
+      with:
+        dotnet-version: 10.x
+
+    - name: .NET - Restore
+      run: dotnet restore tests/Sidekick.Common.Platform.Tests
+
+    - name: .NET - Build
+      run: dotnet build --no-restore -c Release tests/Sidekick.Common.Platform.Tests
+
+    - name: .NET - Test
+      run: dotnet test --no-build -c Release --verbosity normal tests/Sidekick.Common.Platform.Tests
