@@ -5,7 +5,6 @@ using SharpHook.Providers;
 using Sidekick.Common.Platform.Clipboard;
 using Sidekick.Common.Platform.GameLogs;
 using Sidekick.Common.Platform.Input;
-using Sidekick.Common.Platform.Interprocess;
 using Sidekick.Common.Platform.Linux;
 using Sidekick.Common.Platform.Linux.Dependencies;
 using Sidekick.Common.Platform.Linux.Wayland;
@@ -82,7 +81,7 @@ public static class PlatformOrchestrator
         services.TryAddTransient<IClipboardProvider, ClipboardProvider>();
         RegisterClipboardService(services);
 
-        services.TryAddSingleton<IInterprocessService, InterprocessService>();
+        RegisterInterprocessService(services);
         RegisterProcessProvider(services);
         RegisterHotkeyBlocker(services);
 
@@ -107,6 +106,18 @@ public static class PlatformOrchestrator
         else
         {
             services.TryAddTransient<ISystemClipboard, TextCopyClipboard>();
+        }
+    }
+
+    private static void RegisterInterprocessService(IServiceCollection services)
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            services.TryAddSingleton<IInterprocessService, Windows.WindowsInterprocessService>();
+        }
+        else if (OperatingSystem.IsLinux())
+        {
+            services.TryAddSingleton<IInterprocessService, LinuxInterprocessService>();
         }
     }
 

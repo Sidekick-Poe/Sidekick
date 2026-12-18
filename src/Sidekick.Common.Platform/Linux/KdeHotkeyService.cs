@@ -28,6 +28,7 @@ public class KdeHotkeyService(
     IInputProvider inputProvider,
     IServiceProvider serviceProvider,
     IOptions<SidekickConfiguration> configuration,
+    IInterprocessService interprocessService,
     ILogger<KdeHotkeyService> logger) : IInitializableService
 {
     private List<KeybindHandler> handlers = [];
@@ -42,7 +43,9 @@ public class KdeHotkeyService(
     /// <inheritdoc/>
     public async Task Initialize()
     {
-        if (!WaylandSession.IsKde)
+        // A second Sidekick is about to exit. Its shortcuts would have the first one's names, so closing it from the tray
+        // would release the first one's blocked hotkeys.
+        if (!WaylandSession.IsKde || interprocessService.IsAlreadyRunning())
         {
             return;
         }
