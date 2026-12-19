@@ -31,11 +31,21 @@ public static class WaylandSession
     {
         var runtimeDirectory = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR");
         var display = FindDisplay(Environment.GetEnvironmentVariable("WAYLAND_DISPLAY"), runtimeDirectory);
-        Display = OperatingSystem.IsLinux() && !string.IsNullOrEmpty(display) ? display : null;
+        (Display, IsKde) = Detect(OperatingSystem.IsLinux(), display, Environment.GetEnvironmentVariable("XDG_CURRENT_DESKTOP"));
+    }
 
-        // XDG_CURRENT_DESKTOP can list several names, separated by colons.
-        var desktops = Environment.GetEnvironmentVariable("XDG_CURRENT_DESKTOP")?.Split(':') ?? [];
-        IsKde = IsActive && desktops.Contains("KDE", StringComparer.OrdinalIgnoreCase);
+    /// <summary>
+    /// Decides the Wayland display and whether it runs KDE, from the values <see cref="Initialize"/> reads. Kept apart so
+    /// the tests can run it on the Windows CI.
+    /// </summary>
+    /// <param name="isLinux">Whether the app runs on Linux.</param>
+    /// <param name="display">The display from <see cref="FindDisplay"/>.</param>
+    /// <param name="desktops">The value of XDG_CURRENT_DESKTOP, which can list several names separated by colons.</param>
+    public static (string? Display, bool IsKde) Detect(bool isLinux, string? display, string? desktops)
+    {
+        var usable = isLinux && !string.IsNullOrEmpty(display) ? display : null;
+        var names = desktops?.Split(':') ?? [];
+        return (usable, usable != null && names.Contains("KDE", StringComparer.OrdinalIgnoreCase));
     }
 
     /// <summary>

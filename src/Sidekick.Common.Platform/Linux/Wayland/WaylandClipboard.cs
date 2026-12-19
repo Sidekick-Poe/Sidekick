@@ -17,6 +17,11 @@ public class WaylandClipboard(ILogger<WaylandClipboard> logger) : ISystemClipboa
     public static bool IsInstalled => PathHelper.IsAvailable("wl-paste") && PathHelper.IsAvailable("wl-copy");
 
     /// <summary>
+    /// Gets a value indicating whether Sidekick uses wl-clipboard: on KDE Wayland, when it is installed.
+    /// </summary>
+    public static bool IsUsed => WaylandSession.IsKde && IsInstalled;
+
+    /// <summary>
     /// How long to wait for wl-paste or wl-copy before giving up, so a stuck command can't block a price check.
     /// Both answer within a few milliseconds.
     /// </summary>
@@ -55,7 +60,7 @@ public class WaylandClipboard(ILogger<WaylandClipboard> logger) : ISystemClipboa
 
             if (process.ExitCode != 0)
             {
-                logger.LogDebug("[Clipboard] wl-paste returned no text: {Error}", (await error).Trim());
+                logger.LogDebug("[Clipboard] wl-paste returned no text (exit code {ExitCode}): {Error}", process.ExitCode, (await error).Trim());
                 return null;
             }
 

@@ -35,15 +35,7 @@ public static class PlatformOrchestrator
     /// Gets a value indicating whether the Wayland clipboard (wl-clipboard) should be used.
     /// True only on KDE Wayland when wl-clipboard is installed.
     /// </summary>
-    private static bool UseWaylandClipboard
-    {
-        get
-        {
-            if (!IsLinux) return false;
-            if (!WaylandSession.IsKde) return false;
-            return WaylandClipboard.IsInstalled;
-        }
-    }
+    private static bool UseWaylandClipboard => IsLinux && WaylandClipboard.IsUsed;
 
     /// <summary>
     /// Performs platform-specific initialization before the application starts.
