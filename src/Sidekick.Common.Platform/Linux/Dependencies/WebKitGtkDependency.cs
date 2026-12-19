@@ -12,13 +12,17 @@ internal sealed class WebKitGtkDependency(IStringLocalizer<PlatformResources> re
 {
 	public string Description => resources.Linux_Dependencies_WebKitGtk;
 
-	public bool IsAvailable()
+	public bool IsAvailable() => IsAvailable(CanLoad, File.Exists);
+
+	/// <summary>
+	/// Only WebKitGTK 4.0 and 4.1 (GTK 3) count: Avalonia.Controls.WebView 12.1.2 only loads those, so 6.0 (GTK 4) does not count.
+	/// </summary>
+	internal static bool IsAvailable(Func<string, bool> canLoad, Func<string, bool> fileExists)
 	{
 		// 1. Strict native loader check using standard SONAME variants across modern and legacy distributions
 		string[] exactWebKitLibs =
 		[
 			"libwebkit2gtk-4.1.so.0", // Modern standard (Ubuntu 22.04+, Fedora, Arch)
-			"libwebkitgtk-6.0.so.4",   // GTK4 modern variant
 			"libwebkit2gtk-4.0.so.37", // Legacy fallback (Ubuntu 20.04 / Debian Oldstable)
 			"libwebkit2gtk-4.1.so",
 			"libwebkit2gtk-4.0.so"
@@ -26,9 +30,8 @@ internal sealed class WebKitGtkDependency(IStringLocalizer<PlatformResources> re
 
 		foreach (var libName in exactWebKitLibs)
 		{
-			if (NativeLibrary.TryLoad(libName, out var handle))
+			if (canLoad(libName))
 			{
-				NativeLibrary.Free(handle);
 				return true;
 			}
 		}
@@ -41,10 +44,6 @@ internal sealed class WebKitGtkDependency(IStringLocalizer<PlatformResources> re
 			"/usr/lib/libwebkit2gtk-4.1.so.0",
 			"/usr/lib64/libwebkit2gtk-4.1.so.0",
 
-			// WebKitGTK 6.0
-			"/usr/lib/x86_64-linux-gnu/libwebkitgtk-6.0.so.4",
-			"/usr/lib/libwebkitgtk-6.0.so.4",
-
 			// Legacy WebKit2GTK 4.0
 			"/usr/lib/x86_64-linux-gnu/libwebkit2gtk-4.0.so.37",
 			"/usr/lib/libwebkit2gtk-4.0.so.37",
@@ -53,13 +52,24 @@ internal sealed class WebKitGtkDependency(IStringLocalizer<PlatformResources> re
 
 		foreach (var path in knownLoaderPaths)
 		{
-			if (File.Exists(path))
+			if (fileExists(path))
 			{
 				return true;
 			}
 		}
 
 		return false;
+	}
+
+	private static bool CanLoad(string libName)
+	{
+		if (!NativeLibrary.TryLoad(libName, out var handle))
+		{
+			return false;
+		}
+
+		NativeLibrary.Free(handle);
+		return true;
 	}
 
 	public string ArchPackage => "webkit2gtk-4.1";
