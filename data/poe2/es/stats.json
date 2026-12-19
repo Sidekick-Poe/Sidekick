@@ -1644,13 +1644,9 @@
   },
   {
     "text": "\u002B#% a la probabilidad de bloquear",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "desecrated.stat_1702195217",
-      "explicit.stat_1702195217",
-      "implicit.stat_1702195217",
-      "rune.stat_1702195217"
+      "rune.stat_4253454700"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ a\\ la\\ probabilidad\\ de\\ bloquear$"
   },
@@ -2240,15 +2236,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ a\\ la\\ resistencia\\ al\\ fuego\\ mientras\\ est\u00E9s\\ bajo\\ los\\ efectos\\ de\\ Heraldo\\ de\\ ceniza$"
-  },
-  {
-    "text": "\u002B#% a la resistencia al fuego mientras tengas la vida baja",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_38301299"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ a\\ la\\ resistencia\\ al\\ fuego\\ mientras\\ tengas\\ la\\ vida\\ baja$"
   },
   {
     "text": "\u002B#% a la resistencia al fuego mientras tengas la vida baja",
@@ -7965,6 +7952,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Acometida$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Agresi\u00F3n",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|253"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Agresi\u00F3n$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Aliento de llamas",
     "lines": 1,
     "tradeIds": [
@@ -8043,6 +8038,14 @@
       "explicit.stat_448592698|176"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Asalto\\ r\u00E1pido$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Asalto sombr\u00EDo",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|277"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Asalto\\ sombr\u00EDo$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de ataque",
@@ -8296,6 +8299,22 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Chispa$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Cicl\u00F3n",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|252"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Cicl\u00F3n$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Clavada de filos",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|248"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Clavada\\ de\\ filos$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Cl\u00E9rigo esqueleto",
     "lines": 1,
     "tradeIds": [
@@ -8335,6 +8354,14 @@
       "explicit.stat_448592698|82"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Conductividad$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Conducto de filos",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|265"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Conducto\\ de\\ filos$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Conducto de rayo",
@@ -8401,6 +8428,22 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Convalecencia$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Cortamundos",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|259"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Cortamundos$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Corte cargado",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|256"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Corte\\ cargado$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Corte cruzado",
     "lines": 1,
     "tradeIds": [
@@ -8423,6 +8466,14 @@
       "explicit.stat_448592698|108"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Crecimiento\\ t\u00F3xico$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Cuchillos et\u00E9reos",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|274"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Cuchillos\\ et\u00E9reos$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Dardos de escarcha",
@@ -8483,12 +8534,36 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Desgarrador\\ esqueleto$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Desgarro terrestre",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|247"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Desgarro\\ terrestre$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Destreza del gladiador",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|294"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Destreza\\ del\\ gladiador$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Destrozahuesos",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|163"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Destrozahuesos$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Detonar",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|273"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Detonar$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Detonar muertos",
@@ -8587,12 +8662,36 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Drenar\\ esencia$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Duplicidad",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|293"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Duplicidad$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Eclipse",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|290"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Eclipse$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Efigie oscura",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|58"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Efigie\\ oscura$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Electrocuci\u00F3n y pavor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|296"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Electrocuci\u00F3n\\ y\\ pavor$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Embate furioso",
@@ -8651,12 +8750,28 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Enredo$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Ensartar",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|295"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Ensartar$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Epicentro helado",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|169"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Epicentro\\ helado$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Erosi\u00F3n por arena",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|251"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Erosi\u00F3n\\ por\\ arena$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de esbirros",
@@ -8677,6 +8792,14 @@
       "explicit.stat_448592698|113"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Escudo\\ resonante$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Esp\u00EDritus de Solerai",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|298"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Esp\u00EDritus\\ de\\ Solerai$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Esp\u00EDritus encolerizados",
@@ -8735,6 +8858,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Estandarte\\ de\\ pavor$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Eviscerar",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|261"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Eviscerar$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Exhumar",
     "lines": 1,
     "tradeIds": [
@@ -8749,6 +8880,14 @@
       "explicit.stat_448592698|227"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Explosi\u00F3n\\ alada$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Explosi\u00F3n de arena",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|297"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Explosi\u00F3n\\ de\\ arena$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Explosi\u00F3n de llamas",
@@ -8783,12 +8922,52 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Explosi\u00F3n\\ mal\u00E9fica$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Extracci\u00F3n de almas",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|245"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Extracci\u00F3n\\ de\\ almas$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Extracci\u00F3n de sombras",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|278"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Extracci\u00F3n\\ de\\ sombras$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Fest\u00EDn sombr\u00EDo",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|129"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Fest\u00EDn\\ sombr\u00EDo$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Filo de la noche",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|276"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Filo\\ de\\ la\\ noche$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Filos giratorios",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|279"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Filos\\ giratorios$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Finta desgarradora",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|254"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Finta\\ desgarradora$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Fisura volc\u00E1nica",
@@ -8887,6 +9066,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Foco\\ s\u00EDsmico$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Forja fundida",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|300"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Forja\\ fundida$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Frenes\u00ED de combate",
     "lines": 1,
     "tradeIds": [
@@ -8917,6 +9104,14 @@
       "explicit.stat_448592698|190"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Furia\\ de\\ la\\ serpiente\\ del\\ viento$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Furia de sangre",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|272"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Furia\\ de\\ sangre$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Furia eterna",
@@ -8951,6 +9146,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Golpe\\ de\\ sustracci\u00F3n$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Golpe de v\u00EDbora",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|246"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Golpe\\ de\\ v\u00EDbora$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Golpe de viento",
     "lines": 1,
     "tradeIds": [
@@ -8981,6 +9184,14 @@
       "explicit.stat_448592698|188"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Golpes\\ primitivos$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Golpes resonantes",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|258"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Golpes\\ resonantes$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Granada aturdidora",
@@ -9130,6 +9341,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ hechizos\\ f\u00EDsicos$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Hemorragia",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|257"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Hemorragia$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Heraldo de ceniza",
     "lines": 1,
     "tradeIds": [
@@ -9188,6 +9407,22 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Hipotermia$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Hoja dentada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|291"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Hoja\\ dentada$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Hoja ensangrentada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|250"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Hoja\\ ensangrentada$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Ilusi\u00F3n persistente",
     "lines": 1,
     "tradeIds": [
@@ -9218,6 +9453,14 @@
       "explicit.stat_448592698|80"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Inflamabilidad$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Intimidaci\u00F3n",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|263"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Intimidaci\u00F3n$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Invocar espectro",
@@ -9340,12 +9583,28 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Lanzar\\ con\\ muerte\\ de\\ esbirro$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Latigazo de cobra",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|286"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Latigazo\\ de\\ cobra$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Levantar zombi",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|97"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Levantar\\ zombi$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Lluvia de acero",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|262"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Lluvia\\ de\\ acero$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Lluvia de flechas",
@@ -9397,6 +9656,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Mano\\ de\\ Chayula$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Manto de oscuridad",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|289"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Manto\\ de\\ oscuridad$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Mantra de destrucci\u00F3n",
     "lines": 1,
     "tradeIds": [
@@ -9421,12 +9688,36 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Martillo\\ de\\ los\\ dioses$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Metal hirviente",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|264"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Metal\\ hirviente$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Momento de necesidad",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|71"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Momento\\ de\\ necesidad$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Montura de rhoa",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|299"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Montura\\ de\\ rhoa$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Mordida de la v\u00EDbora",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|285"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Mordida\\ de\\ la\\ v\u00EDbora$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Muro de fuego",
@@ -9459,6 +9750,14 @@
       "explicit.stat_448592698|153"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Nova\\ de\\ hielo$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Ocultaci\u00F3n",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|266"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Ocultaci\u00F3n$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Ofrenda de almas",
@@ -9549,6 +9848,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Palma\\ mortal$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Parada arcana",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|249"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Parada\\ arcana$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Pararrayos",
     "lines": 1,
     "tradeIds": [
@@ -9563,6 +9870,22 @@
       "explicit.stat_448592698|3"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Parpadeo$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Perforaci\u00F3n",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|255"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Perforaci\u00F3n$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Pesadilla",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|292"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Pesadilla$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Piel de corteza",
@@ -9587,6 +9910,14 @@
       "explicit.stat_448592698|130"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Placas\\ saqueadas$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Plan de contingencia",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|283"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Plan\\ de\\ contingencia$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Portador de plaga",
@@ -9670,6 +10001,14 @@
       "explicit.stat_448592698|43"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Recarga\\ de\\ emergencia$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Recolecci\u00F3n de chatarra",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|287"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Recolecci\u00F3n\\ de\\ chatarra$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Recolector de esquirlas",
@@ -9848,6 +10187,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Salva\\ magn\u00E9tica$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Salva pestilente",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|275"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Salva\\ pestilente$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Se\u00F1al congelante",
     "lines": 1,
     "tradeIds": [
@@ -9889,6 +10236,14 @@
       "rune.stat_1992191903"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ se\u00F1ales$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Susurros de los condenados",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|282"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Susurros\\ de\\ los\\ condenados$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Tajo",
@@ -10004,6 +10359,70 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ T\u00F3tem\\ de\\ onda\\ s\u00EDsmica$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa conmocionante",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|269"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ conmocionante$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa de fuego",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|268"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ de\\ fuego$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa de racimo",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|281"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ de\\ racimo$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa de veneno",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|267"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ de\\ veneno$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa del tejedor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|301"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ del\\ tejedor$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa helada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|270"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ helada$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa nula",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|280"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ nula$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de Trampa paralizante",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|271"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trampa\\ paralizante$"
+  },
+  {
     "text": "# al nivel de todas las habilidades de trampas",
     "lines": 1,
     "tradeIds": [
@@ -10014,6 +10433,14 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ trampas$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Trato sombr\u00EDo",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|288"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trato\\ sombr\u00EDo$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Trinidad",
     "lines": 1,
     "tradeIds": [
@@ -10022,12 +10449,28 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Trinidad$"
   },
   {
+    "text": "\u002B# al nivel de todas las habilidades de Vientos cortantes",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|260"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Vientos\\ cortantes$"
+  },
+  {
     "text": "\u002B# al nivel de todas las habilidades de Volc\u00E1n",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|219"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ Volc\u00E1n$"
+  },
+  {
+    "text": "\u002B# al nivel de todas las habilidades de V\u00F3rtice de filos",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|284"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ al\\ nivel\\ de\\ todas\\ las\\ habilidades\\ de\\ V\u00F3rtice\\ de\\ filos$"
   },
   {
     "text": "\u002B# al nivel de todas las habilidades de Vulnerabilidad",
@@ -10471,6 +10914,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Aluvi\u00F3n\\ y\\ Frenes\u00ED\\ tienen\\ la\\ probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ por\\ cada\\ carga\\ de\\ aguante$"
+  },
+  {
+    "text": "Ambushing Hits inflict Poison",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2540310085"
+    ],
+    "pattern": "^Ambushing\\ Hits\\ inflict\\ Poison$"
   },
   {
     "text": "A\u00F1ade # a # de da\u00F1o f\u00EDsico a los contraataques",
@@ -12663,26 +13114,26 @@
   },
   {
     "text": "Armadura \u00E1rtica tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armadura\\ \u00E1rtica\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Armadura \u00E1rtica tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armadura\\ \u00E1rtica\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Armadura \u00E1rtica tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armadura\\ \u00E1rtica\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Armadura \u00E1rtica tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armadura\\ \u00E1rtica\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -13290,6 +13741,18 @@
     "pattern": "^Armadura\\ y\\ escudo\\ de\\ energ\u00EDa\\ reducidos\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Armadura y evasi\u00F3n aumentadas un #%",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_2451402625",
+      "desecrated.stat_2451402625",
+      "enchant.stat_2451402625",
+      "explicit.stat_2451402625",
+      "fractured.stat_2451402625"
+    ],
+    "pattern": "^Armadura\\ y\\ evasi\u00F3n\\ aumentadas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "armadura y evasi\u00F3n aumentadas un #%",
     "matchedFuzzily": true,
     "lines": 1,
@@ -13301,18 +13764,6 @@
       "fractured.stat_2451402625"
     ],
     "pattern": "^armadura\\ y\\ evasi\u00F3n\\ aumentadas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Armadura y evasi\u00F3n aumentadas un #%",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_2451402625",
-      "desecrated.stat_2451402625",
-      "enchant.stat_2451402625",
-      "explicit.stat_2451402625",
-      "fractured.stat_2451402625"
-    ],
-    "pattern": "^Armadura\\ y\\ evasi\u00F3n\\ aumentadas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Armadura y evasi\u00F3n aumentadas un #% cuando tienes la vida baja",
@@ -13362,6 +13813,19 @@
     "pattern": "^Armadura\\ y\\ evasi\u00F3n\\ aumentadas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ si\\ has\\ matado\\ a\\ un\\ enemigo\\ provocado\\ recientemente$"
   },
   {
+    "text": "Armadura y evasi\u00F3n reducidas un #%",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_2451402625",
+      "desecrated.stat_2451402625",
+      "enchant.stat_2451402625",
+      "explicit.stat_2451402625",
+      "fractured.stat_2451402625"
+    ],
+    "pattern": "^Armadura\\ y\\ evasi\u00F3n\\ reducidas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "armadura y evasi\u00F3n reducidas un #%",
     "negate": true,
     "matchedFuzzily": true,
@@ -13374,19 +13838,6 @@
       "fractured.stat_2451402625"
     ],
     "pattern": "^armadura\\ y\\ evasi\u00F3n\\ reducidas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Armadura y evasi\u00F3n reducidas un #%",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_2451402625",
-      "desecrated.stat_2451402625",
-      "enchant.stat_2451402625",
-      "explicit.stat_2451402625",
-      "fractured.stat_2451402625"
-    ],
-    "pattern": "^Armadura\\ y\\ evasi\u00F3n\\ reducidas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Armadura y evasi\u00F3n reducidas un #% cuando tienes la vida baja",
@@ -15119,7 +15570,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|31356"
+      "crafted.stat_2954116742|31356",
+      "enchant.stat_2954116742|31356",
+      "explicit.stat_2954116742|31356"
     ],
     "pattern": "^Asigna\\ Avalancha$"
   },
@@ -15640,7 +16093,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|28272"
+      "crafted.stat_2954116742|28272",
+      "enchant.stat_2954116742|28272",
+      "explicit.stat_2954116742|28272"
     ],
     "pattern": "^Asigna\\ Bosque\\ de\\ oto\u00F1o$"
   },
@@ -15653,7 +16108,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|1594"
+      "crafted.stat_2954116742|1594",
+      "enchant.stat_2954116742|1594",
+      "explicit.stat_2954116742|1594"
     ],
     "pattern": "^Asigna\\ Bosque\\ de\\ primavera$"
   },
@@ -15666,7 +16123,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|26278"
+      "crafted.stat_2954116742|26278",
+      "enchant.stat_2954116742|26278",
+      "explicit.stat_2954116742|26278"
     ],
     "pattern": "^Asigna\\ Bramido\\ de\\ gigante$"
   },
@@ -15938,7 +16397,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|4914"
+      "crafted.stat_2954116742|4914",
+      "enchant.stat_2954116742|4914",
+      "explicit.stat_2954116742|4914"
     ],
     "pattern": "^Asigna\\ C\u00E1liz\\ profundo$"
   },
@@ -15951,7 +16412,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|56156"
+      "crafted.stat_2954116742|56156",
+      "enchant.stat_2954116742|56156",
+      "explicit.stat_2954116742|56156"
     ],
     "pattern": "^Asigna\\ C\u00E1liz\\ templado$"
   },
@@ -16043,7 +16506,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|43370"
+      "crafted.stat_2954116742|43370",
+      "enchant.stat_2954116742|43370",
+      "explicit.stat_2954116742|43370"
     ],
     "pattern": "^Asigna\\ Campe\u00F3n\\ de\\ Sarn$"
   },
@@ -16364,7 +16829,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|35356"
+      "crafted.stat_2954116742|35356",
+      "enchant.stat_2954116742|35356",
+      "explicit.stat_2954116742|35356"
     ],
     "pattern": "^Asigna\\ Catalizador\\ del\\ conjurador$"
   },
@@ -16921,6 +17388,7 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|63659",
       "enchant.stat_2954116742|63659",
       "explicit.stat_2954116742|63659",
       "fractured.stat_2954116742|63659"
@@ -17029,7 +17497,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|20827"
+      "crafted.stat_2954116742|20827",
+      "enchant.stat_2954116742|20827",
+      "explicit.stat_2954116742|20827"
     ],
     "pattern": "^Asigna\\ Contrarresto\\ total$"
   },
@@ -18846,7 +19316,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|53287"
+      "crafted.stat_2954116742|53287",
+      "enchant.stat_2954116742|53287",
+      "explicit.stat_2954116742|53287"
     ],
     "pattern": "^Asigna\\ Enigma\\ de\\ ingenier\u00EDa$"
   },
@@ -19686,6 +20158,7 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|4423",
       "enchant.stat_2954116742|4423",
       "explicit.stat_2954116742|4423"
     ],
@@ -19716,6 +20189,7 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|27290",
       "enchant.stat_2954116742|27290",
       "explicit.stat_2954116742|27290",
       "fractured.stat_2954116742|27290"
@@ -20244,7 +20718,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|23935"
+      "crafted.stat_2954116742|23935",
+      "enchant.stat_2954116742|23935",
+      "explicit.stat_2954116742|23935"
     ],
     "pattern": "^Asigna\\ Furia\\ de\\ Hinekora$"
   },
@@ -22105,7 +22581,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|14559"
+      "crafted.stat_2954116742|14559",
+      "enchant.stat_2954116742|14559",
+      "explicit.stat_2954116742|14559"
     ],
     "pattern": "^Asigna\\ La\\ deuda\\ de\\ Prospero$"
   },
@@ -22697,9 +23175,11 @@
     ],
     "tradeIds": [
       "crafted.stat_2954116742|2021",
+      "crafted.stat_2954116742|50362",
       "enchant.stat_2954116742|2021",
       "enchant.stat_2954116742|50362",
       "explicit.stat_2954116742|2021",
+      "explicit.stat_2954116742|50362",
       "fractured.stat_2954116742|2021"
     ],
     "pattern": "^Asigna\\ Manantial$"
@@ -22883,7 +23363,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|1466"
+      "crafted.stat_2954116742|1466",
+      "enchant.stat_2954116742|1466",
+      "explicit.stat_2954116742|1466"
     ],
     "pattern": "^Asigna\\ Martillo\\ de\\ garras$"
   },
@@ -23445,7 +23927,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55982"
+      "crafted.stat_2954116742|55982",
+      "enchant.stat_2954116742|55982",
+      "explicit.stat_2954116742|55982"
     ],
     "pattern": "^Asigna\\ Necrosectom\u00EDa$"
   },
@@ -23599,7 +24083,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|44914"
+      "crafted.stat_2954116742|44914",
+      "enchant.stat_2954116742|44914",
+      "explicit.stat_2954116742|44914"
     ],
     "pattern": "^Asigna\\ Ojo\\ para\\ los\\ problemas$"
   },
@@ -23659,7 +24145,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|28195"
+      "crafted.stat_2954116742|28195",
+      "enchant.stat_2954116742|28195",
+      "explicit.stat_2954116742|28195"
     ],
     "pattern": "^Asigna\\ Oporto\\ potente$"
   },
@@ -23720,7 +24208,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|14865"
+      "crafted.stat_2954116742|14865",
+      "enchant.stat_2954116742|14865",
+      "explicit.stat_2954116742|14865"
     ],
     "pattern": "^Asigna\\ Ostentaci\u00F3n$"
   },
@@ -24305,7 +24795,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47994"
+      "crafted.stat_2954116742|47994",
+      "enchant.stat_2954116742|47994",
+      "explicit.stat_2954116742|47994"
     ],
     "pattern": "^Asigna\\ Planificaci\u00F3n\\ cuidadosa$"
   },
@@ -24958,7 +25450,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|57538"
+      "crafted.stat_2954116742|57538",
+      "enchant.stat_2954116742|57538",
+      "explicit.stat_2954116742|57538"
     ],
     "pattern": "^Asigna\\ P\u00FAas\\ infestadas$"
   },
@@ -25220,7 +25714,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|5780"
+      "crafted.stat_2954116742|5780",
+      "enchant.stat_2954116742|5780",
+      "explicit.stat_2954116742|5780"
     ],
     "pattern": "^Asigna\\ Recolector$"
   },
@@ -27314,7 +27810,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|40904"
+      "crafted.stat_2954116742|40904",
+      "enchant.stat_2954116742|40904",
+      "explicit.stat_2954116742|40904"
     ],
     "pattern": "^Asigna\\ Tormenta\\ del\\ Vastiri$"
   },
@@ -27654,7 +28152,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|53600"
+      "crafted.stat_2954116742|53600",
+      "enchant.stat_2954116742|53600",
+      "explicit.stat_2954116742|53600"
     ],
     "pattern": "^Asigna\\ Trono\\ de\\ filos$"
   },
@@ -27729,7 +28229,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47569"
+      "crafted.stat_2954116742|47569",
+      "enchant.stat_2954116742|47569",
+      "explicit.stat_2954116742|47569"
     ],
     "pattern": "^Asigna\\ Una\\ deuda\\ con\\ la\\ oscuridad$"
   },
@@ -28126,7 +28628,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|31755"
+      "crafted.stat_2954116742|31755",
+      "enchant.stat_2954116742|31755",
+      "explicit.stat_2954116742|31755"
     ],
     "pattern": "^Asigna\\ Vivisecci\u00F3n$"
   },
@@ -29829,20 +30333,9 @@
   },
   {
     "text": "Cada 4 segundos, recuperas 1 de vida por cada # de recuperaci\u00F3n de vida por segundo de la regeneraci\u00F3n",
-    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_175767143"
-    ],
+    "tradeIds": [],
     "pattern": "^Cada\\ 4\\ segundos,\\ recuperas\\ 1\\ de\\ vida\\ por\\ cada\\ (\\\u002B?[-0-9,.]\u002B)\\ de\\ recuperaci\u00F3n\\ de\\ vida\\ por\\ segundo\\ de\\ la\\ regeneraci\u00F3n$"
-  },
-  {
-    "text": "Cada 4 segundos, recuperas 4 de vida por cada # de recuperaci\u00F3n de vida por segundo de la regeneraci\u00F3n",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_175767143"
-    ],
-    "pattern": "^Cada\\ 4\\ segundos,\\ recuperas\\ 4\\ de\\ vida\\ por\\ cada\\ (\\\u002B?[-0-9,.]\u002B)\\ de\\ recuperaci\u00F3n\\ de\\ vida\\ por\\ segundo\\ de\\ la\\ regeneraci\u00F3n$"
   },
   {
     "text": "Cada 4 segundos, regeneras un #% de vida durante un segundo",
@@ -31712,26 +32205,26 @@
   },
   {
     "text": "Carne y piedra tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Carne\\ y\\ piedra\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Carne y piedra tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Carne\\ y\\ piedra\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Carne y piedra tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Carne\\ y\\ piedra\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Carne y piedra tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Carne\\ y\\ piedra\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -31815,26 +32308,26 @@
   },
   {
     "text": "Celeridad tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Celeridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Celeridad tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Celeridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Celeridad tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Celeridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Celeridad tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Celeridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -31948,6 +32441,14 @@
       "rune.stat_859452080"
     ],
     "pattern": "^Cham\u00E1nico:\\ (\\\u002B?[-0-9,.]\u002B)%\\ a\\ la\\ probabilidad\\ de\\ bloqueo\\ m\u00E1xima$"
+  },
+  {
+    "text": "Cham\u00E1nico: #% a la probabilidad de impacto cr\u00EDtico de las espinas",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3257673347"
+    ],
+    "pattern": "^Cham\u00E1nico:\\ (\\\u002B?[-0-9,.]\u002B)%\\ a\\ la\\ probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ de\\ las\\ espinas$"
   },
   {
     "text": "Cham\u00E1nico: #% a la resistencia al caos",
@@ -32332,6 +32833,14 @@
       "rune.stat_3331247603"
     ],
     "pattern": "^Cham\u00E1nico:\\ Cantidad\\ de\\ vida\\ absorbida\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Cham\u00E1nico: Carga una saeta adicional",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_770512872"
+    ],
+    "pattern": "^Cham\u00E1nico:\\ Carga\\ una\\ saeta\\ adicional$"
   },
   {
     "text": "Cham\u00E1nico: Cargas de viales ganadas aumentadas un #%",
@@ -32878,6 +33387,14 @@
     "pattern": "^Cham\u00E1nico:\\ Ganas\\ el\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ da\u00F1o\\ como\\ da\u00F1o\\ de\\ caos\\ extra$"
   },
   {
+    "text": "Cham\u00E1nico: Ganas el #% del da\u00F1o como da\u00F1o de hielo extra",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_4153164936"
+    ],
+    "pattern": "^Cham\u00E1nico:\\ Ganas\\ el\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ da\u00F1o\\ como\\ da\u00F1o\\ de\\ hielo\\ extra$"
+  },
+  {
     "text": "Cham\u00E1nico: Ganas el #% del da\u00F1o como da\u00F1o f\u00EDsico extra",
     "lines": 1,
     "tradeIds": [
@@ -33286,6 +33803,14 @@
     "pattern": "^Cham\u00E1nico:\\ Man\u00E1\\ m\u00E1ximo\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Cham\u00E1nico: Parada tiene su da\u00F1o aumentado un #%",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_2140782379"
+    ],
+    "pattern": "^Cham\u00E1nico:\\ Parada\\ tiene\\ su\\ da\u00F1o\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Cham\u00E1nico: Precisi\u00F3n aumentada un #%",
     "lines": 1,
     "tradeIds": [
@@ -33316,6 +33841,14 @@
       "rune.stat_2651867031"
     ],
     "pattern": "^Cham\u00E1nico:\\ Probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Cham\u00E1nico: Probabilidad de impacto cr\u00EDtico aumentada un #% con las habilidades de emboscada",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_759088670"
+    ],
+    "pattern": "^Cham\u00E1nico:\\ Probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ con\\ las\\ habilidades\\ de\\ emboscada$"
   },
   {
     "text": "Cham\u00E1nico: Probabilidad de impacto cr\u00EDtico aumentada un #% mientras est\u00E9s transformado",
@@ -33510,6 +34043,14 @@
     "pattern": "^Cham\u00E1nico:\\ Velocidad\\ de\\ recarga\\ de\\ las\\ ballestas\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Cham\u00E1nico: Velocidad de recarga del escudo de energ\u00EDa aumentada un #%",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_2863421619"
+    ],
+    "pattern": "^Cham\u00E1nico:\\ Velocidad\\ de\\ recarga\\ del\\ escudo\\ de\\ energ\u00EDa\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Cham\u00E1nico: Velocidad de recuperaci\u00F3n de man\u00E1 aumentada un #% mientras tu compa\u00F1ero est\u00E9 en tu presencia",
     "lines": 1,
     "tradeIds": [
@@ -33695,26 +34236,26 @@
   },
   {
     "text": "Claridad tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Claridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Claridad tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Claridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Claridad tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Claridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Claridad tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Claridad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -33753,26 +34294,26 @@
   },
   {
     "text": "C\u00F3lera tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^C\u00F3lera\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "C\u00F3lera tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^C\u00F3lera\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "C\u00F3lera tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^C\u00F3lera\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "C\u00F3lera tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^C\u00F3lera\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -35171,14 +35712,6 @@
       "fractured.stat_1691403182"
     ],
     "pattern": "^Convocatoria\\ tiene\\ la\\ velocidad\\ de\\ recuperaci\u00F3n\\ del\\ enfriamiento\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Copias un modificador aleatorio de cada enemigo que est\u00E9 en tu presencia cuando\nte transformas en una forma de animal\nLos modificadores que se obtienen de esta manera se pierden tras # segundos o la siguiente vez que te transformas",
-    "lines": 3,
-    "tradeIds": [
-      "explicit.stat_885925163"
-    ],
-    "pattern": "^Copias\\ un\\ modificador\\ aleatorio\\ de\\ cada\\ enemigo\\ que\\ est\u00E9\\ en\\ tu\\ presencia\\ cuando\\nte\\ transformas\\ en\\ una\\ forma\\ de\\ animal\\nLos\\ modificadores\\ que\\ se\\ obtienen\\ de\\ esta\\ manera\\ se\\ pierden\\ tras\\ (\\\u002B?[-0-9,.]\u002B)\\ segundos\\ o\\ la\\ siguiente\\ vez\\ que\\ te\\ transformas$"
   },
   {
     "text": "Copias un modificador aleatorio de cada enemigo que est\u00E9 en tu presencia cuando\nte transformas en una forma de animal\nLos modificadores que se obtienen de esta manera se pierden tras # segundos o la siguiente vez que te transformas",
@@ -36659,7 +37192,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^Da\u00F1o\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ cuando\\ no\\ tienes\\ la\\ vida\\ baja$"
   },
@@ -36667,7 +37201,8 @@
     "text": "Da\u00F1o aumentado un #% cuando tienes la vida baja",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^Da\u00F1o\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ cuando\\ tienes\\ la\\ vida\\ baja$"
   },
@@ -46183,7 +46718,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^Da\u00F1o\\ reducido\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ cuando\\ no\\ tienes\\ la\\ vida\\ baja$"
   },
@@ -46192,7 +46728,8 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^Da\u00F1o\\ reducido\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ cuando\\ tienes\\ la\\ vida\\ baja$"
   },
@@ -47735,17 +48272,6 @@
   },
   {
     "text": "#% de probabilidad de aplastar al impactar",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "enchant.stat_2763429652",
-      "implicit.stat_2763429652"
-    ],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ aplastar\\ al\\ impactar$"
-  },
-  {
-    "text": "#% de probabilidad de aplastar al impactar",
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -48901,13 +49427,6 @@
   },
   {
     "text": "#% de probabilidad de desactivar los cofres atrapados",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ desactivar\\ los\\ cofres\\ atrapados$"
-  },
-  {
-    "text": "#% de probabilidad de desactivar los cofres atrapados",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ desactivar\\ los\\ cofres\\ atrapados$"
@@ -49117,13 +49636,6 @@
   },
   {
     "text": "#% de probabilidad de envenenar al impactar a los enemigos que no est\u00E1n envenenados",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ envenenar\\ al\\ impactar\\ a\\ los\\ enemigos\\ que\\ no\\ est\u00E1n\\ envenenados$"
-  },
-  {
-    "text": "#% de probabilidad de envenenar al impactar a los enemigos que no est\u00E1n envenenados",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ envenenar\\ al\\ impactar\\ a\\ los\\ enemigos\\ que\\ no\\ est\u00E1n\\ envenenados$"
@@ -49289,15 +49801,6 @@
       "sanctum.stat_2878762585"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ evitar\\ la\\ p\u00E9rdida\\ de\\ resoluci\u00F3n\\ de\\ los\\ impactos\\ de\\ los\\ enemigos$"
-  },
-  {
-    "text": "#% de probabilidad de evitar la p\u00E9rdida de resoluci\u00F3n de los impactos de los enemigos si te han impactado recientemente",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "sanctum.stat_2284543592"
-    ],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ evitar\\ la\\ p\u00E9rdida\\ de\\ resoluci\u00F3n\\ de\\ los\\ impactos\\ de\\ los\\ enemigos\\ si\\ te\\ han\\ impactado\\ recientemente$"
   },
   {
     "text": "#% de probabilidad de evitar la p\u00E9rdida de resoluci\u00F3n de los impactos de los enemigos si te han impactado recientemente",
@@ -51354,13 +51857,6 @@
   },
   {
     "text": "#% de probabilidad de que las espinas tomen represalias contra los impactos que no son cuerpo a cuerpo si tienes al menos 200 de tributo",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ que\\ las\\ espinas\\ tomen\\ represalias\\ contra\\ los\\ impactos\\ que\\ no\\ son\\ cuerpo\\ a\\ cuerpo\\ si\\ tienes\\ al\\ menos\\ 200\\ de\\ tributo$"
-  },
-  {
-    "text": "#% de probabilidad de que las espinas tomen represalias contra los impactos que no son cuerpo a cuerpo si tienes al menos 200 de tributo",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ que\\ las\\ espinas\\ tomen\\ represalias\\ contra\\ los\\ impactos\\ que\\ no\\ son\\ cuerpo\\ a\\ cuerpo\\ si\\ tienes\\ al\\ menos\\ 200\\ de\\ tributo$"
@@ -51579,7 +52075,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_311641062",
-      "explicit.stat_311641062"
+      "explicit.stat_311641062",
+      "fractured.stat_311641062"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ que\\ los\\ frascos\\ que\\ usas\\ no\\ consuman\\ cargas$"
   },
@@ -52296,13 +52793,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ m\u00E1xima\\ de\\ impacto\\ cr\u00EDtico$"
-  },
-  {
-    "text": "#% de probabilidad que el fuego se propague entre los enemigos",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ que\\ el\\ fuego\\ se\\ propague\\ entre\\ los\\ enemigos$"
   },
   {
     "text": "#% de probabilidad que el fuego se propague entre los enemigos",
@@ -53403,26 +53893,26 @@
   },
   {
     "text": "Determinaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Determinaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Determinaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Determinaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Determinaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Determinaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Determinaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Determinaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -53500,26 +53990,26 @@
   },
   {
     "text": "Disciplina tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Disciplina\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Disciplina tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Disciplina\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Disciplina tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Disciplina\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Disciplina tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Disciplina\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -56716,13 +57206,6 @@
   },
   {
     "text": "Efecto de Cadenas temporales aumentado un #% sobre ti",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Efecto\\ de\\ Cadenas\\ temporales\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ sobre\\ ti$"
-  },
-  {
-    "text": "Efecto de Cadenas temporales aumentado un #% sobre ti",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Efecto\\ de\\ Cadenas\\ temporales\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ sobre\\ ti$"
@@ -57879,6 +58362,14 @@
     "pattern": "^Efecto\\ de\\ Sobrecarga\\ arcana\\ reducido\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ sobre\\ ti\\ por\\ncada\\ Joya\\ del\\ ojo\\ hipn\u00F3tico\\ que\\ te\\ est\u00E9\\ afectando$"
   },
   {
+    "text": "Efecto de sobrecarga arcana sobre ti aumentado un #% por cada diez por ciento de man\u00E1 faltante",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4075649078"
+    ],
+    "pattern": "^Efecto\\ de\\ sobrecarga\\ arcana\\ sobre\\ ti\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ por\\ cada\\ diez\\ por\\ ciento\\ de\\ man\u00E1\\ faltante$"
+  },
+  {
     "text": "Efecto de tus habilidades de se\u00F1al aumentado un #%",
     "lines": 1,
     "tradeIds": [
@@ -58162,7 +58653,6 @@
   },
   {
     "text": "Eficiencia de la reserva de las habilidades aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2587176568",
@@ -58172,6 +58662,7 @@
   },
   {
     "text": "Eficiencia de la reserva de las habilidades aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2587176568",
@@ -58389,6 +58880,7 @@
   },
   {
     "text": "Eficiencia de la reserva de las habilidades reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2587176568",
@@ -58398,7 +58890,6 @@
   },
   {
     "text": "Eficiencia de la reserva de las habilidades reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2587176568",
@@ -58424,33 +58915,32 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades asistidas por Lanzahechizos aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ asistidas\\ por\\ Lanzahechizos\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades asistidas por Lanzahechizos aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ asistidas\\ por\\ Lanzahechizos\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades asistidas por Lanzahechizos reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ asistidas\\ por\\ Lanzahechizos\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades asistidas por Lanzahechizos reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ asistidas\\ por\\ Lanzahechizos\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades aumentada un #%",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58463,6 +58953,7 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades aumentada un #%",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58475,13 +58966,13 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades aumentada un #% por cada 250 de atributos totales",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ por\\ cada\\ 250\\ de\\ atributos\\ totales$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades aumentada un #% por cada 250 de atributos totales",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ por\\ cada\\ 250\\ de\\ atributos\\ totales$"
@@ -58507,6 +58998,7 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades de heraldo aumentada un #%",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58517,7 +59009,6 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades de heraldo aumentada un #%",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58528,7 +59019,6 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades de heraldo reducida un #%",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58539,6 +59029,7 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades de heraldo reducida un #%",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58588,32 +59079,33 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades que lanzan minas aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ que\\ lanzan\\ minas\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades que lanzan minas aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ que\\ lanzan\\ minas\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades que lanzan minas reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ que\\ lanzan\\ minas\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades que lanzan minas reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ que\\ lanzan\\ minas\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades reducida un #%",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58626,7 +59118,6 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades reducida un #%",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -58639,13 +59130,13 @@
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades reducida un #% por cada 250 de atributos totales",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ por\\ cada\\ 250\\ de\\ atributos\\ totales$"
   },
   {
     "text": "Eficiencia de la reserva de man\u00E1 de las habilidades reducida un #% por cada 250 de atributos totales",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ de\\ las\\ habilidades\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ por\\ cada\\ 250\\ de\\ atributos\\ totales$"
@@ -58766,7 +59257,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3350279336",
-      "explicit.stat_3350279336"
+      "explicit.stat_3350279336",
+      "fractured.stat_3350279336"
     ],
     "pattern": "^Eficiencia\\ del\\ costo\\ de\\ los\\ ataques\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
@@ -58776,7 +59268,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3350279336",
-      "explicit.stat_3350279336"
+      "explicit.stat_3350279336",
+      "fractured.stat_3350279336"
     ],
     "pattern": "^Eficiencia\\ del\\ costo\\ de\\ los\\ ataques\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
@@ -62131,6 +62624,7 @@
     "tradeIds": [
       "crafted.stat_458438597",
       "desecrated.stat_458438597",
+      "explicit.stat_2776884566",
       "explicit.stat_458438597",
       "fractured.stat_458438597",
       "implicit.stat_458438597",
@@ -62220,7 +62714,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2418601510",
-      "explicit.stat_3848047105"
+      "explicit.stat_3848047105",
+      "rune.stat_3848047105"
     ],
     "pattern": "^El\\ da\u00F1o\\ de\\ fuego\\ de\\ los\\ impactos\\ tambi\u00E9n\\ contribuye\\ a\\ la\\ probabilidad\\ de\\ electrocutar$"
   },
@@ -62281,7 +62776,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2418601510",
-      "explicit.stat_3848047105"
+      "explicit.stat_3848047105",
+      "rune.stat_3848047105"
     ],
     "pattern": "^El\\ da\u00F1o\\ de\\ hielo\\ de\\ los\\ impactos\\ tambi\u00E9n\\ contribuye\\ a\\ la\\ probabilidad\\ de\\ electrocutar$"
   },
@@ -62827,7 +63323,8 @@
     "text": "El da\u00F1o f\u00EDsico de los impactos tambi\u00E9n contribuye a la probabilidad de electrocutar",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3848047105"
+      "explicit.stat_3848047105",
+      "rune.stat_3848047105"
     ],
     "pattern": "^El\\ da\u00F1o\\ f\u00EDsico\\ de\\ los\\ impactos\\ tambi\u00E9n\\ contribuye\\ a\\ la\\ probabilidad\\ de\\ electrocutar$"
   },
@@ -63380,6 +63877,7 @@
     "tradeIds": [
       "crafted.stat_458438597",
       "desecrated.stat_458438597",
+      "explicit.stat_2776884566",
       "explicit.stat_458438597",
       "fractured.stat_458438597",
       "implicit.stat_458438597",
@@ -63457,7 +63955,6 @@
   },
   {
     "text": "El #% del da\u00F1o de fuego de los impactos se recibe como da\u00F1o f\u00EDsico",
-    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3205239847"
@@ -63466,6 +63963,7 @@
   },
   {
     "text": "El #% del da\u00F1o de fuego de los impactos se recibe como da\u00F1o f\u00EDsico",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3205239847"
@@ -63731,6 +64229,7 @@
     "tradeIds": [
       "crafted.stat_458438597",
       "desecrated.stat_458438597",
+      "explicit.stat_2776884566",
       "explicit.stat_458438597",
       "fractured.stat_458438597",
       "implicit.stat_458438597",
@@ -63809,6 +64308,14 @@
       "explicit.stat_1175213674"
     ],
     "pattern": "^El\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ da\u00F1o\\ elemental\\ de\\ los\\ impactos\\ se\\ recibe\\ como\\ da\u00F1o\\ f\u00EDsico$"
+  },
+  {
+    "text": "El #% del da\u00F1o elemental lo recibe el man\u00E1 antes que la vida",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2776884566"
+    ],
+    "pattern": "^El\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ da\u00F1o\\ elemental\\ lo\\ recibe\\ el\\ man\u00E1\\ antes\\ que\\ la\\ vida$"
   },
   {
     "text": "El #% del da\u00F1o elemental que se recibe de los impactos atraviesa el escudo de energ\u00EDa",
@@ -64392,15 +64899,6 @@
   },
   {
     "text": "El #% del da\u00F1o recibido durante el efecto se recobra como vida",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3598623697"
-    ],
-    "pattern": "^El\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ da\u00F1o\\ recibido\\ durante\\ el\\ efecto\\ se\\ recobra\\ como\\ vida$"
-  },
-  {
-    "text": "El #% del da\u00F1o recibido durante el efecto se recobra como vida",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3598623697"
@@ -64409,7 +64907,6 @@
   },
   {
     "text": "El #% del da\u00F1o recibido se recobra como man\u00E1",
-    "negate": true,
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_472520716",
@@ -64421,6 +64918,7 @@
   },
   {
     "text": "El #% del da\u00F1o recibido se recobra como man\u00E1",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_472520716",
@@ -64447,21 +64945,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^El\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ da\u00F1o\\ recibido\\ se\\ recobra\\ como\\ man\u00E1\\ si\\ has\\ usado\\ un\\ grito\\ de\\ guerra\\ recientemente$"
-  },
-  {
-    "text": "El #% del da\u00F1o recibido se recobra como vida",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_1444556985",
-      "desecrated.stat_1444556985",
-      "enchant.stat_1444556985",
-      "explicit.stat_1444556985",
-      "fractured.stat_1444556985",
-      "implicit.stat_1444556985",
-      "rune.stat_1444556985"
-    ],
-    "pattern": "^El\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ da\u00F1o\\ recibido\\ se\\ recobra\\ como\\ vida$"
   },
   {
     "text": "El #% del da\u00F1o recibido se recobra como vida",
@@ -65077,15 +65560,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^El\\ enfriamiento\\ de\\ las\\ habilidades\\ de\\ gritos\\ de\\ guerra\\ es\\ de\\ 4\\ segundos$"
-  },
-  {
-    "text": "El equipamiento no tiene requisitos de atributos",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2480151124"
-    ],
-    "pattern": "^El\\ equipamiento\\ no\\ tiene\\ requisitos\\ de\\ atributos$"
   },
   {
     "text": "El equipamiento no tiene requisitos de atributos",
@@ -69682,6 +70156,14 @@
     "pattern": "^Evasi\u00F3n\\ y\\ escudo\\ de\\ energ\u00EDa\\ reducidos\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2262081212"
+    ],
+    "pattern": "^Every\\ 4\\ seconds,\\ Recover\\ 4\\ Life\\ for\\ every\\ 0\\.5\\ Life\\ Recovery\\ per\\ second\\ from\\ Regeneration$"
+  },
+  {
     "text": "Evitas el da\u00F1o de caos de los impactos",
     "lines": 1,
     "tradeIds": [
@@ -69817,13 +70299,13 @@
   },
   {
     "text": "Exactitud tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exactitud\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Exactitud tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exactitud\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -69836,13 +70318,13 @@
   },
   {
     "text": "Exactitud tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exactitud\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Exactitud tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exactitud\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -69874,26 +70356,26 @@
   },
   {
     "text": "Exaltaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exaltaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Exaltaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exaltaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Exaltaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exaltaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Exaltaci\u00F3n tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Exaltaci\u00F3n\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -71889,20 +72371,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Ganas\\ (\\\u002B?[-0-9,.]\u002B)\\ de\\ vida\\ por\\ cada\\ enemigo\\ impactado\\ si\\ has\\ usado\\ una\\ habilidad\\ vaal\\ recientemente$"
-  },
-  {
-    "text": "Ganas # de vida por cada enemigo maldito impactado con ataques",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_2797971005",
-      "explicit.stat_2797971005",
-      "fractured.stat_2797971005",
-      "implicit.stat_2797971005",
-      "rune.stat_2797971005"
-    ],
-    "pattern": "^Ganas\\ (\\\u002B?[-0-9,.]\u002B)\\ de\\ vida\\ por\\ cada\\ enemigo\\ maldito\\ impactado\\ con\\ ataques$"
   },
   {
     "text": "Ganas # de vida por cada enemigo maldito impactado con ataques",
@@ -74212,14 +74680,6 @@
   },
   {
     "text": "Ganas vida m\u00E1xima adicional equivalente al #% del escudo de energ\u00EDa de objeto que tenga la armadura equipada",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1428343098"
-    ],
-    "pattern": "^Ganas\\ vida\\ m\u00E1xima\\ adicional\\ equivalente\\ al\\ (\\\u002B?[-0-9,.]\u002B)%\\ del\\ escudo\\ de\\ energ\u00EDa\\ de\\ objeto\\ que\\ tenga\\ la\\ armadura\\ equipada$"
-  },
-  {
-    "text": "Ganas vida m\u00E1xima adicional equivalente al #% del escudo de energ\u00EDa de objeto que tenga la armadura equipada",
     "value": 100,
     "lines": 1,
     "tradeIds": [
@@ -74867,26 +75327,26 @@
   },
   {
     "text": "Gracia tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gracia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Gracia tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gracia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Gracia tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gracia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Gracia tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gracia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -75241,26 +75701,26 @@
   },
   {
     "text": "Heraldo de agon\u00EDa tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ agon\u00EDa\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de agon\u00EDa tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ agon\u00EDa\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de agon\u00EDa tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ agon\u00EDa\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de agon\u00EDa tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ agon\u00EDa\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -75293,26 +75753,26 @@
   },
   {
     "text": "Heraldo de ceniza tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ ceniza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de ceniza tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ ceniza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de ceniza tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ ceniza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de ceniza tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ ceniza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -75345,26 +75805,26 @@
   },
   {
     "text": "Heraldo de hielo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de hielo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de hielo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de hielo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -75397,26 +75857,26 @@
   },
   {
     "text": "Heraldo de pureza tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ pureza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de pureza tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ pureza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de pureza tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ pureza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de pureza tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ pureza\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -75468,26 +75928,26 @@
   },
   {
     "text": "Heraldo de trueno tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ trueno\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de trueno tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ trueno\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de trueno tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ trueno\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Heraldo de trueno tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Heraldo\\ de\\ trueno\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -76229,7 +76689,8 @@
     "value": 1000,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3703496511"
+      "explicit.stat_3703496511",
+      "rune.stat_3703496511"
     ],
     "pattern": "^Intimidas\\ a\\ los\\ enemigos\\ al\\ bloquear\\ durante\\ (\\\u002B?[-0-9,.]\u002B)\\ segundo$"
   },
@@ -76237,7 +76698,8 @@
     "text": "Intimidas a los enemigos al bloquear durante # segundos",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3703496511"
+      "explicit.stat_3703496511",
+      "rune.stat_3703496511"
     ],
     "pattern": "^Intimidas\\ a\\ los\\ enemigos\\ al\\ bloquear\\ durante\\ (\\\u002B?[-0-9,.]\u002B)\\ segundos$"
   },
@@ -76331,26 +76793,26 @@
   },
   {
     "text": "Invocar robots escurridizos tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocar\\ robots\\ escurridizos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Invocar robots escurridizos tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocar\\ robots\\ escurridizos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Invocar robots escurridizos tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocar\\ robots\\ escurridizos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Invocar robots escurridizos tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocar\\ robots\\ escurridizos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -76988,15 +77450,6 @@
       "explicit.stat_624534143"
     ],
     "pattern": "^La\\ cantidad\\ de\\ astillas\\ de\\ fisura\\ que\\ arrojan\\ los\\ monstruos\\ del\\ mapa\\ est\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "La cantidad de monstruos m\u00E1gicos que generan las fisuras del mapa est\u00E1 aumentada un #%",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1090596078"
-    ],
-    "pattern": "^La\\ cantidad\\ de\\ monstruos\\ m\u00E1gicos\\ que\\ generan\\ las\\ fisuras\\ del\\ mapa\\ est\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "La cantidad de monstruos m\u00E1gicos que generan las fisuras del mapa est\u00E1 aumentada un #%",
@@ -78140,6 +78593,14 @@
       "explicit.stat_3384885789"
     ],
     "pattern": "^La\\ probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ de\\ los\\ ataques\\ es\\ del\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "La probabilidad de impacto cr\u00EDtico de los enemigos es desafortunada contra ti",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1994321115"
+    ],
+    "pattern": "^La\\ probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ de\\ los\\ enemigos\\ es\\ desafortunada\\ contra\\ ti$"
   },
   {
     "text": "La probabilidad de impacto cr\u00EDtico es afortunada contra los enemigos parados",
@@ -80370,15 +80831,6 @@
   },
   {
     "text": "Las gemas de habilidad no tienen requisitos de atributos",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_4245256219"
-    ],
-    "pattern": "^Las\\ gemas\\ de\\ habilidad\\ no\\ tienen\\ requisitos\\ de\\ atributos$"
-  },
-  {
-    "text": "Las gemas de habilidad no tienen requisitos de atributos",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_4245256219"
@@ -82575,26 +83027,26 @@
   },
   {
     "text": "Las habilidades de estandarte tienen la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Las\\ habilidades\\ de\\ estandarte\\ tienen\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades de estandarte tienen la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Las\\ habilidades\\ de\\ estandarte\\ tienen\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades de estandarte tienen la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Las\\ habilidades\\ de\\ estandarte\\ tienen\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades de estandarte tienen la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Las\\ habilidades\\ de\\ estandarte\\ tienen\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -83558,13 +84010,6 @@
   },
   {
     "text": "Las habilidades de v\u00EDnculo tienen su efecto beneficioso aumentado un #% si te has vinculado a un objetivo recientemente",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Las\\ habilidades\\ de\\ v\u00EDnculo\\ tienen\\ su\\ efecto\\ beneficioso\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ si\\ te\\ has\\ vinculado\\ a\\ un\\ objetivo\\ recientemente$"
-  },
-  {
-    "text": "Las habilidades de v\u00EDnculo tienen su efecto beneficioso aumentado un #% si te has vinculado a un objetivo recientemente",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Las\\ habilidades\\ de\\ v\u00EDnculo\\ tienen\\ su\\ efecto\\ beneficioso\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ si\\ te\\ has\\ vinculado\\ a\\ un\\ objetivo\\ recientemente$"
@@ -84175,6 +84620,17 @@
     "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ (\\\u002B?[-0-9,.]\u002B)\\ al\\ m\u00E1ximo\\ de\\ furia$"
   },
   {
+    "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan \u00C1rea de efecto aumentada un #%",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3391917254",
+      "desecrated.stat_3391917254",
+      "explicit.stat_3391917254",
+      "fractured.stat_3391917254"
+    ],
+    "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ \u00C1rea\\ de\\ efecto\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan \u00E1rea de efecto aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
@@ -84185,17 +84641,6 @@
       "fractured.stat_3391917254"
     ],
     "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ \u00E1rea\\ de\\ efecto\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan \u00C1rea de efecto aumentada un #%",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_3391917254",
-      "desecrated.stat_3391917254",
-      "explicit.stat_3391917254",
-      "fractured.stat_3391917254"
-    ],
-    "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ \u00C1rea\\ de\\ efecto\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan \u00C1rea de efecto de la presencia aumentada un #%",
@@ -84903,6 +85348,16 @@
     "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Magnitud\\ del\\ veneno\\ que\\ aplicas\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan Magnitudes de las maldiciones aumentadas un #%",
+    "lines": 1,
+    "tradeIds": [
+      "desecrated.stat_2770044702",
+      "explicit.stat_2770044702",
+      "fractured.stat_2770044702"
+    ],
+    "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Magnitudes\\ de\\ las\\ maldiciones\\ aumentadas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan magnitudes de las maldiciones aumentadas un #%",
     "matchedFuzzily": true,
     "lines": 1,
@@ -84912,16 +85367,6 @@
       "fractured.stat_2770044702"
     ],
     "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ magnitudes\\ de\\ las\\ maldiciones\\ aumentadas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan Magnitudes de las maldiciones aumentadas un #%",
-    "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_2770044702",
-      "explicit.stat_2770044702",
-      "fractured.stat_2770044702"
-    ],
-    "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Magnitudes\\ de\\ las\\ maldiciones\\ aumentadas\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan magnitudes de las maldiciones reducidas un #%",
@@ -85131,6 +85576,16 @@
     "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Velocidad\\ de\\ movimiento\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan Velocidad de proyectiles aumentada un #%",
+    "lines": 1,
+    "tradeIds": [
+      "desecrated.stat_1777421941",
+      "explicit.stat_1777421941",
+      "fractured.stat_1777421941"
+    ],
+    "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Velocidad\\ de\\ proyectiles\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan velocidad de proyectiles aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
@@ -85140,16 +85595,6 @@
       "fractured.stat_1777421941"
     ],
     "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ velocidad\\ de\\ proyectiles\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan Velocidad de proyectiles aumentada un #%",
-    "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_1777421941",
-      "explicit.stat_1777421941",
-      "fractured.stat_1777421941"
-    ],
-    "pattern": "^Las\\ habilidades\\ pasivas\\ notables\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Velocidad\\ de\\ proyectiles\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades pasivas notables dentro del radio tambi\u00E9n otorgan velocidad de proyectiles reducida un #%",
@@ -85552,6 +85997,17 @@
     "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ (\\\u002B?[-0-9,.]\u002B)\\ al\\ man\u00E1\\ m\u00E1ximo$"
   },
   {
+    "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan Armadura aumentada un #%",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3858398337",
+      "desecrated.stat_3858398337",
+      "explicit.stat_3858398337",
+      "fractured.stat_3858398337"
+    ],
+    "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Armadura\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan armadura aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
@@ -85562,17 +86018,6 @@
       "fractured.stat_3858398337"
     ],
     "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ armadura\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan Armadura aumentada un #%",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_3858398337",
-      "desecrated.stat_3858398337",
-      "explicit.stat_3858398337",
-      "fractured.stat_3858398337"
-    ],
-    "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Armadura\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan armadura reducida un #%",
@@ -86090,6 +86535,17 @@
     "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ El\\ da\u00F1o\\ penetra\\ el\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ la\\ resistencia\\ al\\ rayo$"
   },
   {
+    "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan Escudo de energ\u00EDa m\u00E1ximo aumentado un #%",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3665922113",
+      "desecrated.stat_3665922113",
+      "explicit.stat_3665922113",
+      "fractured.stat_3665922113"
+    ],
+    "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Escudo\\ de\\ energ\u00EDa\\ m\u00E1ximo\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan escudo de energ\u00EDa m\u00E1ximo aumentado un #%",
     "matchedFuzzily": true,
     "lines": 1,
@@ -86100,17 +86556,6 @@
       "fractured.stat_3665922113"
     ],
     "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ escudo\\ de\\ energ\u00EDa\\ m\u00E1ximo\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan Escudo de energ\u00EDa m\u00E1ximo aumentado un #%",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_3665922113",
-      "desecrated.stat_3665922113",
-      "explicit.stat_3665922113",
-      "fractured.stat_3665922113"
-    ],
-    "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Escudo\\ de\\ energ\u00EDa\\ m\u00E1ximo\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan escudo de energ\u00EDa m\u00E1ximo reducido un #%",
@@ -86126,6 +86571,17 @@
     "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ escudo\\ de\\ energ\u00EDa\\ m\u00E1ximo\\ reducido\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan Evasi\u00F3n aumentada un #%",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_1994296038",
+      "desecrated.stat_1994296038",
+      "explicit.stat_1994296038",
+      "fractured.stat_1994296038"
+    ],
+    "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Evasi\u00F3n\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan evasi\u00F3n aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
@@ -86139,17 +86595,6 @@
       "fractured.stat_533892981"
     ],
     "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ evasi\u00F3n\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan Evasi\u00F3n aumentada un #%",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_1994296038",
-      "desecrated.stat_1994296038",
-      "explicit.stat_1994296038",
-      "fractured.stat_1994296038"
-    ],
-    "pattern": "^Las\\ habilidades\\ pasivas\\ peque\u00F1as\\ dentro\\ del\\ radio\\ tambi\u00E9n\\ otorgan\\ Evasi\u00F3n\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Las habilidades pasivas peque\u00F1as dentro del radio tambi\u00E9n otorgan evasi\u00F3n reducida un #%",
@@ -89698,7 +90143,8 @@
     "text": "Los aliados que est\u00E1n en tu presencia regeneran man\u00E1 equivalente al #% de tu man\u00E1 m\u00E1ximo por segundo",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_420762674"
+      "explicit.stat_420762674",
+      "rune.stat_420762674"
     ],
     "pattern": "^Los\\ aliados\\ que\\ est\u00E1n\\ en\\ tu\\ presencia\\ regeneran\\ man\u00E1\\ equivalente\\ al\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ tu\\ man\u00E1\\ m\u00E1ximo\\ por\\ segundo$"
   },
@@ -89706,7 +90152,8 @@
     "text": "Los aliados que est\u00E1n en tu presencia regeneran vida equivalente al #% de tu vida m\u00E1xima por segundo",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_839061788"
+      "explicit.stat_839061788",
+      "rune.stat_839061788"
     ],
     "pattern": "^Los\\ aliados\\ que\\ est\u00E1n\\ en\\ tu\\ presencia\\ regeneran\\ vida\\ equivalente\\ al\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ tu\\ vida\\ m\u00E1xima\\ por\\ segundo$"
   },
@@ -95442,17 +95889,6 @@
   },
   {
     "text": "Los esbirros infligen el da\u00F1o aumentado un #% con las habilidades de \u00F3rdenes",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3742865955",
-      "fractured.stat_3742865955",
-      "rune.stat_3742865955"
-    ],
-    "pattern": "^Los\\ esbirros\\ infligen\\ el\\ da\u00F1o\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ con\\ las\\ habilidades\\ de\\ \u00F3rdenes$"
-  },
-  {
-    "text": "Los esbirros infligen el da\u00F1o aumentado un #% con las habilidades de \u00F3rdenes",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3742865955",
@@ -95667,13 +96103,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Los\\ esbirros\\ invocados\\ por\\ tus\\ torres\\ invocadoras\\ tienen\\ la\\ velocidad\\ de\\ movimiento\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Los esbirros invocados por tus torres invocadoras tienen la vida aumentada un #%",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Los\\ esbirros\\ invocados\\ por\\ tus\\ torres\\ invocadoras\\ tienen\\ la\\ vida\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Los esbirros invocados por tus torres invocadoras tienen la vida aumentada un #%",
@@ -99158,6 +99587,14 @@
     "pattern": "^Los\\ hechizos\\ que\\ lanzas\\ le\\ quitan\\ el\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ tu\\ vida\\ m\u00E1xima\\ a\\nun\\ esbirro\\ cercano\\ para\\ infligir\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ m\u00E1s\\ de\\ da\u00F1o$"
   },
   {
+    "text": "Los hechizos que no consuman cargas de poder consumen una carga de poder si es posible para infligir un #% m\u00E1s de da\u00F1o",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_582172718"
+    ],
+    "pattern": "^Los\\ hechizos\\ que\\ no\\ consuman\\ cargas\\ de\\ poder\\ consumen\\ una\\ carga\\ de\\ poder\\ si\\ es\\ posible\\ para\\ infligir\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ m\u00E1s\\ de\\ da\u00F1o$"
+  },
+  {
     "text": "Los hechizos que no son de canalizaci\u00F3n cuestan el doble de man\u00E1 e infligen un impacto cr\u00EDtico",
     "lines": 1,
     "tradeIds": [],
@@ -100324,7 +100761,8 @@
     "text": "Los impactos desorientan a los enemigos que tienen la vida llena",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_973826230"
+      "explicit.stat_973826230",
+      "rune.stat_973826230"
     ],
     "pattern": "^Los\\ impactos\\ desorientan\\ a\\ los\\ enemigos\\ que\\ tienen\\ la\\ vida\\ llena$"
   },
@@ -102544,16 +102982,6 @@
   },
   {
     "text": "Los monstruos abisales tienen su efectividad aumentada un #%",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ abisales\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Los monstruos abisales tienen su efectividad aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -103387,16 +103815,6 @@
   },
   {
     "text": "Los monstruos de fisura tienen su efectividad aumentada un #%",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ de\\ fisura\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Los monstruos de fisura tienen su efectividad aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -103564,15 +103982,6 @@
       "fractured.stat_95249895"
     ],
     "pattern": "^Los\\ monstruos\\ de\\ Legi\u00F3n\\ tienen\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ menos\\ de\\ vida$"
-  },
-  {
-    "text": "Los monstruos de los remanentes de verisium arrojan verisium aumentado un #%",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3520418269"
-    ],
-    "pattern": "^Los\\ monstruos\\ de\\ los\\ remanentes\\ de\\ verisium\\ arrojan\\ verisium\\ aumentado\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Los monstruos de los remanentes de verisium arrojan verisium aumentado un #%",
@@ -103940,16 +104349,6 @@
   },
   {
     "text": "Los monstruos humanoides tienen su efectividad aumentada un #%",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ humanoides\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Los monstruos humanoides tienen su efectividad aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -104272,16 +104671,6 @@
   },
   {
     "text": "Los monstruos m\u00E1gicos tienen su efectividad aumentada un #%",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ m\u00E1gicos\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Los monstruos m\u00E1gicos tienen su efectividad aumentada un #%",
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -104306,16 +104695,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Los\\ monstruos\\ no\\ pueden\\ ser\\ provocados$"
-  },
-  {
-    "text": "Los monstruos normales tienen su efectividad aumentada un #%",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ normales\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Los monstruos normales tienen su efectividad aumentada un #%",
@@ -104905,16 +105284,6 @@
       "fractured.stat_2550456553"
     ],
     "pattern": "^Los\\ monstruos\\ raros\\ tienen\\ (\\\u002B?[-0-9,.]\u002B)\\ modificadores\\ adicionales$"
-  },
-  {
-    "text": "Los monstruos raros tienen su efectividad aumentada un #%",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ raros\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Los monstruos raros tienen su efectividad aumentada un #%",
@@ -105652,15 +106021,6 @@
   },
   {
     "text": "Los monstruos tienen su efectividad aumentada un #%",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Los monstruos tienen su efectividad aumentada un #%",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2065500219"
@@ -105966,16 +106326,6 @@
       "explicit.stat_3371085671"
     ],
     "pattern": "^Los\\ monstruos\\ \u00FAnicos\\ tienen\\ (\\\u002B?[-0-9,.]\u002B)\\ modificadores\\ adicionales$"
-  },
-  {
-    "text": "Los monstruos \u00FAnicos tienen su efectividad aumentada un #%",
-    "negate": true,
-    "matchedFuzzily": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2065500219"
-    ],
-    "pattern": "^Los\\ monstruos\\ \u00FAnicos\\ tienen\\ su\\ efectividad\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Los monstruos \u00FAnicos tienen su efectividad aumentada un #%",
@@ -110618,26 +110968,26 @@
   },
   {
     "text": "Malevolencia tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malevolencia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Malevolencia tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malevolencia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Malevolencia tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malevolencia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Malevolencia tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malevolencia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -110871,7 +111221,8 @@
       "explicit.forgemarked|16",
       "explicit.forgemarked|17",
       "explicit.forgemarked|18",
-      "explicit.forgemarked|19"
+      "explicit.forgemarked|19",
+      "fractured.forgemarked|18"
     ],
     "pattern": "^Marca\\ de\\ forja\\ de\\ mejora$"
   },
@@ -113503,30 +113854,12 @@
   },
   {
     "text": "\u002B# metro a la distancia de esquivar rodando si has esquivado rodando recientemente",
-    "value": -10,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_57896763"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ metro\\ a\\ la\\ distancia\\ de\\ esquivar\\ rodando\\ si\\ has\\ esquivado\\ rodando\\ recientemente$"
-  },
-  {
-    "text": "\u002B# metro a la distancia de esquivar rodando si has esquivado rodando recientemente",
     "value": 10,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_57896763"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ metro\\ a\\ la\\ distancia\\ de\\ esquivar\\ rodando\\ si\\ has\\ esquivado\\ rodando\\ recientemente$"
-  },
-  {
-    "text": "\u002B# metro a la distancia de esquivar rodando si no has esquivado rodando recientemente",
-    "value": -10,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3350232544"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ metro\\ a\\ la\\ distancia\\ de\\ esquivar\\ rodando\\ si\\ no\\ has\\ esquivado\\ rodando\\ recientemente$"
   },
   {
     "text": "\u002B# metro a la distancia de esquivar rodando si no has esquivado rodando recientemente",
@@ -115308,6 +115641,14 @@
     "pattern": "^No\\ te\\ afecta\\ el\\ escarchamiento\\ mientras\\ est\u00E9s\\ absorbiendo\\ man\u00E1$"
   },
   {
+    "text": "No te afecta el sangrado",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3509044263"
+    ],
+    "pattern": "^No\\ te\\ afecta\\ el\\ sangrado$"
+  },
+  {
     "text": "No te afecta el sangrado mientras absorbes",
     "lines": 1,
     "tradeIds": [],
@@ -115641,7 +115982,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_876831634",
-      "fractured.stat_876831634"
+      "fractured.stat_876831634",
+      "rune.stat_876831634"
     ],
     "pattern": "^No\\ te\\ pueden\\ congelar$"
   },
@@ -116186,26 +116528,26 @@
   },
   {
     "text": "Odio tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Odio\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Odio tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Odio\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Odio tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Odio\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Odio tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Odio\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -116448,26 +116790,26 @@
   },
   {
     "text": "Orgullo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Orgullo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Orgullo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Orgullo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Orgullo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Orgullo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Orgullo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Orgullo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -121019,13 +121361,13 @@
   },
   {
     "text": "Pierdes el #% de tu escudo de energ\u00EDa m\u00E1ximo al matar",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pierdes\\ el\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ tu\\ escudo\\ de\\ energ\u00EDa\\ m\u00E1ximo\\ al\\ matar$"
   },
   {
     "text": "Pierdes el #% de tu escudo de energ\u00EDa m\u00E1ximo al matar",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pierdes\\ el\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ tu\\ escudo\\ de\\ energ\u00EDa\\ m\u00E1ximo\\ al\\ matar$"
@@ -122671,15 +123013,6 @@
   },
   {
     "text": "Probabilidad de evitar la p\u00E9rdida de resoluci\u00F3n de los impactos de proyectiles de los enemigos aumentada un #%",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "sanctum.stat_1798691236"
-    ],
-    "pattern": "^Probabilidad\\ de\\ evitar\\ la\\ p\u00E9rdida\\ de\\ resoluci\u00F3n\\ de\\ los\\ impactos\\ de\\ proyectiles\\ de\\ los\\ enemigos\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
-  },
-  {
-    "text": "Probabilidad de evitar la p\u00E9rdida de resoluci\u00F3n de los impactos de proyectiles de los enemigos aumentada un #%",
     "lines": 1,
     "tradeIds": [
       "sanctum.stat_1798691236"
@@ -123337,13 +123670,6 @@
       "rune.stat_587431675"
     ],
     "pattern": "^Probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\npor\\ cada\\ mina\\ detonada\\ recientemente,\\ hasta\\ un\\ 100%$"
-  },
-  {
-    "text": "Probabilidad de impacto cr\u00EDtico aumentada un #% si has activado una habilidad recientemente",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Probabilidad\\ de\\ impacto\\ cr\u00EDtico\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ si\\ has\\ activado\\ una\\ habilidad\\ recientemente$"
   },
   {
     "text": "Probabilidad de impacto cr\u00EDtico aumentada un #% si has activado una habilidad recientemente",
@@ -125836,26 +126162,26 @@
   },
   {
     "text": "Pureza de fuego tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ fuego\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de fuego tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ fuego\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de fuego tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ fuego\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de fuego tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ fuego\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -125894,26 +126220,26 @@
   },
   {
     "text": "Pureza de hielo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de hielo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de hielo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de hielo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ hielo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -125952,26 +126278,26 @@
   },
   {
     "text": "Pureza de los elementos tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ los\\ elementos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de los elementos tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ los\\ elementos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de los elementos tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ los\\ elementos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de los elementos tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ los\\ elementos\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -126010,26 +126336,26 @@
   },
   {
     "text": "Pureza de rayo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ rayo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de rayo tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ rayo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de rayo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ rayo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Pureza de rayo tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Pureza\\ de\\ rayo\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -126129,26 +126455,26 @@
   },
   {
     "text": "Rabia tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Rabia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Rabia tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Rabia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Rabia tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Rabia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Rabia tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Rabia\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -128614,18 +128940,6 @@
   },
   {
     "text": "Regeneras el #% de tu vida m\u00E1xima por segundo",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "enchant.stat_836936635",
-      "explicit.stat_836936635",
-      "implicit.stat_836936635",
-      "rune.stat_836936635"
-    ],
-    "pattern": "^Regeneras\\ el\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ tu\\ vida\\ m\u00E1xima\\ por\\ segundo$"
-  },
-  {
-    "text": "Regeneras el #% de tu vida m\u00E1xima por segundo",
     "lines": 1,
     "tradeIds": [
       "enchant.stat_836936635",
@@ -130098,26 +130412,26 @@
   },
   {
     "text": "Sangre petrificada tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ petrificada\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Sangre petrificada tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ petrificada\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Sangre petrificada tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ petrificada\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Sangre petrificada tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ petrificada\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -130137,26 +130451,26 @@
   },
   {
     "text": "Sangre y arena tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ y\\ arena\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Sangre y arena tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ y\\ arena\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Sangre y arena tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ y\\ arena\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Sangre y arena tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sangre\\ y\\ arena\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
@@ -130294,6 +130608,16 @@
     "pattern": "^Se\\ encadena\\ (\\\u002B?[-0-9,.]\u002B)\\ vez\\ adicional$"
   },
   {
+    "text": "Se encargaron # monedas para conmemorar a Cadiro\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_3418580811|21",
+      "explicit.stat_3418580811|22",
+      "explicit.stat_3418580811|23"
+    ],
+    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Cadiro\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
+  },
+  {
     "text": "Se encargaron # monedas para conmemorar a Cadiro\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio eterno",
     "lines": 2,
     "tradeIds": [
@@ -130309,14 +130633,14 @@
     "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Cadiro\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ eterno$"
   },
   {
-    "text": "Se encargaron # monedas para conmemorar a Cadiro\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
+    "text": "Se encargaron # monedas para conmemorar a Caspiro\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
     "lines": 2,
     "tradeIds": [
       "explicit.stat_3418580811|21",
       "explicit.stat_3418580811|22",
       "explicit.stat_3418580811|23"
     ],
-    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Cadiro\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
+    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Caspiro\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
   },
   {
     "text": "Se encargaron # monedas para conmemorar a Caspiro\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio eterno",
@@ -130334,14 +130658,14 @@
     "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Caspiro\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ eterno$"
   },
   {
-    "text": "Se encargaron # monedas para conmemorar a Caspiro\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
+    "text": "Se encargaron # monedas para conmemorar a Chitus\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
     "lines": 2,
     "tradeIds": [
       "explicit.stat_3418580811|21",
       "explicit.stat_3418580811|22",
       "explicit.stat_3418580811|23"
     ],
-    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Caspiro\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
+    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Chitus\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
   },
   {
     "text": "Se encargaron # monedas para conmemorar a Chitus\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio eterno",
@@ -130359,14 +130683,14 @@
     "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Chitus\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ eterno$"
   },
   {
-    "text": "Se encargaron # monedas para conmemorar a Chitus\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
+    "text": "Se encargaron # monedas para conmemorar a Victario\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
     "lines": 2,
     "tradeIds": [
       "explicit.stat_3418580811|21",
       "explicit.stat_3418580811|22",
       "explicit.stat_3418580811|23"
     ],
-    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Chitus\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
+    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Victario\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
   },
   {
     "text": "Se encargaron # monedas para conmemorar a Victario\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio eterno",
@@ -130382,16 +130706,6 @@
       "explicit.stat_3418580811|28"
     ],
     "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Victario\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ eterno$"
-  },
-  {
-    "text": "Se encargaron # monedas para conmemorar a Victario\nLas pasivas dentro del radio est\u00E1n conquistadas por el Imperio Eterno",
-    "lines": 2,
-    "tradeIds": [
-      "explicit.stat_3418580811|21",
-      "explicit.stat_3418580811|22",
-      "explicit.stat_3418580811|23"
-    ],
-    "pattern": "^Se\\ encargaron\\ (\\\u002B?[-0-9,.]\u002B)\\ monedas\\ para\\ conmemorar\\ a\\ Victario\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ el\\ Imperio\\ Eterno$"
   },
   {
     "text": "Se pare un objeto adicional del mismo tipo al parir objetos monetarios de calidad",
@@ -131235,20 +131549,6 @@
     "pattern": "^Sin\\ da\u00F1o\\ f\u00EDsico$"
   },
   {
-    "text": "Sin da\u00F1o f\u00EDsico",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_1509134228",
-      "desecrated.stat_1509134228",
-      "enchant.stat_1509134228",
-      "explicit.stat_1509134228",
-      "fractured.stat_1509134228",
-      "rune.stat_1509134228"
-    ],
-    "pattern": "^Sin\\ da\u00F1o\\ f\u00EDsico$"
-  },
-  {
     "text": "Sin requisito de destreza",
     "matchedFuzzily": true,
     "lines": 1,
@@ -131716,6 +132016,16 @@
     "pattern": "^Talism\u00E1n\\ nigrom\u00E1ntico$"
   },
   {
+    "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto Templario Avarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_3418580811|21",
+      "explicit.stat_3418580811|22",
+      "explicit.stat_3418580811|23"
+    ],
+    "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ Templario\\ Avarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
+  },
+  {
     "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto templario Avarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
     "lines": 2,
     "tradeIds": [
@@ -131729,16 +132039,6 @@
       "explicit.stat_3418580811|28"
     ],
     "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ templario\\ Avarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
-  },
-  {
-    "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto Templario Avarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
-    "lines": 2,
-    "tradeIds": [
-      "explicit.stat_3418580811|21",
-      "explicit.stat_3418580811|22",
-      "explicit.stat_3418580811|23"
-    ],
-    "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ Templario\\ Avarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
   },
   {
     "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto Templario Dominus\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
@@ -131766,6 +132066,16 @@
     "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ templario\\ D\u00F3minus\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
   },
   {
+    "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto Templario Maxarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_3418580811|21",
+      "explicit.stat_3418580811|22",
+      "explicit.stat_3418580811|23"
+    ],
+    "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ Templario\\ Maxarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
+  },
+  {
     "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto templario Maxarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
     "lines": 2,
     "tradeIds": [
@@ -131781,14 +132091,14 @@
     "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ templario\\ Maxarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
   },
   {
-    "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto Templario Maxarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
+    "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto Templario Venarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
     "lines": 2,
     "tradeIds": [
       "explicit.stat_3418580811|21",
       "explicit.stat_3418580811|22",
       "explicit.stat_3418580811|23"
     ],
-    "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ Templario\\ Maxarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
+    "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ Templario\\ Venarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
   },
   {
     "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto templario Venarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
@@ -131804,16 +132114,6 @@
       "explicit.stat_3418580811|28"
     ],
     "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ templario\\ Venarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
-  },
-  {
-    "text": "Tallada para glorificar a los # nuevos fieles convertidos por el Alto Templario Venarius\nLas pasivas dentro del radio est\u00E1n conquistadas por los templarios",
-    "lines": 2,
-    "tradeIds": [
-      "explicit.stat_3418580811|21",
-      "explicit.stat_3418580811|22",
-      "explicit.stat_3418580811|23"
-    ],
-    "pattern": "^Tallada\\ para\\ glorificar\\ a\\ los\\ (\\\u002B?[-0-9,.]\u002B)\\ nuevos\\ fieles\\ convertidos\\ por\\ el\\ Alto\\ Templario\\ Venarius\\nLas\\ pasivas\\ dentro\\ del\\ radio\\ est\u00E1n\\ conquistadas\\ por\\ los\\ templarios$"
   },
   {
     "text": "Tama\u00F1o de las pilas de los fragmentos del simulacro que caen en el \u00E1rea aumentado un #%",
@@ -134118,13 +134418,6 @@
   },
   {
     "text": "T\u00F3tem devorador tiene un #% de probabilidad de consumir un cad\u00E1ver adicional",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^T\u00F3tem\\ devorador\\ tiene\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ consumir\\ un\\ cad\u00E1ver\\ adicional$"
-  },
-  {
-    "text": "T\u00F3tem devorador tiene un #% de probabilidad de consumir un cad\u00E1ver adicional",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^T\u00F3tem\\ devorador\\ tiene\\ un\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ probabilidad\\ de\\ consumir\\ un\\ cad\u00E1ver\\ adicional$"
@@ -135293,13 +135586,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^T\u00FA\\ y\\ tus\\ aliados\\ cercanos\\ tienen\\ \\\u002B([-0-9,.]\u002B)%\\ a\\ la\\ resistencia\\ al\\ caos$"
-  },
-  {
-    "text": "T\u00FA y tus aliados cercanos tienen \u002B#% a las resistencias elementales",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^T\u00FA\\ y\\ tus\\ aliados\\ cercanos\\ tienen\\ \\\u002B([-0-9,.]\u002B)%\\ a\\ las\\ resistencias\\ elementales$"
   },
   {
     "text": "T\u00FA y tus aliados cercanos tienen \u002B#% a las resistencias elementales",
@@ -137430,7 +137716,8 @@
     "text": "Usas un vial aleatorio cuando desv\u00EDas un impacto",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1207517985"
+      "explicit.stat_1207517985",
+      "rune.stat_1207517985"
     ],
     "pattern": "^Usas\\ un\\ vial\\ aleatorio\\ cuando\\ desv\u00EDas\\ un\\ impacto$"
   },
@@ -143986,26 +144273,26 @@
   },
   {
     "text": "Vitalidad tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalidad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Vitalidad tiene la eficiencia de la reserva de man\u00E1 aumentada un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalidad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ aumentada\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Vitalidad tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalidad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Vitalidad tiene la eficiencia de la reserva de man\u00E1 reducida un #%",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalidad\\ tiene\\ la\\ eficiencia\\ de\\ la\\ reserva\\ de\\ man\u00E1\\ reducida\\ un\\ (\\\u002B?[-0-9,.]\u002B)%$"

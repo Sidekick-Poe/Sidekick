@@ -721,6 +721,9 @@
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyUpgradeToMagicShard"
     ],
+    "ninjaExchange": [
+      "transmutation-shard"
+    ],
     "scout": [
       278
     ],
@@ -19929,6 +19932,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -20497,7 +20501,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -27756,6 +27761,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -33838,7 +33847,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium"
     ],
     "name": "Targe aurif\u00E8re runeforg\u00E9e",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Targe aurif\u00E8re runeforg\u00E9e",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Targe\\ aurif\u00E8re\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
@@ -34146,7 +34160,12 @@
       "Metadata/Items/Armours/Shields/FourShieldDex12Verisium"
     ],
     "name": "Bocle en arceaux runeforg\u00E9",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Bocle en arceaux runeforg\u00E9",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Bocle\\ en\\ arceaux\\ runeforg\u00E9(?!\\p{L})"
   },
   {
@@ -54698,6 +54717,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -55154,7 +55174,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174
@@ -66508,7 +66529,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -68234,6 +68256,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -68244,6 +68270,13 @@
         "text": "Marche-tonnerre Bottes clout\u00E9es",
         "name": "Marche-tonnerre",
         "type": "Bottes clout\u00E9es",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "Marche-tonnerre Bottes clout\u00E9es runoma\u00EEtris\u00E9es",
+        "name": "Marche-tonnerre",
+        "type": "Bottes clout\u00E9es runoma\u00EEtris\u00E9es",
         "cat": "armour",
         "isUnique": true
       }
@@ -71434,8 +71467,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     ],
     "ninjaStash": [
       "pillar-of-the-caged-god-long-quarterstaff",
@@ -71456,22 +71489,22 @@
         "isUnique": true
       },
       {
-        "text": "Pilier du Dieu en cage B\u00E2ton de combat long runeforg\u00E9",
-        "name": "Pilier du Dieu en cage",
-        "type": "B\u00E2ton de combat long runeforg\u00E9",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Pilier du Dieu en cage B\u00E2ton de combat long runoma\u00EEtris\u00E9",
         "name": "Pilier du Dieu en cage",
         "type": "B\u00E2ton de combat long runoma\u00EEtris\u00E9",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Pilier du Dieu en cage B\u00E2ton de combat long runeforg\u00E9",
+        "name": "Pilier du Dieu en cage",
+        "type": "B\u00E2ton de combat long runeforg\u00E9",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Pilier\\ du\\ Dieu\\ en\\ cage$",
-    "typePattern": "(?\u003C!\\p{L})B\u00E2ton\\ de\\ combat\\ long|B\u00E2ton\\ de\\ combat\\ long\\ runeforg\u00E9|B\u00E2ton\\ de\\ combat\\ long\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})B\u00E2ton\\ de\\ combat\\ long|B\u00E2ton\\ de\\ combat\\ long\\ runoma\u00EEtris\u00E9|B\u00E2ton\\ de\\ combat\\ long\\ runeforg\u00E9(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -72404,7 +72437,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174,
@@ -74129,6 +74163,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -74458,6 +74493,7 @@
     "ninjaStash": [
       "hyrris-ire-adorned-coat",
       "hyrris-ire-armoured-vest",
+      "hyrris-ire-runemastered-adorned-coat",
       "hyrris-ire-runemastered-armoured-vest"
     ],
     "scout": [
@@ -79975,6 +80011,16 @@
     "typePattern": "(?\u003C!\\p{L})Harnois\\ maji(?!\\p{L})"
   },
   {
+    "name": "Bottes clout\u00E9es runoma\u00EEtris\u00E9es",
+    "tradeItems": [
+      {
+        "type": "Bottes clout\u00E9es runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Bottes\\ clout\u00E9es\\ runoma\u00EEtris\u00E9es(?!\\p{L})"
+  },
+  {
     "name": "Featherweight Boots",
     "tradeItems": [
       {
@@ -80719,7 +80765,7 @@
   {
     "tradeStaticId": "crimson-leather",
     "name": "Cuir cramoisi",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
         "type": "Cuir cramoisi",
@@ -80791,7 +80837,7 @@
   {
     "tradeStaticId": "crimson-silver",
     "name": "Argent cramoisi",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
         "type": "Argent cramoisi",
@@ -80875,7 +80921,7 @@
   {
     "tradeStaticId": "crimson-copper",
     "name": "Cuivre cramoisi",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
         "type": "Cuivre cramoisi",
@@ -84937,24 +84983,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET Dague simple",
-        "name": "INCOMPLET",
-        "type": "Dague simple",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
     ],
     "scout": [
@@ -84972,20 +85000,8 @@
     "namePattern": "^INCOMPLET$"
   },
   {
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET \u00C9p\u00E9e b\u00E2tarde",
-        "name": "INCOMPLET",
-        "type": "\u00C9p\u00E9e b\u00E2tarde",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
     ],
     "scout": [
       243
@@ -84993,9 +85009,21 @@
     "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Fl\u00E9au d\u0027armes esquilleux",
+        "text": "INCOMPLET Dague simple",
         "name": "INCOMPLET",
-        "type": "Fl\u00E9au d\u0027armes esquilleux",
+        "type": "Dague simple",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET \u00C9p\u00E9e b\u00E2tarde",
+        "name": "INCOMPLET",
+        "type": "\u00C9p\u00E9e b\u00E2tarde",
         "cat": "weapon"
       }
     ],
@@ -85032,6 +85060,24 @@
         "text": "INCOMPLET Grande hache arqu\u00E9e",
         "name": "INCOMPLET",
         "type": "Grande hache arqu\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET Fl\u00E9au d\u0027armes esquilleux",
+        "name": "INCOMPLET",
+        "type": "Fl\u00E9au d\u0027armes esquilleux",
         "cat": "weapon"
       }
     ],
