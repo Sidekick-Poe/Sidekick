@@ -22,7 +22,7 @@ Stack Size: 1/10
 Publicly, he lived a pious and chaste life of poverty. Privately, tithes and tributes made him and his lascivious company very comfortable indeed.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.DivinationCard, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("The Saint's Treasure", actual.TradeItem?.Type);
@@ -42,7 +42,7 @@ Shaper Item
 --------
 Though they were a pack of elite combatants, the Emperor's royal guards were not ready to face one of his notorious parties.");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.DivinationCard, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("The Lord of Celebration", actual.TradeItem?.Type);
@@ -70,7 +70,7 @@ Some gifts are obligations while others are simply opportunities.
 Note: ~price 1 blessed
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.DivinationCard, actual.Properties.Rarity);
         Assert.Equal("Boon of Justice", actual.TradeItem?.Type);
     }
@@ -87,7 +87,7 @@ The Void
 Reach into the Void and claim your prize.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.DivinationCard, actual.Properties.Rarity);
         Assert.Equal("The Void", actual.TradeItem?.Type);
         actual.AssertHasNinjaExchange("the-void");

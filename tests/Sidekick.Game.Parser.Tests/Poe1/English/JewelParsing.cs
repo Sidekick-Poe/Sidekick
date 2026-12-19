@@ -94,7 +94,7 @@ Item Level: 85
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Viridian Jewel", actual.TradeItem?.Type);
         Assert.Equal(85, actual.Properties.ItemLevel);
@@ -126,7 +126,7 @@ Faith given under false pretenses still carries the same power.
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Crimson Jewel", actual.TradeItem?.Type);
         Assert.Equal(48, actual.Properties.RequiresLevel);
@@ -163,7 +163,7 @@ and one by one, they became a part of it.
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Prismatic Jewel", actual.TradeItem?.Type);
         Assert.Equal(85, actual.Properties.ItemLevel);
@@ -200,7 +200,7 @@ Place into an Abyssal Socket on an Item or into an allocated Jewel Socket on the
 Note: ~price 1 alch
 ");
 
-        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Hypnotic Eye Jewel", actual.TradeItem?.Type);
         Assert.Equal(52, actual.Properties.RequiresLevel);
@@ -230,7 +230,7 @@ Minions deal 2 to 53 additional Lightning Damage
 Place into an Abyssal Socket on an Item or into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ghastly Eye Jewel", actual.TradeItem?.Type);
         Assert.Equal(59, actual.Properties.RequiresLevel);
@@ -267,7 +267,7 @@ Place into an Abyssal Socket on an Item or into an allocated Jewel Socket on the
 Fractured Item
 ");
 
-        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ghastly Eye Jewel", actual.TradeItem?.Type);
         Assert.Equal(57, actual.Properties.RequiresLevel);
@@ -303,7 +303,7 @@ They believed themselves better than the past, but that confidence brought about
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Timeless Jewel", actual.TradeItem?.Type);
         Assert.Equal(82, actual.Properties.ItemLevel);
@@ -343,7 +343,7 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
 Foil Unique (Celestial Aureate)
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Watcher's Eye", actual.TradeItem?.Name);
         Assert.Equal("Prismatic Jewel", actual.TradeItem?.Type);
@@ -380,7 +380,7 @@ Item Level: 80
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Cobalt Jewel", actual.TradeItem?.Type);
@@ -415,7 +415,7 @@ Added Small Passive Skills also grant: +7 to Maximum Life
 Place into an allocated Small, Medium or Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Small Cluster Jewel", actual.TradeItem?.Type);
         Assert.Equal(62, actual.Properties.RequiresLevel);
@@ -446,7 +446,7 @@ and fall like rain into the place we cannot go.
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Blue Dream", actual.TradeItem?.Name);
         Assert.Equal("Cobalt Jewel", actual.TradeItem?.Type);
@@ -477,7 +477,7 @@ Place into an allocated Small, Medium or Large Jewel Socket on the Passive Skill
 Note: ~b/o 1 chance
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Small Cluster Jewel", actual.TradeItem?.Type);
         Assert.Equal(45, actual.Properties.ItemLevel);
@@ -516,7 +516,7 @@ Added Small Passive Skills also grant: +2(2-3) to Dexterity
 Place into an allocated Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Large Cluster Jewel", actual.TradeItem?.Type);
         Assert.Equal(54, actual.Properties.RequiresLevel);

@@ -49,7 +49,7 @@ Item Level: 79
 Hits against you have 43(40-50)% reduced Critical Damage Bonus
 ");
 
-        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Sacramental Robe", actual.TradeItem?.Type);
 

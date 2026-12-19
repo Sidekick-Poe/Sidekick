@@ -36,7 +36,7 @@ Deferring Favours at Ritual Altars in Map costs 28(30-20)% reduced Tribute
 Can be used in a personal Map Device to add modifiers to a Map.
 ");
 
-        Assert.Equal(ItemClass.Tablet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Tablet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ritual Tablet", actual.TradeItem?.Type);
 
@@ -75,7 +75,7 @@ Favours Rerolled at Ritual Altars in Map have 6(3-6)% chance to cost no Tribute
 --------
 Can be used in a personal Map Device to add modifiers to a Map.");
 
-         Assert.Equal(ItemClass.Tablet, actual.ItemClass.Type);
+         Assert.Equal(ItemClass.Tablet, actual.ItemClass?.Type);
          Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
          Assert.Equal("Ritual Tablet", actual.TradeItem?.Type);
          Assert.Equal(79, actual.Properties.ItemLevel);
@@ -115,7 +115,7 @@ Adds Ritual Altars to a Map
 --------
 Can be used in a personal Map Device to add modifiers to a Map.");
 
-         Assert.Equal(ItemClass.Tablet, actual.ItemClass.Type);
+         Assert.Equal(ItemClass.Tablet, actual.ItemClass?.Type);
          Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
          Assert.Equal("Ritual Tablet", actual.TradeItem?.Type);
          Assert.Equal(79, actual.Properties.ItemLevel);
@@ -150,7 +150,7 @@ Map has 77(70-100)% increased chance to contain Shrines
 Can be used in a personal Map Device to add modifiers to a Map.");
 
          var stat = fixture.AssertHasStat(actual, StatCategory.Explicit, "Map contains an additional Essence", 2);
-         Assert.Equal(ItemClass.Tablet, actual.ItemClass.Type);
+         Assert.Equal(ItemClass.Tablet, actual.ItemClass?.Type);
          Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
          Assert.Equal("Overseer Tablet", actual.TradeItem?.Type);
          Assert.Equal(82, actual.Properties.ItemLevel);
@@ -183,7 +183,7 @@ we pray for death.
 --------
 Can be used in a personal Map Device to add modifiers to a Map.");
 
-         Assert.Equal(ItemClass.Tablet, actual.ItemClass.Type);
+         Assert.Equal(ItemClass.Tablet, actual.ItemClass?.Type);
          Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
          Assert.Equal("Ritual Tablet", actual.TradeItem?.Type);
          Assert.Equal("Freedom of Faith", actual.TradeItem?.Name);
@@ -221,7 +221,7 @@ Map has 88(70-100)% increased chance to contain Rogue Exiles
 --------
 Can be used in a personal Map Device to add modifiers to a Map.");
 
-         Assert.Equal(ItemClass.Tablet, actual.ItemClass.Type);
+         Assert.Equal(ItemClass.Tablet, actual.ItemClass?.Type);
          Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
          Assert.Equal("Irradiated Tablet", actual.TradeItem?.Type);
 
@@ -260,7 +260,7 @@ Unstable Breaches in Map spawn 3(1-3) additional Rare Monsters when Stabilised
 --------
 Can be used in a personal Map Device to add modifiers to a Map.");
 
-         Assert.Equal(ItemClass.Tablet, actual.ItemClass.Type);
+         Assert.Equal(ItemClass.Tablet, actual.ItemClass?.Type);
          Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
          Assert.Equal("Breach Tablet", actual.TradeItem?.Type);
 

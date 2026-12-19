@@ -20,7 +20,7 @@ public class Item
 
     public string? Type { get; set; }
 
-    public ItemClassDefinition ItemClass { get; set; } = null!;
+    public ItemClassDefinition? ItemClass { get; set; }
 
     public ItemDefinition Definition { get; set; } = null!;
 

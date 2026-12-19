@@ -40,7 +40,7 @@ Item Level: 86
 22(20-22)% increased Stun and Block Recovery
 ");
 
-        Assert.Equal(ItemClass.Shield, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Shield, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Titanium Spirit Shield", actual.TradeItem?.Type);
 
@@ -101,7 +101,7 @@ they empower the strong.
 Note: ~b/o 280 divine
 ");
 
-        Assert.Equal(ItemClass.Shield, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Shield, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Squire", actual.TradeItem?.Name);
         Assert.Equal("Elegant Round Shield", actual.TradeItem?.Type);
@@ -157,7 +157,7 @@ and left a mountain of twitching dead.
 Note: ~b/o 250 divine
 ");
 
-        Assert.Equal(ItemClass.Shield, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Shield, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Rathpith Globe", actual.TradeItem?.Name);
         Assert.Equal("Titanium Spirit Shield", actual.TradeItem?.Type);

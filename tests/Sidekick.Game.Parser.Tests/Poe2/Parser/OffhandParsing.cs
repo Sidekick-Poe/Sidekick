@@ -29,7 +29,7 @@ Grants Skill: Parry
 +12 to maximum Life
 ");
 
-        Assert.Equal(ItemClass.Buckler, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Buckler, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Wooden Buckler", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -63,7 +63,7 @@ Adds 3 to 5 Fire damage to Attacks (implicit)
 Can only be equipped if you are wielding a Bow.
 ");
 
-        Assert.Equal(ItemClass.Quiver, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Quiver, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Fire Quiver", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);

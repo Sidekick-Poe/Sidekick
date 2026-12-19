@@ -56,7 +56,6 @@ public class ItemDefinitionParser(
             var baseItem = baseItemProvider.Definitions.FirstOrDefault(x => item.Definition.BaseItemIds.Contains(x.Id));
             item.ItemClass ??= itemClassProvider.Definitions.FirstOrDefault(x => x.Id == baseItem?.ItemClassId)!;
         }
-        if (item.ItemClass == null) throw new UnparsableException("The item class could not be found.");
 
         ParseVaalGem();
 
@@ -71,6 +70,8 @@ public class ItemDefinitionParser(
 
         void ParseVaalGem()
         {
+            if (item.ItemClass == null) return;
+
             var canBeVaalGem = item.ItemClass.Type == ItemClass.ActiveSkillGem && item.Text.Blocks.Count > 7;
             if (!canBeVaalGem || item.Text.Blocks[5].Lines.Count <= 0) return;
 

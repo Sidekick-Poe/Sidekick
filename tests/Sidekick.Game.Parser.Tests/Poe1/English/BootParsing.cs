@@ -31,7 +31,7 @@ Regenerate 1.9 Life per second
 Fractured Item
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Iron Greaves", actual.TradeItem?.Type);
         Assert.Equal(6, actual.Properties.Armour);
@@ -71,7 +71,7 @@ Triggers Level 20 Death Walk when Equipped
 Even the dead serve the Lightless.
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Bubonic Trail", actual.TradeItem?.Name);
         Assert.Equal("Murder Boots", actual.TradeItem?.Type);
@@ -110,7 +110,7 @@ Sockets: B-B B
 Item Level: 83
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Sorcerer Boots", actual.TradeItem?.Type);

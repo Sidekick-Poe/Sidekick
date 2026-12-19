@@ -32,7 +32,7 @@ Place into an empty Augment Socket in a Helmet to apply its effect to that item.
 Shift click to unstack.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Vorana's Carnage", actual.TradeItem?.Type);
         actual.AssertHasNinjaExchange("voranas-carnage");

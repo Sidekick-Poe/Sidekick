@@ -1,5 +1,6 @@
 using Sidekick.Game.ItemClasses;
 using Sidekick.Game.Parser.Items;
+using Sidekick.Game.Parser.Stats;
 using Xunit;
 namespace Sidekick.Game.Parser.Tests.Poe2.Parser;
 
@@ -23,7 +24,7 @@ Upgrades a normal item to Magic with one Defence modifier
 Right click this item then left click a normal item to apply it.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Essence of Enhancement", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -48,10 +49,38 @@ Shield or Focus: (30-49)% increased Totem Placement speed
 Right click this item then left click a Rare item to apply it.
 Shift click to unstack.");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Swift Alloy", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
+    }
+
+    [Fact]
+    public void ProsperosCoinStoneSkin()
+    {
+        var actual = parser.ParseItem(
+            @"Item Class: Coin
+Rarity: Magic
+ Prospero's Coin - Stone Skin
+--------
+Item Level: 74
+--------
+{ Prefix Modifier """" (Tier: 2) — Damage, Physical }
+You can apply +3(2-3) Maximum Impales on targets
+{ Suffix Modifier ""- Stone Skin"" (Tier: 1) }
+17(16-24)% more Armour from Equipped Body Armour
+--------
+Corrupted");
+
+        Assert.Null(actual.ItemClass?.Name);
+        Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
+        Assert.Equal("Prospero's Coin", actual.TradeItem?.Type);
+        Assert.Null(actual.TradeItem?.Name);
+        Assert.Equal(74, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
+
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "You can apply # Maximum Impales on targets", 3);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% more Armour from Equipped Body Armour", 17);
     }
 
 }

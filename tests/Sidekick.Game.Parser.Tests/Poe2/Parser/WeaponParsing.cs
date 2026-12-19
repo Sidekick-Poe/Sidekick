@@ -28,7 +28,7 @@ Item Level: 60
 +20 to Intelligence
 ");
 
-        Assert.Equal(ItemClass.Staff, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Staff, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Ashen Staff", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -73,7 +73,7 @@ Adds 39 to 75 Cold Damage
 Leeches 4.02% of Physical Damage as Mana
 ");
 
-        Assert.Equal(ItemClass.Bow, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Bow, actual.ItemClass?.Type);
         Assert.Equal("Composite Bow", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(76, actual.Properties.ItemLevel);
@@ -132,7 +132,7 @@ Adds 2 to 91 Lightning Damage
 Grants 3 Life per Enemy Hit
 ");
 
-        Assert.Equal(ItemClass.Crossbow, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Crossbow, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Bleak Crossbow", actual.TradeItem?.Type);
         Assert.Equal("Blood Core", actual.Name);
@@ -181,7 +181,7 @@ Item Level: 60
 --------
 Leeches 5.82% of Physical Damage as Mana");
 
-        Assert.Equal(ItemClass.Bow, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Bow, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Cultist Bow", actual.TradeItem?.Type);
         Assert.Equal(5, actual.Properties.CriticalHitChance);
@@ -215,7 +215,7 @@ Item Level: 70
 Allies in your Presence deal 9 to 13 additional Attack Fire Damage
 ");
 
-        Assert.Equal(ItemClass.Sceptre, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Sceptre, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Rattling Sceptre", actual.TradeItem?.Type);
         Assert.Equal(66, actual.Properties.RequiresLevel);
@@ -247,7 +247,7 @@ Grants Skill: Spear Throw
 
 ");
 
-        Assert.Equal(ItemClass.Spear, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Spear, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Ironhead Spear", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -294,7 +294,7 @@ Adds 2 to 47 Lightning Damage
 Grants 3 Life per Enemy Hit
 ");
 
-        Assert.Equal(ItemClass.Spear, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Spear, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Forked Spear", actual.TradeItem?.Type);
         Assert.Equal("Hypnotic Edge", actual.Name);
@@ -362,7 +362,7 @@ Leeches 5.21% of Physical Damage as Life
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Warstaff, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Warstaff, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Slicing Quarterstaff", actual.TradeItem?.Type);
         Assert.Equal("Kraken Pillar", actual.Name);
@@ -439,7 +439,7 @@ Fractured Item
 --------
 Note: ~price 1 mirror");
 
-        Assert.Equal(ItemClass.Crossbow, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Crossbow, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Siege Crossbow", actual.TradeItem?.Type);
         Assert.Equal("Dragon Core", actual.Name);
@@ -536,7 +536,7 @@ Adds 48(56-70) to 91(84-107) Fire Damage
 Sanctified
 ");
 
-        Assert.Equal(ItemClass.Crossbow, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Crossbow, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Gloom Core", actual.Name);
         Assert.Equal("Elegant Crossbow", actual.TradeItem?.Type);
@@ -585,7 +585,7 @@ Adds 3(2-4) to 7(5-7) Fire Damage
 +7(5-8) to Intelligence
 ");
 
-        Assert.Equal(ItemClass.Trap, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Trap, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Basket Trap", actual.TradeItem?.Type);
         Assert.Equal(3, actual.Properties.FireDamage?.Min);
@@ -640,7 +640,7 @@ Gain 21(21-27) Mana per enemy killed
 +5 to Level of all Trap Skills
 ");
 
-        Assert.Equal(ItemClass.Trap, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Trap, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Empyrean Contraption", actual.Name);
         Assert.Equal("Hook Trap", actual.TradeItem?.Type);
@@ -700,7 +700,7 @@ frost that would not thaw.
 --------
 Note: ~price 1 exalted");
 
-        Assert.Equal(ItemClass.TwoHandSword, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.TwoHandSword, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Shiversting", actual.TradeItem?.Name);
         Assert.Equal("Bastard Sword", actual.TradeItem?.Type);
@@ -764,7 +764,7 @@ Gain 37(29-40) Life per enemy killed
 --------
 Fractured Item");
 
-        Assert.Equal(ItemClass.TwoHandSword, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.TwoHandSword, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Grim Saw", actual.Name);
         Assert.Equal("Regalia Longsword", actual.TradeItem?.Type);

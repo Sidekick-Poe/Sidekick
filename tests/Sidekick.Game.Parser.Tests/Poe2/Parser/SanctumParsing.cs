@@ -25,7 +25,7 @@ Fountains have 6% chance to grant double Sacred Water
 Place this item on the Relic Altar at the start of the Trial of the Sekhemas
 ");
 
-        Assert.Equal(ItemClass.SanctumRelic, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.SanctumRelic, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Urn Relic", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -49,7 +49,7 @@ Item Level: 80
 --------
 Place this item on the Relic Altar at the start of the Trial of the Sekhemas");
 
-        Assert.Equal(ItemClass.SanctumRelic, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.SanctumRelic, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Urn Relic", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);

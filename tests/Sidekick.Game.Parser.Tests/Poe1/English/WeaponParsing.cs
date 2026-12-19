@@ -238,7 +238,7 @@ It doesn't matter how well the young swordsman trains.
 All form and finesse are forgotten when blood first hits the ground.
 ");
 
-        Assert.Equal(ItemClass.OneHandSword, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.OneHandSword, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Daresso's Passion", actual.TradeItem?.Name);
         Assert.Equal("Estoc", actual.TradeItem?.Type);
@@ -292,7 +292,7 @@ And tore out her heart.
 Note: ~price 40 chaos
 ");
 
-        Assert.Equal(ItemClass.FishingRod, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.FishingRod, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Reefbane", actual.TradeItem?.Name);
         Assert.Equal("Fishing Rod", actual.TradeItem?.Type);
@@ -336,7 +336,7 @@ Unidentified
 --------
 Hunter Item");
 
-        Assert.Equal(ItemClass.OneHandMace, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.OneHandMace, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ornate Mace", actual.TradeItem?.Type);
         Assert.Equal(53, actual.Properties.PhysicalDamage?.Min);
@@ -390,7 +390,7 @@ Trigger a Socketed Spell when you Use a Skill, with a 8 second Cooldown (crafted
 Spells Triggered this way have 150% more Cost (crafted)
 ");
 
-        Assert.Equal(ItemClass.OneHandSword, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.OneHandSword, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Apex Rapier", actual.TradeItem?.Type);
         Assert.Equal(20, actual.Properties.Quality);
@@ -447,7 +447,7 @@ Adds 10 to 175 Lightning Damage
 28% increased Critical Strike Chance
 9% increased Lightning Damage (crafted)");
 
-        Assert.Equal(ItemClass.OneHandSword, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.OneHandSword, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Fancy Foil", actual.TradeItem?.Type);
         Assert.Equal(37, actual.Properties.PhysicalDamage?.Min);
@@ -509,7 +509,7 @@ Fractured Item
 Note: ~price 30 chaos
 ");
 
-        Assert.Equal(ItemClass.Staff, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Staff, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Imperial Staff", actual.TradeItem?.Type);
         Assert.Equal(57, actual.Properties.PhysicalDamage?.Min);
@@ -565,7 +565,7 @@ Fuel my boiling blood
 --------
 Corrupted");
 
-        Assert.Equal(ItemClass.OneHandAxe, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.OneHandAxe, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Decorative Axe", actual.TradeItem?.Type);
         Assert.Equal(62, actual.Properties.PhysicalDamage?.Min);
@@ -620,7 +620,7 @@ Adds 43 to 86 Cold Damage to Spells
 Shaper Item
 Elder Item");
 
-        Assert.Equal(ItemClass.Wand, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Wand, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Prophecy Wand", actual.TradeItem?.Type);
         Assert.Equal(20, actual.Properties.Quality);
@@ -677,7 +677,7 @@ Adds 14 to 229 Lightning Damage
 Fractured Item
 ");
 
-        Assert.Equal(ItemClass.TwoHandAxe, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.TwoHandAxe, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Despot Axe", actual.TradeItem?.Type);
         Assert.Equal(113, actual.Properties.PhysicalDamage?.Min);
@@ -743,7 +743,7 @@ Your Chaos Damage has 60% chance to Poison Enemies
 The brightest flames cast the darkest shadows.
 ");
 
-        Assert.Equal(ItemClass.Dagger, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Dagger, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Consuming Dark", actual.TradeItem?.Name);
         Assert.Equal("Fiend Dagger", actual.TradeItem?.Type);
@@ -803,7 +803,7 @@ Adds 3(2-3) to 7(6-7) Cold Damage
 Grants 24(23-26) Life per Enemy Hit
 ");
 
-        Assert.Equal(ItemClass.TwoHandAxe, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.TwoHandAxe, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Vaal Axe", actual.TradeItem?.Type);

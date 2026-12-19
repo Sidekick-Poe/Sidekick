@@ -23,7 +23,7 @@ Can grow into an Armour or Jewellery item on the Genesis Tree
 Place this item into an allocated equipment item womb on the Genesis Tree. Right click to retrieve from the Genesis Tree.
 ");
 
-        Assert.Equal(ItemClass.Wombgift, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Wombgift, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Provisioning Wombgift", actual.TradeItem?.Type);
 

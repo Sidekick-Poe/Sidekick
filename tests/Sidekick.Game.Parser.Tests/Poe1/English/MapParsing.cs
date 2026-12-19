@@ -31,7 +31,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
 
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -70,7 +70,7 @@ And of this hidden temple, only legends remain.
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Olmec's Sanctum", actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -119,7 +119,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -150,7 +150,7 @@ Monster Level: 83
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -178,7 +178,7 @@ Monster Level: 83
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -206,7 +206,7 @@ Monster Level: 83
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -234,7 +234,7 @@ Monster Level: 83
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -262,7 +262,7 @@ Monster Level: 83
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -302,7 +302,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
 Modifiable only with Chaos Orbs, Vaal Orbs, Delirium Orbs and Chisels
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Nightmare Map", actual.TradeItem?.Type);
@@ -357,7 +357,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -408,7 +408,7 @@ Unmodifiable
 Foil (Celestial Amethyst)
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Valdo Map", actual.TradeItem?.Type);
@@ -439,7 +439,7 @@ Natural inhabitants of this area have been removed (implicit)
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -472,7 +472,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
 Note: ~b/o 1 chaos
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -507,7 +507,7 @@ Natural inhabitants of this area have been removed
 Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -546,7 +546,7 @@ Buffs on Players expire 50% faster
 Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -597,7 +597,7 @@ Monsters have 70% chance to Avoid Elemental Ailments
 Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -641,7 +641,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -691,7 +691,7 @@ Corrupted
 Modifiable only with Chaos Orbs, Vaal Orbs, Delirium Orbs and Chisels
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Nightmare Map", actual.TradeItem?.Type);
@@ -729,7 +729,7 @@ Natural inhabitants of this area have been removed (implicit)
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -768,7 +768,7 @@ Monsters steal Power, Frenzy and Endurance charges on Hit
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -813,7 +813,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Shaper Guardian Map", actual.TradeItem?.Type);
@@ -857,7 +857,7 @@ They wander, forever uncontrolled.
 Travel to a Map by using this in a personal Map Device. Maps can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Poorjoy's Asylum", actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
@@ -889,7 +889,7 @@ Can be used in a personal Map Device, allowing you to capture the Soul of the Ma
 Note: ~price 1 chaos
 ");
 
-        Assert.Equal(ItemClass.MapFragments, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.MapFragments, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Divine Vessel", actual.TradeItem?.Type);
     }
@@ -925,7 +925,7 @@ Can be used in a personal Map Device to open portals to the Temple of Atzoatl in
 Note: ~price 1.29 exalted
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Chronicle of Atzoatl", actual.TradeItem?.Type);
         Assert.Equal(81, actual.Properties.AreaLevel);
@@ -968,7 +968,7 @@ the secret laws of nature... and then, harnessed them.
 This item will transform when correctly arranged with other items.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Curiosity", actual.TradeItem?.Name);
         Assert.Equal("Vaal Aspect", actual.TradeItem?.Type);
@@ -1027,7 +1027,7 @@ but justice favours only the truly worthy.
 Travel to the Aspirants' Plaza and spend this item to open the Eternal Labyrinth of Fortune.
 ");
 
-        Assert.Equal(ItemClass.MapFragments, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.MapFragments, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Tribute to the Goddess", actual.TradeItem?.Type);
     }
@@ -1046,7 +1046,7 @@ Threads an Ultimatum Encounter into an Area
 Can be used in a personal Map Device to add content to a Map.
 ");
 
-        Assert.Equal(ItemClass.MapFragments, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.MapFragments, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Ultimatum Thread", actual.TradeItem?.Type);
         actual.AssertHasNinjaExchange("ultimatum-thread");
@@ -1069,7 +1069,7 @@ Can be used in a personal Map Device to add modifiers to a Map.
 Note: ~b/o .50 chaos
 ");
 
-        Assert.Equal(ItemClass.MapFragments, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.MapFragments, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Rusted Reliquary Scarab", actual.TradeItem?.Type);
     }
@@ -1105,7 +1105,7 @@ Can be used in a personal Map Device to open portals to the Temple of Atzoatl in
 Note: ~price 1.29 exalted
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Chronicle of Atzoatl", actual.TradeItem?.Type);
@@ -1131,7 +1131,7 @@ the Searing Exarch seeks to master the Atlas.
 Open portals to Absence of Patience and Wisdom by using this item in a personal Map Device. While viewing your Atlas, Right-click this item to pinpoint its location.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Incandescent Invitation", actual.TradeItem?.Type);
         actual.AssertHasNinjaStash("incandescent-invitation");
@@ -1157,7 +1157,7 @@ Open portals to Absence of Symmetry and Harmony by using this item in a personal
 Note: ~b/o 112 chaos
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Screaming Invitation", actual.TradeItem?.Type);
         actual.AssertHasNinjaStash("screaming-invitation");
