@@ -34,6 +34,7 @@ Can only be equipped to Heist members.
         Assert.Equal(ItemClass.HeistEquipmentTool, actual.ItemClass.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Basic Disguise Kit", actual.TradeItem?.Type);
+        Assert.Equal(69, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -58,6 +59,7 @@ Can only be equipped to Heist members.
         Assert.Equal(ItemClass.HeistEquipmentUtility, actual.ItemClass.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Torn Cloak", actual.TradeItem?.Type);
+        Assert.Equal(67, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -82,6 +84,7 @@ Can only be equipped to Heist members.
         Assert.Equal(ItemClass.HeistEquipmentReward, actual.ItemClass.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Silver Brooch", actual.TradeItem?.Type);
+        Assert.Equal(73, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -113,6 +116,7 @@ Can only be equipped to Heist members.
         Assert.Equal(ItemClass.HeistEquipmentWeapon, actual.ItemClass.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Rough Sharpening Stone", actual.TradeItem?.Type);
+        Assert.Equal(69, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -159,6 +163,8 @@ Corrupted
         Assert.Equal(ItemClass.Trinket, actual.ItemClass.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Thief's Trinket", actual.TradeItem?.Type);
+        Assert.Equal(48, actual.Properties.RequiresLevel);
+        Assert.Equal(67, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Corrupted);
     }
 
@@ -185,6 +191,7 @@ Use Intelligence to Reveal additional Wings and Rooms by talking to certain NPCs
         Assert.Equal(ItemClass.HeistBlueprint, actual.ItemClass.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal(83, actual.Properties.AreaLevel);
+        Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.Equal(1, actual.Properties.HeistWingsRevealed);
         Assert.Equal(3, actual.Properties.HeistWingsTotal);
         Assert.Equal(1, actual.Properties.HeistRoutesRevealed);
@@ -219,6 +226,8 @@ Give this Contract to Adiyah in the Rogue Harbour to embark on the Heist.
         Assert.Equal(ItemClass.HeistContract, actual.ItemClass.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal(HeistObjectiveValue.Moderate, actual.Properties.HeistObjectiveValue);
+        Assert.Equal(83, actual.Properties.AreaLevel);
+        Assert.Equal(84, actual.Properties.ItemLevel);
         Assert.Equal(5, actual.Properties.HeistCounterThaumaturgyLevel);
     }
 

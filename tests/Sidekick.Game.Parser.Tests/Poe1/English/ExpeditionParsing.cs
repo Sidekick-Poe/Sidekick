@@ -49,6 +49,11 @@ Take this item to Dannig in your Hideout to open portals to an expedition.
         Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
+        Assert.Equal(16, actual.Properties.ItemQuantity);
+        Assert.Equal(9, actual.Properties.ItemRarity);
+        Assert.Equal(6, actual.Properties.MonsterPackSize);
+        Assert.Equal(69, actual.Properties.AreaLevel);
+        Assert.Equal(69, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Pseudo, "Has Logbook Faction: Druids of the Broken Circle");
         fixture.AssertHasStat(actual, StatCategory.Pseudo, "Has Logbook Faction: Order of the Chalice");
@@ -94,6 +99,11 @@ Take this item to Dannig in your Hideout to open portals to an expedition.
         Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
+        Assert.Equal(80, actual.Properties.ItemQuantity);
+        Assert.Equal(46, actual.Properties.ItemRarity);
+        Assert.Equal(30, actual.Properties.MonsterPackSize);
+        Assert.Equal(83, actual.Properties.AreaLevel);
+        Assert.Equal(83, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Pseudo, "Has Logbook Faction: Druids of the Broken Circle");
     }
@@ -140,6 +150,9 @@ Note: ~b/o 14 divine
         Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
+        Assert.Equal(83, actual.Properties.AreaLevel);
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Split);
 
         fixture.AssertHasStat(actual, StatCategory.Implicit, "Area contains Olroth, Origin of the Fall");
         fixture.AssertDoesNotHaveStat(actual, StatCategory.Implicit, "Area contains Medved, Feller of Heroes");
@@ -174,6 +187,8 @@ Take this item to Dannig in your Hideout to open portals to an expedition.
         Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
+        Assert.Equal(83, actual.Properties.AreaLevel);
+        Assert.Equal(83, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Pseudo, "Has Logbook Faction: Black Scythe Mercenaries");
         fixture.AssertHasStat(actual, StatCategory.Pseudo, "Has Logbook Faction: Druids of the Broken Circle");

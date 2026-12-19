@@ -49,12 +49,13 @@ Corrupted
         Assert.Equal("Thunderstep", actual.TradeItem?.Name);
         Assert.Equal("Thunderstep Studded Boots", actual.TradeItem?.Text);
 
+        Assert.Equal(28, actual.Properties.RequiresLevel);
+        Assert.Equal(49, actual.Properties.RequiresDexterity);
         Assert.Equal(129, actual.Properties.EvasionRating);
-
-        Assert.NotNull(actual.Properties.Sockets);
-        Assert.Single(actual.Properties.Sockets);
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
 
         Assert.Equal(36, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "#% increased Evasion Rating", 22);
         fixture.AssertHasStat(actual, StatCategory.Rune, "#% to Fire Resistance", 12);
@@ -100,11 +101,18 @@ Item Level: 66
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Bastion Sabatons", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(149, actual.Properties.Armour);
+        Assert.Equal(118, actual.Properties.EvasionRating);
         Assert.Equal(59, actual.Properties.RequiresLevel);
         Assert.Equal(44, actual.Properties.RequiresStrength);
         Assert.Equal(44, actual.Properties.RequiresDexterity);
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
 
         Assert.Equal(66, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.Armour), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Desecrated, "# to Armour", 32);
     }
@@ -151,6 +159,15 @@ Note: ~b/o 980 divine
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Atziri's Step", actual.TradeItem?.Name);
         Assert.Equal("Cinched Boots", actual.TradeItem?.Type);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(712, actual.Properties.EvasionRating);
+        Assert.Equal(65, actual.Properties.RequiresLevel);
+        Assert.Equal(86, actual.Properties.RequiresDexterity);
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Gain Deflection Rating equal to #% of Evasion Rating", 60);
         // Issue #985 fixture.AssertHasStat(actual, StatCategory.Explicit, "#% to amount of Damage Prevented by Deflection", -9);
@@ -196,8 +213,13 @@ Item Level: 82
         Assert.Equal("Runeforged Sekhema Sandals", actual.TradeItem?.Type);
 
         Assert.Equal(82, actual.Properties.ItemLevel);
+        Assert.Equal(20, actual.Properties.Quality);
         Assert.Equal(203, actual.Properties.EnergyShield);
         Assert.Equal(221, actual.Properties.RunicWard);
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.RunicWard), actual.Properties.AugmentedProperties);
 
         Assert.Equal(80, actual.Properties.RequiresLevel);
         Assert.Equal(108, actual.Properties.RequiresIntelligence);
@@ -242,6 +264,12 @@ Some search forever for their path.
         Assert.Equal("Runemastered Mail Sabatons", actual.TradeItem?.Type);
 
         Assert.Equal(39, actual.Properties.ItemLevel);
+        Assert.Equal(71, actual.Properties.Armour);
+        Assert.Equal(62, actual.Properties.EvasionRating);
+        Assert.Equal(54, actual.Properties.RunicWard);
+        Assert.Equal(38, actual.Properties.RequiresLevel);
+        Assert.Equal(29, actual.Properties.RequiresStrength);
+        Assert.Equal(29, actual.Properties.RequiresDexterity);
     }
 
     [Fact]
@@ -269,5 +297,11 @@ Some search forever for their path.
         Assert.Equal("Mail Sabatons", actual.TradeItem?.Type);
 
         Assert.Equal(39, actual.Properties.ItemLevel);
+        Assert.Equal(71, actual.Properties.Armour);
+        Assert.Equal(62, actual.Properties.EvasionRating);
+        Assert.Equal(54, actual.Properties.RunicWard);
+        Assert.Equal(38, actual.Properties.RequiresLevel);
+        Assert.Equal(29, actual.Properties.RequiresStrength);
+        Assert.Equal(29, actual.Properties.RequiresDexterity);
     }
 }

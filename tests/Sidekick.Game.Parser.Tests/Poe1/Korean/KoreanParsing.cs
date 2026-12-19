@@ -32,6 +32,7 @@ public class KoreanParsing(Poe1KoreanFixture fixture)
 
         Assert.Equal(ItemClass.Belt, actual.ItemClass.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal(74, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Mutated, "번개 피해의 #%를 카오스 피해로 전환", 40);
     }
@@ -62,6 +63,8 @@ public class KoreanParsing(Poe1KoreanFixture fixture)
 
         Assert.Equal(ItemClass.Amulet, actual.ItemClass.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal(48, actual.Properties.RequiresLevel);
+        Assert.Equal(80, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "지능 +#", 34);
     }

@@ -36,6 +36,7 @@ Grants Skill: Parry
         Assert.Equal(5, actual.Properties.RequiresLevel);
         Assert.Equal(11, actual.Properties.RequiresDexterity);
 
+        Assert.Equal(20, actual.Properties.BlockChance);
         Assert.Equal(16, actual.Properties.EvasionRating);
 
         Assert.Equal(5, actual.Properties.ItemLevel);

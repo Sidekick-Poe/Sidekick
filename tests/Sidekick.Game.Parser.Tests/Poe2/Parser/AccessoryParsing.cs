@@ -47,6 +47,7 @@ Note: ~b/o 2 divine
         Assert.Equal("Utility Belt", actual.TradeItem?.Type);
 
         Assert.Equal(81, actual.Properties.ItemLevel);
+        Assert.Equal(59, actual.Properties.RequiresLevel);
         Assert.False(actual.Properties.Split);
         Assert.False(actual.Properties.Fractured);
         Assert.True(actual.Properties.Desecrated);
@@ -136,6 +137,8 @@ Note: ~b/o 119 divine
 ");
 
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal(50, actual.Properties.RequiresLevel);
+        Assert.Equal(82, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Corrupted);
         Assert.False(actual.Properties.TwiceCorrupted);
         fixture.AssertHasStat(actual, StatCategory.Enchant, "#% to Lightning Resistance", 25);
@@ -185,6 +188,8 @@ Note: ~b/o 119 divine
 ");
 
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal(50, actual.Properties.RequiresLevel);
+        Assert.Equal(82, actual.Properties.ItemLevel);
         Assert.False(actual.Properties.Corrupted);
         Assert.True(actual.Properties.TwiceCorrupted);
         fixture.AssertHasStat(actual, StatCategory.Enchant, "#% to Lightning Resistance", 25);

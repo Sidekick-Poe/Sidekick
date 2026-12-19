@@ -50,12 +50,23 @@ can deny that my work has made quite the splash...""
         Assert.Equal(20, actual.Properties.Quality);
         Assert.Equal(960, actual.Properties.EvasionRating);
         Assert.Equal(186, actual.Properties.EnergyShield);
-        Assert.NotNull(actual.Properties.Sockets);
-        Assert.Equal(6, actual.Properties.Sockets.Count(x => x.Group == 0));
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Red),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+        });
+        Assert.Equal(81, actual.Properties.ItemLevel);
         Assert.Equal(70, actual.Properties.RequiresLevel);
         Assert.Equal(68, actual.Properties.RequiresStrength);
         Assert.Equal(96, actual.Properties.RequiresDexterity);
         Assert.Equal(111, actual.Properties.RequiresIntelligence);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Evasion and Energy Shield (Local)", 128);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+# to maximum Life", 55);
@@ -127,6 +138,18 @@ Note: ~price 2 chaos
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Daresso's Defiance", actual.TradeItem?.Name);
         Assert.Equal("Full Dragonscale", actual.TradeItem?.Type);
+        Assert.Equal(1260, actual.Properties.Armour);
+        Assert.Equal(1000, actual.Properties.EvasionRating);
+        Assert.Equal(63, actual.Properties.RequiresLevel);
+        Assert.Equal(115, actual.Properties.RequiresStrength);
+        Assert.Equal(94, actual.Properties.RequiresDexterity);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Green),
+            (0, SocketColour.Red),
+            (0, SocketColour.Green),
+        });
+        Assert.Equal(74, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -155,6 +178,16 @@ A net woven to keep safe the bones of the Lords.
         Assert.Equal("Skin of the Loyal", actual.TradeItem?.Name);
         Assert.Equal("Foulborn Skin of the Loyal", actual.Name);
         Assert.True(actual.Properties.Foulborn);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Red),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Red),
+            (0, SocketColour.Red),
+            (0, SocketColour.Red),
+            (0, SocketColour.Blue),
+        });
+        Assert.Equal(74, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Mutated, "+#% to Quality of Socketed Gems", 20);
     }
@@ -198,7 +231,24 @@ Fractured Item
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Sacred Chainmail", actual.TradeItem?.Type);
 
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(985, actual.Properties.Armour);
+        Assert.Equal(198, actual.Properties.EnergyShield);
+        Assert.Equal(86, actual.Properties.ItemLevel);
+        Assert.Equal(84, actual.Properties.RequiresLevel);
+        Assert.Equal(173, actual.Properties.RequiresStrength);
+        Assert.Equal(173, actual.Properties.RequiresIntelligence);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Red),
+        });
         Assert.Equal(985, actual.Properties.ArmourWithQuality);
+        Assert.True(actual.Properties.Fractured);
     }
 
     [Fact]
@@ -235,6 +285,22 @@ Note: ~b/o 400 chaos
         Assert.Equal("Ghostwrithe", actual.TradeItem?.Name);
         Assert.Equal("Silken Vest", actual.TradeItem?.Type);
         Assert.True(actual.Properties.Foulborn);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(160, actual.Properties.EnergyShield);
+        Assert.Equal(11, actual.Properties.RequiresLevel);
+        Assert.Equal(37, actual.Properties.RequiresIntelligence);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+        });
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
         actual.AssertHasNinjaStash("foulborn-ghostwrithe-chaos-recoup-life-to-shield-silken-vest-6l");
     }
 }

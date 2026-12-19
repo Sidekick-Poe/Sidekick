@@ -29,6 +29,7 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
 ");
 
         Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Emerald", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(26, actual.Properties.ItemLevel);
@@ -146,6 +147,7 @@ Corrupted");
         Assert.Equal("Diamond", actual.TradeItem?.Type);
         Assert.Equal("Megalomaniac", actual.TradeItem?.Name);
         Assert.Equal(79, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Allocates Incendiary");
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Allocates Exposed to the Storm");

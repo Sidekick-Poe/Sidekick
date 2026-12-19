@@ -39,8 +39,13 @@ Item Level: 61
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Assassin's Mitts", actual.TradeItem?.Type);
         Assert.Equal("Death Nails", actual.Name);
-        Assert.NotNull(actual.Properties.Sockets);
-        Assert.Single(actual.Properties.Sockets);
+        Assert.Equal(104, actual.Properties.EvasionRating);
+        Assert.Equal(20, actual.Properties.EnergyShield);
+        Assert.Equal(58, actual.Properties.RequiresLevel);
+        Assert.Equal(45, actual.Properties.RequiresDexterity);
+        Assert.Equal(45, actual.Properties.RequiresIntelligence);
+        fixture.AssertSockets(actual, (0, SocketColour.Green));
+        Assert.Equal(61, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+# to Intelligence", 18);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+# to maximum Life", 73);
@@ -88,8 +93,15 @@ Corrupted
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Silk Gloves", actual.TradeItem?.Type);
         Assert.Equal("Asenath's Gentle Touch", actual.Name);
-        Assert.NotNull(actual.Properties.Sockets);
-        Assert.Single(actual.Properties.Sockets);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(28, actual.Properties.EnergyShield);
+        Assert.Equal(25, actual.Properties.RequiresLevel);
+        Assert.Equal(39, actual.Properties.RequiresIntelligence);
+        fixture.AssertSockets(actual, (0, SocketColour.Blue));
+        Assert.Equal(80, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
 
         var stat = fixture.AssertHasStat(actual, StatCategory.Implicit, "Curse Enemies with Enfeeble on Hit");
         Assert.NotNull(stat);
@@ -143,6 +155,18 @@ reduced it to ruins and bones.
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Vaal Gauntlets", actual.TradeItem?.Type);
         Assert.Equal("Doryani's Fist", actual.Name);
+        Assert.Equal(236, actual.Properties.Armour);
+        Assert.Equal(80, actual.Properties.EnergyShield);
+        Assert.Equal(63, actual.Properties.RequiresLevel);
+        Assert.Equal(100, actual.Properties.RequiresStrength);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.White),
+            (0, SocketColour.White),
+            (0, SocketColour.White),
+        });
+        Assert.Equal(80, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Lightning Damage to Unarmed Melee Hits", 190, 550);
     }
@@ -181,6 +205,16 @@ Elder Item
         Assert.Equal(ItemClass.Gloves, actual.ItemClass.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Vaal Gauntlets", actual.TradeItem?.Type);
+        Assert.Equal(234, actual.Properties.Armour);
+        Assert.Equal(68, actual.Properties.RequiresLevel);
+        Assert.Equal(100, actual.Properties.RequiresStrength);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Red),
+            (0, SocketColour.White),
+            (0, SocketColour.White),
+        });
+        Assert.Equal(85, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Socketed Gems are Supported by Level # Additional Accuracy Support", 18);
     }

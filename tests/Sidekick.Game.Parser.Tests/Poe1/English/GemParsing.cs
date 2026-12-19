@@ -104,6 +104,8 @@ This is a Support Gem. It does not grant a bonus to your character, but to skill
         Assert.Equal(ItemClass.SupportSkillGem, actual.ItemClass.Type);
         Assert.Equal(Rarity.Gem, actual.Properties.Rarity);
         Assert.Equal("Arcane Surge Support", actual.TradeItem?.Type);
+        Assert.Equal(1, actual.Properties.GemLevel);
+        Assert.Equal(0, actual.Properties.Quality);
     }
 
     [Fact]
@@ -141,6 +143,8 @@ Place into an item socket of the right colour to gain this skill. Right click to
         Assert.Equal(ItemClass.ActiveSkillGem, actual.ItemClass.Type);
         Assert.Equal(Rarity.Gem, actual.Properties.Rarity);
         Assert.Equal("Void Sphere", actual.TradeItem?.Type);
+        Assert.Equal(1, actual.Properties.GemLevel);
+        Assert.Equal(0, actual.Properties.Quality);
     }
 
     [Fact]
@@ -182,6 +186,8 @@ Transfigured
         Assert.Equal("Kinetic Blast of Clustering", actual.TradeItem?.Text);
         Assert.Equal("Kinetic Blast", actual.TradeItem?.Type);
         Assert.Equal("alt_x", actual.TradeItem?.Discriminator);
+        Assert.Equal(4, actual.Properties.GemLevel);
+        Assert.Equal(0, actual.Properties.Quality);
     }
 
     [Fact]
@@ -224,6 +230,8 @@ Transfigured
         Assert.Equal("Orb of Storms of Squalls", actual.TradeItem?.Text);
         Assert.Equal("Orb of Storms", actual.TradeItem?.Type);
         Assert.Equal("alt_x", actual.TradeItem?.Discriminator);
+        Assert.Equal(1, actual.Properties.GemLevel);
+        Assert.Equal(0, actual.Properties.Quality);
     }
 
     [Fact]
@@ -266,6 +274,10 @@ Imbued
         Assert.Equal(Rarity.Gem, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Text);
         Assert.Equal("Earthshatter", actual.TradeItem?.Type);
+        Assert.Equal(20, actual.Properties.GemLevel);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.True(actual.Properties.Corrupted);
+        Assert.True(actual.Properties.Imbued);
 
         fixture.AssertHasStat(actual, StatCategory.Imbued, "Supported by Level 1 Knockback");
     }
@@ -315,6 +327,9 @@ Imbued
         Assert.Null(actual.TradeItem?.Text);
         Assert.Equal("Static Strike", actual.TradeItem?.Type);
 
+        Assert.Equal(20, actual.Properties.GemLevel);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.True(actual.Properties.Corrupted);
         Assert.True(actual.Properties.Imbued);
 
         fixture.AssertHasStat(actual, StatCategory.Imbued, "Supported by Level 1 Bloodlust");
@@ -346,6 +361,9 @@ Corrupted
 ");
 
         var filters = await fixture.GetPropertyFilters(item);
+        Assert.Equal(4, item.Properties.GemLevel);
+        Assert.Equal(20, item.Properties.Quality);
+        Assert.True(item.Properties.Corrupted);
         Assert.Equal(4, filters.Count);
         var index = -1;
         Assert.IsType<QualityFilter>(filters[++index]);
