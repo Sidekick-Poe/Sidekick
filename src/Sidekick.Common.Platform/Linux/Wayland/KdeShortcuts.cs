@@ -73,15 +73,22 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
             },
             (Notification<string> notification) =>
             {
-                var hotkeys = registered;
-                if (notification.HasValue && int.TryParse(notification.Value.Replace(ActionPrefix, ""), out var index) && index < hotkeys.Length)
+                if (notification.HasValue && FindHotkey(notification.Value, registered) is { } hotkey)
                 {
-                    onPressed(hotkeys[index]);
+                    onPressed(hotkey);
                 }
             },
             emitOnCapturedContext: false,
             ObserverFlags.None);
     }
+
+    /// <summary>
+    /// Gets the hotkey of a pressed shortcut, or null when it isn't registered anymore, like right after a release.
+    /// </summary>
+    /// <param name="action">The name of the pressed shortcut, like "hotkey-0".</param>
+    /// <param name="hotkeys">The registered hotkeys.</param>
+    internal static string? FindHotkey(string action, string[] hotkeys) =>
+        int.TryParse(action.Replace(ActionPrefix, ""), out var index) && index < hotkeys.Length ? hotkeys[index] : null;
 
     /// <summary>
     /// Replaces the registered hotkeys. The ones the desktop already uses are left out.

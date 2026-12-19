@@ -26,10 +26,18 @@ public class LinuxHotkeyBlocker(X11Connection x11, KdeShortcuts shortcuts) : IHo
     /// the hotkey pressed again with Ctrl still held, like Ctrl+D on the next item, arrives without Ctrl. Hotkeys KDE
     /// blocks are left out completely: sent to the game after a failed copy, they would run again instead.
     /// </summary>
-    public IReadOnlyCollection<string> RemoveHeldModifiers(IReadOnlyCollection<string> keyStrokes)
+    public IReadOnlyCollection<string> RemoveHeldModifiers(IReadOnlyCollection<string> keyStrokes) =>
+        RemoveHeldModifiers(keyStrokes, shortcuts.Registered, x11.GetHeldModifiers());
+
+    /// <summary>
+    /// Leaves out the hotkeys KDE blocks, then the held modifiers every stroke uses.
+    /// </summary>
+    /// <param name="keyStrokes">The strokes about to be simulated, like "Ctrl+C".</param>
+    /// <param name="blockedHotkeys">The hotkeys KDE blocks.</param>
+    /// <param name="held">The X11 modifier mask of the keys the user holds.</param>
+    internal static IReadOnlyCollection<string> RemoveHeldModifiers(IReadOnlyCollection<string> keyStrokes, IReadOnlyCollection<string> blockedHotkeys, uint held)
     {
-        keyStrokes = keyStrokes.Where(stroke => !shortcuts.Registered.Contains(stroke)).ToList();
-        var held = x11.GetHeldModifiers();
+        keyStrokes = keyStrokes.Where(stroke => !blockedHotkeys.Contains(stroke)).ToList();
         var heldModifiers = ModifierMap.Where(modifier => (held & modifier.Mask) != 0).Select(modifier => modifier.Name).ToList();
         return HeldModifiers.Remove(keyStrokes, heldModifiers);
     }

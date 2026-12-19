@@ -13,6 +13,7 @@ public class HeldModifiersTests
     [InlineData(new[] { "Ctrl+C" }, new[] { "Shift" }, new[] { "Ctrl+C" })]
     [InlineData(new[] { "Ctrl+C" }, new[] { "Alt" }, new[] { "Ctrl+C" })]
     [InlineData(new[] { "Ctrl+F", "Ctrl+A", "Ctrl+V", "Enter" }, new[] { "Ctrl" }, new[] { "Ctrl+F", "Ctrl+A", "Ctrl+V", "Enter" })]
+    [InlineData(new[] { "Ctrl+Shift+C" }, new[] { "Ctrl", "Shift" }, new[] { "C" })]
     public void Remove_LeavesOutModifiersHeldForEveryStroke(string[] keyStrokes, string[] heldModifiers, string[] expected)
     {
         Assert.Equal(expected, HeldModifiers.Remove(keyStrokes, heldModifiers));

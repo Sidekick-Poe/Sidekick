@@ -82,17 +82,29 @@ public class KdeHotkeyService(
     /// </summary>
     private Dictionary<int, string> GetKeys()
     {
-        var keys = new Dictionary<int, string>();
         var window = kwinFocusWatcher.ActiveWindow;
         if (window == null || !GameWindowMatcher.IsGame(window.WindowClass, null, window.Title))
         {
-            return keys;
+            return new Dictionary<int, string>();
         }
 
-        foreach (var hotkey in handlers.SelectMany(handler => handler.Keybinds.OfType<string>().Where(handler.IsValid)))
+        var hotkeys = handlers.SelectMany(handler => handler.Keybinds.OfType<string>().Where(handler.IsValid));
+        return GetKeys(hotkeys, x11.GetKeySymbol, overlayProvider.IsBelowGame);
+    }
+
+    /// <summary>
+    /// Gets the Qt key codes of the hotkeys KDE can block. A key used by two hotkeys runs the first one.
+    /// </summary>
+    /// <param name="hotkeys">The hotkeys in use, like "Ctrl+D".</param>
+    /// <param name="getKeySymbol">Gets the X11 symbol an X11 keycode has in the user's keyboard layout.</param>
+    /// <param name="isOverlayBelowGame">Whether the game covers the open overlay.</param>
+    internal static Dictionary<int, string> GetKeys(IEnumerable<string> hotkeys, Func<int, uint> getKeySymbol, bool isOverlayBelowGame)
+    {
+        var keys = new Dictionary<int, string>();
+        foreach (var hotkey in hotkeys)
         {
             // Space would only close an overlay the user can't see when the game covers it, so the game keeps the key then.
-            if (QtKeys.FromHotkey(hotkey, x11.GetKeySymbol) is { } key && !(key == QtKeys.Space && overlayProvider.IsBelowGame))
+            if (QtKeys.FromHotkey(hotkey, getKeySymbol) is { } key && !(key == QtKeys.Space && isOverlayBelowGame))
             {
                 keys.TryAdd(key, hotkey);
             }

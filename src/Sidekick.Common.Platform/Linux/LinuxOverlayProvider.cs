@@ -27,7 +27,7 @@ public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider proces
     public bool StackAboveGame(nint handle, string? handleDescriptor)
     {
         var isOnScreenDisplay = processProvider.IsWaylandGameInFocus;
-        isBelowGame = !isOnScreenDisplay && processProvider.GameWindow == 0;
+        isBelowGame = IsCoveredByGame(isOnScreenDisplay, processProvider.GameWindow);
 
         var window = GetX11Window(handle, handleDescriptor);
         if (window == 0)
@@ -54,6 +54,14 @@ public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider proces
     /// <inheritdoc/>
     /// <remarks>On Wayland, the global hook has no mouse position and reports clicks at 0, 0.</remarks>
     public bool IsMousePositionKnown(int x, int y) => !(WaylandSession.IsActive && x == 0 && y == 0);
+
+    /// <summary>
+    /// The game covers the overlay once it has focus again, unless the overlay is an on-screen display or one of the game's
+    /// dialogs. When it is neither, it opened while another window had focus.
+    /// </summary>
+    /// <param name="isOnScreenDisplay">Whether the overlay is an on-screen display, for a game in Proton's Wayland mode.</param>
+    /// <param name="gameWindow">The game's X11 window, or 0 when the game has none or doesn't have focus.</param>
+    internal static bool IsCoveredByGame(bool isOnScreenDisplay, nint gameWindow) => !isOnScreenDisplay && gameWindow == 0;
 
     private static nint GetX11Window(nint handle, string? handleDescriptor) => handleDescriptor == "XID" ? handle : 0;
 }
