@@ -1,5 +1,6 @@
 using System.Runtime.Versioning;
 using Microsoft.Extensions.Logging;
+using SharpHook.Data;
 using Sidekick.Common.Debugging;
 using Sidekick.Common.Platform.Linux.Wayland;
 using Sidekick.Common.Platform.Linux.X11;
@@ -63,7 +64,34 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
         kwinFocusWatcher.ActiveWindowChanged += UpdateFocus;
         x11.Start();
         await kwinFocusWatcher.StartAsync();
+        LogSession();
         UpdateFocus();
+    }
+
+    /// <summary>
+    /// Logs which Linux session, hook and clipboard Sidekick picked, so a bug report shows them. Only bools and names,
+    /// never paths, the AppImage location or clipboard text.
+    /// </summary>
+    private void LogSession()
+    {
+        var hasX11 = x11.IsAvailable;
+        var clipboard = WaylandClipboard.IsUsed ? "wl-clipboard" : "xsel";
+        // SharpHook's automatic mode is libinput on Wayland and XRecord on X11, so the name it reports can't be used as is.
+        var hookRequested = LinuxHookMode.FromEnvironment(Environment.GetEnvironmentVariable(LinuxHookMode.EnvironmentVariable)) == LinuxMode.AutoXRecord ? "libinput" : "XRecord";
+        var hookSet = LinuxHookMode.Mode == LinuxMode.AutoXRecord && WaylandSession.IsActive ? "libinput" : "XRecord";
+        logger.LogInformation(
+            "[Platform] Session: Wayland={Wayland}, Kde={Kde}, Desktop={Desktop}, X11={X11}, AppImage={AppImage}, HookRequested={HookRequested}, HookSet={HookSet}, Clipboard={Clipboard}.",
+            WaylandSession.IsActive,
+            WaylandSession.IsKde,
+            Environment.GetEnvironmentVariable("XDG_CURRENT_DESKTOP") ?? "unset",
+            hasX11,
+            !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("APPIMAGE")),
+            hookRequested,
+            hookSet,
+            clipboard);
+
+        var focusSource = kwinFocusWatcher.IsFollowing ? "kwin" : hasX11 ? "x11" : "none";
+        logger.LogInformation("[ProcessProvider] Focus source: {Source}.", focusSource);
     }
 
     /// <summary>

@@ -1,11 +1,12 @@
-﻿using Sidekick.Common.Platform.Linux.Dependencies;
+﻿using Microsoft.Extensions.Logging;
+using Sidekick.Common.Platform.Linux.Dependencies;
 
 namespace Sidekick.Common.Platform.Linux;
 
 /// <summary>
 /// Checks which Linux packages are missing and generates install commands for the current distribution.
 /// </summary>
-public class LinuxDependencyChecker(IEnumerable<IDependency> dependencies)
+public class LinuxDependencyChecker(IEnumerable<IDependency> dependencies, ILogger<LinuxDependencyChecker> logger)
 {
     public IEnumerable<IDependency> GetMissingDependencies()
 	{
@@ -18,6 +19,7 @@ public class LinuxDependencyChecker(IEnumerable<IDependency> dependencies)
 		{
 			if (!dependency.IsAvailable())
 			{
+				logger.LogInformation("[Dependencies] Missing: {Dependency}.", dependency.Description);
 				yield return dependency;
 			}
 		}

@@ -45,7 +45,13 @@ public class KdeHotkeyService(
     {
         // A second Sidekick is about to exit. Its shortcuts would have the first one's names, so closing it from the tray
         // would release the first one's blocked hotkeys.
-        if (!WaylandSession.IsKde || interprocessService.IsAlreadyRunning())
+        if (!WaylandSession.IsKde)
+        {
+            logger.LogDebug("[KdeHotkeyService] Skipped: not KDE Wayland.");
+            return;
+        }
+
+        if (interprocessService.IsAlreadyRunning())
         {
             return;
         }
@@ -57,6 +63,7 @@ public class KdeHotkeyService(
             await shortcuts.ConnectAsync(hotkey => _ = Task.Run(() => OnPressedAsync(hotkey)));
             kwinFocusWatcher.ActiveWindowChanged += () => _ = UpdateAsync();
             await UpdateAsync();
+            logger.LogInformation("[KdeHotkeyService] Active: {Count} handlers, HookSeesBlockedKeys={HookSeesBlockedKeys}.", handlers.Count, hookSeesBlockedKeys);
         }
         catch (Exception e)
         {

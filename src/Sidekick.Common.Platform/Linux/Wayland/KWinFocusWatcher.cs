@@ -93,6 +93,11 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
     public KWinActiveWindow? ActiveWindow => activeWindow;
 
     /// <summary>
+    /// Gets a value indicating whether the KWin script loaded and reports the focused window.
+    /// </summary>
+    public bool IsFollowing { get; private set; }
+
+    /// <summary>
     /// Gets a value indicating whether the cursor is where the game shows the inventory, if the focused window is the game.
     /// Also true while the inventory is closed. False until KWin reports it, and on desktops other than KDE.
     /// </summary>
@@ -147,6 +152,7 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
             }
 
             await RunScriptAsync(bus, scriptId);
+            IsFollowing = true;
             logger.LogInformation("[KWin] Following the focused window.");
         }
         catch (Exception e)
@@ -254,6 +260,7 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
 
     private void Stop()
     {
+        IsFollowing = false;
         var bus = Interlocked.Exchange(ref connection, null);
         if (bus == null)
         {

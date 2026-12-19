@@ -38,12 +38,18 @@ public class KdeWheelService(
     public Task Initialize()
     {
         // SharpHook's libinput backend sees the wheel itself.
-        if (WaylandSession.IsKde && LinuxHookMode.Mode == LinuxMode.XRecord && configuration.Value.ApplicationType.SupportsKeybinds())
+        var skipped = !WaylandSession.IsKde ? "not KDE Wayland"
+            : LinuxHookMode.Mode != LinuxMode.XRecord ? "the libinput hook reads the wheel"
+            : !configuration.Value.ApplicationType.SupportsKeybinds() ? "the application has no keybinds"
+            : null;
+        if (skipped != null)
         {
-            kwinFocusWatcher.ActiveWindowChanged += StartReading;
-            StartReading();
+            logger.LogDebug("[KdeWheelService] Skipped: {Reason}.", skipped);
+            return Task.CompletedTask;
         }
 
+        kwinFocusWatcher.ActiveWindowChanged += StartReading;
+        StartReading();
         return Task.CompletedTask;
     }
 

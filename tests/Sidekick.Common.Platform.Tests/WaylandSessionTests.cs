@@ -47,6 +47,33 @@ public sealed class WaylandSessionTests : IDisposable
         Assert.Null(WaylandSession.FindDisplay(FakeDisplay, null));
     }
 
+    [Theory]
+    [InlineData("KDE")]
+    [InlineData("kde")]
+    [InlineData("ubuntu:KDE")]
+    [InlineData("KDE:GNOME")]
+    public void DetectsKdeAmongTheDesktopNames(string desktops)
+    {
+        Assert.Equal(("wayland-0", true), WaylandSession.Detect(true, "wayland-0", desktops));
+    }
+
+    [Theory]
+    [InlineData("GNOME")]
+    [InlineData("")]
+    [InlineData(null)]
+    public void DoesNotDetectKdeForOtherDesktops(string? desktops)
+    {
+        Assert.Equal(("wayland-0", false), WaylandSession.Detect(true, "wayland-0", desktops));
+    }
+
+    [Fact]
+    public void DetectsNoSessionOutsideLinuxOrWithoutADisplay()
+    {
+        Assert.Equal((null, false), WaylandSession.Detect(false, "wayland-0", "KDE"));
+        Assert.Equal((null, false), WaylandSession.Detect(true, null, "KDE"));
+        Assert.Equal((null, false), WaylandSession.Detect(true, "", "KDE"));
+    }
+
     private string CreateSocket(string name)
     {
         var path = Path.Combine(runtimeDirectory, name);
