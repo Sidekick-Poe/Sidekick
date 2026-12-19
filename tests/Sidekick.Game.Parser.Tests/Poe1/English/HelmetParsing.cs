@@ -43,7 +43,7 @@ Hunter Item
         Assert.Equal(231, actual.Properties.EvasionRating);
         Assert.Equal(64, actual.Properties.RequiresLevel);
         Assert.Equal(87, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Green));
         Assert.Equal(80, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
@@ -93,7 +93,7 @@ Note: ~price 1 chaos
         Assert.Equal(793, actual.Properties.EvasionRating);
         Assert.Equal(60, actual.Properties.RequiresLevel);
         Assert.Equal(138, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Green));
         Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+# to Dexterity", 53);
@@ -159,12 +159,12 @@ Corrupted
         Assert.Equal(60, actual.Properties.RequiresLevel);
         Assert.Equal(42, actual.Properties.RequiresStrength);
         Assert.Equal(42, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Green),
             (0, SocketColour.White),
             (0, SocketColour.White),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Contains(nameof(ItemProperties.Armour), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
@@ -216,7 +216,7 @@ How it chokes the heart. Withers the soul. Judge me, and you judge yourself.""
         Assert.Equal(195, actual.Properties.EnergyShield);
         Assert.Equal(84, actual.Properties.RequiresLevel);
         Assert.Equal(224, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.Blue) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Blue));
         Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
 
         var stat = fixture.AssertHasStat(actual, StatCategory.Explicit, "Maximum number of Summoned Skeletons is Doubled\nCannot have Minions other than Summoned Skeletons");
@@ -261,7 +261,7 @@ Split Arrow fires 2 additional Projectiles (enchant)
         Assert.Equal(63, actual.Properties.RequiresLevel);
         Assert.Equal(58, actual.Properties.RequiresDexterity);
         Assert.Equal(58, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Green));
         Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);

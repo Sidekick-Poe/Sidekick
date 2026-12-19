@@ -105,13 +105,13 @@ Skills can be managed in the Skills Panel.
         Assert.Equal(18, actual.Properties.GemLevel);
         Assert.Equal(Rarity.Gem, actual.Properties.Rarity);
         Assert.Equal(20, actual.Properties.Quality);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Green),
             (1, SocketColour.Green),
             (2, SocketColour.Green),
             (3, SocketColour.Green),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
     }
 
@@ -156,14 +156,14 @@ Corrupted
         Assert.Equal(20, actual.Properties.GemLevel);
         Assert.Equal(Rarity.Gem, actual.Properties.Rarity);
         Assert.Equal(20, actual.Properties.Quality);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Green),
             (1, SocketColour.Green),
             (2, SocketColour.Green),
             (3, SocketColour.Green),
             (4, SocketColour.Green),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.True(actual.Properties.Corrupted);
     }

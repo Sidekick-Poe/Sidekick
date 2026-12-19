@@ -82,7 +82,7 @@ Leeches 4.02% of Physical Damage as Mana
         Assert.Equal(1.2, actual.Properties.AttacksPerSecond);
         Assert.Equal(72, actual.Properties.RequiresLevel);
         Assert.Equal(125, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.ColdDamage), actual.Properties.AugmentedProperties);
@@ -304,7 +304,7 @@ Grants 3 Life per Enemy Hit
         Assert.Equal(26, actual.Properties.RequiresLevel);
         Assert.Equal(20, actual.Properties.RequiresStrength);
         Assert.Equal(48, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
         Assert.Equal(32, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
@@ -372,7 +372,7 @@ Corrupted
         Assert.Equal(33, actual.Properties.RequiresLevel);
         Assert.Equal(60, actual.Properties.RequiresDexterity);
         Assert.Equal(25, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
         Assert.Equal(35, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Corrupted);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
@@ -450,7 +450,7 @@ Note: ~price 1 mirror");
         Assert.Equal(79, actual.Properties.RequiresLevel);
         Assert.Equal(89, actual.Properties.RequiresStrength);
         Assert.Equal(89, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.AttacksPerSecond), actual.Properties.AugmentedProperties);
@@ -550,7 +550,7 @@ Sanctified
         Assert.Equal(78, actual.Properties.RequiresLevel);
         Assert.Equal(89, actual.Properties.RequiresStrength);
         Assert.Equal(89, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
         Assert.Equal(81, actual.Properties.ItemLevel);
 
         // Three fire prefixes are merged by the game; both min and max must be summed.
@@ -655,7 +655,7 @@ Gain 21(21-27) Mana per enemy killed
         Assert.Equal(76, actual.Properties.RequiresLevel);
         Assert.Equal(87, actual.Properties.RequiresDexterity);
         Assert.Equal(87, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
 
@@ -777,7 +777,7 @@ Fractured Item");
         Assert.Equal(58, actual.Properties.RequiresLevel);
         Assert.Equal(68, actual.Properties.RequiresStrength);
         Assert.Equal(48, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.AttacksPerSecond), actual.Properties.AugmentedProperties);

@@ -44,7 +44,7 @@ Item Level: 61
         Assert.Equal(58, actual.Properties.RequiresLevel);
         Assert.Equal(45, actual.Properties.RequiresDexterity);
         Assert.Equal(45, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Green));
         Assert.Equal(61, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+# to Intelligence", 18);
@@ -97,7 +97,7 @@ Corrupted
         Assert.Equal(28, actual.Properties.EnergyShield);
         Assert.Equal(25, actual.Properties.RequiresLevel);
         Assert.Equal(39, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.Blue) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Blue));
         Assert.Equal(80, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Corrupted);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
@@ -159,12 +159,12 @@ reduced it to ruins and bones.
         Assert.Equal(80, actual.Properties.EnergyShield);
         Assert.Equal(63, actual.Properties.RequiresLevel);
         Assert.Equal(100, actual.Properties.RequiresStrength);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.White),
             (0, SocketColour.White),
             (0, SocketColour.White),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(80, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
 
@@ -208,12 +208,12 @@ Elder Item
         Assert.Equal(234, actual.Properties.Armour);
         Assert.Equal(68, actual.Properties.RequiresLevel);
         Assert.Equal(100, actual.Properties.RequiresStrength);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (0, SocketColour.White),
             (0, SocketColour.White),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(85, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Socketed Gems are Supported by Level # Additional Accuracy Support", 18);

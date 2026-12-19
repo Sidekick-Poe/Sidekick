@@ -57,7 +57,7 @@ Hits against you have 43(40-50)% reduced Critical Damage Bonus
         Assert.Equal(79, actual.Properties.ItemLevel);
         Assert.Equal(600, actual.Properties.EnergyShield);
         Assert.Equal(30, actual.Properties.RunicWard);
-        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.RunicWard), actual.Properties.AugmentedProperties);

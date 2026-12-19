@@ -35,7 +35,7 @@ Fractured Item
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Iron Greaves", actual.TradeItem?.Type);
         Assert.Equal(6, actual.Properties.Armour);
-        Assert.Equal(new[] { (0, SocketColour.Blue), (1, SocketColour.Blue) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Blue), (1, SocketColour.Blue));
         Assert.Equal(2, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Fractured);
 
@@ -80,12 +80,12 @@ Even the dead serve the Lightless.
         Assert.Equal(69, actual.Properties.RequiresLevel);
         Assert.Equal(82, actual.Properties.RequiresDexterity);
         Assert.Equal(42, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Green),
             (0, SocketColour.Green),
             (1, SocketColour.Abyss),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(84, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Has # Abyssal Sockets", 1);
@@ -119,12 +119,12 @@ Item Level: 83
         Assert.Equal(61, actual.Properties.MemoryStrands);
         Assert.Equal(67, actual.Properties.RequiresLevel);
         Assert.Equal(123, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
             (1, SocketColour.Blue),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(83, actual.Properties.ItemLevel);
     }
 }

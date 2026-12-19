@@ -49,12 +49,12 @@ Item Level: 86
         Assert.Equal(226, actual.Properties.EnergyShield);
         Assert.Equal(68, actual.Properties.RequiresLevel);
         Assert.Equal(159, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(86, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.BlockChance), actual.Properties.AugmentedProperties);
@@ -112,12 +112,12 @@ Note: ~b/o 280 divine
         Assert.Equal(70, actual.Properties.RequiresLevel);
         Assert.Equal(85, actual.Properties.RequiresStrength);
         Assert.Equal(85, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.White),
             (0, SocketColour.White),
             (0, SocketColour.White),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.BlockChance), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.Armour), actual.Properties.AugmentedProperties);
@@ -166,12 +166,12 @@ Note: ~b/o 250 divine
         Assert.Equal(167, actual.Properties.EnergyShield);
         Assert.Equal(68, actual.Properties.RequiresLevel);
         Assert.Equal(159, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (0, SocketColour.Red),
             (0, SocketColour.Green),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(85, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
         actual.AssertHasNinjaStash("foulborn-rathpith-globe-dot-per-life-titanium-spirit-shield");

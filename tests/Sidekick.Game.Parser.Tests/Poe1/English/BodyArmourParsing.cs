@@ -50,7 +50,7 @@ can deny that my work has made quite the splash...""
         Assert.Equal(20, actual.Properties.Quality);
         Assert.Equal(960, actual.Properties.EvasionRating);
         Assert.Equal(186, actual.Properties.EnergyShield);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
@@ -58,7 +58,7 @@ can deny that my work has made quite the splash...""
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(81, actual.Properties.ItemLevel);
         Assert.Equal(70, actual.Properties.RequiresLevel);
         Assert.Equal(68, actual.Properties.RequiresStrength);
@@ -143,12 +143,12 @@ Note: ~price 2 chaos
         Assert.Equal(63, actual.Properties.RequiresLevel);
         Assert.Equal(115, actual.Properties.RequiresStrength);
         Assert.Equal(94, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Green),
             (0, SocketColour.Red),
             (0, SocketColour.Green),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(74, actual.Properties.ItemLevel);
     }
 
@@ -178,7 +178,7 @@ A net woven to keep safe the bones of the Lords.
         Assert.Equal("Skin of the Loyal", actual.TradeItem?.Name);
         Assert.Equal("Foulborn Skin of the Loyal", actual.Name);
         Assert.True(actual.Properties.Foulborn);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (0, SocketColour.Blue),
@@ -186,7 +186,7 @@ A net woven to keep safe the bones of the Lords.
             (0, SocketColour.Red),
             (0, SocketColour.Red),
             (0, SocketColour.Blue),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(74, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Mutated, "+#% to Quality of Socketed Gems", 20);
@@ -238,7 +238,7 @@ Fractured Item
         Assert.Equal(84, actual.Properties.RequiresLevel);
         Assert.Equal(173, actual.Properties.RequiresStrength);
         Assert.Equal(173, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
@@ -246,7 +246,7 @@ Fractured Item
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
             (0, SocketColour.Red),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(985, actual.Properties.ArmourWithQuality);
         Assert.True(actual.Properties.Fractured);
     }
@@ -289,7 +289,7 @@ Note: ~b/o 400 chaos
         Assert.Equal(160, actual.Properties.EnergyShield);
         Assert.Equal(11, actual.Properties.RequiresLevel);
         Assert.Equal(37, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
@@ -297,7 +297,7 @@ Note: ~b/o 400 chaos
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);

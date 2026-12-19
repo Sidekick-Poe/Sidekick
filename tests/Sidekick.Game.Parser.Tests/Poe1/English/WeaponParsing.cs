@@ -39,12 +39,12 @@ Unidentified
         Assert.Equal(5, actual.Properties.CriticalHitChance);
         Assert.Equal(1.45, actual.Properties.AttacksPerSecond);
         Assert.Equal(21, actual.Properties.RequiresStrength);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (0, SocketColour.Green),
             (0, SocketColour.Blue),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(71, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Unidentified);
     }
@@ -88,7 +88,7 @@ Crusader Item
         Assert.Equal(1.5, actual.Properties.AttacksPerSecond);
         Assert.Equal(59, actual.Properties.RequiresLevel);
         Assert.Equal(188, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.Red), (1, SocketColour.Blue) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Red), (1, SocketColour.Blue));
         Assert.Equal(70, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Influences.Crusader);
 
@@ -132,7 +132,7 @@ Item Level: 50
         Assert.Equal(33, actual.Properties.RequiresLevel);
         Assert.Equal(80, actual.Properties.RequiresStrength);
         Assert.Equal(37, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.Red), (0, SocketColour.Red) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Red), (0, SocketColour.Red));
         Assert.Equal(50, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% reduced Enemy Stun Threshold", 11);
@@ -189,12 +189,12 @@ Fire and Anarchy are the most reliable agents of change.");
         Assert.Equal(62, actual.Properties.RequiresLevel);
         Assert.Equal(140, actual.Properties.RequiresStrength);
         Assert.Equal(86, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (0, SocketColour.Blue),
             (0, SocketColour.Red),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(70, actual.Properties.ItemLevel);
 
         Assert.Equal(243.7, actual.Properties.PhysicalDps);
@@ -246,7 +246,7 @@ All form and finesse are forgotten when blood first hits the ground.
         Assert.Equal(1.5, actual.Properties.AttacksPerSecond);
         Assert.Equal(43, actual.Properties.RequiresLevel);
         Assert.Equal(140, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.Blue), (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Blue), (0, SocketColour.Green));
         Assert.Equal(84, actual.Properties.ItemLevel);
 
         // Verify physical damage
@@ -300,13 +300,13 @@ Note: ~price 40 chaos
         Assert.Equal(15, actual.Properties.PhysicalDamage?.Max);
         Assert.Equal(5, actual.Properties.CriticalHitChance);
         Assert.Equal(1.2, actual.Properties.AttacksPerSecond);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Green),
             (0, SocketColour.Red),
             (1, SocketColour.Red),
             (2, SocketColour.Red),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(85, actual.Properties.ItemLevel);
     }
 
@@ -343,12 +343,12 @@ Hunter Item");
         Assert.Equal(67, actual.Properties.PhysicalDamage?.Max);
         Assert.Equal(5, actual.Properties.CriticalHitChance);
         Assert.Equal(1.2, actual.Properties.AttacksPerSecond);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (0, SocketColour.Red),
             (0, SocketColour.Red),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(76, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Unidentified);
         Assert.True(actual.Properties.Influences.Hunter);
@@ -402,12 +402,12 @@ Spells Triggered this way have 150% more Cost (crafted)
         Assert.Equal(1.4, actual.Properties.AttacksPerSecond);
         Assert.Equal(60, actual.Properties.RequiresLevel);
         Assert.Equal(176, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Blue),
             (0, SocketColour.Green),
             (0, SocketColour.Blue),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(75, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
@@ -460,12 +460,12 @@ Adds 10 to 175 Lightning Damage
         Assert.Equal(1.71, actual.Properties.AttacksPerSecond);
         Assert.Equal(58, actual.Properties.RequiresLevel);
         Assert.Equal(167, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Green),
             (0, SocketColour.Green),
             (1, SocketColour.Green),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(57, actual.Properties.ItemLevel);
 
         Assert.Equal(110.30, actual.Properties.PhysicalDpsWithQuality);
@@ -519,7 +519,7 @@ Note: ~price 30 chaos
         Assert.Equal(66, actual.Properties.RequiresLevel);
         Assert.Equal(113, actual.Properties.RequiresStrength);
         Assert.Equal(113, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Green));
         Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Fractured);
 
@@ -575,12 +575,12 @@ Corrupted");
         Assert.Equal(29, actual.Properties.RequiresLevel);
         Assert.Equal(80, actual.Properties.RequiresStrength);
         Assert.Equal(23, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (1, SocketColour.Green),
             (2, SocketColour.Red),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Corrupted);
 
@@ -630,12 +630,12 @@ Elder Item");
         Assert.Equal(1.5, actual.Properties.AttacksPerSecond);
         Assert.Equal(68, actual.Properties.RequiresLevel);
         Assert.Equal(245, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Blue),
             (0, SocketColour.Blue),
             (1, SocketColour.Green),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(85, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
@@ -689,7 +689,7 @@ Fractured Item
         Assert.Equal(66, actual.Properties.RequiresLevel);
         Assert.Equal(140, actual.Properties.RequiresStrength);
         Assert.Equal(86, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.Red) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.Red));
         Assert.Equal(85, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
 
@@ -754,12 +754,12 @@ The brightest flames cast the darkest shadows.
         Assert.Equal(53, actual.Properties.RequiresLevel);
         Assert.Equal(58, actual.Properties.RequiresDexterity);
         Assert.Equal(123, actual.Properties.RequiresIntelligence);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.White),
             (1, SocketColour.White),
             (1, SocketColour.White),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(83, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Implicit, "#% increased Global Critical Strike Chance", 55);
@@ -816,7 +816,7 @@ Grants 24(23-26) Life per Enemy Hit
         Assert.Equal(64, actual.Properties.RequiresLevel);
         Assert.Equal(158, actual.Properties.RequiresStrength);
         Assert.Equal(76, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[]
+        fixture.AssertSockets(actual, new[]
         {
             (0, SocketColour.Red),
             (0, SocketColour.White),
@@ -824,7 +824,7 @@ Grants 24(23-26) Life per Enemy Hit
             (2, SocketColour.White),
             (2, SocketColour.White),
             (2, SocketColour.White),
-        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        });
         Assert.Equal(71, actual.Properties.ItemLevel);
     }
 }

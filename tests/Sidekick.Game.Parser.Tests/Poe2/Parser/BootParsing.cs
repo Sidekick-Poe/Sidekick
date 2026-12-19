@@ -52,7 +52,7 @@ Corrupted
         Assert.Equal(28, actual.Properties.RequiresLevel);
         Assert.Equal(49, actual.Properties.RequiresDexterity);
         Assert.Equal(129, actual.Properties.EvasionRating);
-        Assert.Equal(new[] { (0, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
 
         Assert.Equal(36, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
@@ -107,7 +107,7 @@ Item Level: 66
         Assert.Equal(59, actual.Properties.RequiresLevel);
         Assert.Equal(44, actual.Properties.RequiresStrength);
         Assert.Equal(44, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
 
         Assert.Equal(66, actual.Properties.ItemLevel);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
@@ -163,7 +163,7 @@ Note: ~b/o 980 divine
         Assert.Equal(712, actual.Properties.EvasionRating);
         Assert.Equal(65, actual.Properties.RequiresLevel);
         Assert.Equal(86, actual.Properties.RequiresDexterity);
-        Assert.Equal(new[] { (0, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
         Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Corrupted);
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
@@ -216,7 +216,7 @@ Item Level: 82
         Assert.Equal(20, actual.Properties.Quality);
         Assert.Equal(203, actual.Properties.EnergyShield);
         Assert.Equal(221, actual.Properties.RunicWard);
-        Assert.Equal(new[] { (0, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.RunicWard), actual.Properties.AugmentedProperties);

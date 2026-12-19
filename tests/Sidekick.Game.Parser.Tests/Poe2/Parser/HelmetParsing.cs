@@ -54,7 +54,7 @@ Corrupted");
         Assert.Equal(81, actual.Properties.ItemLevel);
         Assert.Equal(105, actual.Properties.Armour);
         Assert.Equal(89, actual.Properties.EvasionRating);
-        Assert.Equal(new[] { (0, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
         Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.Armour), actual.Properties.AugmentedProperties);
         Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
