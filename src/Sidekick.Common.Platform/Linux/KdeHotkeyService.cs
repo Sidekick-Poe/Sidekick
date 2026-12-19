@@ -28,6 +28,7 @@ public class KdeHotkeyService(
     IInputProvider inputProvider,
     IServiceProvider serviceProvider,
     IOptions<SidekickConfiguration> configuration,
+    IInterprocessService interprocessService,
     ILogger<KdeHotkeyService> logger) : IInitializableService
 {
     private List<KeybindHandler> handlers = [];
@@ -42,7 +43,9 @@ public class KdeHotkeyService(
     /// <inheritdoc/>
     public async Task Initialize()
     {
-        if (!WaylandSession.IsKde)
+        // A second Sidekick is about to exit. Its shortcuts would have the first one's names, so closing it from the tray
+        // would release the first one's blocked hotkeys.
+        if (!WaylandSession.IsKde || interprocessService.IsAlreadyRunning())
         {
             return;
         }
@@ -50,7 +53,7 @@ public class KdeHotkeyService(
         try
         {
             handlers = configuration.Value.InputHandlers.Select(serviceProvider.GetRequiredService).OfType<KeybindHandler>().ToList();
-            hookSeesBlockedKeys = LinuxHookMode.FromEnvironment(Environment.GetEnvironmentVariable(LinuxHookMode.EnvironmentVariable)) != LinuxMode.XRecord;
+            hookSeesBlockedKeys = LinuxHookMode.Mode != LinuxMode.XRecord;
             await shortcuts.ConnectAsync(hotkey => _ = Task.Run(() => OnPressedAsync(hotkey)));
             kwinFocusWatcher.ActiveWindowChanged += () => _ = UpdateAsync();
             await UpdateAsync();
@@ -79,23 +82,14 @@ public class KdeHotkeyService(
     /// </summary>
     private Dictionary<int, string> GetKeys()
     {
-        var keys = new Dictionary<int, string>();
         var window = kwinFocusWatcher.ActiveWindow;
         if (window == null || !GameWindowMatcher.IsGame(window.WindowClass, null, window.Title))
         {
-            return keys;
+            return new Dictionary<int, string>();
         }
 
-        foreach (var hotkey in handlers.SelectMany(handler => handler.Keybinds.OfType<string>().Where(handler.IsValid)))
-        {
-            // Space would only close an overlay the user can't see when the game covers it, so the game keeps the key then.
-            if (QtKeys.FromHotkey(hotkey, x11.GetKeySymbol) is { } key && !(key == QtKeys.Space && overlayProvider.IsBelowGame))
-            {
-                keys.TryAdd(key, hotkey);
-            }
-        }
-
-        return keys;
+        var hotkeys = handlers.SelectMany(handler => handler.Keybinds.OfType<string>().Where(handler.IsValid));
+        return KdeHotkeyKeys.GetKeys(hotkeys, x11.GetKeySymbol, overlayProvider.IsBelowGame);
     }
 
     private async Task OnPressedAsync(string hotkey)

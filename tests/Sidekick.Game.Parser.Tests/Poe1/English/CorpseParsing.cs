@@ -29,8 +29,9 @@ Right click this item to create this corpse.
 Note: ~price 3 chaos
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Perfect Needle Horror", actual.TradeItem?.Type);
+        Assert.Equal(83, actual.Properties.ItemLevel);
     }
 }

@@ -45,8 +45,13 @@ Monsters have 192(180-200)% increased Critical Strike Chance
 Take this item to Valerie aboard the Sovereign to Chart this area.
 ");
 
-        Assert.Equal(ItemClass.Chart, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Chart, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Coral Forest Chart", actual.TradeItem?.Type);
+        Assert.Equal(54, actual.Properties.RequiresLevel);
+        Assert.Equal(75, actual.Properties.AreaLevel);
+        Assert.Equal(60, actual.Properties.ItemQuantity);
+        Assert.Equal(14, actual.Properties.MonsterPackSize);
+        Assert.Equal(75, actual.Properties.ItemLevel);
     }
 }

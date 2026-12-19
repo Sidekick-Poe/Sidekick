@@ -17,7 +17,7 @@ public class ItemClassProperty(
     public override Task<TradeFilter?> GetFilter(Item item)
     {
         if (item.Properties.Rarity is not (Rarity.Rare or Rarity.Magic or Rarity.Normal)) return Task.FromResult<TradeFilter?>(null);
-        if (item.ItemClass.Type == ItemClass.Unknown) return Task.FromResult<TradeFilter?>(null);
+        if (item.ItemClass == null || item.ItemClass.Type == ItemClass.Unknown) return Task.FromResult<TradeFilter?>(null);
 
         var classLabel = item.ItemClass.Name;
         if (classLabel == null || item.TradeItem?.Type == null) return Task.FromResult<TradeFilter?>(null);
@@ -55,6 +55,8 @@ public class ItemClassFilter : TradeFilter
 
     private static SearchFilterOption? GetCategoryFilter(Item item)
     {
+        if (item.ItemClass == null) return null;
+
         var id = item.ItemClass.Type.FindAttribute<ItemClassTradeId>(attr => attr.Game == item.Game)?.Id;
         if (string.IsNullOrEmpty(id)) return null;
 

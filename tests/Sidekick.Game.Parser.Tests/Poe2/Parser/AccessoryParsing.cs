@@ -42,11 +42,12 @@ Gain 9(6-12)% of Maximum Mana as Armour
 Note: ~b/o 2 divine
 ");
 
-        Assert.Equal(ItemClass.Belt, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Belt, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Utility Belt", actual.TradeItem?.Type);
 
         Assert.Equal(81, actual.Properties.ItemLevel);
+        Assert.Equal(59, actual.Properties.RequiresLevel);
         Assert.False(actual.Properties.Split);
         Assert.False(actual.Properties.Fractured);
         Assert.True(actual.Properties.Desecrated);
@@ -79,7 +80,7 @@ Item Level: 77
 Gain 19 Mana per enemy killed
 ");
 
-        Assert.Equal(ItemClass.Talisman, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Talisman, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Lumbering Talisman", actual.TradeItem?.Type);
         Assert.Null(actual.Name);
@@ -136,6 +137,8 @@ Note: ~b/o 119 divine
 ");
 
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal(50, actual.Properties.RequiresLevel);
+        Assert.Equal(82, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Corrupted);
         Assert.False(actual.Properties.TwiceCorrupted);
         fixture.AssertHasStat(actual, StatCategory.Enchant, "#% to Lightning Resistance", 25);
@@ -185,6 +188,8 @@ Note: ~b/o 119 divine
 ");
 
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal(50, actual.Properties.RequiresLevel);
+        Assert.Equal(82, actual.Properties.ItemLevel);
         Assert.False(actual.Properties.Corrupted);
         Assert.True(actual.Properties.TwiceCorrupted);
         fixture.AssertHasStat(actual, StatCategory.Enchant, "#% to Lightning Resistance", 25);

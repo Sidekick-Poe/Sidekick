@@ -68,6 +68,7 @@ Note: ~b/o 1 chaos
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Large Cluster Jewel", actual.TradeItem?.Type);
         Assert.Equal("Chimeric Sliver", actual.Name);
+        Assert.Equal(54, actual.Properties.RequiresLevel);
         Assert.Equal(69, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Added Small Passive Skills grant: Axe Attacks deal 12% increased Damage with Hits and Ailments\nAdded Small Passive Skills grant: Sword Attacks deal 12% increased Damage with Hits and Ailments");
@@ -93,9 +94,10 @@ Item Level: 85
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Viridian Jewel", actual.TradeItem?.Type);
+        Assert.Equal(85, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -124,9 +126,11 @@ Faith given under false pretenses still carries the same power.
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Crimson Jewel", actual.TradeItem?.Type);
+        Assert.Equal(48, actual.Properties.RequiresLevel);
+        Assert.Equal(86, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Strength", 8);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% chance to gain Onslaught for 4 seconds on Kill", 16);
@@ -159,9 +163,10 @@ and one by one, they became a part of it.
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Prismatic Jewel", actual.TradeItem?.Type);
+        Assert.Equal(85, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased maximum Energy Shield", 6);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased maximum Life", 6);
@@ -195,9 +200,11 @@ Place into an Abyssal Socket on an Item or into an allocated Jewel Socket on the
 Note: ~price 1 alch
 ");
 
-        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Hypnotic Eye Jewel", actual.TradeItem?.Type);
+        Assert.Equal(52, actual.Properties.RequiresLevel);
+        Assert.Equal(69, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -223,9 +230,11 @@ Minions deal 2 to 53 additional Lightning Damage
 Place into an Abyssal Socket on an Item or into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ghastly Eye Jewel", actual.TradeItem?.Type);
+        Assert.Equal(59, actual.Properties.RequiresLevel);
+        Assert.Equal(80, actual.Properties.ItemLevel);
 
         fixture.AssertDoesNotHaveStat(actual, StatCategory.Explicit, "Abyss");
     }
@@ -258,9 +267,12 @@ Place into an Abyssal Socket on an Item or into an allocated Jewel Socket on the
 Fractured Item
 ");
 
-        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.AbyssJewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ghastly Eye Jewel", actual.TradeItem?.Type);
+        Assert.Equal(57, actual.Properties.RequiresLevel);
+        Assert.Equal(85, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Fractured);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Minions deal # to # additional Physical Damage");
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Minions deal # to # additional Cold Damage");
@@ -291,9 +303,10 @@ They believed themselves better than the past, but that confidence brought about
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Timeless Jewel", actual.TradeItem?.Type);
+        Assert.Equal(82, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Commissioned # coins to commemorate Cadiro");
     }
@@ -330,10 +343,11 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
 Foil Unique (Celestial Aureate)
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Watcher's Eye", actual.TradeItem?.Name);
         Assert.Equal("Prismatic Jewel", actual.TradeItem?.Type);
+        Assert.Equal(84, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased maximum Life", 6);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased maximum Energy Shield", 4);
@@ -366,10 +380,11 @@ Item Level: 80
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Cobalt Jewel", actual.TradeItem?.Type);
+        Assert.Equal(80, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased maximum Life", 7);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Mana Reservation Efficiency of Skills", 3);
@@ -400,9 +415,11 @@ Added Small Passive Skills also grant: +7 to Maximum Life
 Place into an allocated Small, Medium or Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Small Cluster Jewel", actual.TradeItem?.Type);
+        Assert.Equal(62, actual.Properties.RequiresLevel);
+        Assert.Equal(83, actual.Properties.ItemLevel);
         actual.AssertHasNinjaStash("6-increased-mana-reservation-efficiency-of-skills-3-passives-75");
     }
 
@@ -429,11 +446,12 @@ and fall like rain into the place we cannot go.
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Blue Dream", actual.TradeItem?.Name);
         Assert.Equal("Cobalt Jewel", actual.TradeItem?.Type);
         Assert.True(actual.Properties.Foulborn);
+        Assert.Equal(83, actual.Properties.ItemLevel);
         actual.AssertHasNinjaStash("foulborn-the-blue-dream-crit-multi-cobalt-jewel");
     }
 
@@ -459,9 +477,10 @@ Place into an allocated Small, Medium or Large Jewel Socket on the Passive Skill
 Note: ~b/o 1 chance
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Small Cluster Jewel", actual.TradeItem?.Type);
+        Assert.Equal(45, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Adds # Passive Skills", 2);
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Added Small Passive Skills grant: 15% increased Evasion Rating");
@@ -497,9 +516,11 @@ Added Small Passive Skills also grant: +2(2-3) to Dexterity
 Place into an allocated Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Large Cluster Jewel", actual.TradeItem?.Type);
+        Assert.Equal(54, actual.Properties.RequiresLevel);
+        Assert.Equal(70, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Adds # Passive Skills", 8);
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Added Small Passive Skills grant: 12% increased Physical Damage");

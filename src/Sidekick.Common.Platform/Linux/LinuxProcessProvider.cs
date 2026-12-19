@@ -12,7 +12,7 @@ namespace Sidekick.Common.Platform.Linux;
 /// window (through XWayland on Wayland sessions).
 /// </summary>
 [SupportedOSPlatform(PlatformNames.Linux)]
-public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusWatcher, DebugService debugService, ILogger<LinuxProcessProvider> logger) : IProcessProvider
+public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusWatcher, IInterprocessService interprocessService, DebugService debugService, ILogger<LinuxProcessProvider> logger) : IProcessProvider
 {
     private readonly Lock sync = new();
 
@@ -21,6 +21,8 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
     private volatile bool isSidekickActive;
 
     private volatile bool isWaylandGameActive;
+
+    private volatile bool isSecondInstance;
 
     /// <summary>
     /// Gets the game's X11 window while it has focus, or 0. A game in Proton's Wayland mode has no X11 window.
@@ -42,6 +44,21 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
 
     public async Task Initialize()
     {
+        // This Sidekick shows the "already running" dialog and exits. Until then, it must not replace the first one's
+        // KWin script, which has a fixed name, or run hotkeys next to it.
+        if (interprocessService.IsAlreadyRunning())
+        {
+            isSecondInstance = true;
+            logger.LogInformation("[ProcessProvider] Another Sidekick is already running, so this one follows no window.");
+            return;
+        }
+
+        // The hook mode is picked in PlatformOrchestrator.Initialize, before there is a logger.
+        if (LinuxHookMode.IsLibinputUnusable)
+        {
+            logger.LogWarning("[ProcessProvider] {Variable}=libinput needs read access to a keyboard in /dev/input and write access to /dev/uinput, so Sidekick uses XRecord, as without the variable.", LinuxHookMode.EnvironmentVariable);
+        }
+
         x11.ActiveWindowChanged += OnActiveWindowChanged;
         kwinFocusWatcher.ActiveWindowChanged += UpdateFocus;
         x11.Start();
@@ -51,12 +68,17 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
 
     /// <summary>
     /// Without X11 or KWin, Sidekick can't tell which window has focus, so it assumes the game does to keep the hotkeys
-    /// working.
+    /// working. A second Sidekick, which is about to exit, never sees the game.
     /// </summary>
     public bool IsPathOfExileInFocus
     {
         get
         {
+            if (isSecondInstance)
+            {
+                return false;
+            }
+
             if (debugService.HotkeysInAnyWindow || (!x11.IsAvailable && kwinFocusWatcher.ActiveWindow == null))
             {
                 return true;
@@ -71,6 +93,11 @@ public class LinuxProcessProvider(X11Connection x11, KWinFocusWatcher kwinFocusW
     {
         get
         {
+            if (isSecondInstance)
+            {
+                return false;
+            }
+
             if (!x11.IsAvailable && kwinFocusWatcher.ActiveWindow == null)
             {
                 return true;

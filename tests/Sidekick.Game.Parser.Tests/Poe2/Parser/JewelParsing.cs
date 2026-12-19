@@ -28,7 +28,8 @@ Damage Penetrates 5% Lightning Resistance
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
 ");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Emerald", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(26, actual.Properties.ItemLevel);
@@ -58,7 +59,7 @@ Notable Passive Skills in Radius also grant 7% increased Stun Buildup with Maces
 --------
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Time-Lost Ruby", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -82,7 +83,7 @@ Item Level: 24
 --------
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Emerald", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -107,7 +108,7 @@ Item Level: 26
 --------
 Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Ruby", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -141,11 +142,12 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
 --------
 Corrupted");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Diamond", actual.TradeItem?.Type);
         Assert.Equal("Megalomaniac", actual.TradeItem?.Name);
         Assert.Equal(79, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Allocates Incendiary");
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Allocates Exposed to the Storm");

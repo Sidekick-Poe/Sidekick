@@ -40,11 +40,25 @@ Item Level: 86
 22(20-22)% increased Stun and Block Recovery
 ");
 
-        Assert.Equal(ItemClass.Shield, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Shield, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Titanium Spirit Shield", actual.TradeItem?.Type);
 
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(43, actual.Properties.BlockChance);
+        Assert.Equal(226, actual.Properties.EnergyShield);
+        Assert.Equal(68, actual.Properties.RequiresLevel);
+        Assert.Equal(159, actual.Properties.RequiresIntelligence);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+            (0, SocketColour.Blue),
+        });
         Assert.Equal(86, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.BlockChance), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
         Assert.False(actual.Properties.Unidentified);
         Assert.False(actual.Properties.Corrupted);
 
@@ -87,11 +101,27 @@ they empower the strong.
 Note: ~b/o 280 divine
 ");
 
-        Assert.Equal(ItemClass.Shield, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Shield, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Squire", actual.TradeItem?.Name);
         Assert.Equal("Elegant Round Shield", actual.TradeItem?.Type);
         Assert.True(actual.Properties.Foulborn);
+        Assert.Equal(29, actual.Properties.BlockChance);
+        Assert.Equal(345, actual.Properties.Armour);
+        Assert.Equal(345, actual.Properties.EvasionRating);
+        Assert.Equal(70, actual.Properties.RequiresLevel);
+        Assert.Equal(85, actual.Properties.RequiresStrength);
+        Assert.Equal(85, actual.Properties.RequiresDexterity);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.White),
+            (0, SocketColour.White),
+            (0, SocketColour.White),
+        });
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.BlockChance), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.Armour), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
         actual.AssertHasNinjaStash("foulborn-the-squire-gem-level-elegant-round-shield");
     }
 
@@ -127,11 +157,23 @@ and left a mountain of twitching dead.
 Note: ~b/o 250 divine
 ");
 
-        Assert.Equal(ItemClass.Shield, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Shield, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Rathpith Globe", actual.TradeItem?.Name);
         Assert.Equal("Titanium Spirit Shield", actual.TradeItem?.Type);
         Assert.True(actual.Properties.Foulborn);
+        Assert.Equal(25, actual.Properties.BlockChance);
+        Assert.Equal(167, actual.Properties.EnergyShield);
+        Assert.Equal(68, actual.Properties.RequiresLevel);
+        Assert.Equal(159, actual.Properties.RequiresIntelligence);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Red),
+            (0, SocketColour.Red),
+            (0, SocketColour.Green),
+        });
+        Assert.Equal(85, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
         actual.AssertHasNinjaStash("foulborn-rathpith-globe-dot-per-life-titanium-spirit-shield");
     }
 }

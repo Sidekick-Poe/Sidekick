@@ -1,4 +1,5 @@
 using Sidekick.Game.ItemClasses;
+using Sidekick.Game.Parser.Items;
 using Xunit;
 namespace Sidekick.Game.Parser.Tests.Poe2.Parser;
 
@@ -20,7 +21,8 @@ Creates a Persistent Buff Skill Gem or Level an existing gem to Level 16
 Right Click to engrave a Persistent Buff Skill Gem.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Uncut Spirit Gem (Level 16)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
     }
@@ -38,7 +40,8 @@ Creates a Support Gem
 Right Click to engrave a Support Gem.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Uncut Support Gem (Level 3)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
     }
@@ -56,7 +59,8 @@ Creates a Skill Gem or Level an existing gem to level 9
 Right Click to engrave a Skill Gem.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Uncut Skill Gem (Level 9)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
     }
@@ -99,8 +103,16 @@ Skills can be managed in the Skills Panel.
         Assert.Equal("Herald of Ice", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(18, actual.Properties.GemLevel);
-        Assert.NotNull(actual.Properties.Sockets);
-        Assert.Equal(4, actual.Properties.Sockets.Count);
+        Assert.Equal(Rarity.Gem, actual.Properties.Rarity);
+        Assert.Equal(20, actual.Properties.Quality);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Green),
+            (1, SocketColour.Green),
+            (2, SocketColour.Green),
+            (3, SocketColour.Green),
+        });
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
     }
 
     [Fact]
@@ -142,8 +154,17 @@ Corrupted
         Assert.Equal("Cast on Critical", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(20, actual.Properties.GemLevel);
-        Assert.NotNull(actual.Properties.Sockets);
-        Assert.Equal(5, actual.Properties.Sockets.Count);
+        Assert.Equal(Rarity.Gem, actual.Properties.Rarity);
+        Assert.Equal(20, actual.Properties.Quality);
+        fixture.AssertSockets(actual, new[]
+        {
+            (0, SocketColour.Green),
+            (1, SocketColour.Green),
+            (2, SocketColour.Green),
+            (3, SocketColour.Green),
+            (4, SocketColour.Green),
+        });
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
         Assert.True(actual.Properties.Corrupted);
     }
 }

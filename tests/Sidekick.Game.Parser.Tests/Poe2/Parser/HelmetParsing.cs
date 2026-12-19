@@ -45,14 +45,19 @@ Let the rider's aim be true.
 --------
 Corrupted");
 
-        Assert.Equal(ItemClass.Helmet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Helmet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Ironride", actual.TradeItem?.Name);
         Assert.Equal("Visored Helm", actual.TradeItem?.Type);
 
+        Assert.Equal(20, actual.Properties.Quality);
         Assert.Equal(81, actual.Properties.ItemLevel);
         Assert.Equal(105, actual.Properties.Armour);
         Assert.Equal(89, actual.Properties.EvasionRating);
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2));
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.Armour), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         Assert.Equal(16, actual.Properties.RequiresLevel);
         Assert.Equal(14, actual.Properties.RequiresStrength);

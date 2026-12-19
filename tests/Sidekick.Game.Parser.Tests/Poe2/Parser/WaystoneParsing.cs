@@ -1,5 +1,6 @@
 using System.Text.Json;
 using Sidekick.Game.ItemClasses;
+using Sidekick.Game.Parser.Items;
 using Sidekick.Game.Parser.Properties.Definitions;
 using Sidekick.Game.Parser.Trade.Requests;
 using Xunit;
@@ -42,10 +43,12 @@ Monsters have 35% increased Stun Threshold
 Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 1)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(66, actual.Properties.ItemLevel);
+        Assert.Equal(1, actual.Properties.MapTier);
 
         Assert.Equal(2, actual.Properties.RevivesAvailable);
         // Assert.Equal(12, actual.Properties.MonsterPackSize); (Old label)
@@ -86,10 +89,12 @@ Rare Monsters have 1 additional Modifier
 Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 13)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(80, actual.Properties.ItemLevel);
+        Assert.Equal(13, actual.Properties.MapTier);
 
         Assert.Equal(1, actual.Properties.RevivesAvailable);
         // Assert.Equal(10, actual.Properties.MonsterPackSize); (Old label)
@@ -140,14 +145,19 @@ Can be used in a Map Device, allowing you to enter a Map. Waystones can only be 
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 15)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(81, actual.Properties.ItemLevel);
+        Assert.Equal(15, actual.Properties.MapTier);
 
         Assert.Equal(0, actual.Properties.RevivesAvailable);
+        Assert.Equal(26, actual.Properties.ItemRarity);
         Assert.Equal(22, actual.Properties.MonsterPackSize);
         Assert.Equal(42, actual.Properties.MonsterEffectiveness);
+        Assert.Equal(100, actual.Properties.WaystoneDropChance);
+        Assert.True(actual.Properties.Corrupted);
     }
 
     [Fact]
@@ -188,15 +198,19 @@ Can be used in a Map Device, allowing you to enter a Map. Waystones can only be 
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 15)", actual.TradeItem?.Type);
+        Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(81, actual.Properties.ItemLevel);
+        Assert.Equal(15, actual.Properties.MapTier);
 
         Assert.Equal(0, actual.Properties.RevivesAvailable);
         Assert.Equal(103, actual.Properties.MonsterRarity);
         Assert.Equal(0, actual.Properties.RareMonsters);
         Assert.Equal(40, actual.Properties.ItemRarity);
         Assert.Equal(120, actual.Properties.WaystoneDropChance);
+        Assert.True(actual.Properties.Corrupted);
 
         var filters = await fixture.GetPropertyFilters(actual);
         var filter = Assert.Single(filters.OfType<MonsterRarityFilter>());

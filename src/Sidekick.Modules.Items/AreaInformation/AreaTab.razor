@@ -2,7 +2,7 @@
 @using Sidekick.Game.Parser.Items
 @using Sidekick.Common.Ui.Tabs
 
-@if (Item.ItemClass.IsArea())
+@if (Item.ItemClass != null && Item.ItemClass.IsArea())
 {
     <TabItem Id="area"
              Text="@Resources.Tab"/>

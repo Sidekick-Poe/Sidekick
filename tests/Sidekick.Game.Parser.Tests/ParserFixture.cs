@@ -125,6 +125,16 @@ public abstract class ParserFixture : IAsyncLifetime
         return filters.Flatten();
     }
 
+    /// <summary>
+    /// Verifies the parsed socket order and group assignments without repeating the projection in each test.
+    /// </summary>
+    public void AssertSockets(Item actual, params (int Group, SocketColour Colour)[] expected)
+    {
+        var actualSockets = actual.Properties.Sockets;
+        Assert.NotNull(actualSockets);
+        Assert.Equal(expected, actualSockets!.Select(x => (x.Group, x.Colour)));
+    }
+
     public Stat? AssertHasStat(Item actual, StatCategory expectedCategory, string expectedText, params double[] expectedValues)
     {
         return AssertHasStat(actual, expectedCategory, expectedText, null, expectedValues);

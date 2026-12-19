@@ -27,10 +27,11 @@ Place this item into the Idol inventory at a Map Device to affect Maps you open.
 --------
 Unmodifiable");
 
-        Assert.Equal(ItemClass.Idol, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Idol, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Minor Idol", actual.TradeItem?.Type);
+        Assert.Equal(68, actual.Properties.ItemLevel);
 
         // actual.AssertHasModifier(ModifierCategory.Implicit, "#% increased Maps found in Area", 2);
         // actual.AssertHasModifier(ModifierCategory.Explicit, "Your Maps have #% chance to contain an additional Imprisoned Monster", 46);
@@ -61,10 +62,11 @@ Place this item into the Idol inventory at a Map Device to affect Maps you open.
 Unmodifiable
 ");
 
-        Assert.Equal(ItemClass.Idol, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Idol, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Loved by the Sun", actual.TradeItem?.Name);
         Assert.Equal("Minor Idol", actual.TradeItem?.Type);
+        Assert.Equal(70, actual.Properties.ItemLevel);
 
         // actual.AssertHasModifier(ModifierCategory.Implicit, "#% increased Maps found in Area", 2);
         // actual.AssertHasModifier(ModifierCategory.Explicit, "Your Maps have #% chance to contain an additional Imprisoned Monster", 46);

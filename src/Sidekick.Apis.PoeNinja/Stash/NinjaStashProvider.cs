@@ -48,7 +48,7 @@ public class NinjaStashProvider(
                                      item.Stats);
         }
 
-        if (item.Properties.MapTier > 0 || IsMap(item.ItemClass.Id))
+        if (item.Properties.MapTier > 0 || IsMap(item.ItemClass?.Id))
         {
             return FilterMapItems(item.InvariantDefinition.NinjaStashItems,
                                   item.InvariantDefinition.Name,

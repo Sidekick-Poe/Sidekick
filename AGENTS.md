@@ -24,10 +24,10 @@ The platform layer (`Sidekick.Common.Platform`) provides OS-specific implementat
 
 ### Platform Isolation
 
-- **Windows-only code** lives in `Sidekick.Common.Platform/Windows/`. This includes P/Invoke wrappers (`DllImport/`) and Windows-specific implementations (`Processes/WindowsProcessProvider.cs`, `WindowsHotkeyBlocker.cs`, `WindowsOverlayProvider.cs`).
-- **Linux-only code** lives in `Sidekick.Common.Platform/Linux/`. This includes `LinuxProcessProvider`, `LinuxHotkeyBlocker`, `KdeHotkeyService`, `KdeWheelService`, `LinuxOverlayProvider`, `LinuxDependencyChecker`, and the `X11/` and `Wayland/` (`WaylandSession`, `WaylandClipboard`, `KdeShortcuts`, `QtKeys`) subfolders.
+- **Windows-only code** lives in `Sidekick.Common.Platform/Windows/`. This includes P/Invoke wrappers (`DllImport/`) and Windows-specific implementations (`Processes/WindowsProcessProvider.cs`, `WindowsHotkeyBlocker.cs`, `WindowsOverlayProvider.cs`, `WindowsInterprocessService.cs`).
+- **Linux-only code** lives in `Sidekick.Common.Platform/Linux/`. This includes `LinuxProcessProvider`, `LinuxInterprocessService`, `LinuxHotkeyBlocker`, `KdeHotkeyService`, `KdeWheelService`, `LinuxOverlayProvider`, `LinuxDependencyChecker`, and the `X11/` and `Wayland/` (`WaylandSession`, `WaylandClipboard`, `KdeShortcuts`, `QtKeys`) subfolders.
 - **X11 wrapper isolation** — All X11 interactions are encapsulated in `Linux/X11/`: `X11Connection.cs` (display connection, window tracking, held modifiers, keyboard layout), `Xlib.cs` (P/Invoke wrappers for libX11), and `Libc.cs` (P/Invoke wrappers for libc functions like poll, pipe, setenv). The X11 layer is pure — it knows nothing about Sidekick's hotkey format or the game. Sidekick-specific services (`LinuxHotkeyBlocker`, `KdeHotkeyService`, `KdeWheelService`, `LinuxOverlayProvider`, `LinuxProcessProvider`) depend on `X11Connection`, not on raw X11 calls. Hotkey modifier names to X11 modifier mask mapping lives inside `LinuxHotkeyBlocker`, not in the X11 layer.
-- **Cross-platform code** lives at the root of the platform layer or in feature-specific folders (`Clipboard/`, `Input/`, `GameLogs/`, `Interprocess/`).
+- **Cross-platform code** lives at the root of the platform layer or in feature-specific folders (`Clipboard/`, `Input/`, `GameLogs/`).
 - **Never scatter platform-specific code** across the shared abstractions project (`Sidekick.Common`). If a type is Linux-only or Windows-only, it belongs in `Sidekick.Common.Platform`.
 
 ### Platform-Specific Service Pattern
