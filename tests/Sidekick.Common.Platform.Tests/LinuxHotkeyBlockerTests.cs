@@ -11,14 +11,9 @@ public class LinuxHotkeyBlockerTests
     [Fact]
     public void RemoveHeldModifiers_KeepsRepeatedStrokes()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
         string[] chatCommand = ["Enter", "Ctrl+A", "Backspace", "Ctrl+V", "Enter", "Enter", "Up", "Up", "Esc"];
 
-        Assert.Equal(chatCommand, LinuxHotkeyBlocker.RemoveHeldModifiers(chatCommand, ["Ctrl+D", "Alt+W"], 0));
+        Assert.Equal(chatCommand, HeldModifierKeys.RemoveHeldModifiers(chatCommand, ["Ctrl+D", "Alt+W"], 0));
     }
 
     /// <summary>
@@ -27,12 +22,7 @@ public class LinuxHotkeyBlockerTests
     [Fact]
     public void RemoveHeldModifiers_LeavesOutHotkeysKdeBlocks()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        Assert.Empty(LinuxHotkeyBlocker.RemoveHeldModifiers(["Alt+W"], ["Ctrl+D", "Alt+W"], 0));
+        Assert.Empty(HeldModifierKeys.RemoveHeldModifiers(["Alt+W"], ["Ctrl+D", "Alt+W"], 0));
     }
 
     [Theory]
@@ -44,11 +34,6 @@ public class LinuxHotkeyBlockerTests
     [InlineData(1u << 4, "Ctrl+C", "Ctrl+C")] // Mod2 is Num Lock
     public void RemoveHeldModifiers_ReadsTheX11ModifierMask(uint held, string stroke, string expected)
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        Assert.Equal([expected], LinuxHotkeyBlocker.RemoveHeldModifiers([stroke], [], held));
+        Assert.Equal([expected], HeldModifierKeys.RemoveHeldModifiers([stroke], [], held));
     }
 }

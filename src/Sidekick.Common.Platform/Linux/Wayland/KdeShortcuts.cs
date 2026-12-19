@@ -18,11 +18,6 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
     public const string Component = "sidekick";
 
     /// <summary>
-    /// The name of each shortcut, followed by its number.
-    /// </summary>
-    public const string ActionPrefix = "hotkey-";
-
-    /// <summary>
     /// The KWin script can't ask which shortcuts exist, so they use a fixed set of names.
     /// </summary>
     public const int MaxShortcuts = 12;
@@ -73,7 +68,7 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
             },
             (Notification<string> notification) =>
             {
-                if (notification.HasValue && FindHotkey(notification.Value, registered) is { } hotkey)
+                if (notification.HasValue && KdeHotkeyActions.FindHotkey(notification.Value, registered) is { } hotkey)
                 {
                     onPressed(hotkey);
                 }
@@ -81,14 +76,6 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
             emitOnCapturedContext: false,
             ObserverFlags.None);
     }
-
-    /// <summary>
-    /// Gets the hotkey of a pressed shortcut, or null when it isn't registered anymore, like right after a release.
-    /// </summary>
-    /// <param name="action">The name of the pressed shortcut, like "hotkey-0".</param>
-    /// <param name="hotkeys">The registered hotkeys.</param>
-    internal static string? FindHotkey(string action, string[] hotkeys) =>
-        int.TryParse(action.Replace(ActionPrefix, ""), out var index) && index < hotkeys.Length ? hotkeys[index] : null;
 
     /// <summary>
     /// Replaces the registered hotkeys. The ones the desktop already uses are left out.
@@ -116,7 +103,7 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
                     continue;
                 }
 
-                string[] action = [Component, ActionPrefix + registered.Length, "Sidekick", hotkey];
+                string[] action = [Component, KdeHotkeyActions.ActionPrefix + registered.Length, "Sidekick", hotkey];
 
                 // Set before KDE knows the key, so a press always finds its hotkey.
                 registered = [.. registered, hotkey];
@@ -178,7 +165,7 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
         using var writer = connection!.GetMessageWriter();
         writer.WriteMethodCallHeader(destination: Service, path: "/kglobalaccel", @interface: "org.kde.KGlobalAccel", member: "unregister", signature: "ss");
         writer.WriteString(Component);
-        writer.WriteString(ActionPrefix + index);
+        writer.WriteString(KdeHotkeyActions.ActionPrefix + index);
         return connection.CallMethodAsync(writer.CreateMessage());
     }
 

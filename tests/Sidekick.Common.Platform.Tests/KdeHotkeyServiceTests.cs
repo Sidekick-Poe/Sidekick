@@ -11,12 +11,7 @@ public class KdeHotkeyServiceTests
     [Fact]
     public void GetKeys_BlocksSpaceWhileTheOverlayIsAboveTheGame()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        var keys = KdeHotkeyService.GetKeys(["Space", "Ctrl+D"], _ => 0, isOverlayBelowGame: false);
+        var keys = KdeHotkeyKeys.GetKeys(["Space", "Ctrl+D"], _ => 0, isOverlayBelowGame: false);
 
         Assert.Equal("Space", keys[QtKeys.Space]);
     }
@@ -27,12 +22,7 @@ public class KdeHotkeyServiceTests
     [Fact]
     public void GetKeys_LeavesSpaceToTheGameWhenTheGameCoversTheOverlay()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        var keys = KdeHotkeyService.GetKeys(["Space", "Ctrl+D"], _ => 0, isOverlayBelowGame: true);
+        var keys = KdeHotkeyKeys.GetKeys(["Space", "Ctrl+D"], _ => 0, isOverlayBelowGame: true);
 
         Assert.Equal([CtrlD], keys.Keys);
     }
@@ -43,12 +33,7 @@ public class KdeHotkeyServiceTests
     [Fact]
     public void GetKeys_UsesTheKeyboardLayout()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        var keys = KdeHotkeyService.GetKeys(["Alt+W"], keycode => keycode == 25 ? 'z' : 0u, isOverlayBelowGame: false);
+        var keys = KdeHotkeyKeys.GetKeys(["Alt+W"], keycode => keycode == 25 ? 'z' : 0u, isOverlayBelowGame: false);
 
         Assert.Equal("Alt+W", keys[0x0800005A]);
     }
@@ -59,12 +44,7 @@ public class KdeHotkeyServiceTests
     [Fact]
     public void GetKeys_KeepsAKeyUsedTwiceOnce()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        var keys = KdeHotkeyService.GetKeys(["Ctrl+D", "Ctrl+D"], _ => 0, isOverlayBelowGame: false);
+        var keys = KdeHotkeyKeys.GetKeys(["Ctrl+D", "Ctrl+D"], _ => 0, isOverlayBelowGame: false);
 
         Assert.Equal("Ctrl+D", Assert.Single(keys).Value);
     }

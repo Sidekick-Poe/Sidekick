@@ -11,11 +11,6 @@ public class LinuxOverlayProviderTests
     [InlineData(false, 0, true)] // Another window had focus when the overlay opened.
     public void IsCoveredByGame_OnlyWhenTheOverlayIsNotStackedAboveTheGame(bool isOnScreenDisplay, int gameWindow, bool expected)
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        Assert.Equal(expected, LinuxOverlayProvider.IsCoveredByGame(isOnScreenDisplay, gameWindow));
+        Assert.Equal(expected, OverlayCoverage.IsCoveredByGame(isOnScreenDisplay, gameWindow));
     }
 }

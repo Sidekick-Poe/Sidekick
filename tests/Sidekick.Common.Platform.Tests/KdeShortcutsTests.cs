@@ -10,12 +10,7 @@ public class KdeShortcutsTests
     [InlineData(1, "Alt+W")]
     public void FindHotkey_FindsTheRegisteredHotkey(int index, string expected)
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        Assert.Equal(expected, KdeShortcuts.FindHotkey(KdeShortcuts.ActionPrefix + index, ["Ctrl+D", "Alt+W"]));
+        Assert.Equal(expected, KdeHotkeyActions.FindHotkey(KdeHotkeyActions.ActionPrefix + index, ["Ctrl+D", "Alt+W"]));
     }
 
     /// <summary>
@@ -27,33 +22,18 @@ public class KdeShortcutsTests
     [InlineData(11)] // The last of the twelve names.
     public void FindHotkey_IgnoresShortcutsThatAreNotRegistered(int index)
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        Assert.Null(KdeShortcuts.FindHotkey(KdeShortcuts.ActionPrefix + index, ["Ctrl+D", "Alt+W"]));
+        Assert.Null(KdeHotkeyActions.FindHotkey(KdeHotkeyActions.ActionPrefix + index, ["Ctrl+D", "Alt+W"]));
     }
 
     [Fact]
     public void FindHotkey_FindsNothingAfterARelease()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        Assert.Null(KdeShortcuts.FindHotkey(KdeShortcuts.ActionPrefix + 0, []));
+        Assert.Null(KdeHotkeyActions.FindHotkey(KdeHotkeyActions.ActionPrefix + 0, []));
     }
 
     [Fact]
     public void FindHotkey_IgnoresOtherNames()
     {
-        if (!OperatingSystem.IsLinux())
-        {
-            return;
-        }
-
-        Assert.Null(KdeShortcuts.FindHotkey("show-desktop", ["Ctrl+D"]));
+        Assert.Null(KdeHotkeyActions.FindHotkey("show-desktop", ["Ctrl+D"]));
     }
 }
