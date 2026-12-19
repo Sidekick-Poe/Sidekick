@@ -150,4 +150,35 @@ Corrupted");
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Allocates Incendiary");
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Allocates Exposed to the Storm");
     }
+
+    [Fact]
+    public void PrismOfBelief()
+    {
+        var actual = parser.ParseItem(
+            @"Item Class: Jewels
+Rarity: Unique
+Prism of Belief
+Diamond
+--------
+Limited to: 1
+--------
+Item Level: 76
+--------
+{ Unique Modifier }
++1(1-2) to Level of all Skills
+--------
+Entropy can be reversed.
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
+--------
+Corrupted");
+
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal("Diamond", actual.TradeItem?.Type);
+        Assert.Equal("Prism of Belief", actual.TradeItem?.Name);
+        Assert.Equal(76, actual.Properties.ItemLevel);
+
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "# to Level of all Skills", 1);
+    }
 }
