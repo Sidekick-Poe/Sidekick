@@ -24,7 +24,7 @@ Right click this item then left click a rare item to apply it.
 Note: ~b/o 2 blessed
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Chaos Orb", actual.TradeItem?.Type);
         actual.AssertHasNinjaExchange("chaos");
@@ -46,7 +46,7 @@ Augments a rare item with a new random modifier
 Right click this item then left click a rare item to apply it. Rare items can have up to six random modifiers.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Exalted Orb", actual.TradeItem?.Type);
         actual.AssertHasNinjaExchange("exalted");
@@ -69,7 +69,7 @@ Shift click to unstack.
 Note: ~price 1 blessed
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Clear Oil", actual.TradeItem?.Type);
     }
@@ -87,7 +87,7 @@ Can be used at the Horticrafting bench in your hideout.
 Shift click to unstack.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Crystallised Rancour", actual.TradeItem?.Type);
     }
@@ -109,7 +109,7 @@ None returned to shore. Yet the vessel sails on, and its captain is merry.
 Can be used as part of Allflame Crafting aboard The Sovereign.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("The Changeling's Ducat", actual.TradeItem?.Type);
     }
@@ -127,7 +127,7 @@ Combine 100 Splinters to create Tul's Breachstone.
 Shift click to unstack.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Splinter of Tul", actual.TradeItem?.Type);
     }
@@ -147,7 +147,7 @@ No Tagless modifiers
 Place in a Resonator to influence item crafting.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Opulent Fossil", actual.TradeItem?.Type);
     }
@@ -177,7 +177,7 @@ Shift click to unstack.
 Note: ~price 1 fusing
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Weeping Essence of Anger", actual.TradeItem?.Type);
     }
@@ -197,7 +197,7 @@ Shift click to unstack.
 Note: ~price 1 alch
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Ritual Splinter", actual.TradeItem?.Type);
     }
@@ -218,7 +218,7 @@ Right-click this item then left-click a Ritual Altar to store the monsters from 
 Note: ~price 8 chaos
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Ritual Vessel", actual.TradeItem?.Type);
     }
@@ -238,7 +238,7 @@ Replaces other quality types
 Right click this item then left click a ring, amulet or belt to apply it. Has greater effect on lower-rarity jewellery. The maximum quality is 20%.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Noxious Catalyst", actual.TradeItem?.Type);
     }
@@ -265,7 +265,7 @@ Aspect of the Hellion
 Right-click to add this to your bestiary.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Farric Flame Hellion Alpha", actual.TradeItem?.Type);
@@ -319,7 +319,7 @@ Summons Apes from Trees
 Right-click to add this to your bestiary.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Farric Chieftain", actual.TradeItem?.Type);
         Assert.Equal(81, actual.Properties.ItemLevel);
@@ -353,7 +353,7 @@ Right-click to add this to your bestiary.
 Note: ~b/o 450 chaos
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Vivid Vulture", actual.TradeItem?.Type);
         Assert.Equal(83, actual.Properties.ItemLevel);
@@ -375,7 +375,7 @@ Shift click to unstack.
 Note: ~price .5 chaos
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Simulacrum Splinter", actual.TradeItem?.Type);
     }
@@ -395,7 +395,7 @@ rare-only modifier to a rare map item
 Right click this item then left click a rare map item to apply it.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Originator's Exalted Orb", actual.TradeItem?.Type);
         actual.AssertHasNinjaExchange("originators-exalted-orb");

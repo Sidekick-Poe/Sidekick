@@ -46,7 +46,7 @@ Monsters' skills Chain 2 additional times
 Take this item to Dannig in your Hideout to open portals to an expedition.
 ");
 
-        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
         Assert.Equal(16, actual.Properties.ItemQuantity);
@@ -96,7 +96,7 @@ Monsters Hinder on Hit with Spells
 Take this item to Dannig in your Hideout to open portals to an expedition.
 ");
 
-        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
         Assert.Equal(80, actual.Properties.ItemQuantity);
@@ -147,7 +147,7 @@ Split
 Note: ~b/o 14 divine
 ");
 
-        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
         Assert.Equal(83, actual.Properties.AreaLevel);
@@ -184,7 +184,7 @@ Excavated Chests have a 17(5-20)% chance to contain twice as many Items (implici
 Take this item to Dannig in your Hideout to open portals to an expedition.
 ");
 
-        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.ExpeditionLogbook, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Expedition Logbook", actual.TradeItem?.Type);
         Assert.Equal(83, actual.Properties.AreaLevel);

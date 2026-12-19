@@ -32,7 +32,7 @@ Grants Immunity to Corrupted Blood for 4 seconds if used while affected by Corru
 Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.
 ");
 
-        Assert.Equal(ItemClass.Flask, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Flask, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Sanctified Mana Flask", actual.TradeItem?.Type);
         Assert.Equal(7, actual.Properties.Quality);
@@ -62,7 +62,7 @@ Item Level: 42
 Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.
 ");
 
-        Assert.Equal(ItemClass.Flask, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Flask, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Hallowed Life Flask", actual.TradeItem?.Type);
         Assert.Equal(42, actual.Properties.RequiresLevel);
@@ -90,7 +90,7 @@ Item Level: 76
 Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.
 ");
 
-        Assert.Equal(ItemClass.Flask, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Flask, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Sacred Hybrid Flask", actual.TradeItem?.Type);
         Assert.Equal(13, actual.Properties.Quality);
@@ -119,7 +119,7 @@ Item Level: 82
 Right click to activate. Only one Tincture in your belt can be active at a time. Mana Burn causes you to lose 1% of your maximum Mana per stack per second. Can be deactivated manually, or will automatically deactivate when you reach 0 Mana.
 ");
 
-        Assert.Equal(ItemClass.Tincture, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Tincture, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Normal, actual.Properties.Rarity);
         Assert.Equal("Poisonberry Tincture", actual.TradeItem?.Type);
         Assert.Equal(45, actual.Properties.RequiresLevel);
@@ -149,7 +149,7 @@ Gain 3 Charges when you are Hit by an Enemy
 --------
 Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.");
 
-        Assert.Equal(ItemClass.Flask, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Flask, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Bismuth Flask", actual.TradeItem?.Type);
         Assert.Equal(64, actual.Properties.RequiresLevel);

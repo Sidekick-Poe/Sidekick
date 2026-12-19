@@ -43,7 +43,7 @@ the world hearkens.
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Studded Boots", actual.TradeItem?.Type);
         Assert.Equal("Thunderstep", actual.TradeItem?.Name);
@@ -97,7 +97,7 @@ Item Level: 66
 +14 to Evasion Rating (desecrated)
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Bastion Sabatons", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -155,7 +155,7 @@ Corrupted
 Note: ~b/o 980 divine
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Atziri's Step", actual.TradeItem?.Name);
         Assert.Equal("Cinched Boots", actual.TradeItem?.Type);
@@ -207,7 +207,7 @@ Item Level: 82
 +11(10-15) to Spirit
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Runeforged Sekhema Sandals", actual.TradeItem?.Type);
@@ -258,7 +258,7 @@ Iron Reflexes — Unscalable Value
 Some search forever for their path.
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Knight-errant", actual.TradeItem?.Name);
         Assert.Equal("Runemastered Mail Sabatons", actual.TradeItem?.Type);
@@ -291,7 +291,7 @@ Item Level: 39
 Some search forever for their path.
 ");
 
-        Assert.Equal(ItemClass.Boots, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Boots, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Knight-errant", actual.TradeItem?.Name);
         Assert.Equal("Mail Sabatons", actual.TradeItem?.Type);

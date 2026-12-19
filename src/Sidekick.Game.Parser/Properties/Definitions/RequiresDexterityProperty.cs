@@ -20,7 +20,7 @@ public class RequiresDexterityProperty(
 
     public override void Parse(Item item)
     {
-        if (item.ItemClass.IsGem()) return;
+        if (item.ItemClass == null || item.ItemClass.IsGem()) return;
 
         var block = item.Text.Blocks.FirstOrDefault(x => x.Text.StartsWith(gameTextProvider.Texts.ItemPropertyRequires, StringComparison.InvariantCultureIgnoreCase));
         block ??= item.Text.Blocks.FirstOrDefault(x => x.Text.StartsWith(gameTextProvider.Texts.ItemPropertyRequirements, StringComparison.InvariantCultureIgnoreCase));

@@ -42,7 +42,7 @@ Gain 9(6-12)% of Maximum Mana as Armour
 Note: ~b/o 2 divine
 ");
 
-        Assert.Equal(ItemClass.Belt, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Belt, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Utility Belt", actual.TradeItem?.Type);
 
@@ -80,7 +80,7 @@ Item Level: 77
 Gain 19 Mana per enemy killed
 ");
 
-        Assert.Equal(ItemClass.Talisman, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Talisman, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Lumbering Talisman", actual.TradeItem?.Type);
         Assert.Null(actual.Name);

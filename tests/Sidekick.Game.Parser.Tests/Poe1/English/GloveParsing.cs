@@ -35,7 +35,7 @@ Item Level: 61
 0.23% of Physical Attack Damage Leeched as Mana
 ");
 
-        Assert.Equal(ItemClass.Gloves, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Gloves, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Assassin's Mitts", actual.TradeItem?.Type);
         Assert.Equal("Death Nails", actual.Name);
@@ -89,7 +89,7 @@ Cool the head and cool the blade.
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Gloves, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Gloves, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Silk Gloves", actual.TradeItem?.Type);
         Assert.Equal("Asenath's Gentle Touch", actual.Name);
@@ -151,7 +151,7 @@ to unprecedented heights. His curiosity
 reduced it to ruins and bones.
 ");
 
-        Assert.Equal(ItemClass.Gloves, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Gloves, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Vaal Gauntlets", actual.TradeItem?.Type);
         Assert.Equal("Doryani's Fist", actual.Name);
@@ -202,7 +202,7 @@ Socketed Gems are Supported by Level 18 Additional Accuracy Support — Unscalab
 Elder Item
 ");
 
-        Assert.Equal(ItemClass.Gloves, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Gloves, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Vaal Gauntlets", actual.TradeItem?.Type);
         Assert.Equal(234, actual.Properties.Armour);

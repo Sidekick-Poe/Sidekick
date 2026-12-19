@@ -88,7 +88,7 @@ public class AutoSelectPreferences
             AutoSelectConditionType.AreaLevel => item.Properties.AreaLevel,
             AutoSelectConditionType.Armour => item.Properties.Armour,
             AutoSelectConditionType.AttacksPerSecond => item.Properties.AttacksPerSecond,
-            AutoSelectConditionType.ItemClass => item.ItemClass.Type,
+            AutoSelectConditionType.ItemClass => item.ItemClass?.Type,
             AutoSelectConditionType.ItemLevel => item.Properties.ItemLevel,
             AutoSelectConditionType.Quality => item.Properties.Quality,
             AutoSelectConditionType.Rarity => item.Properties.Rarity,

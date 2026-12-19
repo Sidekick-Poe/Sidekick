@@ -31,7 +31,7 @@ Item Level: 66
 --------
 Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters.");
 
-        Assert.Equal(ItemClass.LifeFlask, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.LifeFlask, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Ultimate Life Flask", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -68,7 +68,7 @@ Used when you become Stunned (implicit)
 Used automatically when condition is met. Can only hold charges while in belt. Refill at Wells or by killing monsters.
 ");
 
-        Assert.Equal(ItemClass.Charms, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Charms, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Stone Charm", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);

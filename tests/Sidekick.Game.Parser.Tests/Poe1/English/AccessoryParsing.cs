@@ -34,7 +34,7 @@ Adds 8 to 13 Physical Damage to Attacks
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Ring, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ruby Ring", actual.TradeItem?.Type);
 
@@ -79,7 +79,7 @@ While Berek slept.""
 - Berek and the Untamed
 ");
 
-        Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Ring, actual.ItemClass?.Type);
         Assert.False(actual.Properties.Unidentified);
         Assert.Equal(20, actual.Properties.RequiresLevel);
         Assert.Equal(84, actual.Properties.ItemLevel);
@@ -112,7 +112,7 @@ History teaches humility.
 Note: ~b/o 2 chaos
 ");
 
-        Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Ring, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Precursor's Emblem", actual.TradeItem?.Name);
         Assert.Equal("Ruby Ring", actual.TradeItem?.Type);
@@ -147,7 +147,7 @@ History teaches humility.
 Note: ~b/o 20 chaos
 ");
 
-        Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Ring, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Precursor's Emblem", actual.TradeItem?.Name);
         Assert.Equal("Sapphire Ring", actual.TradeItem?.Type);
@@ -173,7 +173,7 @@ On the other, you have its twin.
 Mirrored
 ");
 
-        Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Ring, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Kalandra's Touch", actual.TradeItem?.Name);
         Assert.Equal("Ring", actual.TradeItem?.Type);
@@ -207,7 +207,7 @@ Adds 8(6-9) to 15(13-15) Physical Damage to Attacks
 +6(6-8)% to all Elemental Resistances
 ");
 
-        Assert.Equal(ItemClass.Amulet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Amulet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Pearlescent Amulet", actual.TradeItem?.Type);
@@ -248,7 +248,7 @@ Adds 2(1-4) to 41(40-43) Lightning Damage to Attacks
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Ring, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Paua Ring", actual.TradeItem?.Type);
@@ -293,7 +293,7 @@ revived the Phaaryl tradition of the hunt,
 so the people never forgot their roots.""
 ");
 
-        Assert.Equal(ItemClass.Amulet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Amulet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Ursa Talisman", actual.TradeItem?.Type);
@@ -330,7 +330,7 @@ We were warned that there would be consequences...""
 - Administrator Qotra
 ");
 
-        Assert.Equal(ItemClass.Amulet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Amulet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Replica Dragonfang's Flight", actual.TradeItem?.Name);
         Assert.Equal("Onyx Amulet", actual.TradeItem?.Type);
@@ -370,7 +370,7 @@ Adds 8(7-10) to 18(15-18) Fire Damage to Attacks
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Amulet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Amulet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Citrine Amulet", actual.TradeItem?.Type);
@@ -413,7 +413,7 @@ Split
 Fractured Item
 ");
 
-        Assert.Equal(ItemClass.Belt, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Belt, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Cord Belt", actual.TradeItem?.Type);
 
@@ -458,7 +458,7 @@ The ""unkillable"" beast met the divine
 And Ventor met his latest trophy.
 ");
 
-        Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Ring, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Ventor's Gamble", actual.TradeItem?.Name);
         Assert.Equal("Gold Ring", actual.TradeItem?.Type);
@@ -501,7 +501,7 @@ The divine truth, however, is that both are one and the same.
 
 ");
 
-        Assert.Equal(ItemClass.Amulet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Amulet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Atziri's Foible", actual.TradeItem?.Name);
         Assert.Equal("Paua Amulet", actual.TradeItem?.Type);
@@ -537,7 +537,7 @@ made him drink the enemy's blood. He melted from the inside out.""
 - Toryal, of the Afarud
 ");
 
-        Assert.Equal(ItemClass.Amulet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Amulet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Khatal's Weeping", actual.TradeItem?.Name);
         Assert.Equal("Lapis Amulet", actual.TradeItem?.Type);

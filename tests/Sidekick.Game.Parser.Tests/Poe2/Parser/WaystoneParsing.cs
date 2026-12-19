@@ -43,7 +43,7 @@ Monsters have 35% increased Stun Threshold
 Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 1)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -89,7 +89,7 @@ Rare Monsters have 1 additional Modifier
 Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 13)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -145,7 +145,7 @@ Can be used in a Map Device, allowing you to enter a Map. Waystones can only be 
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 15)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -198,7 +198,7 @@ Can be used in a Map Device, allowing you to enter a Map. Waystones can only be 
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Map, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Map, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Waystone (Tier 15)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);

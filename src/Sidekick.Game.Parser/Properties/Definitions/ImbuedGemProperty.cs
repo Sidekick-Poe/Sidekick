@@ -18,7 +18,7 @@ public class ImbuedGemProperty(
     public override void ParseAfterStats(Item item)
     {
         if (game != GameType.Poe1) return;
-        if (item.ItemClass.Type != ItemClass.ActiveSkillGem) return;
+        if (item.ItemClass?.Type != ItemClass.ActiveSkillGem) return;
 
         item.Properties.Imbued = item.Stats.Any(x => x.Category == StatCategory.Imbued);
     }
@@ -26,7 +26,7 @@ public class ImbuedGemProperty(
     public override Task<TradeFilter?> GetFilter(Item item)
     {
         if (game != GameType.Poe1) return Task.FromResult<TradeFilter?>(null);
-        if (item.ItemClass.Type != ItemClass.ActiveSkillGem) return Task.FromResult<TradeFilter?>(null);
+        if (item.ItemClass?.Type != ItemClass.ActiveSkillGem) return Task.FromResult<TradeFilter?>(null);
 
         var filter = new ImbuedGemFilter
         {

@@ -19,7 +19,7 @@ public class HeistObjectiveValueProperty(
     public override void Parse(Item item)
     {
         if (game != GameType.Poe1) return;
-        if (item.ItemClass.Type != ItemClass.HeistContract) return;
+        if (item.ItemClass?.Type != ItemClass.HeistContract) return;
 
         foreach (var line in item.Text.Blocks.SelectMany(x => x.Lines))
         {

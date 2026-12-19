@@ -21,7 +21,7 @@ Creates a Persistent Buff Skill Gem or Level an existing gem to Level 16
 Right Click to engrave a Persistent Buff Skill Gem.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Uncut Spirit Gem (Level 16)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -40,7 +40,7 @@ Creates a Support Gem
 Right Click to engrave a Support Gem.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Uncut Support Gem (Level 3)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
@@ -59,7 +59,7 @@ Creates a Skill Gem or Level an existing gem to level 9
 Right Click to engrave a Skill Gem.
 ");
 
-        Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Unknown, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Currency, actual.Properties.Rarity);
         Assert.Equal("Uncut Skill Gem (Level 9)", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);

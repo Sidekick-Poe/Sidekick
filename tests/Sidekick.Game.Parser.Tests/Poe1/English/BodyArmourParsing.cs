@@ -134,7 +134,7 @@ Unbridled, overwhelming violence.""
 Note: ~price 2 chaos
 ");
 
-        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Daresso's Defiance", actual.TradeItem?.Name);
         Assert.Equal("Full Dragonscale", actual.TradeItem?.Type);
@@ -172,7 +172,7 @@ We happily give our limbs.
 A net woven to keep safe the bones of the Lords.
 ");
 
-        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Simple Robe", actual.TradeItem?.Type);
         Assert.Equal("Skin of the Loyal", actual.TradeItem?.Name);
@@ -227,7 +227,7 @@ Sockets: B-B-B-B-B-R
 Fractured Item
 ");
 
-        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Sacred Chainmail", actual.TradeItem?.Type);
 
@@ -280,7 +280,7 @@ Faith springs abundant at the edge of death.
 Note: ~b/o 400 chaos
 ");
 
-        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.BodyArmour, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Ghostwrithe", actual.TradeItem?.Name);
         Assert.Equal("Silken Vest", actual.TradeItem?.Type);

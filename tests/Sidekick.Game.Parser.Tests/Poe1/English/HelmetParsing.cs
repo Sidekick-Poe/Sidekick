@@ -37,7 +37,7 @@ You have Shocking Conflux for 3 seconds every 8 seconds
 Hunter Item
 ");
 
-        Assert.Equal(ItemClass.Helmet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Helmet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Hunter Hood", actual.TradeItem?.Type);
         Assert.Equal(231, actual.Properties.EvasionRating);
@@ -83,7 +83,7 @@ but merely a long sleep made eternal.
 Note: ~price 1 chaos
 ");
 
-        Assert.Equal(ItemClass.Helmet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Helmet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Starkonja's Head", actual.TradeItem?.Name);
         Assert.Equal("Silken Hood", actual.TradeItem?.Type);
@@ -146,7 +146,7 @@ Your Fire Damage can Shock but not Ignite
 Corrupted
 ");
 
-        Assert.Equal(ItemClass.Helmet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Helmet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Secutor Helm", actual.TradeItem?.Type);
@@ -206,7 +206,7 @@ How it chokes the heart. Withers the soul. Judge me, and you judge yourself.""
 - Saresh, last words, to Sekhema Orbala
 ");
 
-        Assert.Equal(ItemClass.Helmet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Helmet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("The Dark Monarch", actual.TradeItem?.Name);
         Assert.Equal("Lich's Circlet", actual.TradeItem?.Type);

@@ -45,7 +45,7 @@ Let the rider's aim be true.
 --------
 Corrupted");
 
-        Assert.Equal(ItemClass.Helmet, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Helmet, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Ironride", actual.TradeItem?.Name);
         Assert.Equal("Visored Helm", actual.TradeItem?.Type);
