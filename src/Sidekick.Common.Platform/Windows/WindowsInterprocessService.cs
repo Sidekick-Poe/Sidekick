@@ -1,6 +1,12 @@
-namespace Sidekick.Common.Platform.Interprocess;
+using System.Runtime.Versioning;
 
-public class InterprocessService : IInterprocessService
+namespace Sidekick.Common.Platform.Windows;
+
+/// <summary>
+/// Tells whether another Sidekick is running, through a named mutex in the current Windows session.
+/// </summary>
+[SupportedOSPlatform(PlatformNames.Windows)]
+public class WindowsInterprocessService : IInterprocessService
 {
 #if DEBUG
     private const string APPLICATION_PROCESS_GUID = "a849007e-44a1-4eac-8cf4-721f3e34c1e8";
@@ -11,6 +17,7 @@ public class InterprocessService : IInterprocessService
     private Mutex? mutex;
     private bool isMainInstance;
 
+    /// <inheritdoc />
     public bool IsAlreadyRunning()
     {
         mutex ??= new Mutex(true, APPLICATION_PROCESS_GUID, out isMainInstance);
