@@ -161,6 +161,7 @@ Use `SidekickApplicationType.SupportsKeybinds()` and `SupportsAuthentication()` 
 
 - Use fixture classes (e.g., `ParserFixture`) to share setup across test classes.
 - Keep test data in dedicated collection files (e.g., `Poe2Collections.cs`, `Poe2EnglishFixtures.cs`).
+- In parser tests, use `ParserFixture.AssertHasStat` to assert a parsed stat's category, normalized text, and values rather than checking `Item.Stats` directly.
 
 ## Localization
 
