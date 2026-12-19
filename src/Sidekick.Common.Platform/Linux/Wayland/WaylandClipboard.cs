@@ -22,6 +22,16 @@ public class WaylandClipboard(ILogger<WaylandClipboard> logger) : ISystemClipboa
     /// </summary>
     private static readonly TimeSpan CommandTimeout = TimeSpan.FromMilliseconds(500);
 
+    /// <summary>
+    /// Gets the folder the AppImage runs from, or null outside the AppImage.
+    /// </summary>
+    internal string? AppDir { get; init; } = Environment.GetEnvironmentVariable("APPDIR");
+
+    /// <summary>
+    /// Gets the folder wl-copy and wl-paste are started from, or null to find them on the PATH. Tests use fake ones.
+    /// </summary>
+    internal string? CommandFolder { get; init; }
+
     /// <inheritdoc/>
     public async Task<string?> GetText()
     {
@@ -123,9 +133,9 @@ public class WaylandClipboard(ILogger<WaylandClipboard> logger) : ISystemClipboa
         }
     }
 
-    private static ProcessStartInfo CreateStartInfo(string command, string[] arguments)
+    private ProcessStartInfo CreateStartInfo(string command, string[] arguments)
     {
-        var startInfo = new ProcessStartInfo(command, arguments)
+        var startInfo = new ProcessStartInfo(CommandFolder == null ? command : Path.Combine(CommandFolder, command), arguments)
         {
             UseShellExecute = false,
         };
@@ -134,10 +144,9 @@ public class WaylandClipboard(ILogger<WaylandClipboard> logger) : ISystemClipboa
         startInfo.Environment["WAYLAND_DISPLAY"] = WaylandSession.Display;
 
         // wl-copy and wl-paste come from the system, so they must not load the AppImage's older libraries.
-        var appDir = Environment.GetEnvironmentVariable("APPDIR");
-        if (!string.IsNullOrEmpty(appDir))
+        if (!string.IsNullOrEmpty(AppDir))
         {
-            XdgOpen.RemoveAppImageVariables(startInfo.Environment, appDir);
+            XdgOpen.RemoveAppImageVariables(startInfo.Environment, AppDir);
         }
 
         return startInfo;

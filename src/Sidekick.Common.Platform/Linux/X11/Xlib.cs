@@ -17,10 +17,10 @@ internal static class Xlib
 
     public const long PropertyChangeMask = 1L << 22;
 
-    public const uint ShiftMask = 1 << 0;
-    public const uint ControlMask = 1 << 2;
-    public const uint Mod1Mask = 1 << 3;
-    public const uint Mod4Mask = 1 << 6;
+    public const uint ShiftMask = HeldModifierKeys.ShiftMask;
+    public const uint ControlMask = HeldModifierKeys.ControlMask;
+    public const uint Mod1Mask = HeldModifierKeys.Mod1Mask;
+    public const uint Mod4Mask = HeldModifierKeys.Mod4Mask;
 
     public const int PropModeReplace = 0;
 

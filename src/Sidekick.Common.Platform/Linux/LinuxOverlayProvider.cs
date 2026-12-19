@@ -27,7 +27,7 @@ public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider proces
     public bool StackAboveGame(nint handle, string? handleDescriptor)
     {
         var isOnScreenDisplay = processProvider.IsWaylandGameInFocus;
-        isBelowGame = !isOnScreenDisplay && processProvider.GameWindow == 0;
+        isBelowGame = OverlayCoverage.IsCoveredByGame(isOnScreenDisplay, processProvider.GameWindow);
 
         var window = GetX11Window(handle, handleDescriptor);
         if (window == 0)

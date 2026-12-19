@@ -82,23 +82,14 @@ public class KdeHotkeyService(
     /// </summary>
     private Dictionary<int, string> GetKeys()
     {
-        var keys = new Dictionary<int, string>();
         var window = kwinFocusWatcher.ActiveWindow;
         if (window == null || !GameWindowMatcher.IsGame(window.WindowClass, null, window.Title))
         {
-            return keys;
+            return new Dictionary<int, string>();
         }
 
-        foreach (var hotkey in handlers.SelectMany(handler => handler.Keybinds.OfType<string>().Where(handler.IsValid)))
-        {
-            // Space would only close an overlay the user can't see when the game covers it, so the game keeps the key then.
-            if (QtKeys.FromHotkey(hotkey, x11.GetKeySymbol) is { } key && !(key == QtKeys.Space && overlayProvider.IsBelowGame))
-            {
-                keys.TryAdd(key, hotkey);
-            }
-        }
-
-        return keys;
+        var hotkeys = handlers.SelectMany(handler => handler.Keybinds.OfType<string>().Where(handler.IsValid));
+        return KdeHotkeyKeys.GetKeys(hotkeys, x11.GetKeySymbol, overlayProvider.IsBelowGame);
     }
 
     private async Task OnPressedAsync(string hotkey)

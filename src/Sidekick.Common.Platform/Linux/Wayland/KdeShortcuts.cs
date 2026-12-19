@@ -18,11 +18,6 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
     public const string Component = "sidekick";
 
     /// <summary>
-    /// The name of each shortcut, followed by its number.
-    /// </summary>
-    public const string ActionPrefix = "hotkey-";
-
-    /// <summary>
     /// The KWin script can't ask which shortcuts exist, so they use a fixed set of names.
     /// </summary>
     public const int MaxShortcuts = 12;
@@ -73,10 +68,9 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
             },
             (Notification<string> notification) =>
             {
-                var hotkeys = registered;
-                if (notification.HasValue && int.TryParse(notification.Value.Replace(ActionPrefix, ""), out var index) && index < hotkeys.Length)
+                if (notification.HasValue && KdeHotkeyActions.FindHotkey(notification.Value, registered) is { } hotkey)
                 {
-                    onPressed(hotkeys[index]);
+                    onPressed(hotkey);
                 }
             },
             emitOnCapturedContext: false,
@@ -109,7 +103,7 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
                     continue;
                 }
 
-                string[] action = [Component, ActionPrefix + registered.Length, "Sidekick", hotkey];
+                string[] action = [Component, KdeHotkeyActions.ActionPrefix + registered.Length, "Sidekick", hotkey];
 
                 // Set before KDE knows the key, so a press always finds its hotkey.
                 registered = [.. registered, hotkey];
@@ -171,7 +165,7 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
         using var writer = connection!.GetMessageWriter();
         writer.WriteMethodCallHeader(destination: Service, path: "/kglobalaccel", @interface: "org.kde.KGlobalAccel", member: "unregister", signature: "ss");
         writer.WriteString(Component);
-        writer.WriteString(ActionPrefix + index);
+        writer.WriteString(KdeHotkeyActions.ActionPrefix + index);
         return connection.CallMethodAsync(writer.CreateMessage());
     }
 

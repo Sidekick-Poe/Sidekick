@@ -132,7 +132,7 @@ public sealed class KWinFocusWatcher(ILogger<KWinFocusWatcher> logger) : IPathMe
                     .Replace("{pid}", Environment.ProcessId.ToString())
                     .Replace("{shortcuts}", KdeShortcuts.MaxShortcuts.ToString())
                     .Replace("{component}", KdeShortcuts.Component)
-                    .Replace("{action}", KdeShortcuts.ActionPrefix)
+                    .Replace("{action}", KdeHotkeyActions.ActionPrefix)
                     .Replace("{path}", ObjectPath)
                     .Replace("{interface}", InterfaceName)
                     .Replace("{method}", MethodName)
