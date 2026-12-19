@@ -175,7 +175,7 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
 --------
 Corrupted");
 
-        Assert.Equal(ItemClass.Jewel, actual.ItemClass.Type);
+        Assert.Equal(ItemClass.Jewel, actual.ItemClass?.Type);
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Diamond", actual.TradeItem?.Type);
         Assert.Equal("Prism of Belief", actual.TradeItem?.Name);
