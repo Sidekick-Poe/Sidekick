@@ -721,6 +721,9 @@
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyUpgradeToMagicShard"
     ],
+    "ninjaExchange": [
+      "transmutation-shard"
+    ],
     "scout": [
       278
     ],
@@ -6554,7 +6557,12 @@
     "tradeStaticId": "perfect-inspiration-rune",
     "name": "\u5B8C\u7F8E\u555F\u767C\u7B26\u6587",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvUGVyZmVjdFJ1bmVNYW5hUmVjb3ZlcnkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0941528f57/PerfectRuneManaRecovery.png",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u5B8C\u7F8E\u555F\u767C\u7B26\u6587",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u5B8C\u7F8E\u555F\u767C\u7B26\u6587(?!\\p{L})"
   },
   {
@@ -6570,7 +6578,12 @@
     "tradeStaticId": "perfect-stone-rune",
     "name": "\u5B8C\u7F8E\u5CA9\u77F3\u7B26\u6587",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvUGVyZmVjdFJ1bmVTdHVuIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/063776d28b/PerfectRuneStun.png",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u5B8C\u7F8E\u5CA9\u77F3\u7B26\u6587",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u5B8C\u7F8E\u5CA9\u77F3\u7B26\u6587(?!\\p{L})"
   },
   {
@@ -6744,7 +6757,12 @@
     "tradeStaticId": "perfect-adept-rune",
     "name": "\u5B8C\u7F8E\u5AFB\u719F\u7B26\u6587",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvUGVyZmVjdFJ1bmVEZXh0ZXJpdHkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/33ddcdf769/PerfectRuneDexterity.png",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u5B8C\u7F8E\u5AFB\u719F\u7B26\u6587",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u5B8C\u7F8E\u5AFB\u719F\u7B26\u6587(?!\\p{L})"
   },
   {
@@ -6823,7 +6841,12 @@
     "tradeStaticId": "perfect-resolve-rune",
     "name": "\u5B8C\u7F8E\u6C7A\u5FC3\u7B26\u6587",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvUGVyZmVjdFJ1bmVJbnRlbGxpZ2VuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9c387ac5f1/PerfectRuneIntelligence.png",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u5B8C\u7F8E\u6C7A\u5FC3\u7B26\u6587",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u5B8C\u7F8E\u6C7A\u5FC3\u7B26\u6587(?!\\p{L})"
   },
   {
@@ -8478,7 +8501,12 @@
       "Metadata/Items/SoulCores/SoulCoreVision"
     ],
     "name": "\u5A01\u7D22\u746A\u9748\u9B42\u6838\u5FC3",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u5A01\u7D22\u746A\u9748\u9B42\u6838\u5FC3",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u5A01\u7D22\u746A\u9748\u9B42\u6838\u5FC3(?!\\p{L})"
   },
   {
@@ -18491,7 +18519,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStr15"
     ],
     "name": "\u6DF1\u6DF5\u80F8\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u6DF1\u6DF5\u80F8\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u6DF1\u6DF5\u80F8\u7532(?!\\p{L})"
   },
   {
@@ -18958,7 +18991,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyInt11"
     ],
     "name": "\u5E1D\u570B\u9577\u888D",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u5E1D\u570B\u9577\u888D",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u5E1D\u570B\u9577\u888D(?!\\p{L})"
   },
   {
@@ -18994,7 +19032,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyInt14"
     ],
     "name": "\u555F\u8499\u9577\u888D",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u555F\u8499\u9577\u888D",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u555F\u8499\u9577\u888D(?!\\p{L})"
   },
   {
@@ -19506,7 +19549,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrInt13"
     ],
     "name": "\u6975\u76DB\u6CD5\u8863",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u6975\u76DB\u6CD5\u8863",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u6975\u76DB\u6CD5\u8863(?!\\p{L})"
   },
   {
@@ -19652,6 +19700,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -20226,7 +20275,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -22756,7 +22806,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex9"
     ],
     "name": "\u9472\u5D4C\u5713\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u9472\u5D4C\u5713\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u9472\u5D4C\u5713\u76FE(?!\\p{L})"
   },
   {
@@ -22764,7 +22819,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex10"
     ],
     "name": "\u934D\u91D1\u5713\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u934D\u91D1\u5713\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u934D\u91D1\u5713\u76FE(?!\\p{L})"
   },
   {
@@ -22772,7 +22832,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex11"
     ],
     "name": "\u5B8F\u5049\u5713\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u5B8F\u5049\u5713\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u5B8F\u5049\u5713\u76FE(?!\\p{L})"
   },
   {
@@ -27480,6 +27545,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -29825,7 +29894,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStr11Verisium"
     ],
     "name": "\u7B26\u935B\u6C7A\u9B25\u4E4B\u93A7",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6C7A\u9B25\u4E4B\u93A7",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6C7A\u9B25\u4E4B\u93A7(?!\\p{L})"
   },
   {
@@ -29853,7 +29927,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStr13Verisium"
     ],
     "name": "\u7B26\u935B\u69AE\u8000\u6230\u93A7",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u69AE\u8000\u6230\u93A7",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u69AE\u8000\u6230\u93A7(?!\\p{L})"
   },
   {
@@ -29881,7 +29960,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStr15Verisium"
     ],
     "name": "\u7B26\u935B\u6DF1\u6DF5\u80F8\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6DF1\u6DF5\u80F8\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6DF1\u6DF5\u80F8\u7532(?!\\p{L})"
   },
   {
@@ -30019,7 +30103,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyDex11Verisium"
     ],
     "name": "\u7B26\u935B\u75BE\u884C\u8005\u80CC\u5FC3",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u75BE\u884C\u8005\u80CC\u5FC3",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u75BE\u884C\u8005\u80CC\u5FC3(?!\\p{L})"
   },
   {
@@ -30027,7 +30116,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyDex12Verisium"
     ],
     "name": "\u7B26\u935B\u786C\u76AE\u5916\u5957",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u786C\u76AE\u5916\u5957",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u786C\u76AE\u5916\u5957(?!\\p{L})"
   },
   {
@@ -30035,7 +30129,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyDex13Verisium"
     ],
     "name": "\u7B26\u935B\u7CBE\u7F8E\u80CC\u5FC3",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7CBE\u7F8E\u80CC\u5FC3",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7CBE\u7F8E\u80CC\u5FC3(?!\\p{L})"
   },
   {
@@ -30189,7 +30288,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyInt11Verisium"
     ],
     "name": "\u7B26\u935B\u5E1D\u570B\u9577\u888D",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5E1D\u570B\u9577\u888D",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5E1D\u570B\u9577\u888D(?!\\p{L})"
   },
   {
@@ -30205,7 +30309,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyInt13Verisium"
     ],
     "name": "\u7B26\u935B\u798D\u5BB3\u4E4B\u8863",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u798D\u5BB3\u4E4B\u8863",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u798D\u5BB3\u4E4B\u8863(?!\\p{L})"
   },
   {
@@ -30213,7 +30322,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyInt14Verisium"
     ],
     "name": "\u7B26\u935B\u555F\u8499\u9577\u888D",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u555F\u8499\u9577\u888D",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u555F\u8499\u9577\u888D(?!\\p{L})"
   },
   {
@@ -30221,7 +30335,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyInt15Verisium"
     ],
     "name": "\u7B26\u935B\u5967\u8853\u4E4B\u8863",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5967\u8853\u4E4B\u8863",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5967\u8853\u4E4B\u8863(?!\\p{L})"
   },
   {
@@ -30333,7 +30452,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9Verisium"
     ],
     "name": "\u7B26\u935B\u5206\u5C64\u9396\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5206\u5C64\u9396\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5206\u5C64\u9396\u7532(?!\\p{L})"
   },
   {
@@ -30341,7 +30465,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10Verisium"
     ],
     "name": "\u7B26\u935B\u885B\u58EB\u8B77\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u885B\u58EB\u8B77\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u885B\u58EB\u8B77\u7532(?!\\p{L})"
   },
   {
@@ -30349,7 +30478,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex11Verisium"
     ],
     "name": "\u7B26\u935B\u82F1\u96C4\u8B77\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u82F1\u96C4\u8B77\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u82F1\u96C4\u8B77\u7532(?!\\p{L})"
   },
   {
@@ -30359,7 +30493,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex12cVerisium"
     ],
     "name": "\u7B26\u935B\u7AF6\u6280\u9396\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7AF6\u6280\u9396\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7AF6\u6280\u9396\u7532(?!\\p{L})"
   },
   {
@@ -30479,7 +30618,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrInt9Verisium"
     ],
     "name": "\u7B26\u935B\u934D\u91D1\u6CD5\u8863",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u934D\u91D1\u6CD5\u8863",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u934D\u91D1\u6CD5\u8863(?!\\p{L})"
   },
   {
@@ -30487,7 +30631,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrInt10Verisium"
     ],
     "name": "\u7B26\u935B\u5D07\u656C\u62AB\u80A9",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5D07\u656C\u62AB\u80A9",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5D07\u656C\u62AB\u80A9(?!\\p{L})"
   },
   {
@@ -30495,7 +30644,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrInt11Verisium"
     ],
     "name": "\u7B26\u935B\u5C0A\u656C\u6CD5\u8863",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5C0A\u656C\u6CD5\u8863",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5C0A\u656C\u6CD5\u8863(?!\\p{L})"
   },
   {
@@ -30623,7 +30777,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt9Verisium"
     ],
     "name": "\u7B26\u935B\u96B1\u853D\u5916\u8863",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u96B1\u853D\u5916\u8863",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u96B1\u853D\u5916\u8863(?!\\p{L})"
   },
   {
@@ -30647,7 +30806,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt12Verisium"
     ],
     "name": "\u7B26\u935B\u8654\u8AA0\u88DD\u675F",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u8654\u8AA0\u88DD\u675F",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u8654\u8AA0\u88DD\u675F(?!\\p{L})"
   },
   {
@@ -30655,7 +30819,12 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt13Verisium"
     ],
     "name": "\u7B26\u935B\u523A\u5BA2\u88DD\u675F",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u523A\u5BA2\u88DD\u675F",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u523A\u5BA2\u88DD\u675F(?!\\p{L})"
   },
   {
@@ -31056,7 +31225,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetStr9Verisium"
     ],
     "name": "\u7B26\u935B\u5B88\u671B\u5DE8\u76D4",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5B88\u671B\u5DE8\u76D4",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5B88\u671B\u5DE8\u76D4(?!\\p{L})"
   },
   {
@@ -31064,7 +31238,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetStr10Verisium"
     ],
     "name": "\u7B26\u935B\u5DE8\u9748\u5DE8\u76D4",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5DE8\u9748\u5DE8\u76D4",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5DE8\u9748\u5DE8\u76D4(?!\\p{L})"
   },
   {
@@ -31072,7 +31251,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetStr11Verisium"
     ],
     "name": "\u7B26\u935B\u5B88\u8B77\u8005\u5DE8\u76D4",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5B88\u8B77\u8005\u5DE8\u76D4",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5B88\u8B77\u8005\u5DE8\u76D4(?!\\p{L})"
   },
   {
@@ -31185,7 +31369,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetDex9Verisium"
     ],
     "name": "\u7B26\u935B\u5929\u9D5D\u7D68\u4FBF\u5E3D",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5929\u9D5D\u7D68\u4FBF\u5E3D",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5929\u9D5D\u7D68\u4FBF\u5E3D(?!\\p{L})"
   },
   {
@@ -31313,7 +31502,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt9Verisium"
     ],
     "name": "\u7B26\u935B\u8CB4\u65CF\u982D\u74B0",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u8CB4\u65CF\u982D\u74B0",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u8CB4\u65CF\u982D\u74B0(?!\\p{L})"
   },
   {
@@ -31321,7 +31515,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt10Verisium"
     ],
     "name": "\u7B26\u935B\u66AE\u5149\u982D\u51A0",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u66AE\u5149\u982D\u51A0",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u66AE\u5149\u982D\u51A0(?!\\p{L})"
   },
   {
@@ -31329,7 +31528,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt11Verisium"
     ],
     "name": "\u7B26\u935B\u746A\u683C\u601D\u982D\u51A0",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u746A\u683C\u601D\u982D\u51A0",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u746A\u683C\u601D\u982D\u51A0(?!\\p{L})"
   },
   {
@@ -31415,7 +31619,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetStrDex7Verisium"
     ],
     "name": "\u7B26\u935B\u88DD\u98FE\u4E4B\u76D4",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u88DD\u98FE\u4E4B\u76D4",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u88DD\u98FE\u4E4B\u76D4(?!\\p{L})"
   },
   {
@@ -31423,7 +31632,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetStrDex8Verisium"
     ],
     "name": "\u7B26\u935B\u7121\u754F\u4E4B\u76D4",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7121\u754F\u4E4B\u76D4",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7121\u754F\u4E4B\u76D4(?!\\p{L})"
   },
   {
@@ -31509,7 +31723,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetStrInt7Verisium"
     ],
     "name": "\u7B26\u935B\u5962\u83EF\u4E4B\u51A0",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5962\u83EF\u4E4B\u51A0",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5962\u83EF\u4E4B\u51A0(?!\\p{L})"
   },
   {
@@ -31603,7 +31822,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetDexInt7Verisium"
     ],
     "name": "\u7B26\u935B\u9670\u5F71\u4E4B\u9762",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u9670\u5F71\u4E4B\u9762",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u9670\u5F71\u4E4B\u9762(?!\\p{L})"
   },
   {
@@ -31611,7 +31835,12 @@
       "Metadata/Items/Armours/Helmets/FourHelmetDexInt8Verisium"
     ],
     "name": "\u7B26\u935B\u6B7B\u4EA1\u4E4B\u9762",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6B7B\u4EA1\u4E4B\u9762",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6B7B\u4EA1\u4E4B\u9762(?!\\p{L})"
   },
   {
@@ -31862,7 +32091,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesStr7Verisium"
     ],
     "name": "\u7B26\u935B\u6CF0\u5766\u9577\u624B\u5957",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6CF0\u5766\u9577\u624B\u5957",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6CF0\u5766\u9577\u624B\u5957(?!\\p{L})"
   },
   {
@@ -31956,7 +32190,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesDex7Verisium"
     ],
     "name": "\u7B26\u935B\u786C\u5316\u8B77\u8155",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u786C\u5316\u8B77\u8155",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u786C\u5316\u8B77\u8155(?!\\p{L})"
   },
   {
@@ -31964,7 +32203,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesDex8Verisium"
     ],
     "name": "\u7B26\u935B\u7D0B\u523B\u8B77\u8155",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7D0B\u523B\u8B77\u8155",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7D0B\u523B\u8B77\u8155(?!\\p{L})"
   },
   {
@@ -32050,7 +32294,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesInt7Verisium"
     ],
     "name": "\u7B26\u935B\u523A\u7E61\u624B\u5957",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u523A\u7E61\u624B\u5957",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u523A\u7E61\u624B\u5957(?!\\p{L})"
   },
   {
@@ -32058,7 +32307,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesInt8Verisium"
     ],
     "name": "\u7B26\u935B\u5962\u83EF\u624B\u5957",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5962\u83EF\u624B\u5957",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5962\u83EF\u624B\u5957(?!\\p{L})"
   },
   {
@@ -32118,7 +32372,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesStrDex5Verisium"
     ],
     "name": "\u7B26\u935B\u62CB\u5149\u8B77\u624B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u62CB\u5149\u8B77\u624B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u62CB\u5149\u8B77\u624B(?!\\p{L})"
   },
   {
@@ -32126,7 +32385,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesStrDex6Verisium"
     ],
     "name": "\u7B26\u935B\u83EF\u9E97\u8B77\u624B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u83EF\u9E97\u8B77\u624B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u83EF\u9E97\u8B77\u624B(?!\\p{L})"
   },
   {
@@ -32186,7 +32450,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesStrInt5Verisium"
     ],
     "name": "\u7B26\u935B\u6B63\u7FA9\u8155\u5E36",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6B63\u7FA9\u8155\u5E36",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6B63\u7FA9\u8155\u5E36(?!\\p{L})"
   },
   {
@@ -32194,7 +32463,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesStrInt6Verisium"
     ],
     "name": "\u7B26\u935B\u5FBD\u5370\u8155\u5E36",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5FBD\u5370\u8155\u5E36",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5FBD\u5370\u8155\u5E36(?!\\p{L})"
   },
   {
@@ -32254,7 +32528,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesDexInt5Verisium"
     ],
     "name": "\u7B26\u935B\u96B1\u79D8\u88F9\u624B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u96B1\u79D8\u88F9\u624B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u96B1\u79D8\u88F9\u624B(?!\\p{L})"
   },
   {
@@ -32262,7 +32541,12 @@
       "Metadata/Items/Armours/Gloves/FourGlovesDexInt6Verisium"
     ],
     "name": "\u7B26\u935B\u5BE6\u7528\u88F9\u624B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5BE6\u7528\u88F9\u624B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5BE6\u7528\u88F9\u624B(?!\\p{L})"
   },
   {
@@ -32473,7 +32757,12 @@
       "Metadata/Items/Armours/Boots/FourBootsStr7Verisium"
     ],
     "name": "\u7B26\u935B\u8C50\u7891\u811B\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u8C50\u7891\u811B\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u8C50\u7891\u811B\u7532(?!\\p{L})"
   },
   {
@@ -32481,7 +32770,12 @@
       "Metadata/Items/Armours/Boots/FourBootsStr8Verisium"
     ],
     "name": "\u7B26\u935B\u5716\u9A30\u811B\u7532",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5716\u9A30\u811B\u7532",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5716\u9A30\u811B\u7532(?!\\p{L})"
   },
   {
@@ -32562,7 +32856,12 @@
       "Metadata/Items/Armours/Boots/FourBootsDex7Verisium"
     ],
     "name": "\u7B26\u935B\u76AE\u7532\u9577\u9774",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u76AE\u7532\u9577\u9774",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u76AE\u7532\u9577\u9774(?!\\p{L})"
   },
   {
@@ -32570,7 +32869,12 @@
       "Metadata/Items/Armours/Boots/FourBootsDex8Verisium"
     ],
     "name": "\u7B26\u935B\u523A\u7E61\u9577\u9774",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u523A\u7E61\u9577\u9774",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u523A\u7E61\u9577\u9774(?!\\p{L})"
   },
   {
@@ -32656,7 +32960,12 @@
       "Metadata/Items/Armours/Boots/FourBootsInt7Verisium"
     ],
     "name": "\u7B26\u935B\u9472\u91D8\u4FBF\u978B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u9472\u91D8\u4FBF\u978B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u9472\u91D8\u4FBF\u978B(?!\\p{L})"
   },
   {
@@ -32664,7 +32973,12 @@
       "Metadata/Items/Armours/Boots/FourBootsInt8Verisium"
     ],
     "name": "\u7B26\u935B\u7CBE\u7F8E\u4FBF\u978B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7CBE\u7F8E\u4FBF\u978B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7CBE\u7F8E\u4FBF\u978B(?!\\p{L})"
   },
   {
@@ -32724,7 +33038,12 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDex5Verisium"
     ],
     "name": "\u7B26\u935B\u6613\u66F2\u93A7\u9774",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6613\u66F2\u93A7\u9774",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6613\u66F2\u93A7\u9774(?!\\p{L})"
   },
   {
@@ -32732,7 +33051,12 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDex6Verisium"
     ],
     "name": "\u7B26\u935B\u9192\u76EE\u93A7\u9774",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u9192\u76EE\u93A7\u9774",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u9192\u76EE\u93A7\u9774(?!\\p{L})"
   },
   {
@@ -32792,7 +33116,12 @@
       "Metadata/Items/Armours/Boots/FourBootsStrInt5Verisium"
     ],
     "name": "\u7B26\u935B\u934D\u91D1\u8B77\u817F",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u934D\u91D1\u8B77\u817F",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u934D\u91D1\u8B77\u817F(?!\\p{L})"
   },
   {
@@ -32800,7 +33129,12 @@
       "Metadata/Items/Armours/Boots/FourBootsStrInt6Verisium"
     ],
     "name": "\u7B26\u935B\u8654\u8AA0\u8B77\u817F",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u8654\u8AA0\u8B77\u817F",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u8654\u8AA0\u8B77\u817F(?!\\p{L})"
   },
   {
@@ -32860,7 +33194,12 @@
       "Metadata/Items/Armours/Boots/FourBootsDexInt5Verisium"
     ],
     "name": "\u7B26\u935B\u7D72\u7D68\u8F15\u978B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7D72\u7D68\u8F15\u978B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7D72\u7D68\u8F15\u978B(?!\\p{L})"
   },
   {
@@ -32868,7 +33207,12 @@
       "Metadata/Items/Armours/Boots/FourBootsDexInt6Verisium"
     ],
     "name": "\u7B26\u935B\u7247\u72C0\u8F15\u978B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7247\u72C0\u8F15\u978B",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7247\u72C0\u8F15\u978B(?!\\p{L})"
   },
   {
@@ -33121,7 +33465,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStr11Verisium"
     ],
     "name": "\u7B26\u935B\u65B9\u9663\u5854\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u65B9\u9663\u5854\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u65B9\u9663\u5854\u76FE(?!\\p{L})"
   },
   {
@@ -33137,7 +33486,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStr13Verisium"
     ],
     "name": "\u7B26\u935B\u9ED1\u92FC\u5854\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u9ED1\u92FC\u5854\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u9ED1\u92FC\u5854\u76FE(?!\\p{L})"
   },
   {
@@ -33200,7 +33554,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex6Verisium"
     ],
     "name": "\u7B26\u935B\u7FBD\u6BDB\u5713\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7FBD\u6BDB\u5713\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7FBD\u6BDB\u5713\u76FE(?!\\p{L})"
   },
   {
@@ -33229,7 +33588,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex9Verisium"
     ],
     "name": "\u7B26\u935B\u9472\u5D4C\u5713\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u9472\u5D4C\u5713\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u9472\u5D4C\u5713\u76FE(?!\\p{L})"
   },
   {
@@ -33485,7 +33849,12 @@
       "Metadata/Items/Armours/Shields/FourShieldDex12Verisium"
     ],
     "name": "\u7B26\u935B\u6392\u5217\u8F15\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6392\u5217\u8F15\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6392\u5217\u8F15\u76FE(?!\\p{L})"
   },
   {
@@ -33493,7 +33862,12 @@
       "Metadata/Items/Armours/Shields/FourShieldDex13Verisium"
     ],
     "name": "\u7B26\u935B\u795E\u79A6\u8F15\u76FE",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u795E\u79A6\u8F15\u76FE",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u795E\u79A6\u8F15\u76FE(?!\\p{L})"
   },
   {
@@ -33790,7 +34164,12 @@
       "Metadata/Items/Armours/Focii/FourFocus12Verisium"
     ],
     "name": "\u7B26\u935B\u8ABF\u548C\u6CD5\u5668",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u8ABF\u548C\u6CD5\u5668",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u8ABF\u548C\u6CD5\u5668(?!\\p{L})"
   },
   {
@@ -33798,7 +34177,12 @@
       "Metadata/Items/Armours/Focii/FourFocus13Verisium"
     ],
     "name": "\u7B26\u935B\u746A\u683C\u601D\u6CD5\u5668",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u746A\u683C\u601D\u6CD5\u5668",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u746A\u683C\u601D\u6CD5\u5668(?!\\p{L})"
   },
   {
@@ -39632,12 +40016,7 @@
       "Metadata/Items/Gem/SupportGemRupture"
     ],
     "name": "\u6B98\u7834",
-    "tradeItems": [
-      {
-        "type": "\u6B98\u7834",
-        "cat": "gem"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})\u6B98\u7834(?!\\p{L})"
   },
   {
@@ -51708,7 +52087,12 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyEdyrnsTusks"
     ],
     "name": "\u50B3\u627F\uFF0E\u57C3\u72C4\u6069\u7684\u66F2\u7259",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u57C3\u72C4\u6069\u7684\u66F2\u7259",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u57C3\u72C4\u6069\u7684\u66F2\u7259(?!\\p{L})"
   },
   {
@@ -51773,7 +52157,12 @@
       13683
     ],
     "name": "\u50B3\u627F\uFF0E\u8352\u9014",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u8352\u9014",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u8352\u9014(?!\\p{L})"
   },
   {
@@ -51797,7 +52186,12 @@
       "Metadata/Items/SoulCores/RuneOlrothsLegacyHornsofBynden"
     ],
     "name": "\u50B3\u627F\uFF0E\u8CD3\u767B\u4E4B\u89D2",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u8CD3\u767B\u4E4B\u89D2",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u8CD3\u767B\u4E4B\u89D2(?!\\p{L})"
   },
   {
@@ -51846,7 +52240,12 @@
       13695
     ],
     "name": "\u50B3\u627F\uFF0E\u611B\u52D2\u5F17",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u611B\u52D2\u5F17",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u611B\u52D2\u5F17(?!\\p{L})"
   },
   {
@@ -51948,7 +52347,12 @@
       13709
     ],
     "name": "\u50B3\u627F\uFF0E\u5317\u65B9\u4E4B\u722A",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u5317\u65B9\u4E4B\u722A",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u5317\u65B9\u4E4B\u722A(?!\\p{L})"
   },
   {
@@ -51959,7 +52363,12 @@
       13711
     ],
     "name": "\u50B3\u627F\uFF0E\u88FD\u71ED\u8005",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u88FD\u71ED\u8005",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u88FD\u71ED\u8005(?!\\p{L})"
   },
   {
@@ -51997,7 +52406,12 @@
       13717
     ],
     "name": "\u50B3\u627F\uFF0E\u8E10\u8E0F\u4E4B\u978B",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u8E10\u8E0F\u4E4B\u978B",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u8E10\u8E0F\u4E4B\u978B(?!\\p{L})"
   },
   {
@@ -52046,7 +52460,12 @@
       13725
     ],
     "name": "\u50B3\u627F\uFF0E\u6F02\u6CCA\u9A0E\u58EB",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6F02\u6CCA\u9A0E\u58EB",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6F02\u6CCA\u9A0E\u58EB(?!\\p{L})"
   },
   {
@@ -52068,7 +52487,12 @@
       13729
     ],
     "name": "\u50B3\u627F\uFF0E\u634D\u885B\u8005",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u634D\u885B\u8005",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u634D\u885B\u8005(?!\\p{L})"
   },
   {
@@ -52090,7 +52514,12 @@
       13733
     ],
     "name": "\u50B3\u627F\uFF0E\u4E94\u8292\u5C4F\u969C",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u4E94\u8292\u5C4F\u969C",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u4E94\u8292\u5C4F\u969C(?!\\p{L})"
   },
   {
@@ -52101,7 +52530,12 @@
       13735
     ],
     "name": "\u50B3\u627F\uFF0E\u795E\u8AED",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u795E\u8AED",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u795E\u8AED(?!\\p{L})"
   },
   {
@@ -52112,7 +52546,12 @@
       13737
     ],
     "name": "\u50B3\u627F\uFF0E\u6A61\u8A93\u8005",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6A61\u8A93\u8005",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6A61\u8A93\u8005(?!\\p{L})"
   },
   {
@@ -52123,7 +52562,12 @@
       13739
     ],
     "name": "\u50B3\u627F\uFF0E\u5510\u514B\u54C8\u7279",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u5510\u514B\u54C8\u7279",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u5510\u514B\u54C8\u7279(?!\\p{L})"
   },
   {
@@ -52134,7 +52578,12 @@
       13741
     ],
     "name": "\u50B3\u627F\uFF0E\u9686\u5FB7\u723E\uFF0E\u5FB7\uFF0E\u827E\u4F50",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u9686\u5FB7\u723E\uFF0E\u5FB7\uFF0E\u827E\u4F50",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u9686\u5FB7\u723E\uFF0E\u5FB7\uFF0E\u827E\u4F50(?!\\p{L})"
   },
   {
@@ -52156,7 +52605,12 @@
       13745
     ],
     "name": "\u50B3\u627F\uFF0E\u58D5\u6E9D\u4E4B\u97F3",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u58D5\u6E9D\u4E4B\u97F3",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u58D5\u6E9D\u4E4B\u97F3(?!\\p{L})"
   },
   {
@@ -52167,7 +52621,12 @@
       13747
     ],
     "name": "\u50B3\u627F\uFF0E\u6C89\u9ED8\u4E4B\u96F7",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6C89\u9ED8\u4E4B\u96F7",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6C89\u9ED8\u4E4B\u96F7(?!\\p{L})"
   },
   {
@@ -52178,7 +52637,12 @@
       13749
     ],
     "name": "\u50B3\u627F\uFF0E\u7578\u8B8A\u661F\u7A79",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u7578\u8B8A\u661F\u7A79",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u7578\u8B8A\u661F\u7A79(?!\\p{L})"
   },
   {
@@ -52200,7 +52664,12 @@
       13753
     ],
     "name": "\u50B3\u627F\uFF0E\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177(?!\\p{L})"
   },
   {
@@ -52238,7 +52707,12 @@
       13759
     ],
     "name": "\u50B3\u627F\uFF0E\u4E8C\u5143\u6027",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u4E8C\u5143\u6027",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u4E8C\u5143\u6027(?!\\p{L})"
   },
   {
@@ -52287,7 +52761,12 @@
       13767
     ],
     "name": "\u50B3\u627F\uFF0E\u5492\u523B\u8005",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u5492\u523B\u8005",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u5492\u523B\u8005(?!\\p{L})"
   },
   {
@@ -52298,7 +52777,12 @@
       13769
     ],
     "name": "\u50B3\u627F\uFF0E\u6697\u66AE\u5B88\u591C",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6697\u66AE\u5B88\u591C",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6697\u66AE\u5B88\u591C(?!\\p{L})"
   },
   {
@@ -52309,7 +52793,12 @@
       13771
     ],
     "name": "\u50B3\u627F\uFF0E\u8840\u68D8",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u8840\u68D8",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u8840\u68D8(?!\\p{L})"
   },
   {
@@ -52320,7 +52809,12 @@
       13773
     ],
     "name": "\u50B3\u627F\uFF0E\u9A5F\u96E8\u4E4B\u5F26",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u9A5F\u96E8\u4E4B\u5F26",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u9A5F\u96E8\u4E4B\u5F26(?!\\p{L})"
   },
   {
@@ -52342,7 +52836,12 @@
       13777
     ],
     "name": "\u50B3\u627F\uFF0E\u963F\u83AB\u723E\uFF0E\u66FC\u5FB7\u62C9\u6208\u62C9",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u963F\u83AB\u723E\uFF0E\u66FC\u5FB7\u62C9\u6208\u62C9",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u963F\u83AB\u723E\uFF0E\u66FC\u5FB7\u62C9\u6208\u62C9(?!\\p{L})"
   },
   {
@@ -52353,7 +52852,12 @@
       13779
     ],
     "name": "\u50B3\u627F\uFF0E\u6028\u6BD2\u82B1\u854A",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6028\u6BD2\u82B1\u854A",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6028\u6BD2\u82B1\u854A(?!\\p{L})"
   },
   {
@@ -52380,7 +52884,12 @@
       13783
     ],
     "name": "\u50B3\u627F\uFF0E\u5F27\u4E4B\u5B88\u8B77\u8005",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u5F27\u4E4B\u5B88\u8B77\u8005",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u5F27\u4E4B\u5B88\u8B77\u8005(?!\\p{L})"
   },
   {
@@ -52391,7 +52900,12 @@
       13785
     ],
     "name": "\u50B3\u627F\uFF0E\u6B50\u6D1B\u74E6\u6C99\u62C9",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6B50\u6D1B\u74E6\u6C99\u62C9",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6B50\u6D1B\u74E6\u6C99\u62C9(?!\\p{L})"
   },
   {
@@ -52410,7 +52924,12 @@
       13789
     ],
     "name": "\u50B3\u627F\uFF0E\u745F\u96F7\u4E4B\u63E1",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u745F\u96F7\u4E4B\u63E1",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u745F\u96F7\u4E4B\u63E1(?!\\p{L})"
   },
   {
@@ -52437,7 +52956,12 @@
       13793
     ],
     "name": "\u50B3\u627F\uFF0E\u6BC0\u9762\u8005",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6BC0\u9762\u8005",
+        "cat": "currency"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6BC0\u9762\u8005(?!\\p{L})"
   },
   {
@@ -53776,6 +54300,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -54232,7 +54757,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174
@@ -56887,7 +57413,12 @@
       "blade_flurry_cooldown"
     ],
     "name": "\u8FF4\u65CB\u4E4B\u5203",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u8FF4\u65CB\u4E4B\u5203",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u8FF4\u65CB\u4E4B\u5203(?!\\p{L})"
   },
   {
@@ -56969,7 +57500,12 @@
       "blood_rage"
     ],
     "name": "\u9BAE\u8840\u72C2\u6012",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u9BAE\u8840\u72C2\u6012",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u9BAE\u8840\u72C2\u6012(?!\\p{L})"
   },
   {
@@ -57106,7 +57642,12 @@
       "cobra_lash"
     ],
     "name": "\u6BD2\u86C7\u97AD\u7B1E",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u6BD2\u86C7\u97AD\u7B1E",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u6BD2\u86C7\u97AD\u7B1E(?!\\p{L})"
   },
   {
@@ -58378,7 +58919,12 @@
       "new_blade_vortex"
     ],
     "name": "\u98DB\u5203\u98A8\u66B4",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u98DB\u5203\u98A8\u66B4",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u98DB\u5203\u98A8\u66B4(?!\\p{L})"
   },
   {
@@ -58815,7 +59361,12 @@
       "blood_spears"
     ],
     "name": "\u88C2\u5730\u523A\u7A7F",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u88C2\u5730\u523A\u7A7F",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u88C2\u5730\u523A\u7A7F(?!\\p{L})"
   },
   {
@@ -64807,6 +65358,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7",
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex7VerisiumUnique1",
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3",
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex3VerisiumUnique1"
     ],
@@ -64839,6 +65391,13 @@
         "isUnique": true
       },
       {
+        "text": "\u9435\u63E1 \u7B26\u7149\u9A0E\u58EB\u8B77\u7532",
+        "name": "\u9435\u63E1",
+        "type": "\u7B26\u7149\u9A0E\u58EB\u8B77\u7532",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
         "text": "\u9435\u63E1 \u6D41\u6D6A\u8005\u8B77\u7532 (\u820A\u7248)",
         "name": "\u9435\u63E1",
         "type": "\u6D41\u6D6A\u8005\u8B77\u7532",
@@ -64856,7 +65415,7 @@
       }
     ],
     "namePattern": "^\u9435\u63E1$",
-    "typePattern": "(?\u003C!\\p{L})\u9A0E\u58EB\u8B77\u7532|\u6D41\u6D6A\u8005\u8B77\u7532|\u7B26\u7149\u6D41\u6D6A\u8005\u8B77\u7532(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u9A0E\u58EB\u8B77\u7532|\u7B26\u7149\u9A0E\u58EB\u8B77\u7532|\u6D41\u6D6A\u8005\u8B77\u7532|\u7B26\u7149\u6D41\u6D6A\u8005\u8B77\u7532(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -66115,7 +66674,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -67763,8 +68323,9 @@
       "FourUniqueGlovesDexInt2"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/Gloves/FourGlovesDexInt2VerisiumUnique1",
-      "Metadata/Items/Armours/Gloves/FourGlovesDexInt2"
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt2VerisiumUnique1"
     ],
     "ninjaStash": [
       "killjoy-buckled-wraps",
@@ -67779,9 +68340,9 @@
     "image": "Art/2DItems/Armours/Gloves/Uniques/Killjoy.png",
     "tradeItems": [
       {
-        "text": "\u6383\u8208\u4E4B\u4EBA \u7B26\u7149\u9EBB\u5E03\u88F9\u624B",
+        "text": "\u6383\u8208\u4E4B\u4EBA \u5E36\u6263\u88F9\u624B",
         "name": "\u6383\u8208\u4E4B\u4EBA",
-        "type": "\u7B26\u7149\u9EBB\u5E03\u88F9\u624B",
+        "type": "\u5E36\u6263\u88F9\u624B",
         "cat": "armour",
         "isUnique": true
       },
@@ -67803,7 +68364,7 @@
       }
     ],
     "namePattern": "^\u6383\u8208\u4E4B\u4EBA$",
-    "typePattern": "(?\u003C!\\p{L})\u7B26\u7149\u9EBB\u5E03\u88F9\u624B|\u9EBB\u5E03\u88F9\u624B(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u5E36\u6263\u88F9\u624B|\u9EBB\u5E03\u88F9\u624B|\u7B26\u7149\u9EBB\u5E03\u88F9\u624B(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -68094,6 +68655,10 @@
       "FourUniqueBootsDex4"
     ],
     "baseItemIds": [],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -71270,16 +71835,16 @@
         "isUnique": true
       },
       {
-        "text": "\u7375\u8C6C \u7B26\u935B\u4F10\u5012\u5DE8\u68CD\u68D2",
+        "text": "\u7375\u8C6C \u7B26\u7149\u4F10\u5012\u5DE8\u68CD\u68D2",
         "name": "\u7375\u8C6C",
-        "type": "\u7B26\u935B\u4F10\u5012\u5DE8\u68CD\u68D2",
+        "type": "\u7B26\u7149\u4F10\u5012\u5DE8\u68CD\u68D2",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u7375\u8C6C \u7B26\u7149\u4F10\u5012\u5DE8\u68CD\u68D2",
+        "text": "\u7375\u8C6C \u7B26\u935B\u4F10\u5012\u5DE8\u68CD\u68D2",
         "name": "\u7375\u8C6C",
-        "type": "\u7B26\u7149\u4F10\u5012\u5DE8\u68CD\u68D2",
+        "type": "\u7B26\u935B\u4F10\u5012\u5DE8\u68CD\u68D2",
         "cat": "weapon",
         "isUnique": true
       },
@@ -71308,8 +71873,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2a"
     ],
     "ninjaStash": [
       "hrimnors-hymn-oak-greathammer",
@@ -71330,16 +71895,16 @@
         "isUnique": true
       },
       {
-        "text": "\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177 \u7B26\u935B\u6A61\u6728\u5DE8\u9318",
+        "text": "\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177 \u7B26\u7149\u6A61\u6728\u5DE8\u9318",
         "name": "\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177",
-        "type": "\u7B26\u935B\u6A61\u6728\u5DE8\u9318",
+        "type": "\u7B26\u7149\u6A61\u6728\u5DE8\u9318",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177 \u7B26\u7149\u6A61\u6728\u5DE8\u9318",
+        "text": "\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177 \u7B26\u935B\u6A61\u6728\u5DE8\u9318",
         "name": "\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177",
-        "type": "\u7B26\u7149\u6A61\u6728\u5DE8\u9318",
+        "type": "\u7B26\u935B\u6A61\u6728\u5DE8\u9318",
         "cat": "weapon",
         "isUnique": true
       },
@@ -71361,7 +71926,7 @@
       }
     ],
     "namePattern": "^\u96F7\u59C6\u8AFE\u7684\u596A\u547D\u6A02\u5177$",
-    "typePattern": "(?\u003C!\\p{L})\u6A61\u6728\u5DE8\u9318|\u7B26\u935B\u6A61\u6728\u5DE8\u9318|\u7B26\u7149\u6A61\u6728\u5DE8\u9318(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u6A61\u6728\u5DE8\u9318|\u7B26\u7149\u6A61\u6728\u5DE8\u9318|\u7B26\u935B\u6A61\u6728\u5DE8\u9318(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -71413,8 +71978,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b"
     ],
     "ninjaStash": [
       "brain-rattler-runeforged-studded-greatclub",
@@ -71435,16 +72000,16 @@
         "isUnique": true
       },
       {
-        "text": "\u8166\u4E82\u8005 \u7B26\u7149\u9472\u91D8\u5DE8\u68CD\u68D2",
+        "text": "\u8166\u4E82\u8005 \u7B26\u935B\u9472\u91D8\u5DE8\u68CD\u68D2",
         "name": "\u8166\u4E82\u8005",
-        "type": "\u7B26\u7149\u9472\u91D8\u5DE8\u68CD\u68D2",
+        "type": "\u7B26\u935B\u9472\u91D8\u5DE8\u68CD\u68D2",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u8166\u4E82\u8005 \u7B26\u935B\u9472\u91D8\u5DE8\u68CD\u68D2",
+        "text": "\u8166\u4E82\u8005 \u7B26\u7149\u9472\u91D8\u5DE8\u68CD\u68D2",
         "name": "\u8166\u4E82\u8005",
-        "type": "\u7B26\u935B\u9472\u91D8\u5DE8\u68CD\u68D2",
+        "type": "\u7B26\u7149\u9472\u91D8\u5DE8\u68CD\u68D2",
         "cat": "weapon",
         "isUnique": true
       },
@@ -71466,7 +72031,7 @@
       }
     ],
     "namePattern": "^\u8166\u4E82\u8005$",
-    "typePattern": "(?\u003C!\\p{L})\u9472\u91D8\u5DE8\u68CD\u68D2|\u7B26\u7149\u9472\u91D8\u5DE8\u68CD\u68D2|\u7B26\u935B\u9472\u91D8\u5DE8\u68CD\u68D2(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u9472\u91D8\u5DE8\u68CD\u68D2|\u7B26\u935B\u9472\u91D8\u5DE8\u68CD\u68D2|\u7B26\u7149\u9472\u91D8\u5DE8\u68CD\u68D2(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -71606,8 +72171,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     ],
     "ninjaStash": [
       "pillar-of-the-caged-god-long-quarterstaff",
@@ -71628,16 +72193,16 @@
         "isUnique": true
       },
       {
-        "text": "\u56DA\u795E\u6775 \u7B26\u935B\u52A0\u9577\u7D30\u6756",
+        "text": "\u56DA\u795E\u6775 \u7B26\u7149\u52A0\u9577\u7D30\u6756",
         "name": "\u56DA\u795E\u6775",
-        "type": "\u7B26\u935B\u52A0\u9577\u7D30\u6756",
+        "type": "\u7B26\u7149\u52A0\u9577\u7D30\u6756",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u56DA\u795E\u6775 \u7B26\u7149\u52A0\u9577\u7D30\u6756",
+        "text": "\u56DA\u795E\u6775 \u7B26\u935B\u52A0\u9577\u7D30\u6756",
         "name": "\u56DA\u795E\u6775",
-        "type": "\u7B26\u7149\u52A0\u9577\u7D30\u6756",
+        "type": "\u7B26\u935B\u52A0\u9577\u7D30\u6756",
         "cat": "weapon",
         "isUnique": true
       },
@@ -71659,7 +72224,7 @@
       }
     ],
     "namePattern": "^\u56DA\u795E\u6775$",
-    "typePattern": "(?\u003C!\\p{L})\u52A0\u9577\u7D30\u6756|\u7B26\u935B\u52A0\u9577\u7D30\u6756|\u7B26\u7149\u52A0\u9577\u7D30\u6756(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u52A0\u9577\u7D30\u6756|\u7B26\u7149\u52A0\u9577\u7D30\u6756|\u7B26\u935B\u52A0\u9577\u7D30\u6756(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -71667,8 +72232,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3b",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3a"
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3a",
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3b"
     ],
     "ninjaStash": [
       "the-sentry-gothic-quarterstaff",
@@ -71689,16 +72254,16 @@
         "isUnique": true
       },
       {
-        "text": "\u54E8\u5175 \u7B26\u7149\u6B4C\u5FB7\u7D30\u6756",
+        "text": "\u54E8\u5175 \u7B26\u935B\u6B4C\u5FB7\u7D30\u6756",
         "name": "\u54E8\u5175",
-        "type": "\u7B26\u7149\u6B4C\u5FB7\u7D30\u6756",
+        "type": "\u7B26\u935B\u6B4C\u5FB7\u7D30\u6756",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u54E8\u5175 \u7B26\u935B\u6B4C\u5FB7\u7D30\u6756",
+        "text": "\u54E8\u5175 \u7B26\u7149\u6B4C\u5FB7\u7D30\u6756",
         "name": "\u54E8\u5175",
-        "type": "\u7B26\u935B\u6B4C\u5FB7\u7D30\u6756",
+        "type": "\u7B26\u7149\u6B4C\u5FB7\u7D30\u6756",
         "cat": "weapon",
         "isUnique": true
       },
@@ -71720,7 +72285,7 @@
       }
     ],
     "namePattern": "^\u54E8\u5175$",
-    "typePattern": "(?\u003C!\\p{L})\u6B4C\u5FB7\u7D30\u6756|\u7B26\u7149\u6B4C\u5FB7\u7D30\u6756|\u7B26\u935B\u6B4C\u5FB7\u7D30\u6756(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u6B4C\u5FB7\u7D30\u6756|\u7B26\u935B\u6B4C\u5FB7\u7D30\u6756|\u7B26\u7149\u6B4C\u5FB7\u7D30\u6756(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -72227,8 +72792,8 @@
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2",
       "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Cruel",
-      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2a"
     ],
     "ninjaStash": [
       "rampart-raptor-runeforged-tense-crossbow",
@@ -72249,16 +72814,16 @@
         "isUnique": true
       },
       {
-        "text": "\u58C1\u58D8\u731B\u79BD \u7B26\u935B\u7DCA\u7E43\u5341\u5B57\u5F13",
+        "text": "\u58C1\u58D8\u731B\u79BD \u7B26\u7149\u7DCA\u7E43\u5341\u5B57\u5F13",
         "name": "\u58C1\u58D8\u731B\u79BD",
-        "type": "\u7B26\u935B\u7DCA\u7E43\u5341\u5B57\u5F13",
+        "type": "\u7B26\u7149\u7DCA\u7E43\u5341\u5B57\u5F13",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u58C1\u58D8\u731B\u79BD \u7B26\u7149\u7DCA\u7E43\u5341\u5B57\u5F13",
+        "text": "\u58C1\u58D8\u731B\u79BD \u7B26\u935B\u7DCA\u7E43\u5341\u5B57\u5F13",
         "name": "\u58C1\u58D8\u731B\u79BD",
-        "type": "\u7B26\u7149\u7DCA\u7E43\u5341\u5B57\u5F13",
+        "type": "\u7B26\u935B\u7DCA\u7E43\u5341\u5B57\u5F13",
         "cat": "weapon",
         "isUnique": true
       },
@@ -72280,7 +72845,7 @@
       }
     ],
     "namePattern": "^\u58C1\u58D8\u731B\u79BD$",
-    "typePattern": "(?\u003C!\\p{L})\u7DCA\u7E43\u5341\u5B57\u5F13|\u7B26\u935B\u7DCA\u7E43\u5341\u5B57\u5F13|\u7B26\u7149\u7DCA\u7E43\u5341\u5B57\u5F13(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u7DCA\u7E43\u5341\u5B57\u5F13|\u7B26\u7149\u7DCA\u7E43\u5341\u5B57\u5F13|\u7B26\u935B\u7DCA\u7E43\u5341\u5B57\u5F13(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -72688,7 +73253,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174,
@@ -73337,6 +73903,7 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+      "Metadata/Items/Armours/Boots/FourBootsDexInt2VerisiumUnique1",
       "Metadata/Items/Armours/Boots/FourBootsDexInt5VerisiumUnique1",
       "Metadata/Items/Armours/Boots/FourBootsDexInt5"
     ],
@@ -73359,6 +73926,13 @@
         "text": "\u7532\u87F2\u566C\u54AC \u7E2B\u7D09\u8F15\u978B",
         "name": "\u7532\u87F2\u566C\u54AC",
         "type": "\u7E2B\u7D09\u8F15\u978B",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "\u7532\u87F2\u566C\u54AC \u7B26\u7149\u7E2B\u7D09\u8F15\u978B",
+        "name": "\u7532\u87F2\u566C\u54AC",
+        "type": "\u7B26\u7149\u7E2B\u7D09\u8F15\u978B",
         "cat": "armour",
         "isUnique": true
       },
@@ -73387,7 +73961,7 @@
       }
     ],
     "namePattern": "^\u7532\u87F2\u566C\u54AC$",
-    "typePattern": "(?\u003C!\\p{L})\u7E2B\u7D09\u8F15\u978B|\u7B26\u7149\u7D72\u7D68\u8F15\u978B|\u7D72\u7D68\u8F15\u978B(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u7E2B\u7D09\u8F15\u978B|\u7B26\u7149\u7E2B\u7D09\u8F15\u978B|\u7B26\u7149\u7D72\u7D68\u8F15\u978B|\u7D72\u7D68\u8F15\u978B(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -73442,6 +74016,13 @@
     "name": "\u52D9\u5BE6\u4E3B\u7FA9",
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/Pragmatism.png",
     "tradeItems": [
+      {
+        "text": "\u52D9\u5BE6\u4E3B\u7FA9 \u8056\u8CE2\u91CD\u93A7",
+        "name": "\u52D9\u5BE6\u4E3B\u7FA9",
+        "type": "\u8056\u8CE2\u91CD\u93A7",
+        "cat": "armour",
+        "isUnique": true
+      },
       {
         "text": "\u52D9\u5BE6\u4E3B\u7FA9 \u7B26\u7149\u63A2\u7D22\u8005\u8B77\u7532",
         "name": "\u52D9\u5BE6\u4E3B\u7FA9",
@@ -74482,6 +75063,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -74835,6 +75417,7 @@
     "ninjaStash": [
       "hyrris-ire-adorned-coat",
       "hyrris-ire-armoured-vest",
+      "hyrris-ire-runemastered-adorned-coat",
       "hyrris-ire-runemastered-armoured-vest"
     ],
     "scout": [
@@ -78770,8 +79353,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman4",
-      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium4a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium4b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium4b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium4a"
     ],
     "ninjaStash": [
       "hyssegs-claw-familial-talisman",
@@ -78792,16 +79375,16 @@
         "isUnique": true
       },
       {
-        "text": "\u5E0C\u585E\u683C\u4E4B\u722A \u7B26\u935B\u5BB6\u65CF\u9B54\u7B26",
+        "text": "\u5E0C\u585E\u683C\u4E4B\u722A \u7B26\u7149\u5BB6\u65CF\u9B54\u7B26",
         "name": "\u5E0C\u585E\u683C\u4E4B\u722A",
-        "type": "\u7B26\u935B\u5BB6\u65CF\u9B54\u7B26",
+        "type": "\u7B26\u7149\u5BB6\u65CF\u9B54\u7B26",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u5E0C\u585E\u683C\u4E4B\u722A \u7B26\u7149\u5BB6\u65CF\u9B54\u7B26",
+        "text": "\u5E0C\u585E\u683C\u4E4B\u722A \u7B26\u935B\u5BB6\u65CF\u9B54\u7B26",
         "name": "\u5E0C\u585E\u683C\u4E4B\u722A",
-        "type": "\u7B26\u7149\u5BB6\u65CF\u9B54\u7B26",
+        "type": "\u7B26\u935B\u5BB6\u65CF\u9B54\u7B26",
         "cat": "weapon",
         "isUnique": true
       },
@@ -78823,7 +79406,7 @@
       }
     ],
     "namePattern": "^\u5E0C\u585E\u683C\u4E4B\u722A$",
-    "typePattern": "(?\u003C!\\p{L})\u5BB6\u65CF\u9B54\u7B26|\u7B26\u935B\u5BB6\u65CF\u9B54\u7B26|\u7B26\u7149\u5BB6\u65CF\u9B54\u7B26(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u5BB6\u65CF\u9B54\u7B26|\u7B26\u7149\u5BB6\u65CF\u9B54\u7B26|\u7B26\u935B\u5BB6\u65CF\u9B54\u7B26(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -79162,8 +79745,8 @@
       "FourUniqueBodyDexInt14"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyDexIntUnique1VerisiumUnique1",
-      "Metadata/Items/Armours/BodyArmours/FourBodyDexIntUnique1"
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexIntUnique1",
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexIntUnique1VerisiumUnique1"
     ],
     "ninjaStash": [
       "forgotten-warden-primal-markings",
@@ -79176,16 +79759,16 @@
     "image": "Art/2DItems/Armours/BodyArmours/Uniques/TheAncientOrder.png",
     "tradeItems": [
       {
-        "text": "\u907A\u5FD8\u770B\u5B88 \u7B26\u7149\u91CE\u6027\u6A19\u8A18",
+        "text": "\u907A\u5FD8\u770B\u5B88 \u91CE\u6027\u6A19\u8A18",
         "name": "\u907A\u5FD8\u770B\u5B88",
-        "type": "\u7B26\u7149\u91CE\u6027\u6A19\u8A18",
+        "type": "\u91CE\u6027\u6A19\u8A18",
         "cat": "armour",
         "isUnique": true
       },
       {
-        "text": "\u907A\u5FD8\u770B\u5B88 \u91CE\u6027\u6A19\u8A18",
+        "text": "\u907A\u5FD8\u770B\u5B88 \u7B26\u7149\u91CE\u6027\u6A19\u8A18",
         "name": "\u907A\u5FD8\u770B\u5B88",
-        "type": "\u91CE\u6027\u6A19\u8A18",
+        "type": "\u7B26\u7149\u91CE\u6027\u6A19\u8A18",
         "cat": "armour",
         "isUnique": true
       },
@@ -79199,7 +79782,7 @@
       }
     ],
     "namePattern": "^\u907A\u5FD8\u770B\u5B88$",
-    "typePattern": "(?\u003C!\\p{L})\u7B26\u7149\u91CE\u6027\u6A19\u8A18|\u91CE\u6027\u6A19\u8A18(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u91CE\u6027\u6A19\u8A18|\u7B26\u7149\u91CE\u6027\u6A19\u8A18(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -79453,12 +80036,12 @@
       "FourUniqueShieldStrDex12"
     ],
     "baseItemIds": [
+      "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1",
+      "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1Verisium",
       "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique1",
       "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique2",
       "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique3",
-      "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique4",
-      "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1",
-      "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1Verisium"
+      "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique4"
     ],
     "ninjaStash": [
       "eyes-of-the-runefather-runemastered-venerable-defender",
@@ -79471,16 +80054,16 @@
     "image": "Art/2DItems/Offhand/Shields/Uniques/Vindromyr.png",
     "tradeItems": [
       {
-        "text": "\u7B26\u6587\u4E4B\u7236\u7684\u8996\u754C \u7B26\u7149\u53E4\u8001\u8B77\u885B\u76FE",
+        "text": "\u7B26\u6587\u4E4B\u7236\u7684\u8996\u754C \u53E4\u8001\u8B77\u885B\u76FE",
         "name": "\u7B26\u6587\u4E4B\u7236\u7684\u8996\u754C",
-        "type": "\u7B26\u7149\u53E4\u8001\u8B77\u885B\u76FE",
+        "type": "\u53E4\u8001\u8B77\u885B\u76FE",
         "cat": "armour",
         "isUnique": true
       },
       {
-        "text": "\u7B26\u6587\u4E4B\u7236\u7684\u8996\u754C \u53E4\u8001\u8B77\u885B\u76FE",
+        "text": "\u7B26\u6587\u4E4B\u7236\u7684\u8996\u754C \u7B26\u7149\u53E4\u8001\u8B77\u885B\u76FE",
         "name": "\u7B26\u6587\u4E4B\u7236\u7684\u8996\u754C",
-        "type": "\u53E4\u8001\u8B77\u885B\u76FE",
+        "type": "\u7B26\u7149\u53E4\u8001\u8B77\u885B\u76FE",
         "cat": "armour",
         "isUnique": true
       },
@@ -79494,7 +80077,7 @@
       }
     ],
     "namePattern": "^\u7B26\u6587\u4E4B\u7236\u7684\u8996\u754C$",
-    "typePattern": "(?\u003C!\\p{L})\u7B26\u7149\u53E4\u8001\u8B77\u885B\u76FE|\u53E4\u8001\u8B77\u885B\u76FE(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u53E4\u8001\u8B77\u885B\u76FE|\u7B26\u7149\u53E4\u8001\u8B77\u885B\u76FE(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -79826,8 +80409,8 @@
       "FourUniqueOneHandMace9"
     ],
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium9",
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9"
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium9"
     ],
     "ninjaStash": [
       "brutus-lead-sprinkler-morning-star",
@@ -79840,16 +80423,16 @@
     "image": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/BrutusLeadSprinkler.png",
     "tradeItems": [
       {
-        "text": "\u5E03\u9B6F\u7279\u65AF\u7684\u5211\u5177 \u7B26\u935B\u6668\u661F",
+        "text": "\u5E03\u9B6F\u7279\u65AF\u7684\u5211\u5177 \u6668\u661F",
         "name": "\u5E03\u9B6F\u7279\u65AF\u7684\u5211\u5177",
-        "type": "\u7B26\u935B\u6668\u661F",
+        "type": "\u6668\u661F",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u5E03\u9B6F\u7279\u65AF\u7684\u5211\u5177 \u6668\u661F",
+        "text": "\u5E03\u9B6F\u7279\u65AF\u7684\u5211\u5177 \u7B26\u935B\u6668\u661F",
         "name": "\u5E03\u9B6F\u7279\u65AF\u7684\u5211\u5177",
-        "type": "\u6668\u661F",
+        "type": "\u7B26\u935B\u6668\u661F",
         "cat": "weapon",
         "isUnique": true
       },
@@ -79863,7 +80446,7 @@
       }
     ],
     "namePattern": "^\u5E03\u9B6F\u7279\u65AF\u7684\u5211\u5177$",
-    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6668\u661F|\u6668\u661F(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u6668\u661F|\u7B26\u935B\u6668\u661F(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -79897,11 +80480,11 @@
       "FourUniqueOneHandMace15"
     ],
     "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14",
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium1",
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium2",
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium3",
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium4",
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14"
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium4"
     ],
     "ninjaStash": [
       "serles-grit-kalguuran-forgehammer",
@@ -79914,16 +80497,16 @@
     "image": "Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/SerlesMasterwork.png",
     "tradeItems": [
       {
-        "text": "\u745F\u96F7\u7684\u6BC5\u529B \u7B26\u935B\u5361\u723E\u845B\u935B\u9020\u9318",
+        "text": "\u745F\u96F7\u7684\u6BC5\u529B \u5361\u723E\u845B\u935B\u9020\u9318",
         "name": "\u745F\u96F7\u7684\u6BC5\u529B",
-        "type": "\u7B26\u935B\u5361\u723E\u845B\u935B\u9020\u9318",
+        "type": "\u5361\u723E\u845B\u935B\u9020\u9318",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u745F\u96F7\u7684\u6BC5\u529B \u5361\u723E\u845B\u935B\u9020\u9318",
+        "text": "\u745F\u96F7\u7684\u6BC5\u529B \u7B26\u935B\u5361\u723E\u845B\u935B\u9020\u9318",
         "name": "\u745F\u96F7\u7684\u6BC5\u529B",
-        "type": "\u5361\u723E\u845B\u935B\u9020\u9318",
+        "type": "\u7B26\u935B\u5361\u723E\u845B\u935B\u9020\u9318",
         "cat": "weapon",
         "isUnique": true
       },
@@ -79937,18 +80520,18 @@
       }
     ],
     "namePattern": "^\u745F\u96F7\u7684\u6BC5\u529B$",
-    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5361\u723E\u845B\u935B\u9020\u9318|\u5361\u723E\u845B\u935B\u9020\u9318(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u5361\u723E\u845B\u935B\u9020\u9318|\u7B26\u935B\u5361\u723E\u845B\u935B\u9020\u9318(?!\\p{L})"
   },
   {
     "uniqueIds": [
       "FourUniqueTwoHandMace14_"
     ],
     "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1",
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique1",
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique2",
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique3",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique4",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique4"
     ],
     "ninjaStash": [
       "twisted-empyrean-aberrant-sledge",
@@ -79961,16 +80544,16 @@
     "image": "Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/SpiderVerisiumMaul.png",
     "tradeItems": [
       {
-        "text": "\u7578\u8B8A\u661F\u7A79 \u7B26\u7149\u602A\u7570\u653B\u57CE\u9318",
+        "text": "\u7578\u8B8A\u661F\u7A79 \u602A\u7570\u653B\u57CE\u9318",
         "name": "\u7578\u8B8A\u661F\u7A79",
-        "type": "\u7B26\u7149\u602A\u7570\u653B\u57CE\u9318",
+        "type": "\u602A\u7570\u653B\u57CE\u9318",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u7578\u8B8A\u661F\u7A79 \u602A\u7570\u653B\u57CE\u9318",
+        "text": "\u7578\u8B8A\u661F\u7A79 \u7B26\u7149\u602A\u7570\u653B\u57CE\u9318",
         "name": "\u7578\u8B8A\u661F\u7A79",
-        "type": "\u602A\u7570\u653B\u57CE\u9318",
+        "type": "\u7B26\u7149\u602A\u7570\u653B\u57CE\u9318",
         "cat": "weapon",
         "isUnique": true
       },
@@ -79984,7 +80567,7 @@
       }
     ],
     "namePattern": "^\u7578\u8B8A\u661F\u7A79$",
-    "typePattern": "(?\u003C!\\p{L})\u7B26\u7149\u602A\u7570\u653B\u57CE\u9318|\u602A\u7570\u653B\u57CE\u9318(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u602A\u7570\u653B\u57CE\u9318|\u7B26\u7149\u602A\u7570\u653B\u57CE\u9318(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -80282,8 +80865,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2",
-      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium2a"
     ],
     "ninjaStash": [
       "spiteful-floret-nettle-talisman",
@@ -80304,16 +80887,16 @@
         "isUnique": true
       },
       {
-        "text": "\u6C7A\u6068\u82B1\u7C07 \u7B26\u935B\u8541\u9EBB\u9B54\u7B26",
+        "text": "\u6C7A\u6068\u82B1\u7C07 \u7B26\u7149\u8541\u9EBB\u9B54\u7B26",
         "name": "\u6C7A\u6068\u82B1\u7C07",
-        "type": "\u7B26\u935B\u8541\u9EBB\u9B54\u7B26",
+        "type": "\u7B26\u7149\u8541\u9EBB\u9B54\u7B26",
         "cat": "weapon",
         "isUnique": true
       },
       {
-        "text": "\u6C7A\u6068\u82B1\u7C07 \u7B26\u7149\u8541\u9EBB\u9B54\u7B26",
+        "text": "\u6C7A\u6068\u82B1\u7C07 \u7B26\u935B\u8541\u9EBB\u9B54\u7B26",
         "name": "\u6C7A\u6068\u82B1\u7C07",
-        "type": "\u7B26\u7149\u8541\u9EBB\u9B54\u7B26",
+        "type": "\u7B26\u935B\u8541\u9EBB\u9B54\u7B26",
         "cat": "weapon",
         "isUnique": true
       },
@@ -80335,7 +80918,7 @@
       }
     ],
     "namePattern": "^\u6C7A\u6068\u82B1\u7C07$",
-    "typePattern": "(?\u003C!\\p{L})\u8541\u9EBB\u9B54\u7B26|\u7B26\u935B\u8541\u9EBB\u9B54\u7B26|\u7B26\u7149\u8541\u9EBB\u9B54\u7B26(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u8541\u9EBB\u9B54\u7B26|\u7B26\u7149\u8541\u9EBB\u9B54\u7B26|\u7B26\u935B\u8541\u9EBB\u9B54\u7B26(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -80457,6 +81040,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5BE6\u7528\u8170\u5E36(?!\\p{L})"
   },
   {
+    "name": "\u7DCB\u7D05\u540A\u589C",
+    "tradeItems": [
+      {
+        "type": "\u7DCB\u7D05\u540A\u589C",
+        "cat": "accessory"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7DCB\u7D05\u540A\u589C(?!\\p{L})"
+  },
+  {
     "name": "\u666E\u6D1B\u65AF\u5F7C\u7F85\u4E4B\u5E63",
     "tradeItems": [
       {
@@ -80465,6 +81058,28 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u666E\u6D1B\u65AF\u5F7C\u7F85\u4E4B\u5E63(?!\\p{L})"
+  },
+  {
+    "name": "\u8CA0\u8F09\u91CD\u8170",
+    "tradeItems": [
+      {
+        "type": "\u8CA0\u8F09\u91CD\u8170",
+        "cat": "accessory"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8CA0\u8F09\u91CD\u8170(?!\\p{L})"
+  },
+  {
+    "name": "\u8C9D\u723E\u8499\u5FB7\u7684\u5F48\u888B",
+    "tradeItems": [
+      {
+        "text": "\u8C9D\u723E\u8499\u5FB7\u7684\u5F48\u888B \u8CA0\u8F09\u91CD\u8170",
+        "name": "\u8C9D\u723E\u8499\u5FB7\u7684\u5F48\u888B",
+        "type": "\u8CA0\u8F09\u91CD\u8170",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\u8C9D\u723E\u8499\u5FB7\u7684\u5F48\u888B$"
   },
   {
     "baseItemIds": [
@@ -80516,6 +81131,64 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Amulets/FourAmulet8"
+    ],
+    "ninjaStash": [
+      "astramentis-stellar-amulet",
+      "fixation-of-yix-stellar-amulet",
+      "strugglescream-stellar-amulet",
+      "hinekoras-sight-stellar-amulet"
+    ],
+    "scout": [
+      2,
+      20,
+      47,
+      4860,
+      15979,
+      16247
+    ],
+    "name": "\u90AA\u63A0",
+    "tradeItems": [
+      {
+        "text": "\u90AA\u63A0 \u6046\u661F\u9805\u934A",
+        "name": "\u90AA\u63A0",
+        "type": "\u6046\u661F\u9805\u934A",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\u90AA\u63A0$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Amulets/FourAmulet8"
+    ],
+    "ninjaStash": [
+      "astramentis-stellar-amulet",
+      "fixation-of-yix-stellar-amulet",
+      "strugglescream-stellar-amulet",
+      "hinekoras-sight-stellar-amulet"
+    ],
+    "scout": [
+      2,
+      20,
+      47,
+      4860,
+      15979,
+      16247
+    ],
+    "name": "\u6089\u59AE\u853B\u62C9\u4E4B\u5FD7",
+    "tradeItems": [
+      {
+        "text": "\u6089\u59AE\u853B\u62C9\u4E4B\u5FD7 \u6046\u661F\u9805\u934A",
+        "name": "\u6089\u59AE\u853B\u62C9\u4E4B\u5FD7",
+        "type": "\u6046\u661F\u9805\u934A",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\u6089\u59AE\u853B\u62C9\u4E4B\u5FD7$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Belts/FourBelt5"
     ],
     "ninjaStash": [
@@ -80536,6 +81209,40 @@
       }
     ],
     "namePattern": "^\u7194\u706B\u4FE1\u689D$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Amulets/FourAmulet6"
+    ],
+    "ninjaStash": [
+      "rondel-of-fragility-lunar-amulet"
+    ],
+    "scout": [
+      39,
+      15980
+    ],
+    "name": "\u591C\u568E",
+    "tradeItems": [
+      {
+        "text": "\u591C\u568E \u6708\u795E\u9805\u934A",
+        "name": "\u591C\u568E",
+        "type": "\u6708\u795E\u9805\u934A",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\u591C\u568E$"
+  },
+  {
+    "name": "\u541B\u4E3B\u4E4B\u97C1",
+    "tradeItems": [
+      {
+        "text": "\u541B\u4E3B\u4E4B\u97C1 \u7DCB\u7D05\u540A\u589C",
+        "name": "\u541B\u4E3B\u4E4B\u97C1",
+        "type": "\u7DCB\u7D05\u540A\u589C",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\u541B\u4E3B\u4E4B\u97C1$"
   },
   {
     "baseItemIds": [
@@ -80560,6 +81267,55 @@
     "namePattern": "^\u7A81\u570D$"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/Belts/FourBelt5"
+    ],
+    "ninjaStash": [
+      "goregirdle-plate-belt"
+    ],
+    "scout": [
+      536,
+      15724,
+      15981
+    ],
+    "name": "\u7D22\u62C9\u840A\u7684\u8F1D\u8000",
+    "tradeItems": [
+      {
+        "text": "\u7D22\u62C9\u840A\u7684\u8F1D\u8000 \u677F\u7532\u8170\u5E36",
+        "name": "\u7D22\u62C9\u840A\u7684\u8F1D\u8000",
+        "type": "\u677F\u7532\u8170\u5E36",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\u7D22\u62C9\u840A\u7684\u8F1D\u8000$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Amulets/FourAmulet5"
+    ],
+    "ninjaStash": [
+      "ligurium-talisman-lapis-amulet",
+      "the-pandemonius-lapis-amulet",
+      "stone-of-lazhwar-lapis-amulet"
+    ],
+    "scout": [
+      31,
+      52,
+      485,
+      15982
+    ],
+    "name": "\u7A62\u60E1\u8056\u9910",
+    "tradeItems": [
+      {
+        "text": "\u7A62\u60E1\u8056\u9910 \u6D77\u7389\u8B77\u8EAB\u7B26",
+        "name": "\u7A62\u60E1\u8056\u9910",
+        "type": "\u6D77\u7389\u8B77\u8EAB\u7B26",
+        "cat": "accessory"
+      }
+    ],
+    "namePattern": "^\u7A62\u60E1\u8056\u9910$"
+  },
+  {
     "name": "\u675F\u5E36\u5916\u5957",
     "tradeItems": [
       {
@@ -80570,6 +81326,16 @@
     "typePattern": "(?\u003C!\\p{L})\u675F\u5E36\u5916\u5957(?!\\p{L})"
   },
   {
+    "name": "\u7B26\u935B\u675F\u5E36\u5916\u5957",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u675F\u5E36\u5916\u5957",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u675F\u5E36\u5916\u5957(?!\\p{L})"
+  },
+  {
     "name": "\u98FE\u88DD\u5927\u8863",
     "tradeItems": [
       {
@@ -80578,6 +81344,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u98FE\u88DD\u5927\u8863(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u935B\u98FE\u88DD\u5927\u8863",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u98FE\u88DD\u5927\u8863",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u98FE\u88DD\u5927\u8863(?!\\p{L})"
   },
   {
     "name": "\u7B26\u7149\u98FE\u88DD\u5927\u8863",
@@ -80600,6 +81376,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5236\u88C1\u8005\u5916\u8863(?!\\p{L})"
   },
   {
+    "name": "\u7B26\u935B\u5236\u88C1\u8005\u5916\u8863",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5236\u88C1\u8005\u5916\u8863",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5236\u88C1\u8005\u5916\u8863(?!\\p{L})"
+  },
+  {
     "name": "\u5B78\u58EB\u6CD5\u8863",
     "tradeItems": [
       {
@@ -80608,6 +81394,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u5B78\u58EB\u6CD5\u8863(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u935B\u5B78\u58EB\u6CD5\u8863",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5B78\u58EB\u6CD5\u8863",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5B78\u58EB\u6CD5\u8863(?!\\p{L})"
   },
   {
     "name": "\u7B26\u7149\u5B78\u58EB\u6CD5\u8863",
@@ -80630,6 +81426,36 @@
     "typePattern": "(?\u003C!\\p{L})\u7B26\u7149\u5967\u8853\u4E4B\u8863(?!\\p{L})"
   },
   {
+    "name": "\u8D85\u8F09\u8B77\u7532",
+    "tradeItems": [
+      {
+        "type": "\u8D85\u8F09\u8B77\u7532",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8D85\u8F09\u8B77\u7532(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u935B\u8D85\u8F09\u8B77\u7532",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u8D85\u8F09\u8B77\u7532",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u8D85\u8F09\u8B77\u7532(?!\\p{L})"
+  },
+  {
+    "name": "\u8056\u8CE2\u91CD\u93A7",
+    "tradeItems": [
+      {
+        "type": "\u8056\u8CE2\u91CD\u93A7",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8056\u8CE2\u91CD\u93A7(?!\\p{L})"
+  },
+  {
     "name": "\u925A\u91D8\u9577\u9774",
     "tradeItems": [
       {
@@ -80648,6 +81474,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u925A\u91D8\u9577\u9774(?!\\p{L})"
+  },
+  {
+    "name": "\u7FBD\u7FFC\u8F15\u978B",
+    "tradeItems": [
+      {
+        "type": "\u7FBD\u7FFC\u8F15\u978B",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7FBD\u7FFC\u8F15\u978B(?!\\p{L})"
   },
   {
     "name": "\u8F1D\u8000\u6CD5\u5668",
@@ -80680,6 +81516,16 @@
     "typePattern": "(?\u003C!\\p{L})\u6B98\u6BC0\u624B\u5957(?!\\p{L})"
   },
   {
+    "name": "\u7B26\u935B\u6B98\u6BC0\u624B\u5957",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u6B98\u6BC0\u624B\u5957",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u6B98\u6BC0\u624B\u5957(?!\\p{L})"
+  },
+  {
     "name": "\u7FBD\u6BDB\u4FBF\u5E3D",
     "tradeItems": [
       {
@@ -80688,6 +81534,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u7FBD\u6BDB\u4FBF\u5E3D(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u935B\u7FBD\u6BDB\u4FBF\u5E3D",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u7FBD\u6BDB\u4FBF\u5E3D",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u7FBD\u6BDB\u4FBF\u5E3D(?!\\p{L})"
   },
   {
     "name": "\u7B26\u7149\u7FBD\u6BDB\u4FBF\u5E3D",
@@ -80708,6 +81564,42 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u7B26\u7149\u7D81\u5E36\u515C\u5E3D(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Helmets/FourHelmetStr10"
+    ],
+    "scout": [
+      16020
+    ],
+    "name": "\u6DF1\u6DF5\u4E4B\u559A",
+    "tradeItems": [
+      {
+        "text": "\u6DF1\u6DF5\u4E4B\u559A \u5DE8\u9748\u5DE8\u76D4",
+        "name": "\u6DF1\u6DF5\u4E4B\u559A",
+        "type": "\u5DE8\u9748\u5DE8\u76D4",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u6DF1\u6DF5\u4E4B\u559A$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Shields/FourShieldStrInt11"
+    ],
+    "scout": [
+      16097
+    ],
+    "name": "\u5E7B\u8292\u8056\u76FE",
+    "tradeItems": [
+      {
+        "text": "\u5E7B\u8292\u8056\u76FE \u795E\u5316\u7D0B\u7AE0\u76FE",
+        "name": "\u5E7B\u8292\u8056\u76FE",
+        "type": "\u795E\u5316\u7D0B\u7AE0\u76FE",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u5E7B\u8292\u8056\u76FE$"
   },
   {
     "baseItemIds": [
@@ -80820,16 +81712,34 @@
       497,
       16021
     ],
-    "name": "Caged Mammoth",
+    "name": "\u56DA\u7C60\u731B\u7378",
     "tradeItems": [
       {
-        "text": "Caged Mammoth \u6CF0\u5766\u9577\u624B\u5957",
-        "name": "Caged Mammoth",
+        "text": "\u56DA\u7C60\u731B\u7378 \u6CF0\u5766\u9577\u624B\u5957",
+        "name": "\u56DA\u7C60\u731B\u7378",
         "type": "\u6CF0\u5766\u9577\u624B\u5957",
         "cat": "armour"
       }
     ],
-    "namePattern": "^Caged\\ Mammoth$"
+    "namePattern": "^\u56DA\u7C60\u731B\u7378$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10"
+    ],
+    "scout": [
+      15912
+    ],
+    "name": "\u5FB7\u745E\u7D22\u7684\u885B\u8863",
+    "tradeItems": [
+      {
+        "text": "\u5FB7\u745E\u7D22\u7684\u885B\u8863 \u885B\u58EB\u8B77\u7532",
+        "name": "\u5FB7\u745E\u7D22\u7684\u885B\u8863",
+        "type": "\u885B\u58EB\u8B77\u7532",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u5FB7\u745E\u7D22\u7684\u885B\u8863$"
   },
   {
     "baseItemIds": [
@@ -80890,6 +81800,42 @@
       }
     ],
     "namePattern": "^\u65E5\u843D\u7834\u6EC5$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Helmets/FourHelmetDexInt7"
+    ],
+    "scout": [
+      16023
+    ],
+    "name": "\u8CBB\u5FB7\u91CC\u6B50",
+    "tradeItems": [
+      {
+        "text": "\u8CBB\u5FB7\u91CC\u6B50 \u9670\u5F71\u4E4B\u9762",
+        "name": "\u8CBB\u5FB7\u91CC\u6B50",
+        "type": "\u9670\u5F71\u4E4B\u9762",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u8CBB\u5FB7\u91CC\u6B50$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Boots/FourBootsStr7"
+    ],
+    "scout": [
+      16098
+    ],
+    "name": "\u5CA1\u59C6\u7684\u7A69\u91CD\u4E4B\u9774",
+    "tradeItems": [
+      {
+        "text": "\u5CA1\u59C6\u7684\u7A69\u91CD\u4E4B\u9774 \u8C50\u7891\u811B\u7532",
+        "name": "\u5CA1\u59C6\u7684\u7A69\u91CD\u4E4B\u9774",
+        "type": "\u8C50\u7891\u811B\u7532",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u5CA1\u59C6\u7684\u7A69\u91CD\u4E4B\u9774$"
   },
   {
     "baseItemIds": [
@@ -80965,6 +81911,59 @@
     "namePattern": "^\u591C\u884C\u8005$"
   },
   {
+    "name": "\u76DF\u8A93\u4E4B\u8DE1",
+    "tradeItems": [
+      {
+        "text": "\u76DF\u8A93\u4E4B\u8DE1 \u7FBD\u7FFC\u8F15\u978B",
+        "name": "\u76DF\u8A93\u4E4B\u8DE1",
+        "type": "\u7FBD\u7FFC\u8F15\u978B",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u76DF\u8A93\u4E4B\u8DE1$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8",
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1Cruel"
+    ],
+    "scout": [
+      16024
+    ],
+    "name": "\u54C0\u50B7\u5E7D\u5F71",
+    "tradeItems": [
+      {
+        "text": "\u54C0\u50B7\u5E7D\u5F71 \u82E6\u884C\u8005\u88DD\u675F",
+        "name": "\u54C0\u50B7\u5E7D\u5F71",
+        "type": "\u82E6\u884C\u8005\u88DD\u675F",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u54C0\u50B7\u5E7D\u5F71$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Quivers/FourQuiver9"
+    ],
+    "ninjaStash": [
+      "drillneck-penetrating-quiver"
+    ],
+    "scout": [
+      5337,
+      16025
+    ],
+    "name": "\u810A\u96F9",
+    "tradeItems": [
+      {
+        "text": "\u810A\u96F9 \u7A7F\u900F\u7BAD\u888B",
+        "name": "\u810A\u96F9",
+        "type": "\u7A7F\u900F\u7BAD\u888B",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u810A\u96F9$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Shields/FourShieldDex9"
     ],
@@ -80981,6 +81980,18 @@
       }
     ],
     "namePattern": "^\u5805\u6BC5\u980C\u6B4C$"
+  },
+  {
+    "name": "\u773E\u661F\u63F4\u8B77",
+    "tradeItems": [
+      {
+        "text": "\u773E\u661F\u63F4\u8B77 \u6B98\u6BC0\u624B\u5957",
+        "name": "\u773E\u661F\u63F4\u8B77",
+        "type": "\u6B98\u6BC0\u624B\u5957",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u773E\u661F\u63F4\u8B77$"
   },
   {
     "baseItemIds": [
@@ -81039,6 +82050,64 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Armours/Helmets/FourHelmetStrInt7"
+    ],
+    "scout": [
+      16100
+    ],
+    "name": "\u53D7\u7948\u8056\u541B",
+    "tradeItems": [
+      {
+        "text": "\u53D7\u7948\u8056\u541B \u5962\u83EF\u4E4B\u51A0",
+        "name": "\u53D7\u7948\u8056\u541B",
+        "type": "\u5962\u83EF\u4E4B\u51A0",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u53D7\u7948\u8056\u541B$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/Helmets/FourHelmetStrDex6"
+    ],
+    "ninjaStash": [
+      "assailum-closed-helm"
+    ],
+    "scout": [
+      67,
+      16026
+    ],
+    "name": "\u5149\u69AE\u6B7B\u8005",
+    "tradeItems": [
+      {
+        "text": "\u5149\u69AE\u6B7B\u8005 \u7DCA\u9589\u4E4B\u76D4",
+        "name": "\u5149\u69AE\u6B7B\u8005",
+        "type": "\u7DCA\u9589\u4E4B\u76D4",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u5149\u69AE\u6B7B\u8005$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyStr10"
+    ],
+    "scout": [
+      16027
+    ],
+    "name": "\u5229\u7DAD\u5766",
+    "tradeItems": [
+      {
+        "text": "\u5229\u7DAD\u5766 \u914B\u9577\u80F8\u7532",
+        "name": "\u5229\u7DAD\u5766",
+        "type": "\u914B\u9577\u80F8\u7532",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u5229\u7DAD\u5766$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Gloves/FourGlovesStrIntUnique1"
     ],
     "scout": [
@@ -81054,6 +82123,47 @@
       }
     ],
     "namePattern": "^\u4E3B\u5BB0\u4E4B\u89F8$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Quivers/FourQuiver10"
+    ],
+    "scout": [
+      16101
+    ],
+    "name": "\u5947\u8853\u51DD\u77E2",
+    "tradeItems": [
+      {
+        "text": "\u5947\u8853\u51DD\u77E2 \u901F\u5C04\u7BAD\u888B",
+        "name": "\u5947\u8853\u51DD\u77E2",
+        "type": "\u901F\u5C04\u7BAD\u888B",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u5947\u8853\u51DD\u77E2$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex1"
+    ],
+    "ninjaStash": [
+      "bristleboar-leather-vest",
+      "bristleboar-runemastered-leather-vest"
+    ],
+    "scout": [
+      86,
+      16145
+    ],
+    "name": "\u6F02\u6CCA\u65C5\u8005",
+    "tradeItems": [
+      {
+        "text": "\u6F02\u6CCA\u65C5\u8005 \u76AE\u9769\u80CC\u5FC3",
+        "name": "\u6F02\u6CCA\u65C5\u8005",
+        "type": "\u76AE\u9769\u80CC\u5FC3",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u6F02\u6CCA\u65C5\u8005$"
   },
   {
     "baseItemIds": [
@@ -81074,12 +82184,25 @@
     "namePattern": "^\u706B\u67F3\u4E4B\u6B65$"
   },
   {
+    "name": "\u6FA4\u4F5B\u4F0A\u62AB\u80A9",
+    "tradeItems": [
+      {
+        "text": "\u6FA4\u4F5B\u4F0A\u62AB\u80A9 \u5236\u88C1\u8005\u5916\u8863",
+        "name": "\u6FA4\u4F5B\u4F0A\u62AB\u80A9",
+        "type": "\u5236\u88C1\u8005\u5916\u8863",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u6FA4\u4F5B\u4F0A\u62AB\u80A9$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt6VerisiumUnique1"
     ],
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -81103,6 +82226,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -81121,6 +82245,30 @@
     "namePattern": "^\u6FA4\u4F5B\u4F0A\u62AB\u80A9$"
   },
   {
+    "tradeStaticId": "incurable-hide",
+    "name": "\u7121\u6551\u76AE\u9769",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRTY2FybGV0SGlkZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f1448df906/RefinedScarletHide.png",
+    "tradeItems": [
+      {
+        "type": "\u7121\u6551\u76AE\u9769",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7121\u6551\u76AE\u9769(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "undying-hide",
+    "name": "\u4E0D\u6B7B\u76AE\u9769",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RTY2FybGV0SGlkZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e9881fff5b/PerfectScarletHide.png",
+    "tradeItems": [
+      {
+        "type": "\u4E0D\u6B7B\u76AE\u9769",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u4E0D\u6B7B\u76AE\u9769(?!\\p{L})"
+  },
+  {
     "tradeStaticId": "scarlet-hide",
     "name": "\u9BAE\u7D05\u76AE\u9769",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NjYXJsZXRIaWRlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f101a11bb8/ScarletHide.png",
@@ -81135,7 +82283,7 @@
   {
     "tradeStaticId": "crimson-leather",
     "name": "\u8165\u7D05\u76AE\u9769",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
         "type": "\u8165\u7D05\u76AE\u9769",
@@ -81143,6 +82291,54 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u8165\u7D05\u76AE\u9769(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "bloodvial-of-eldra",
+    "name": "\u827E\u723E\u5FB7\u62C9\u7684\u8840\u74F6",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0V6b215dGVCb3NzQmxvb2RWaWFsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3e60aa1a98/EzomyteBossBloodVial.png",
+    "tradeItems": [
+      {
+        "type": "\u827E\u723E\u5FB7\u62C9\u7684\u8840\u74F6",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u827E\u723E\u5FB7\u62C9\u7684\u8840\u74F6(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "raw-bloodstone",
+    "name": "\u7C97\u52A3\u8840\u77F3",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Jhd0Jsb29kc3RvbmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/95008eae0a/RawBloodstone.png",
+    "tradeItems": [
+      {
+        "type": "\u7C97\u52A3\u8840\u77F3",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7C97\u52A3\u8840\u77F3(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "auric-gold",
+    "name": "\u71E6\u71FF\u91D1\u9320",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRWZXJtaWxpb25Hb2xkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09fd662c70/RefinedVermilionGold.png",
+    "tradeItems": [
+      {
+        "type": "\u71E6\u71FF\u91D1\u9320",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u71E6\u71FF\u91D1\u9320(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "eternal-gold",
+    "name": "\u6C38\u6046\u91D1\u9320",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RWZXJtaWxpb25Hb2xkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7d6fd59d76/PerfectVermilionGold.png",
+    "tradeItems": [
+      {
+        "type": "\u6C38\u6046\u91D1\u9320",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6C38\u6046\u91D1\u9320(?!\\p{L})"
   },
   {
     "tradeStaticId": "vermilion-gold",
@@ -81159,7 +82355,7 @@
   {
     "tradeStaticId": "crimson-silver",
     "name": "\u8165\u7D05\u9280\u9320",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
         "type": "\u8165\u7D05\u9280\u9320",
@@ -81167,6 +82363,66 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u8165\u7D05\u9280\u9320(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "bloodvial-of-komaki",
+    "name": "\u79D1\u99AC\u51F1\u7684\u8840\u74F6",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0thcnVpQm9zc0Jsb29kVmlhbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c806420aa9/KaruiBossBloodVial.png",
+    "tradeItems": [
+      {
+        "type": "\u79D1\u99AC\u51F1\u7684\u8840\u74F6",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u79D1\u99AC\u51F1\u7684\u8840\u74F6(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "bloodvial-of-rithva",
+    "name": "\u745E\u745F\u74E6\u7684\u8840\u74F6",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L01hcmFrZXRoQm9zc0Jsb29kVmlhbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/876a79416d/MarakethBossBloodVial.png",
+    "tradeItems": [
+      {
+        "type": "\u745E\u745F\u74E6\u7684\u8840\u74F6",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u745E\u745F\u74E6\u7684\u8840\u74F6(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "bloodvial-of-sevira",
+    "name": "\u745F\u8587\u62C9\u7684\u8840\u74F6",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1ZhbXBpcmVCb3NzQmxvb2RWaWFsMSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3402112887/VampireBossBloodVial1.png",
+    "tradeItems": [
+      {
+        "type": "\u745F\u8587\u62C9\u7684\u8840\u74F6",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u745F\u8587\u62C9\u7684\u8840\u74F6(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "sanguine-iron",
+    "name": "\u7DCB\u7D05\u9435\u9320",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRDcmltc29uSXJvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a64655b8d9/RefinedCrimsonIron.png",
+    "tradeItems": [
+      {
+        "type": "\u7DCB\u7D05\u9435\u9320",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7DCB\u7D05\u9435\u9320(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "sovereign-iron",
+    "name": "\u541B\u738B\u9435\u9320",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RDcmltc29uSXJvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a552191766/PerfectCrimsonIron.png",
+    "tradeItems": [
+      {
+        "type": "\u541B\u738B\u9435\u9320",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u541B\u738B\u9435\u9320(?!\\p{L})"
   },
   {
     "tradeStaticId": "crimson-iron",
@@ -81183,7 +82439,7 @@
   {
     "tradeStaticId": "crimson-copper",
     "name": "\u8165\u7D05\u9285\u9320",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
         "type": "\u8165\u7D05\u9285\u9320",
@@ -81203,6 +82459,124 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u5D07\u656C\u89E3\u653E\u7B26\u6587(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "ancient-rune-of-extraction",
+    "name": "\u9060\u53E4\u69A8\u53D6\u7B26\u6587",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUxIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c42839c4a9/EndgameRune1.png",
+    "tradeItems": [
+      {
+        "type": "\u9060\u53E4\u69A8\u53D6\u7B26\u6587",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9060\u53E4\u69A8\u53D6\u7B26\u6587(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "ancient-rune-of-blades",
+    "name": "\u9060\u53E4\u5200\u5203\u7B26\u6587",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2ffedf320b/EndgameRune2.png",
+    "tradeItems": [
+      {
+        "type": "\u9060\u53E4\u5200\u5203\u7B26\u6587",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9060\u53E4\u5200\u5203\u7B26\u6587(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "ancient-rune-of-mechanism",
+    "name": "\u9060\u53E4\u6A5F\u95DC\u7B26\u6587",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2f9ef606d4/EndgameRune3.png",
+    "tradeItems": [
+      {
+        "type": "\u9060\u53E4\u6A5F\u95DC\u7B26\u6587",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9060\u53E4\u6A5F\u95DC\u7B26\u6587(?!\\p{L})"
+  },
+  {
+    "name": "\u50B3\u627F\uFF0E\u5E7B\u8292\u8056\u76FE",
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u5E7B\u8292\u8056\u76FE",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u5E7B\u8292\u8056\u76FE(?!\\p{L})"
+  },
+  {
+    "name": "\u50B3\u627F\uFF0E\u7834\u9580\u8005",
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u7834\u9580\u8005",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u7834\u9580\u8005(?!\\p{L})"
+  },
+  {
+    "name": "\u50B3\u627F\uFF0E\u8D64\u7D05\u77ED\u5203",
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u8D64\u7D05\u77ED\u5203",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u8D64\u7D05\u77ED\u5203(?!\\p{L})"
+  },
+  {
+    "name": "\u50B3\u627F\uFF0E\u745F\u7D72\u53EF\u7684\u6E6F\u5319",
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u745F\u7D72\u53EF\u7684\u6E6F\u5319",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u745F\u7D72\u53EF\u7684\u6E6F\u5319(?!\\p{L})"
+  },
+  {
+    "name": "\u50B3\u627F\uFF0E\u6B9E\u843D\u4E4B\u5F62",
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u6B9E\u843D\u4E4B\u5F62",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u6B9E\u843D\u4E4B\u5F62(?!\\p{L})"
+  },
+  {
+    "name": "\u50B3\u627F\uFF0E\u5BD2\u51AC\u5699\u8755",
+    "tradeItems": [
+      {
+        "type": "\u50B3\u627F\uFF0E\u5BD2\u51AC\u5699\u8755",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u50B3\u627F\uFF0E\u5BD2\u51AC\u5699\u8755(?!\\p{L})"
+  },
+  {
+    "name": "\u8CA7\u8840\u85E5\u5291",
+    "tradeItems": [
+      {
+        "type": "\u8CA7\u8840\u85E5\u5291",
+        "cat": "flask"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8CA7\u8840\u85E5\u5291(?!\\p{L})"
+  },
+  {
+    "name": "\u9BAE\u8840\u6416\u7C43",
+    "tradeItems": [
+      {
+        "text": "\u9BAE\u8840\u6416\u7C43 \u8CA7\u8840\u85E5\u5291",
+        "name": "\u9BAE\u8840\u6416\u7C43",
+        "type": "\u8CA7\u8840\u85E5\u5291",
+        "cat": "flask"
+      }
+    ],
+    "namePattern": "^\u9BAE\u8840\u6416\u7C43$"
   },
   {
     "name": "\u7955\u6CD5\u62DB\u67B6",
@@ -81255,6 +82629,26 @@
     "typePattern": "(?\u003C!\\p{L})\u708E\u706B\u7194\u7210(?!\\p{L})"
   },
   {
+    "name": "\u788E\u5C51\u56DE\u6536",
+    "tradeItems": [
+      {
+        "type": "\u788E\u5C51\u56DE\u6536",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u788E\u5C51\u56DE\u6536(?!\\p{L})"
+  },
+  {
+    "name": "\u6F5B\u5F71\u7A81\u8972",
+    "tradeItems": [
+      {
+        "type": "\u6F5B\u5F71\u7A81\u8972",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6F5B\u5F71\u7A81\u8972(?!\\p{L})"
+  },
+  {
     "name": "\u96FB\u80FD\u5F48\u85E5",
     "tradeItems": [
       {
@@ -81263,6 +82657,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u96FB\u80FD\u5F48\u85E5(?!\\p{L})"
+  },
+  {
+    "name": "\u96F7\u5203\u805A\u5C0E",
+    "tradeItems": [
+      {
+        "type": "\u96F7\u5203\u805A\u5C0E",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u96F7\u5203\u805A\u5C0E(?!\\p{L})"
   },
   {
     "name": "\u591C\u5203",
@@ -81305,6 +82709,36 @@
     "typePattern": "(?\u003C!\\p{L})\u5145\u80FD\u65AC(?!\\p{L})"
   },
   {
+    "name": "Cloak of Darkness",
+    "tradeItems": [
+      {
+        "type": "Cloak of Darkness",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Cloak\\ of\\ Darkness(?!\\p{L})"
+  },
+  {
+    "name": "\u96C6\u675F\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u96C6\u675F\u9677\u9631",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u96C6\u675F\u9677\u9631(?!\\p{L})"
+  },
+  {
+    "name": "\u9707\u76EA\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u9707\u76EA\u9677\u9631",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9707\u76EA\u9677\u9631(?!\\p{L})"
+  },
+  {
     "name": "\u50B3\u5C0E\u7B26\u6587",
     "tradeItems": [
       {
@@ -81313,6 +82747,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u50B3\u5C0E\u7B26\u6587(?!\\p{L})"
+  },
+  {
+    "name": "\u61C9\u6025\u8A08\u756B",
+    "tradeItems": [
+      {
+        "type": "\u61C9\u6025\u8A08\u756B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u61C9\u6025\u8A08\u756B(?!\\p{L})"
   },
   {
     "name": "\u5F15\u7206",
@@ -81325,6 +82769,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5F15\u7206(?!\\p{L})"
   },
   {
+    "name": "\u8907\u5F71\u77AC\u8EAB",
+    "tradeItems": [
+      {
+        "type": "\u8907\u5F71\u77AC\u8EAB",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8907\u5F71\u77AC\u8EAB(?!\\p{L})"
+  },
+  {
     "name": "\u88C2\u5730\u65AC",
     "tradeItems": [
       {
@@ -81333,6 +82787,36 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u88C2\u5730\u65AC(?!\\p{L})"
+  },
+  {
+    "name": "\u8FF4\u97FF\u6253\u64CA",
+    "tradeItems": [
+      {
+        "type": "\u8FF4\u97FF\u6253\u64CA",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8FF4\u97FF\u6253\u64CA(?!\\p{L})"
+  },
+  {
+    "name": "\u65E5\u8755",
+    "tradeItems": [
+      {
+        "type": "\u65E5\u8755",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u65E5\u8755(?!\\p{L})"
+  },
+  {
+    "name": "\u89F8\u96FB\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u89F8\u96FB\u9677\u9631",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u89F8\u96FB\u9677\u9631(?!\\p{L})"
   },
   {
     "name": "\u7121\u754F\u7A81\u523A",
@@ -81345,6 +82829,16 @@
     "typePattern": "(?\u003C!\\p{L})\u7121\u754F\u7A81\u523A(?!\\p{L})"
   },
   {
+    "name": "\u5254\u9AA8",
+    "tradeItems": [
+      {
+        "type": "\u5254\u9AA8",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5254\u9AA8(?!\\p{L})"
+  },
+  {
     "name": "\u6025\u51CD\u9677\u9631",
     "tradeItems": [
       {
@@ -81353,6 +82847,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6025\u51CD\u9677\u9631(?!\\p{L})"
+  },
+  {
+    "name": "\u89D2\u9B25\u58EB\u4E4B\u5A01",
+    "tradeItems": [
+      {
+        "type": "\u89D2\u9B25\u58EB\u4E4B\u5A01",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u89D2\u9B25\u58EB\u4E4B\u5A01(?!\\p{L})"
+  },
+  {
+    "name": "\u5E7D\u51A5\u8840\u5951",
+    "tradeItems": [
+      {
+        "type": "\u5E7D\u51A5\u8840\u5951",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5E7D\u51A5\u8840\u5951(?!\\p{L})"
   },
   {
     "name": "\u5F12\u8840\u9023\u65AC",
@@ -81385,6 +82899,16 @@
     "typePattern": "(?\u003C!\\p{L})\u88C2\u788E\u523A\u5203(?!\\p{L})"
   },
   {
+    "name": "\u5922\u9B58",
+    "tradeItems": [
+      {
+        "type": "\u5922\u9B58",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5922\u9B58(?!\\p{L})"
+  },
+  {
     "name": "\u7A7A\u7121\u9677\u9631",
     "tradeItems": [
       {
@@ -81405,6 +82929,26 @@
     "typePattern": "(?\u003C!\\p{L})\u67D3\u75AB\u9F4A\u5C04(?!\\p{L})"
   },
   {
+    "name": "\u5287\u6BD2\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u5287\u6BD2\u9677\u9631",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5287\u6BD2\u9677\u9631(?!\\p{L})"
+  },
+  {
+    "name": "\u98A8\u5207\u7A81\u523A",
+    "tradeItems": [
+      {
+        "type": "\u98A8\u5207\u7A81\u523A",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u98A8\u5207\u7A81\u523A(?!\\p{L})"
+  },
+  {
     "name": "\u6392\u65A5",
     "tradeItems": [
       {
@@ -81413,6 +82957,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6392\u65A5(?!\\p{L})"
+  },
+  {
+    "name": "\u6C99\u66B4\u885D\u64CA",
+    "tradeItems": [
+      {
+        "type": "\u6C99\u66B4\u885D\u64CA",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6C99\u66B4\u885D\u64CA(?!\\p{L})"
   },
   {
     "name": "\u6C99\u5875\u65AC",
@@ -81443,6 +82997,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u72C2\u8E81\u91D1\u5C6C(?!\\p{L})"
+  },
+  {
+    "name": "\u6F5B\u5F71\u64A4\u96E2",
+    "tradeItems": [
+      {
+        "type": "\u6F5B\u5F71\u64A4\u96E2",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6F5B\u5F71\u64A4\u96E2(?!\\p{L})"
+  },
+  {
+    "name": "\u96F7\u9706\u9707\u61FE",
+    "tradeItems": [
+      {
+        "type": "\u96F7\u9706\u9707\u61FE",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u96F7\u9706\u9707\u61FE(?!\\p{L})"
   },
   {
     "name": "\u6697\u5F71\u6597\u7BF7",
@@ -81525,6 +83099,16 @@
     "typePattern": "(?\u003C!\\p{L})\u9AB7\u9ACF\u98A8\u66B4\u6CD5\u5E2B(?!\\p{L})"
   },
   {
+    "name": "\u7121\u60C5\u523A\u7A7F",
+    "tradeItems": [
+      {
+        "type": "\u7121\u60C5\u523A\u7A7F",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7121\u60C5\u523A\u7A7F(?!\\p{L})"
+  },
+  {
     "name": "\u98A8\u5207\u5C45\u5408",
     "tradeItems": [
       {
@@ -81535,6 +83119,36 @@
     "typePattern": "(?\u003C!\\p{L})\u98A8\u5207\u5C45\u5408(?!\\p{L})"
   },
   {
+    "name": "\u9748\u9B42\u62BD\u53D6",
+    "tradeItems": [
+      {
+        "type": "\u9748\u9B42\u62BD\u53D6",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9748\u9B42\u62BD\u53D6(?!\\p{L})"
+  },
+  {
+    "name": "\u6BD2\u86C7\u566C\u54AC",
+    "tradeItems": [
+      {
+        "type": "\u6BD2\u86C7\u566C\u54AC",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6BD2\u86C7\u566C\u54AC(?!\\p{L})"
+  },
+  {
+    "name": "\u7DE8\u7E54\u8005\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u7DE8\u7E54\u8005\u9677\u9631",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7DE8\u7E54\u8005\u9677\u9631(?!\\p{L})"
+  },
+  {
     "name": "\u8A5B\u4EA1\u4F4E\u8A9E",
     "tradeItems": [
       {
@@ -81543,6 +83157,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u8A5B\u4EA1\u4F4E\u8A9E(?!\\p{L})"
+  },
+  {
+    "name": "\u6EC5\u4E16\u5929\u5207",
+    "tradeItems": [
+      {
+        "type": "\u6EC5\u4E16\u5929\u5207",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6EC5\u4E16\u5929\u5207(?!\\p{L})"
   },
   {
     "name": "\u6295\u5C04\u7269\u52A0\u901F",
@@ -81585,6 +83209,16 @@
     "typePattern": "(?\u003C!\\p{L})\u8C50\u6C9B\u75D5\u8DE1\\ I(?!\\p{L})"
   },
   {
+    "name": "\u8C50\u6C9B\u75D5\u8DE1 II",
+    "tradeItems": [
+      {
+        "type": "\u8C50\u6C9B\u75D5\u8DE1 II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8C50\u6C9B\u75D5\u8DE1\\ II(?!\\p{L})"
+  },
+  {
     "name": "\u5F31\u9EDE\u611F\u77E5",
     "tradeItems": [
       {
@@ -81595,6 +83229,26 @@
     "typePattern": "(?\u003C!\\p{L})\u5F31\u9EDE\u611F\u77E5(?!\\p{L})"
   },
   {
+    "name": "\u653E\u5927\u589E\u5E45",
+    "tradeItems": [
+      {
+        "type": "\u653E\u5927\u589E\u5E45",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u653E\u5927\u589E\u5E45(?!\\p{L})"
+  },
+  {
+    "name": "\u5148\u7956\u512A\u52E2",
+    "tradeItems": [
+      {
+        "type": "\u5148\u7956\u512A\u52E2",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5148\u7956\u512A\u52E2(?!\\p{L})"
+  },
+  {
     "name": "\u8B8A\u5F62\u75BE\u901F\u65BD\u6CD5",
     "tradeItems": [
       {
@@ -81603,6 +83257,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u8B8A\u5F62\u75BE\u901F\u65BD\u6CD5(?!\\p{L})"
+  },
+  {
+    "name": "\u9B54\u80FD\u6C23\u5834",
+    "tradeItems": [
+      {
+        "type": "\u9B54\u80FD\u6C23\u5834",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9B54\u80FD\u6C23\u5834(?!\\p{L})"
+  },
+  {
+    "name": "\u8FF7\u60D1\u5E7D\u5F71",
+    "tradeItems": [
+      {
+        "type": "\u8FF7\u60D1\u5E7D\u5F71",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8FF7\u60D1\u5E7D\u5F71(?!\\p{L})"
   },
   {
     "name": "\u523A\u9AA8\u51B0\u971C I",
@@ -81655,6 +83329,16 @@
     "typePattern": "(?\u003C!\\p{L})\u81F4\u76F2\u5F37\u5EA6(?!\\p{L})"
   },
   {
+    "name": "\u6E34\u8840",
+    "tradeItems": [
+      {
+        "type": "\u6E34\u8840",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6E34\u8840(?!\\p{L})"
+  },
+  {
     "name": "\u61F8\u8CDE",
     "tradeItems": [
       {
@@ -81665,6 +83349,16 @@
     "typePattern": "(?\u003C!\\p{L})\u61F8\u8CDE(?!\\p{L})"
   },
   {
+    "name": "\u788E\u91D8\u7834\u8EAB",
+    "tradeItems": [
+      {
+        "type": "\u788E\u91D8\u7834\u8EAB",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u788E\u91D8\u7834\u8EAB(?!\\p{L})"
+  },
+  {
     "name": "\u7D14\u7CB9\u6B98\u66B4",
     "tradeItems": [
       {
@@ -81673,6 +83367,36 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u7D14\u7CB9\u6B98\u66B4(?!\\p{L})"
+  },
+  {
+    "name": "\u9023\u9396\u53CD\u61C9",
+    "tradeItems": [
+      {
+        "type": "\u9023\u9396\u53CD\u61C9",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9023\u9396\u53CD\u61C9(?!\\p{L})"
+  },
+  {
+    "name": "\u65AC\u5207\u59FF\u614B",
+    "tradeItems": [
+      {
+        "type": "\u65AC\u5207\u59FF\u614B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u65AC\u5207\u59FF\u614B(?!\\p{L})"
+  },
+  {
+    "name": "\u6BD2\u86C7\u4E4B\u9727",
+    "tradeItems": [
+      {
+        "type": "\u6BD2\u86C7\u4E4B\u9727",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6BD2\u86C7\u4E4B\u9727(?!\\p{L})"
   },
   {
     "name": "\u5143\u7D20\u7A7F\u900F",
@@ -81725,6 +83449,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5148\u7956\u6F38\u5F37(?!\\p{L})"
   },
   {
+    "name": "\u5492\u8A00",
+    "tradeItems": [
+      {
+        "type": "\u5492\u8A00",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5492\u8A00(?!\\p{L})"
+  },
+  {
     "name": "\u6C89\u91CD\u6295\u5C04\u7269 I",
     "tradeItems": [
       {
@@ -81743,6 +83477,36 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6C89\u91CD\u6295\u5C04\u7269\\ II(?!\\p{L})"
+  },
+  {
+    "name": "\u9632\u79A6\u59FF\u614B",
+    "tradeItems": [
+      {
+        "type": "\u9632\u79A6\u59FF\u614B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9632\u79A6\u59FF\u614B(?!\\p{L})"
+  },
+  {
+    "name": "\u80A2\u89E3 I",
+    "tradeItems": [
+      {
+        "type": "\u80A2\u89E3 I",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u80A2\u89E3\\ I(?!\\p{L})"
+  },
+  {
+    "name": "\u80A2\u89E3 II",
+    "tradeItems": [
+      {
+        "type": "\u80A2\u89E3 II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u80A2\u89E3\\ II(?!\\p{L})"
   },
   {
     "name": "\u8010\u4E45 II",
@@ -81775,6 +83539,16 @@
     "typePattern": "(?\u003C!\\p{L})\u6975\u6027\u96FB\u7403(?!\\p{L})"
   },
   {
+    "name": "\u8150\u8755\u6C99\u5875",
+    "tradeItems": [
+      {
+        "type": "\u8150\u8755\u6C99\u5875",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8150\u8755\u6C99\u5875(?!\\p{L})"
+  },
+  {
     "name": "\u7149\u7344",
     "tradeItems": [
       {
@@ -81785,6 +83559,16 @@
     "typePattern": "(?\u003C!\\p{L})\u7149\u7344(?!\\p{L})"
   },
   {
+    "name": "\u5272\u9664",
+    "tradeItems": [
+      {
+        "type": "\u5272\u9664",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5272\u9664(?!\\p{L})"
+  },
+  {
     "name": "\u60E1\u6027\u751F\u9577",
     "tradeItems": [
       {
@@ -81793,6 +83577,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u60E1\u6027\u751F\u9577(?!\\p{L})"
+  },
+  {
+    "name": "\u70B8\u88C2\u64A4\u96E2",
+    "tradeItems": [
+      {
+        "type": "\u70B8\u88C2\u64A4\u96E2",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u70B8\u88C2\u64A4\u96E2(?!\\p{L})"
   },
   {
     "name": "\u707C\u708E\u6247\u821E I",
@@ -81815,6 +83609,66 @@
     "typePattern": "(?\u003C!\\p{L})\u61A4\u6012\u4E4B\u6CC9(?!\\p{L})"
   },
   {
+    "name": "\u96F7\u5C0E\u5229\u5203 I",
+    "tradeItems": [
+      {
+        "type": "\u96F7\u5C0E\u5229\u5203 I",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u96F7\u5C0E\u5229\u5203\\ I(?!\\p{L})"
+  },
+  {
+    "name": "\u96F7\u5C0E\u5229\u5203 II",
+    "tradeItems": [
+      {
+        "type": "\u96F7\u5C0E\u5229\u5203 II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u96F7\u5C0E\u5229\u5203\\ II(?!\\p{L})"
+  },
+  {
+    "name": "\u69AE\u8000\u5C60\u622E",
+    "tradeItems": [
+      {
+        "type": "\u69AE\u8000\u5C60\u622E",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u69AE\u8000\u5C60\u622E(?!\\p{L})"
+  },
+  {
+    "name": "\u6316\u947F",
+    "tradeItems": [
+      {
+        "type": "\u6316\u947F",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6316\u947F(?!\\p{L})"
+  },
+  {
+    "name": "\u5DE8\u72FC\u4E4B\u707D",
+    "tradeItems": [
+      {
+        "type": "\u5DE8\u72FC\u4E4B\u707D",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5DE8\u72FC\u4E4B\u707D(?!\\p{L})"
+  },
+  {
+    "name": "\u897F\u91CC\u7684\u727D\u5F15",
+    "tradeItems": [
+      {
+        "type": "\u897F\u91CC\u7684\u727D\u5F15",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u897F\u91CC\u7684\u727D\u5F15(?!\\p{L})"
+  },
+  {
     "name": "\u7A7F\u523A\u5229\u5203 I",
     "tradeItems": [
       {
@@ -81823,6 +83677,36 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u7A7F\u523A\u5229\u5203\\ I(?!\\p{L})"
+  },
+  {
+    "name": "\u7A7F\u523A\u5229\u5203 III",
+    "tradeItems": [
+      {
+        "type": "\u7A7F\u523A\u5229\u5203 III",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7A7F\u523A\u5229\u5203\\ III(?!\\p{L})"
+  },
+  {
+    "name": "\u7A7F\u523A\u5229\u5203 II",
+    "tradeItems": [
+      {
+        "type": "\u7A7F\u523A\u5229\u5203 II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7A7F\u523A\u5229\u5203\\ II(?!\\p{L})"
+  },
+  {
+    "name": "\u7DCA\u8FEB\u5384\u904B",
+    "tradeItems": [
+      {
+        "type": "\u7DCA\u8FEB\u5384\u904B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7DCA\u8FEB\u5384\u904B(?!\\p{L})"
   },
   {
     "name": "\u7121\u60C5\u66B4\u64CA",
@@ -81845,6 +83729,26 @@
     "typePattern": "(?\u003C!\\p{L})\u5BA3\u8A93\u7121\u60C5\u66B4\u64CA(?!\\p{L})"
   },
   {
+    "name": "\u7149\u7344\u5F37\u5316",
+    "tradeItems": [
+      {
+        "type": "\u7149\u7344\u5F37\u5316",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7149\u7344\u5F37\u5316(?!\\p{L})"
+  },
+  {
+    "name": "\u58D3\u6291\u6012\u706B",
+    "tradeItems": [
+      {
+        "type": "\u58D3\u6291\u6012\u706B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u58D3\u6291\u6012\u706B(?!\\p{L})"
+  },
+  {
     "name": "\u788E\u88C2\u5730\u9762",
     "tradeItems": [
       {
@@ -81863,6 +83767,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u9707\u69CB\u5730\u9762(?!\\p{L})"
+  },
+  {
+    "name": "\u7DAD\u91CC\u8FEA\u7684\u6307\u5F15",
+    "tradeItems": [
+      {
+        "type": "\u7DAD\u91CC\u8FEA\u7684\u6307\u5F15",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7DAD\u91CC\u8FEA\u7684\u6307\u5F15(?!\\p{L})"
+  },
+  {
+    "name": "\u6708\u5F71\u8F5F\u64CA",
+    "tradeItems": [
+      {
+        "type": "\u6708\u5F71\u8F5F\u64CA",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6708\u5F71\u8F5F\u64CA(?!\\p{L})"
   },
   {
     "name": "\u6C72\u53D6\u5370\u8A18 I",
@@ -81885,6 +83809,26 @@
     "typePattern": "(?\u003C!\\p{L})\u9A5F\u96E8\u72C2\u8972(?!\\p{L})"
   },
   {
+    "name": "\u591A\u91CD\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u591A\u91CD\u9677\u9631",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u591A\u91CD\u9677\u9631(?!\\p{L})"
+  },
+  {
+    "name": "\u62FF\u746A\u4E4E\u4E4B\u706B",
+    "tradeItems": [
+      {
+        "type": "\u62FF\u746A\u4E4E\u4E4B\u706B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u62FF\u746A\u4E4E\u4E4B\u706B(?!\\p{L})"
+  },
+  {
     "name": "\u65B0\u661F\u6295\u5C04\u7269",
     "tradeItems": [
       {
@@ -81905,6 +83849,36 @@
     "typePattern": "(?\u003C!\\p{L})\u65B0\u661F\u8FF8\u88C2(?!\\p{L})"
   },
   {
+    "name": "\u958B\u653E\u6027\u50B7\u53E3",
+    "tradeItems": [
+      {
+        "type": "\u958B\u653E\u6027\u50B7\u53E3",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u958B\u653E\u6027\u50B7\u53E3(?!\\p{L})"
+  },
+  {
+    "name": "\u958B\u653E\u6027\u50B7\u53E3 II",
+    "tradeItems": [
+      {
+        "type": "\u958B\u653E\u6027\u50B7\u53E3 II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u958B\u653E\u6027\u50B7\u53E3\\ II(?!\\p{L})"
+  },
+  {
+    "name": "\u904E\u5EA6\u5F15\u5C0E",
+    "tradeItems": [
+      {
+        "type": "\u904E\u5EA6\u5F15\u5C0E",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u904E\u5EA6\u5F15\u5C0E(?!\\p{L})"
+  },
+  {
     "name": "\u8D85\u8F09\u589E\u5E45",
     "tradeItems": [
       {
@@ -81913,6 +83887,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u8D85\u8F09\u589E\u5E45(?!\\p{L})"
+  },
+  {
+    "name": "\u58D3\u5012\u6027\u72C2\u6012",
+    "tradeItems": [
+      {
+        "type": "\u58D3\u5012\u6027\u72C2\u6012",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u58D3\u5012\u6027\u72C2\u6012(?!\\p{L})"
   },
   {
     "name": "\u7121\u60C5\u6688\u7729",
@@ -81935,6 +83919,16 @@
     "typePattern": "(?\u003C!\\p{L})\u91D8\u8EAB(?!\\p{L})"
   },
   {
+    "name": "\u8A08\u59A5\u5F15\u7DDA",
+    "tradeItems": [
+      {
+        "type": "\u8A08\u59A5\u5F15\u7DDA",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8A08\u59A5\u5F15\u7DDA(?!\\p{L})"
+  },
+  {
     "name": "\u5BE6\u7528\u9B54\u6CD5",
     "tradeItems": [
       {
@@ -81945,6 +83939,106 @@
     "typePattern": "(?\u003C!\\p{L})\u5BE6\u7528\u9B54\u6CD5(?!\\p{L})"
   },
   {
+    "name": "\u89F8\u96FB\u5EF6\u9577",
+    "tradeItems": [
+      {
+        "type": "\u89F8\u96FB\u5EF6\u9577",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u89F8\u96FB\u5EF6\u9577(?!\\p{L})"
+  },
+  {
+    "name": "\u9B41\u5121\u5927\u5E2B I",
+    "tradeItems": [
+      {
+        "type": "\u9B41\u5121\u5927\u5E2B I",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9B41\u5121\u5927\u5E2B\\ I(?!\\p{L})"
+  },
+  {
+    "name": "\u9B41\u5121\u5927\u5E2B II",
+    "tradeItems": [
+      {
+        "type": "\u9B41\u5121\u5927\u5E2B II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9B41\u5121\u5927\u5E2B\\ II(?!\\p{L})"
+  },
+  {
+    "name": "\u6DEC\u706B",
+    "tradeItems": [
+      {
+        "type": "\u6DEC\u706B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6DEC\u706B(?!\\p{L})"
+  },
+  {
+    "name": "\u7DE9\u884C",
+    "tradeItems": [
+      {
+        "type": "\u7DE9\u884C",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7DE9\u884C(?!\\p{L})"
+  },
+  {
+    "name": "\u9811\u5F37\u5E7D\u5F71 I",
+    "tradeItems": [
+      {
+        "type": "\u9811\u5F37\u5E7D\u5F71 I",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9811\u5F37\u5E7D\u5F71\\ I(?!\\p{L})"
+  },
+  {
+    "name": "\u9811\u5F37\u5E7D\u5F71 II",
+    "tradeItems": [
+      {
+        "type": "\u9811\u5F37\u5E7D\u5F71 II",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9811\u5F37\u5E7D\u5F71\\ II(?!\\p{L})"
+  },
+  {
+    "name": "\u6C99\u8207\u6B7B",
+    "tradeItems": [
+      {
+        "type": "\u6C99\u8207\u6B7B",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6C99\u8207\u6B7B(?!\\p{L})"
+  },
+  {
+    "name": "\u6C99\u5875\u66B4",
+    "tradeItems": [
+      {
+        "type": "\u6C99\u5875\u66B4",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6C99\u5875\u66B4(?!\\p{L})"
+  },
+  {
+    "name": "\u71D2\u707C\u70C8\u7130 III",
+    "tradeItems": [
+      {
+        "type": "\u71D2\u707C\u70C8\u7130 III",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u71D2\u707C\u70C8\u7130\\ III(?!\\p{L})"
+  },
+  {
     "name": "\u5229\u5203\u6253\u78E8",
     "tradeItems": [
       {
@@ -81953,6 +84047,36 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u5229\u5203\u6253\u78E8(?!\\p{L})"
+  },
+  {
+    "name": "\u788E\u88C2\u62DB\u67B6",
+    "tradeItems": [
+      {
+        "type": "\u788E\u88C2\u62DB\u67B6",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u788E\u88C2\u62DB\u67B6(?!\\p{L})"
+  },
+  {
+    "name": "\u63A2\u6E2C\u6A5F\u7378",
+    "tradeItems": [
+      {
+        "type": "\u63A2\u6E2C\u6A5F\u7378",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u63A2\u6E2C\u6A5F\u7378(?!\\p{L})"
+  },
+  {
+    "name": "\u9748\u9AD4\u932F\u5C04",
+    "tradeItems": [
+      {
+        "type": "\u9748\u9AD4\u932F\u5C04",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9748\u9AD4\u932F\u5C04(?!\\p{L})"
   },
   {
     "name": "\u8B77\u7532\u7834\u58DE",
@@ -81975,6 +84099,16 @@
     "typePattern": "(?\u003C!\\p{L})\u6BBA\u622E\u6E34\u671B\\ I(?!\\p{L})"
   },
   {
+    "name": "\u4E0D\u7A69\u5B9A\u5730\u9762",
+    "tradeItems": [
+      {
+        "type": "\u4E0D\u7A69\u5B9A\u5730\u9762",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u4E0D\u7A69\u5B9A\u5730\u9762(?!\\p{L})"
+  },
+  {
     "name": "\u5438\u8840\u4E3B\u7FA9",
     "tradeItems": [
       {
@@ -81993,6 +84127,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u5E7D\u5F71\u7206\u70B8(?!\\p{L})"
+  },
+  {
+    "name": "\u75BE\u98A8\u5200\u5203",
+    "tradeItems": [
+      {
+        "type": "\u75BE\u98A8\u5200\u5203",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u75BE\u98A8\u5200\u5203(?!\\p{L})"
   },
   {
     "name": "\u4ED9\u994C\u871C\u9152 I",
@@ -82033,6 +84177,36 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u96B1\u85CF(?!\\p{L})"
+  },
+  {
+    "name": "\u6B7B\u51CD\u908A\u7DE3",
+    "tradeItems": [
+      {
+        "type": "\u6B7B\u51CD\u908A\u7DE3",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6B7B\u51CD\u908A\u7DE3(?!\\p{L})"
+  },
+  {
+    "name": "\u7981\u5FCC\u796D\u8005\u7684\u518D\u73FE",
+    "tradeItems": [
+      {
+        "type": "\u7981\u5FCC\u796D\u8005\u7684\u518D\u73FE",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7981\u5FCC\u796D\u8005\u7684\u518D\u73FE(?!\\p{L})"
+  },
+  {
+    "name": "\u566C\u4EA1\u8005",
+    "tradeItems": [
+      {
+        "type": "\u566C\u4EA1\u8005",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u566C\u4EA1\u8005(?!\\p{L})"
   },
   {
     "name": "\u548C\u8AE7\u75D5\u8DE1 I",
@@ -82155,6 +84329,26 @@
     "typePattern": "(?\u003C!\\p{L})\u6D3B\u9AD4\u9583\u96FB\\ II(?!\\p{L})"
   },
   {
+    "name": "\u502B\u9054\u4E4B\u98A8",
+    "tradeItems": [
+      {
+        "type": "\u502B\u9054\u4E4B\u98A8",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u502B\u9054\u4E4B\u98A8(?!\\p{L})"
+  },
+  {
+    "name": "\u6885\u5409\u8AFE\u5FB7\u7684\u9A55\u50B2",
+    "tradeItems": [
+      {
+        "type": "\u6885\u5409\u8AFE\u5FB7\u7684\u9A55\u50B2",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6885\u5409\u8AFE\u5FB7\u7684\u9A55\u50B2(?!\\p{L})"
+  },
+  {
     "name": "\u5168\u5883\u7006\u795E",
     "tradeItems": [
       {
@@ -82185,6 +84379,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5F81\u670D(?!\\p{L})"
   },
   {
+    "name": "\u7834\u88C2\u7D2F\u7A4D",
+    "tradeItems": [
+      {
+        "type": "\u7834\u88C2\u7D2F\u7A4D",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7834\u88C2\u7D2F\u7A4D(?!\\p{L})"
+  },
+  {
     "name": "\u6B7B\u4EA1\u6A19\u8A18 I",
     "tradeItems": [
       {
@@ -82193,6 +84397,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6B7B\u4EA1\u6A19\u8A18\\ I(?!\\p{L})"
+  },
+  {
+    "name": "\u6563\u788E\u51B0\u6676",
+    "tradeItems": [
+      {
+        "type": "\u6563\u788E\u51B0\u6676",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6563\u788E\u51B0\u6676(?!\\p{L})"
   },
   {
     "name": "\u8FC5\u75BE\u82E6\u75DB",
@@ -82233,6 +84447,86 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6E67\u5347\u6D41\\ II(?!\\p{L})"
+  },
+  {
+    "name": "\u6557\u4EA1\u5492\u8853",
+    "tradeItems": [
+      {
+        "type": "\u6557\u4EA1\u5492\u8853",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6557\u4EA1\u5492\u8853(?!\\p{L})"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Jewels/JewelDiamond"
+    ],
+    "ninjaStash": [
+      "megalomaniac-diamond",
+      "from-nothing-diamond",
+      "controlled-metamorphosis-diamond",
+      "prism-of-belief-diamond",
+      "the-adorned-diamond",
+      "heart-of-the-well-diamond",
+      "flesh-crucible-diamond"
+    ],
+    "scout": [
+      226,
+      223,
+      222,
+      227,
+      228,
+      4839,
+      5347,
+      16227
+    ],
+    "name": "\u84BC\u767D\u541B\u4E3B\u7684\u865F\u4EE4",
+    "tradeItems": [
+      {
+        "text": "\u84BC\u767D\u541B\u4E3B\u7684\u865F\u4EE4 \u947D\u77F3",
+        "name": "\u84BC\u767D\u541B\u4E3B\u7684\u865F\u4EE4",
+        "type": "\u947D\u77F3",
+        "cat": "jewel"
+      }
+    ],
+    "namePattern": "^\u84BC\u767D\u541B\u4E3B\u7684\u865F\u4EE4$"
+  },
+  {
+    "tradeStaticId": "seviras-first-signet",
+    "name": "\u745F\u8587\u62C9\u7684\u7B2C\u4E00\u5716\u5370",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNGaXJzdFNpZ25ldCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/abb6616271/SevirasFirstSignet.png",
+    "tradeItems": [
+      {
+        "type": "\u745F\u8587\u62C9\u7684\u7B2C\u4E00\u5716\u5370",
+        "cat": "map"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u745F\u8587\u62C9\u7684\u7B2C\u4E00\u5716\u5370(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "seviras-third-signet",
+    "name": "\u745F\u8587\u62C9\u7684\u7B2C\u4E09\u5716\u5370",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNUaGlyZFNpZ25ldCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/158e2d6465/SevirasThirdSignet.png",
+    "tradeItems": [
+      {
+        "type": "\u745F\u8587\u62C9\u7684\u7B2C\u4E09\u5716\u5370",
+        "cat": "map"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u745F\u8587\u62C9\u7684\u7B2C\u4E09\u5716\u5370(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "seviras-second-signet",
+    "name": "\u745F\u8587\u62C9\u7684\u7B2C\u4E8C\u5716\u5370",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNTZWNvbmRTaWduZXQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/bf66a3a111/SevirasSecondSignet.png",
+    "tradeItems": [
+      {
+        "type": "\u745F\u8587\u62C9\u7684\u7B2C\u4E8C\u5716\u5370",
+        "cat": "map"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u745F\u8587\u62C9\u7684\u7B2C\u4E8C\u5716\u5370(?!\\p{L})"
   },
   {
     "tradeStaticId": "waystone-1",
@@ -82673,6 +84967,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5E7B\u5F71\u66F2\u5203(?!\\p{L})"
   },
   {
+    "name": "\u9748\u9AD4\u66F2\u5203",
+    "tradeItems": [
+      {
+        "type": "\u9748\u9AD4\u66F2\u5203",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u9748\u9AD4\u66F2\u5203(?!\\p{L})"
+  },
+  {
     "name": "\u5145\u80FD\u77ED\u528D",
     "tradeItems": [
       {
@@ -82713,6 +85017,86 @@
     "typePattern": "(?\u003C!\\p{L})\u7825\u92D2\u5315\u9996(?!\\p{L})"
   },
   {
+    "name": "\u65B0\u6708\u5315\u9996",
+    "tradeItems": [
+      {
+        "type": "\u65B0\u6708\u5315\u9996",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u65B0\u6708\u5315\u9996(?!\\p{L})"
+  },
+  {
+    "name": "\u83EF\u9E97\u7375\u5200",
+    "tradeItems": [
+      {
+        "type": "\u83EF\u9E97\u7375\u5200",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u83EF\u9E97\u7375\u5200(?!\\p{L})"
+  },
+  {
+    "name": "\u5348\u591C\u77ED\u528D",
+    "tradeItems": [
+      {
+        "type": "\u5348\u591C\u77ED\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5348\u591C\u77ED\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u5100\u5F0F\u5315\u9996",
+    "tradeItems": [
+      {
+        "type": "\u5100\u5F0F\u5315\u9996",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5100\u5F0F\u5315\u9996(?!\\p{L})"
+  },
+  {
+    "name": "\u7A7F\u7532\u5315\u9996",
+    "tradeItems": [
+      {
+        "type": "\u7A7F\u7532\u5315\u9996",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7A7F\u7532\u5315\u9996(?!\\p{L})"
+  },
+  {
+    "name": "\u7FBD\u7FFC\u5315\u9996",
+    "tradeItems": [
+      {
+        "type": "\u7FBD\u7FFC\u5315\u9996",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7FBD\u7FFC\u5315\u9996(?!\\p{L})"
+  },
+  {
+    "name": "\u795E\u5EDF\u9577\u77DB",
+    "tradeItems": [
+      {
+        "type": "\u795E\u5EDF\u9577\u77DB",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u795E\u5EDF\u9577\u77DB(?!\\p{L})"
+  },
+  {
+    "name": "\u5361\u723E\u845B\u77ED\u528D",
+    "tradeItems": [
+      {
+        "type": "\u5361\u723E\u845B\u77ED\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5361\u723E\u845B\u77ED\u528D(?!\\p{L})"
+  },
+  {
     "name": "\u67EF\u5E87\u65AF\u5F4E\u5200",
     "tradeItems": [
       {
@@ -82721,6 +85105,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u67EF\u5E87\u65AF\u5F4E\u5200(?!\\p{L})"
+  },
+  {
+    "name": "\u5E1D\u570B\u4E4B\u528D",
+    "tradeItems": [
+      {
+        "type": "\u5E1D\u570B\u4E4B\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5E1D\u570B\u4E4B\u528D(?!\\p{L})"
   },
   {
     "name": "\u539A\u80CC\u5200",
@@ -82741,6 +85135,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6B4C\u5FB7\u9577\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u8840\u65CF\u9577\u528D",
+    "tradeItems": [
+      {
+        "type": "\u8840\u65CF\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8840\u65CF\u9577\u528D(?!\\p{L})"
   },
   {
     "name": "\u9ED1\u6697\u528D",
@@ -82773,6 +85177,26 @@
     "typePattern": "(?\u003C!\\p{L})\u54C0\u60BC\u9577\u528D(?!\\p{L})"
   },
   {
+    "name": "\u8ECD\u5200",
+    "tradeItems": [
+      {
+        "type": "\u8ECD\u5200",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8ECD\u5200(?!\\p{L})"
+  },
+  {
+    "name": "\u7194\u706B\u77ED\u528D",
+    "tradeItems": [
+      {
+        "type": "\u7194\u706B\u77ED\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7194\u706B\u77ED\u528D(?!\\p{L})"
+  },
+  {
     "name": "\u6B98\u66B4\u4E4B\u5203",
     "tradeItems": [
       {
@@ -82781,6 +85205,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6B98\u66B4\u4E4B\u5203(?!\\p{L})"
+  },
+  {
+    "name": "\u5F4E\u5200",
+    "tradeItems": [
+      {
+        "type": "\u5F4E\u5200",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5F4E\u5200(?!\\p{L})"
+  },
+  {
+    "name": "\u6885\u745F\u528D",
+    "tradeItems": [
+      {
+        "type": "\u6885\u745F\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6885\u745F\u528D(?!\\p{L})"
   },
   {
     "name": "\u6642\u5E8F\u6B0A\u6756",
@@ -82803,6 +85247,26 @@
     "typePattern": "(?\u003C!\\p{L})\u71BE\u708E\u6CD5\u6756(?!\\p{L})"
   },
   {
+    "name": "\u914B\u9577\u9577\u5F13",
+    "tradeItems": [
+      {
+        "type": "\u914B\u9577\u9577\u5F13",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u914B\u9577\u9577\u5F13(?!\\p{L})"
+  },
+  {
+    "name": "\u6230\u5F13",
+    "tradeItems": [
+      {
+        "type": "\u6230\u5F13",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6230\u5F13(?!\\p{L})"
+  },
+  {
     "name": "\u5962\u83EF\u5341\u5B57\u5F13",
     "tradeItems": [
       {
@@ -82821,6 +85285,36 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u932F\u7D9C\u5341\u5B57\u5F13(?!\\p{L})"
+  },
+  {
+    "name": "\u7149\u7344\u5341\u5B57\u5F13",
+    "tradeItems": [
+      {
+        "type": "\u7149\u7344\u5341\u5B57\u5F13",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7149\u7344\u5341\u5B57\u5F13(?!\\p{L})"
+  },
+  {
+    "name": "\u5FB5\u53EC\u6A02\u5668",
+    "tradeItems": [
+      {
+        "type": "\u5FB5\u53EC\u6A02\u5668",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5FB5\u53EC\u6A02\u5668(?!\\p{L})"
+  },
+  {
+    "name": "\u8654\u8AA0\u7D30\u6756",
+    "tradeItems": [
+      {
+        "type": "\u8654\u8AA0\u7D30\u6756",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8654\u8AA0\u7D30\u6756(?!\\p{L})"
   },
   {
     "name": "\u4E99\u53E4\u7D30\u6756",
@@ -82853,6 +85347,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5FB7\u9B6F\u4F0A\u9577\u6756(?!\\p{L})"
   },
   {
+    "name": "\u8150\u6728\u69F3",
+    "tradeItems": [
+      {
+        "type": "\u8150\u6728\u69F3",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8150\u6728\u69F3(?!\\p{L})"
+  },
+  {
     "name": "\u7DE8\u7C60\u9677\u9631",
     "tradeItems": [
       {
@@ -82863,6 +85367,16 @@
     "typePattern": "(?\u003C!\\p{L})\u7DE8\u7C60\u9677\u9631(?!\\p{L})"
   },
   {
+    "name": "\u91CD\u578B\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u91CD\u578B\u9677\u9631",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u91CD\u578B\u9677\u9631(?!\\p{L})"
+  },
+  {
     "name": "\u767C\u689D\u9677\u9631",
     "tradeItems": [
       {
@@ -82871,6 +85385,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u767C\u689D\u9677\u9631(?!\\p{L})"
+  },
+  {
+    "name": "\u6A5F\u68B0\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u6A5F\u68B0\u9677\u9631",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u6A5F\u68B0\u9677\u9631(?!\\p{L})"
   },
   {
     "name": "\u5091\u4F5C\u9677\u9631",
@@ -82963,6 +85487,16 @@
     "typePattern": "(?\u003C!\\p{L})\u5C0E\u80FD\u9677\u9631(?!\\p{L})"
   },
   {
+    "name": "\u96FB\u6D41\u9677\u9631",
+    "tradeItems": [
+      {
+        "type": "\u96FB\u6D41\u9677\u9631",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u96FB\u6D41\u9677\u9631(?!\\p{L})"
+  },
+  {
     "name": "\u7D46\u7D22\u9677\u9631",
     "tradeItems": [
       {
@@ -83023,6 +85557,16 @@
     "typePattern": "(?\u003C!\\p{L})\u914B\u9577\u9577\u528D(?!\\p{L})"
   },
   {
+    "name": "\u5148\u7956\u4E4B\u528D",
+    "tradeItems": [
+      {
+        "type": "\u5148\u7956\u4E4B\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5148\u7956\u4E4B\u528D(?!\\p{L})"
+  },
+  {
     "name": "\u96D9\u624B\u5927\u528D",
     "tradeItems": [
       {
@@ -83043,6 +85587,16 @@
     "typePattern": "(?\u003C!\\p{L})\u66AE\u5149\u9577\u528D(?!\\p{L})"
   },
   {
+    "name": "\u83EF\u8CB4\u9577\u528D",
+    "tradeItems": [
+      {
+        "type": "\u83EF\u8CB4\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u83EF\u8CB4\u9577\u528D(?!\\p{L})"
+  },
+  {
     "name": "\u8499\u5766\u7279\u5927\u528D",
     "tradeItems": [
       {
@@ -83053,6 +85607,16 @@
     "typePattern": "(?\u003C!\\p{L})\u8499\u5766\u7279\u5927\u528D(?!\\p{L})"
   },
   {
+    "name": "\u795E\u8056\u9577\u528D",
+    "tradeItems": [
+      {
+        "type": "\u795E\u8056\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u795E\u8056\u9577\u528D(?!\\p{L})"
+  },
+  {
     "name": "\u6050\u61FC\u9577\u528D",
     "tradeItems": [
       {
@@ -83061,6 +85625,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u6050\u61FC\u9577\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u66B4\u541B\u91CD\u528D",
+    "tradeItems": [
+      {
+        "type": "\u66B4\u541B\u91CD\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u66B4\u541B\u91CD\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u5B8F\u5049\u5DE8\u528D",
+    "tradeItems": [
+      {
+        "type": "\u5B8F\u5049\u5DE8\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5B8F\u5049\u5DE8\u528D(?!\\p{L})"
   },
   {
     "name": "\u534A\u624B\u528D",
@@ -83103,6 +85687,16 @@
     "typePattern": "(?\u003C!\\p{L})\u6CE2\u7D0B\u9577\u528D(?!\\p{L})"
   },
   {
+    "name": "\u7130\u5F62\u5DE8\u528D",
+    "tradeItems": [
+      {
+        "type": "\u7130\u5F62\u5DE8\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7130\u5F62\u5DE8\u528D(?!\\p{L})"
+  },
+  {
     "name": "\u796D\u5100\u9577\u528D",
     "tradeItems": [
       {
@@ -83111,6 +85705,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u796D\u5100\u9577\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u574E\u9054\u528D",
+    "tradeItems": [
+      {
+        "type": "\u574E\u9054\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u574E\u9054\u528D(?!\\p{L})"
   },
   {
     "name": "\u5F27\u5F62\u5F4E\u5200",
@@ -83143,6 +85747,16 @@
     "typePattern": "(?\u003C!\\p{L})\u83EF\u98FE\u9577\u528D(?!\\p{L})"
   },
   {
+    "name": "\u5E73\u8861\u9577\u528D",
+    "tradeItems": [
+      {
+        "type": "\u5E73\u8861\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u5E73\u8861\u9577\u528D(?!\\p{L})"
+  },
+  {
     "name": "\u92F8\u9F52\u5927\u528D",
     "tradeItems": [
       {
@@ -83163,12 +85777,86 @@
     "typePattern": "(?\u003C!\\p{L})\u6B66\u88DD\u9577\u528D(?!\\p{L})"
   },
   {
+    "name": "\u8CAA\u5A6A\u4E4B\u528D",
+    "tradeItems": [
+      {
+        "type": "\u8CAA\u5A6A\u4E4B\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u8CAA\u5A6A\u4E4B\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u935B\u534A\u624B\u528D",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u534A\u624B\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u534A\u624B\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u935B\u5438\u8840\u9577\u528D",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5438\u8840\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5438\u8840\u9577\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u7149\u5438\u8840\u9577\u528D",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u7149\u5438\u8840\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u7149\u5438\u8840\u9577\u528D(?!\\p{L})"
+  },
+  {
+    "name": "\u7B26\u935B\u5F27\u5F62\u5F4E\u5200",
+    "tradeItems": [
+      {
+        "type": "\u7B26\u935B\u5F27\u5F62\u5F4E\u5200",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u7B26\u935B\u5F27\u5F62\u5F4E\u5200(?!\\p{L})"
+  },
+  {
     "name": "\u827E\u683C\u7D0D",
     "tradeItems": [
       {
         "text": "\u827E\u683C\u7D0D \u5438\u8840\u9577\u528D",
         "name": "\u827E\u683C\u7D0D",
         "type": "\u5438\u8840\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u827E\u683C\u7D0D$"
+  },
+  {
+    "name": "\u827E\u683C\u7D0D",
+    "tradeItems": [
+      {
+        "text": "\u827E\u683C\u7D0D \u7B26\u935B\u5438\u8840\u9577\u528D",
+        "name": "\u827E\u683C\u7D0D",
+        "type": "\u7B26\u935B\u5438\u8840\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u827E\u683C\u7D0D$"
+  },
+  {
+    "name": "\u827E\u683C\u7D0D",
+    "tradeItems": [
+      {
+        "text": "\u827E\u683C\u7D0D \u7B26\u7149\u5438\u8840\u9577\u528D",
+        "name": "\u827E\u683C\u7D0D",
+        "type": "\u7B26\u7149\u5438\u8840\u9577\u528D",
         "cat": "weapon"
       }
     ],
@@ -83191,6 +85879,66 @@
       }
     ],
     "namePattern": "^\u827E\u5BC7\u7684\u7B54\u6848$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10"
+    ],
+    "scout": [
+      16191
+    ],
+    "name": "\u5148\u7956\u92FC\u5F29",
+    "tradeItems": [
+      {
+        "text": "\u5148\u7956\u92FC\u5F29 \u7A7F\u523A\u5341\u5B57\u5F13",
+        "name": "\u5148\u7956\u92FC\u5F29",
+        "type": "\u7A7F\u523A\u5341\u5B57\u5F13",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u5148\u7956\u92FC\u5F29$"
+  },
+  {
+    "name": "\u7070\u71FC\u884C\u8005",
+    "tradeItems": [
+      {
+        "text": "\u7070\u71FC\u884C\u8005 \u71BE\u708E\u6CD5\u6756",
+        "name": "\u7070\u71FC\u884C\u8005",
+        "type": "\u71BE\u708E\u6CD5\u6756",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u7070\u71FC\u884C\u8005$"
+  },
+  {
+    "name": "\u8C9D\u723E\u8499\u5FB7\u4E4B\u707D",
+    "tradeItems": [
+      {
+        "text": "\u8C9D\u723E\u8499\u5FB7\u4E4B\u707D \u7FBD\u7FFC\u5315\u9996",
+        "name": "\u8C9D\u723E\u8499\u5FB7\u4E4B\u707D",
+        "type": "\u7FBD\u7FFC\u5315\u9996",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u8C9D\u723E\u8499\u5FB7\u4E4B\u707D$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12"
+    ],
+    "scout": [
+      16129
+    ],
+    "name": "\u4EC1",
+    "tradeItems": [
+      {
+        "text": "\u4EC1 \u6307\u63EE\u5B98\u528D",
+        "name": "\u4EC1",
+        "type": "\u6307\u63EE\u5B98\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u4EC1$"
   },
   {
     "baseItemIds": [
@@ -83260,6 +86008,18 @@
     "namePattern": "^\u81F3\u798F\u6A02\u571F$"
   },
   {
+    "name": "\u5384\u7DAD\u683C\u4E4B\u6756",
+    "tradeItems": [
+      {
+        "text": "\u5384\u7DAD\u683C\u4E4B\u6756 \u5FB7\u9B6F\u4F0A\u9577\u6756",
+        "name": "\u5384\u7DAD\u683C\u4E4B\u6756",
+        "type": "\u5FB7\u9B6F\u4F0A\u9577\u6756",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u5384\u7DAD\u683C\u4E4B\u6756$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6"
     ],
@@ -83318,6 +86078,18 @@
         "text": "\u9577\u5377 \u5F27\u5F62\u5F4E\u5200",
         "name": "\u9577\u5377",
         "type": "\u5F27\u5F62\u5F4E\u5200",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u9577\u5377$"
+  },
+  {
+    "name": "\u9577\u5377",
+    "tradeItems": [
+      {
+        "text": "\u9577\u5377 \u7B26\u935B\u5F27\u5F62\u5F4E\u5200",
+        "name": "\u9577\u5377",
+        "type": "\u7B26\u935B\u5F27\u5F62\u5F4E\u5200",
         "cat": "weapon"
       }
     ],
@@ -83570,6 +86342,42 @@
     "namePattern": "^\u672A\u5B8C\u6210$"
   },
   {
+    "name": "\u8AA0",
+    "tradeItems": [
+      {
+        "text": "\u8AA0 \u8A5B\u5492\u4E4B\u5203",
+        "name": "\u8AA0",
+        "type": "\u8A5B\u5492\u4E4B\u5203",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u8AA0$"
+  },
+  {
+    "name": "\u6B50\u7F85\u7684\u8CA2\u54C1",
+    "tradeItems": [
+      {
+        "text": "\u6B50\u7F85\u7684\u8CA2\u54C1 \u66AE\u5149\u9577\u528D",
+        "name": "\u6B50\u7F85\u7684\u8CA2\u54C1",
+        "type": "\u66AE\u5149\u9577\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u6B50\u7F85\u7684\u8CA2\u54C1$"
+  },
+  {
+    "name": "\u8D16\u7F6A",
+    "tradeItems": [
+      {
+        "text": "\u8D16\u7F6A \u5FB5\u53EC\u6A02\u5668",
+        "name": "\u8D16\u7F6A",
+        "type": "\u5FB5\u53EC\u6A02\u5668",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u8D16\u7F6A$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1"
     ],
@@ -83587,6 +86395,36 @@
       }
     ],
     "namePattern": "^\u8D64\u7D05\u77ED\u5203$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10"
+    ],
+    "scout": [
+      15976
+    ],
+    "name": "\u788E\u6D6A",
+    "tradeItems": [
+      {
+        "text": "\u788E\u6D6A \u6D77\u73BB\u7483\u9577\u77DB",
+        "name": "\u788E\u6D6A",
+        "type": "\u6D77\u73BB\u7483\u9577\u77DB",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u788E\u6D6A$"
+  },
+  {
+    "name": "\u6F06\u9ED1\u4E4B\u5203",
+    "tradeItems": [
+      {
+        "text": "\u6F06\u9ED1\u4E4B\u5203 \u8CAA\u5A6A\u4E4B\u528D",
+        "name": "\u6F06\u9ED1\u4E4B\u5203",
+        "type": "\u8CAA\u5A6A\u4E4B\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u6F06\u9ED1\u4E4B\u5203$"
   },
   {
     "baseItemIds": [
@@ -83656,6 +86494,18 @@
     "namePattern": "^\u5BD2\u5149\u528D$"
   },
   {
+    "name": "\u5BD2\u5149\u528D",
+    "tradeItems": [
+      {
+        "text": "\u5BD2\u5149\u528D \u7B26\u935B\u534A\u624B\u528D",
+        "name": "\u5BD2\u5149\u528D",
+        "type": "\u7B26\u935B\u534A\u624B\u528D",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u5BD2\u5149\u528D$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4"
     ],
@@ -83675,6 +86525,48 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10"
+    ],
+    "scout": [
+      16087
+    ],
+    "name": "\u5E0C\u671B\u4E4B\u706B",
+    "tradeItems": [
+      {
+        "text": "\u5E0C\u671B\u4E4B\u706B \u90E8\u843D\u5F13",
+        "name": "\u5E0C\u671B\u4E4B\u706B",
+        "type": "\u90E8\u843D\u5F13",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u5E0C\u671B\u4E4B\u706B$"
+  },
+  {
+    "name": "\u6642\u9593\u4E4B\u7802",
+    "tradeItems": [
+      {
+        "text": "\u6642\u9593\u4E4B\u7802 \u6642\u5E8F\u6B0A\u6756",
+        "name": "\u6642\u9593\u4E4B\u7802",
+        "type": "\u6642\u5E8F\u6B0A\u6756",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u6642\u9593\u4E4B\u7802$"
+  },
+  {
+    "name": "\u9ED1\u6697\u4E2D\u7684\u770B\u5B88\u8005",
+    "tradeItems": [
+      {
+        "text": "\u9ED1\u6697\u4E2D\u7684\u770B\u5B88\u8005 \u8150\u6728\u69F3",
+        "name": "\u9ED1\u6697\u4E2D\u7684\u770B\u5B88\u8005",
+        "type": "\u8150\u6728\u69F3",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u9ED1\u6697\u4E2D\u7684\u770B\u5B88\u8005$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8"
     ],
     "scout": [
@@ -83690,6 +86582,21 @@
       }
     ],
     "namePattern": "^\u6BD2\u86C7\u4E4B\u8A93$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12"
+    ],
+    "name": "\u88C2\u98A8",
+    "tradeItems": [
+      {
+        "text": "\u88C2\u98A8 \u96D9\u80A2\u5F13",
+        "name": "\u88C2\u98A8",
+        "type": "\u96D9\u80A2\u5F13",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u88C2\u98A8$"
   },
   {
     "baseItemIds": [

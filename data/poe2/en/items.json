@@ -721,6 +721,9 @@
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyUpgradeToMagicShard"
     ],
+    "ninjaExchange": [
+      "transmutation-shard"
+    ],
     "scout": [
       278
     ],
@@ -31081,7 +31084,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium"
     ],
     "name": "Runeforged Aureate Targe",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Runeforged Aureate Targe",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Runeforged\\ Aureate\\ Targe(?!\\p{L})"
   },
   {
@@ -31389,7 +31397,12 @@
       "Metadata/Items/Armours/Shields/FourShieldDex12Verisium"
     ],
     "name": "Runeforged Array Buckler",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Runeforged Array Buckler",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Runeforged\\ Array\\ Buckler(?!\\p{L})"
   },
   {
@@ -63444,6 +63457,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -63454,6 +63471,13 @@
         "text": "Thunderstep Studded Boots",
         "name": "Thunderstep",
         "type": "Studded Boots",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "Thunderstep Runemastered Studded Boots",
+        "name": "Thunderstep",
+        "type": "Runemastered Studded Boots",
         "cat": "armour",
         "isUnique": true
       }
@@ -66460,8 +66484,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     ],
     "ninjaStash": [
       "pillar-of-the-caged-god-long-quarterstaff",
@@ -66482,22 +66506,22 @@
         "isUnique": true
       },
       {
-        "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
-        "name": "Pillar of the Caged God",
-        "type": "Runeforged Long Quarterstaff",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Pillar of the Caged God Runemastered Long Quarterstaff",
         "name": "Pillar of the Caged God",
         "type": "Runemastered Long Quarterstaff",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
+        "name": "Pillar of the Caged God",
+        "type": "Runeforged Long Quarterstaff",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Pillar\\ of\\ the\\ Caged\\ God$",
-    "typePattern": "(?\u003C!\\p{L})Long\\ Quarterstaff|Runeforged\\ Long\\ Quarterstaff|Runemastered\\ Long\\ Quarterstaff(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Long\\ Quarterstaff|Runemastered\\ Long\\ Quarterstaff|Runeforged\\ Long\\ Quarterstaff(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -67393,7 +67417,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174
@@ -68909,6 +68934,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -69238,6 +69264,7 @@
     "ninjaStash": [
       "hyrris-ire-adorned-coat",
       "hyrris-ire-armoured-vest",
+      "hyrris-ire-runemastered-adorned-coat",
       "hyrris-ire-runemastered-armoured-vest"
     ],
     "scout": [
@@ -74531,6 +74558,16 @@
     "typePattern": "(?\u003C!\\p{L})Maji\\ Platemail(?!\\p{L})"
   },
   {
+    "name": "Runemastered Studded Boots",
+    "tradeItems": [
+      {
+        "type": "Runemastered Studded Boots",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Runemastered\\ Studded\\ Boots(?!\\p{L})"
+  },
+  {
     "name": "Featherweight Boots",
     "tradeItems": [
       {
@@ -75212,19 +75249,16 @@
     "typePattern": "(?\u003C!\\p{L})Scarlet\\ Hide(?!\\p{L})"
   },
   {
-    "scout": [
-      15871
-    ],
     "tradeStaticId": "crimson-leather",
-    "name": "Crimson Leather",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png",
+    "name": "Sanguar Thread",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
-        "type": "Crimson Leather",
+        "type": "Sanguar Thread",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Crimson\\ Leather(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sanguar\\ Thread(?!\\p{L})"
   },
   {
     "scout": [
@@ -75302,19 +75336,16 @@
     "typePattern": "(?\u003C!\\p{L})Vermilion\\ Gold(?!\\p{L})"
   },
   {
-    "scout": [
-      15879
-    ],
     "tradeStaticId": "crimson-silver",
-    "name": "Crimson Silver",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png",
+    "name": "Sanguar Oil",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
-        "type": "Crimson Silver",
+        "type": "Sanguar Oil",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Crimson\\ Silver(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sanguar\\ Oil(?!\\p{L})"
   },
   {
     "scout": [
@@ -75407,19 +75438,16 @@
     "typePattern": "(?\u003C!\\p{L})Crimson\\ Iron(?!\\p{L})"
   },
   {
-    "scout": [
-      15863
-    ],
     "tradeStaticId": "crimson-copper",
-    "name": "Crimson Copper",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png",
+    "name": "Sanguar Resin",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
-        "type": "Crimson Copper",
+        "type": "Sanguar Resin",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Crimson\\ Copper(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sanguar\\ Resin(?!\\p{L})"
   },
   {
     "name": "[DNT] Incursion Gemcutter\u0027s Prism (not visible to players)",
@@ -79385,24 +79413,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETE",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Simple Dagger",
-        "name": "INCOMPLETE",
-        "type": "Simple Dagger",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
     ],
     "scout": [
@@ -79420,6 +79430,24 @@
     "namePattern": "^INCOMPLETE$"
   },
   {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETE",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Simple Dagger",
+        "name": "INCOMPLETE",
+        "type": "Simple Dagger",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
     "scout": [
       243
     ],
@@ -79429,24 +79457,6 @@
         "text": "INCOMPLETE Bastard Sword",
         "name": "INCOMPLETE",
         "type": "Bastard Sword",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETE",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Splintered Flail",
-        "name": "INCOMPLETE",
-        "type": "Splintered Flail",
         "cat": "weapon"
       }
     ],
@@ -79483,6 +79493,24 @@
         "text": "INCOMPLETE Arched Greataxe",
         "name": "INCOMPLETE",
         "type": "Arched Greataxe",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETE",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Splintered Flail",
+        "name": "INCOMPLETE",
+        "type": "Splintered Flail",
         "cat": "weapon"
       }
     ],

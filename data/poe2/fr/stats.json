@@ -1815,15 +1815,6 @@
   },
   {
     "text": "\u002B#% \u00E0 la R\u00E9sistance au feu tant que votre Vie est Basse",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_38301299"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ \u00E0\\ la\\ R\u00E9sistance\\ au\\ feu\\ tant\\ que\\ votre\\ Vie\\ est\\ Basse$"
-  },
-  {
-    "text": "\u002B#% \u00E0 la R\u00E9sistance au feu tant que votre Vie est Basse",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_38301299"
@@ -2015,22 +2006,6 @@
     "pattern": "^a\\ R\u00E9cup\u00E9ration\\ de\\ Vie\\ et\\ de\\ Mana\\ des\\ Flacons\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ tous\\ les\\ 10\\ de\\ Tribut$"
   },
   {
-    "text": "\u002B# \u00E0 tous les Attributs",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_2897413282",
-      "desecrated.stat_1379411836",
-      "explicit.stat_1379411836",
-      "explicit.stat_2897413282",
-      "fractured.stat_1379411836",
-      "fractured.stat_2897413282",
-      "implicit.stat_1379411836",
-      "rune.stat_1379411836",
-      "rune.stat_2897413282"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ \u00E0\\ tous\\ les\\ Attributs$"
-  },
-  {
     "text": "\u002B#\u00A0\u00E0 tous les Attributs",
     "lines": 1,
     "tradeIds": [
@@ -2045,6 +2020,22 @@
       "rune.stat_2897413282"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\u00A0\u00E0\\ tous\\ les\\ Attributs$"
+  },
+  {
+    "text": "\u002B# \u00E0 tous les Attributs",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_2897413282",
+      "desecrated.stat_1379411836",
+      "explicit.stat_1379411836",
+      "explicit.stat_2897413282",
+      "fractured.stat_1379411836",
+      "fractured.stat_2897413282",
+      "implicit.stat_1379411836",
+      "rune.stat_1379411836",
+      "rune.stat_2897413282"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ \u00E0\\ tous\\ les\\ Attributs$"
   },
   {
     "text": "\u002B# \u00E0 tous les Attributs au total",
@@ -2744,6 +2735,19 @@
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ chaos\\ si\\ vous\\ avez\\ inflig\u00E9\\ une\\ Touche\\ critique\\ R\u00E9cemment$"
   },
   {
+    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de Feu",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_709508406",
+      "desecrated.stat_709508406",
+      "enchant.stat_709508406",
+      "explicit.stat_709508406",
+      "fractured.stat_709508406",
+      "rune.stat_709508406"
+    ],
+    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Feu$"
+  },
+  {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de feu",
     "matchedFuzzily": true,
     "lines": 1,
@@ -2756,19 +2760,6 @@
       "rune.stat_709508406"
     ],
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ feu$"
-  },
-  {
-    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de Feu",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_709508406",
-      "desecrated.stat_709508406",
-      "enchant.stat_709508406",
-      "explicit.stat_709508406",
-      "fractured.stat_709508406",
-      "rune.stat_709508406"
-    ],
-    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Feu$"
   },
   {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de feu au Toucher aux Sorts et Attaques contre vous",
@@ -2982,6 +2973,19 @@
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Feu\\ suppl\u00E9mentaires\\ aux\\ Attaques\\ avec\\ les\\ Fl\u00E9aux\\ d\u0027armes$"
   },
   {
+    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de Foudre",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3336890334",
+      "desecrated.stat_3336890334",
+      "enchant.stat_3336890334",
+      "explicit.stat_3336890334",
+      "fractured.stat_3336890334",
+      "rune.stat_3336890334"
+    ],
+    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Foudre$"
+  },
+  {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de foudre",
     "matchedFuzzily": true,
     "lines": 1,
@@ -2994,19 +2998,6 @@
       "rune.stat_3336890334"
     ],
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ foudre$"
-  },
-  {
-    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de Foudre",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_3336890334",
-      "desecrated.stat_3336890334",
-      "enchant.stat_3336890334",
-      "explicit.stat_3336890334",
-      "fractured.stat_3336890334",
-      "rune.stat_3336890334"
-    ],
-    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Foudre$"
   },
   {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de foudre au Toucher aux Sorts et Attaques contre vous",
@@ -3203,6 +3194,19 @@
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Foudre\\ suppl\u00E9mentaires\\ aux\\ Attaques\\ avec\\ les\\ Fl\u00E9aux\\ d\u0027armes$"
   },
   {
+    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de Froid",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_1037193709",
+      "desecrated.stat_1037193709",
+      "enchant.stat_1037193709",
+      "explicit.stat_1037193709",
+      "fractured.stat_1037193709",
+      "rune.stat_1037193709"
+    ],
+    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Froid$"
+  },
+  {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de froid",
     "matchedFuzzily": true,
     "lines": 1,
@@ -3215,19 +3219,6 @@
       "rune.stat_1037193709"
     ],
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ froid$"
-  },
-  {
-    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de Froid",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_1037193709",
-      "desecrated.stat_1037193709",
-      "enchant.stat_1037193709",
-      "explicit.stat_1037193709",
-      "fractured.stat_1037193709",
-      "rune.stat_1037193709"
-    ],
-    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ Froid$"
   },
   {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts de froid au Toucher aux Sorts et Attaques contre vous",
@@ -3445,6 +3436,18 @@
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ de\\ froid\\ tant\\ que\\ Haine\\ vous\\ affecte$"
   },
   {
+    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts Physiques",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_1940865751",
+      "desecrated.stat_1940865751",
+      "explicit.stat_1940865751",
+      "fractured.stat_1940865751",
+      "rune.stat_1940865751"
+    ],
+    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ Physiques$"
+  },
+  {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts physiques",
     "matchedFuzzily": true,
     "lines": 1,
@@ -3456,18 +3459,6 @@
       "rune.stat_1940865751"
     ],
     "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ physiques$"
-  },
-  {
-    "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts Physiques",
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_1940865751",
-      "desecrated.stat_1940865751",
-      "explicit.stat_1940865751",
-      "fractured.stat_1940865751",
-      "rune.stat_1940865751"
-    ],
-    "pattern": "^Ajoute\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ Physiques$"
   },
   {
     "text": "Ajoute # \u00E0 # D\u00E9g\u00E2ts Physiques aux Attaques",
@@ -4022,6 +4013,14 @@
     "pattern": "^Ambushing\\ Hits\\ are\\ Corrupting$"
   },
   {
+    "text": "Ambushing Hits inflict Poison",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2540310085"
+    ],
+    "pattern": "^Ambushing\\ Hits\\ inflict\\ Poison$"
+  },
+  {
     "text": "Am\u00E9liore le Boss de Carte d\u0027une Carte \n# utilisation restante",
     "value": 1,
     "lines": 2,
@@ -4240,13 +4239,13 @@
   },
   {
     "text": "Armure arctique a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armure\\ arctique\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Armure arctique a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armure\\ arctique\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -4259,13 +4258,13 @@
   },
   {
     "text": "Armure arctique a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armure\\ arctique\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Armure arctique a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Armure\\ arctique\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -4406,7 +4405,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47569"
+      "crafted.stat_2954116742|47569",
+      "enchant.stat_2954116742|47569",
+      "explicit.stat_2954116742|47569"
     ],
     "pattern": "^Attribue\\ A\\ Debt\\ to\\ Darkness$"
   },
@@ -5594,7 +5595,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|31356"
+      "crafted.stat_2954116742|31356",
+      "enchant.stat_2954116742|31356",
+      "explicit.stat_2954116742|31356"
     ],
     "pattern": "^Attribue\\ Avalanche$"
   },
@@ -6046,7 +6049,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|57538"
+      "crafted.stat_2954116742|57538",
+      "enchant.stat_2954116742|57538",
+      "explicit.stat_2954116742|57538"
     ],
     "pattern": "^Attribue\\ Blighted\\ Barbs$"
   },
@@ -6383,7 +6388,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|4914"
+      "crafted.stat_2954116742|4914",
+      "enchant.stat_2954116742|4914",
+      "explicit.stat_2954116742|4914"
     ],
     "pattern": "^Attribue\\ Calice\\ des\\ profondeurs$"
   },
@@ -6396,7 +6403,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|56156"
+      "crafted.stat_2954116742|56156",
+      "enchant.stat_2954116742|56156",
+      "explicit.stat_2954116742|56156"
     ],
     "pattern": "^Attribue\\ Calice\\ tremp\u00E9$"
   },
@@ -6486,7 +6495,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47994"
+      "crafted.stat_2954116742|47994",
+      "enchant.stat_2954116742|47994",
+      "explicit.stat_2954116742|47994"
     ],
     "pattern": "^Attribue\\ Careful\\ Planning$"
   },
@@ -6559,7 +6570,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|35356"
+      "crafted.stat_2954116742|35356",
+      "enchant.stat_2954116742|35356",
+      "explicit.stat_2954116742|35356"
     ],
     "pattern": "^Attribue\\ Catalyseur\\ du\\ Conjurateur$"
   },
@@ -6904,7 +6917,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|43370"
+      "crafted.stat_2954116742|43370",
+      "enchant.stat_2954116742|43370",
+      "explicit.stat_2954116742|43370"
     ],
     "pattern": "^Attribue\\ Champion\\ of\\ Sarn$"
   },
@@ -7263,7 +7278,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|1466"
+      "crafted.stat_2954116742|1466",
+      "enchant.stat_2954116742|1466",
+      "explicit.stat_2954116742|1466"
     ],
     "pattern": "^Attribue\\ Clawed\\ Hammer$"
   },
@@ -7505,6 +7522,7 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|63659",
       "enchant.stat_2954116742|63659",
       "explicit.stat_2954116742|63659",
       "fractured.stat_2954116742|63659"
@@ -9208,7 +9226,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|53287"
+      "crafted.stat_2954116742|53287",
+      "enchant.stat_2954116742|53287",
+      "explicit.stat_2954116742|53287"
     ],
     "pattern": "^Attribue\\ Engineering\\ Enigma$"
   },
@@ -9888,7 +9908,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|44914"
+      "crafted.stat_2954116742|44914",
+      "enchant.stat_2954116742|44914",
+      "explicit.stat_2954116742|44914"
     ],
     "pattern": "^Attribue\\ Eye\\ for\\ Trouble$"
   },
@@ -10607,7 +10629,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|28272"
+      "crafted.stat_2954116742|28272",
+      "enchant.stat_2954116742|28272",
+      "explicit.stat_2954116742|28272"
     ],
     "pattern": "^Attribue\\ For\u00EAt\\ automnale$"
   },
@@ -10620,7 +10644,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|1594"
+      "crafted.stat_2954116742|1594",
+      "enchant.stat_2954116742|1594",
+      "explicit.stat_2954116742|1594"
     ],
     "pattern": "^Attribue\\ For\u00EAt\\ printani\u00E8re$"
   },
@@ -11091,7 +11117,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|20827"
+      "crafted.stat_2954116742|20827",
+      "enchant.stat_2954116742|20827",
+      "explicit.stat_2954116742|20827"
     ],
     "pattern": "^Attribue\\ Full\\ Counter$"
   },
@@ -11386,7 +11414,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|26278"
+      "crafted.stat_2954116742|26278",
+      "enchant.stat_2954116742|26278",
+      "explicit.stat_2954116742|26278"
     ],
     "pattern": "^Attribue\\ Giants\\ Bellow$"
   },
@@ -11525,7 +11555,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|5780"
+      "crafted.stat_2954116742|5780",
+      "enchant.stat_2954116742|5780",
+      "explicit.stat_2954116742|5780"
     ],
     "pattern": "^Attribue\\ Glaneur$"
   },
@@ -11584,7 +11616,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|14865"
+      "crafted.stat_2954116742|14865",
+      "enchant.stat_2954116742|14865",
+      "explicit.stat_2954116742|14865"
     ],
     "pattern": "^Attribue\\ Grandstanding$"
   },
@@ -11977,7 +12011,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|23935"
+      "crafted.stat_2954116742|23935",
+      "enchant.stat_2954116742|23935",
+      "explicit.stat_2954116742|23935"
     ],
     "pattern": "^Attribue\\ Hinekora\u0027s\\ Fury$"
   },
@@ -12932,6 +12968,7 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|4423",
       "enchant.stat_2954116742|4423",
       "explicit.stat_2954116742|4423"
     ],
@@ -13559,6 +13596,7 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|27290",
       "enchant.stat_2954116742|27290",
       "explicit.stat_2954116742|27290",
       "fractured.stat_2954116742|27290"
@@ -14471,7 +14509,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55982"
+      "crafted.stat_2954116742|55982",
+      "enchant.stat_2954116742|55982",
+      "explicit.stat_2954116742|55982"
     ],
     "pattern": "^Attribue\\ Necrosectomy$"
   },
@@ -15298,7 +15338,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|28195"
+      "crafted.stat_2954116742|28195",
+      "enchant.stat_2954116742|28195",
+      "explicit.stat_2954116742|28195"
     ],
     "pattern": "^Attribue\\ Potent\\ Port$"
   },
@@ -15750,7 +15792,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|50362"
+      "crafted.stat_2954116742|50362",
+      "enchant.stat_2954116742|50362",
+      "explicit.stat_2954116742|50362"
     ],
     "pattern": "^Attribue\\ Puits\\ de\\ source$"
   },
@@ -16120,7 +16164,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|14559"
+      "crafted.stat_2954116742|14559",
+      "enchant.stat_2954116742|14559",
+      "explicit.stat_2954116742|14559"
     ],
     "pattern": "^Attribue\\ Redevance\\ de\\ Prosp\u00E9ro$"
   },
@@ -18029,7 +18075,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|53600"
+      "crafted.stat_2954116742|53600",
+      "enchant.stat_2954116742|53600",
+      "explicit.stat_2954116742|53600"
     ],
     "pattern": "^Attribue\\ Throne\\ of\\ Blades$"
   },
@@ -18853,7 +18901,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|40904"
+      "crafted.stat_2954116742|40904",
+      "enchant.stat_2954116742|40904",
+      "explicit.stat_2954116742|40904"
     ],
     "pattern": "^Attribue\\ Vastiri\\ Storm$"
   },
@@ -19066,7 +19116,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|31755"
+      "crafted.stat_2954116742|31755",
+      "enchant.stat_2954116742|31755",
+      "explicit.stat_2954116742|31755"
     ],
     "pattern": "^Attribue\\ Vivisection$"
   },
@@ -20113,6 +20165,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Arc\\ \u00E9lectrique$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Arcane Parry",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|249"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Arcane\\ Parry$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Archimage",
     "lines": 1,
     "tradeIds": [
@@ -20145,6 +20205,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Assaut\\ lunaire$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Assaut ombreux",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|277"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Assaut\\ ombreux$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Assaut rapide",
     "lines": 1,
     "tradeIds": [
@@ -20167,6 +20235,14 @@
       "explicit.stat_448592698|5"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Attrition$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Balayage de sable",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|251"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Balayage\\ de\\ sable$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Baliste d\u0027artillerie",
@@ -20225,12 +20301,36 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Berserk$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Blade Conduit",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|265"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Blade\\ Conduit$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Blade Vortex",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|284"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Blade\\ Vortex$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Blasph\u00E8me",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|63"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Blasph\u00E8me$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Blood Rage",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|272"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Blood\\ Rage$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Bombe de givre",
@@ -20417,6 +20517,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Carreaux\\ perceurs\\ d\u0027armure$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Cauchemar",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|292"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Cauchemar$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Cha\u00EEnes temporelles",
     "lines": 1,
     "tradeIds": [
@@ -20465,12 +20573,36 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Clercs\\ squelettiques$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Cloak of Darkness",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|289"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Cloak\\ of\\ Darkness$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Cloche temp\u00E9tueuse",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|144"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Cloche\\ temp\u00E9tueuse$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Cluster Trap",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|281"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Cluster\\ Trap$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Cobra Lash",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|286"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Cobra\\ Lash$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Com\u00E8te",
@@ -20522,6 +20654,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Contagion$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Contingency Plan",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|283"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Contingency\\ Plan$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Convalescence",
     "lines": 1,
     "tradeIds": [
@@ -20536,6 +20676,14 @@
       "explicit.stat_448592698|227"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Coup\\ d\u0027aile$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Couteaux \u00E9th\u00E9r\u00E9s",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|274"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Couteaux\\ \u00E9th\u00E9r\u00E9s$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Cr\u00E9atures",
@@ -20588,6 +20736,14 @@
       "explicit.stat_448592698|189"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Crocs\\ de\\ givre$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Cyclone",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|252"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Cyclone$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Danse fantomatique",
@@ -20726,6 +20882,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ D\u00E9sespoir$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Detonate",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|273"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Detonate$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de D\u00E9voration",
     "lines": 1,
     "tradeIds": [
@@ -20750,6 +20914,22 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Drain\\ d\u0027essence$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Duplicity",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|293"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Duplicity$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Echoing Strikes",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|258"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Echoing\\ Strikes$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de \u00C9clats de glace",
     "lines": 1,
     "tradeIds": [
@@ -20766,12 +20946,44 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ \u00C9clats\\ \u00E9lectrochoquants$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Eclipse",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|290"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Eclipse$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Electrocution Trap",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|271"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Electrocution\\ Trap$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Enchev\u00EAtrement",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|230"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Enchev\u00EAtrement$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Engagement",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|253"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Engagement$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Entaille tellurique",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|247"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Entaille\\ tellurique$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Esprits enrag\u00E9s",
@@ -20820,6 +21032,14 @@
       "explicit.stat_448592698|154"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ \u00C9tincelle$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Eviscerate",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|261"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Eviscerate$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de \u00C9vocation de barri\u00E8re",
@@ -20908,6 +21128,14 @@
       "explicit.stat_448592698|129"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Festin\\ sinistre$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Fire Trap",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|268"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Fire\\ Trap$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Fissure volcanique",
@@ -21030,6 +21258,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Frappe\\ de\\ glace$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Frappe de vip\u00E8re",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|246"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Frappe\\ de\\ vip\u00E8re$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Frappe fulgurante",
     "lines": 1,
     "tradeIds": [
@@ -21102,6 +21338,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Fusillade\\ de\\ braises$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Gladiator\u0027s Prowess",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|294"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Gladiator\u0027s\\ Prowess$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Globe de givre",
     "lines": 1,
     "tradeIds": [
@@ -21158,12 +21402,28 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Grenade\\ volta\u00EFque$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Grim Bargain",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|288"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Grim\\ Bargain$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Grondement de tonnerre",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|155"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Grondement\\ de\\ tonnerre$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de H\u00E9morragie",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|257"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ H\u00E9morragie$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de H\u00E9raut de la cendre",
@@ -21255,12 +21515,44 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Inflammabilit\u00E9$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Intimidate",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|263"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Intimidate$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Invocation de Spectre",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|200"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Invocation\\ de\\ Spectre$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Jagged Edge",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|291"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Jagged\\ Edge$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Lame de la nuit",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|276"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Lame\\ de\\ la\\ nuit$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Lame ensanglant\u00E9e",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|250"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Lame\\ ensanglant\u00E9e$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Lance de foudre",
@@ -21317,6 +21609,14 @@
       "explicit.stat_448592698|235"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Lianes\\ cinglantes$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Linceul",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|266"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Linceul$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Mages de givre squelettiques",
@@ -21454,12 +21754,28 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Mirage\\ projet\u00E9$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Molten Forge",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|300"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Molten\\ Forge$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Moment de d\u00E9tresse",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|71"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Moment\\ de\\ d\u00E9tresse$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Monture Rhoa",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|299"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Monture\\ Rhoa$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Mur de boucliers",
@@ -21492,6 +21808,14 @@
       "explicit.stat_448592698|153"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Nova\\ de\\ glace$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Null Trap",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|280"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Null\\ Trap$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de \u0152il de l\u0027hiver",
@@ -21582,6 +21906,38 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Peau\\ d\u0027\u00E9corce$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Perforation",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|255"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Perforation$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Pestilent Volley",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|275"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Pestilent\\ Volley$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Pi\u00E8ge gelant",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|270"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Pi\u00E8ge\\ gelant$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Pi\u00E8ge percutant",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|269"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Pi\u00E8ge\\ percutant$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Pieux telluriques",
     "lines": 1,
     "tradeIds": [
@@ -21590,12 +21946,28 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Pieux\\ telluriques$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Plong\u00E9e de lame",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|248"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Plong\u00E9e\\ de\\ lame$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Pluie de fl\u00E8ches",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|48"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Pluie\\ de\\ fl\u00E8ches$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Poison Trap",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|267"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Poison\\ Trap$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Porte-peste",
@@ -21652,6 +22024,14 @@
       "explicit.stat_448592698|239"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Rage\\ \u00E9ternelle$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Rain of Steel",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|262"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Rain\\ of\\ Steel$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de R\u00E2tissage",
@@ -21734,6 +22114,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Ru\u00E9e\\ effr\u00E9n\u00E9e$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Ru\u00E9e lac\u00E9rante",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|254"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Ru\u00E9e\\ lac\u00E9rante$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Rugissement f\u00E9roce",
     "lines": 1,
     "tradeIds": [
@@ -21766,6 +22154,30 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Salve\\ magn\u00E9tique$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Sandblast",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|297"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Sandblast$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Scrap Collector",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|287"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Scrap\\ Collector$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Seething Metal",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|264"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Seething\\ Metal$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de S\u00E9isme",
     "lines": 1,
     "tradeIds": [
@@ -21782,12 +22194,44 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Sensibilit\u00E9\\ aux\\ \u00E9l\u00E9ments$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Shadow Extraction",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|278"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Shadow\\ Extraction$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Shock and Awe",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|296"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Shock\\ and\\ Awe$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Siphonnage des \u00E9l\u00E9ments",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_448592698|214"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Siphonnage\\ des\\ \u00E9l\u00E9ments$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Skewer",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|295"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Skewer$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Slicing Winds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|260"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Slicing\\ Winds$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Sombre effigie",
@@ -21860,6 +22304,30 @@
       "explicit.stat_448592698|229"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Souffle\\ de\\ flammes$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Soul Extraction",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|245"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Soul\\ Extraction$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Spirits of Solerai",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|298"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Spirits\\ of\\ Solerai$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Taillade charg\u00E9e",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|256"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Taillade\\ charg\u00E9e$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Taillade crois\u00E9e",
@@ -22103,6 +22571,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Vecteur\\ de\\ foudre$"
   },
   {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Viper\u0027s Bite",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|285"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Viper\u0027s\\ Bite$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Aptitudes de Volcan",
     "lines": 1,
     "tradeIds": [
@@ -22125,6 +22601,38 @@
       "explicit.stat_448592698|83"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Vuln\u00E9rabilit\u00E9$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Weaver\u0027s Trap",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|301"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Weaver\u0027s\\ Trap$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Whirling Blades",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|279"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Whirling\\ Blades$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Whispers of the Damned",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|282"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Whispers\\ of\\ the\\ Damned$"
+  },
+  {
+    "text": "\u002B# au Niveau de toutes les Aptitudes de Worldcutter",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_448592698|259"
+    ],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Aptitudes\\ de\\ Worldcutter$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Aptitudes \u00C9l\u00E9mentaires",
@@ -22299,6 +22807,16 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Gemmes\\ d\u0027Aptitude\\ de\\ P\u00E9ril$"
   },
   {
+    "text": "# au Niveau de toutes les Gemmes d\u0027Aptitude de Pi\u00E8ge",
+    "lines": 1,
+    "tradeIds": [
+      "desecrated.stat_239953100",
+      "explicit.stat_239953100",
+      "fractured.stat_239953100"
+    ],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Gemmes\\ d\u0027Aptitude\\ de\\ Pi\u00E8ge$"
+  },
+  {
     "text": "\u002B# au Niveau de toutes les Gemmes d\u0027aptitude de Pi\u00E8ge",
     "matchedFuzzily": true,
     "lines": 1,
@@ -22308,16 +22826,6 @@
       "fractured.stat_239953100"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Gemmes\\ d\u0027aptitude\\ de\\ Pi\u00E8ge$"
-  },
-  {
-    "text": "# au Niveau de toutes les Gemmes d\u0027Aptitude de Pi\u00E8ge",
-    "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_239953100",
-      "explicit.stat_239953100",
-      "fractured.stat_239953100"
-    ],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)\\ au\\ Niveau\\ de\\ toutes\\ les\\ Gemmes\\ d\u0027Aptitude\\ de\\ Pi\u00E8ge$"
   },
   {
     "text": "\u002B# au Niveau de toutes les Gemmes d\u0027aptitude de Sort Corrompues",
@@ -22561,16 +23069,16 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ des\\ Gemmes\\ \u00E9l\u00E9mentaires\\ Ench\u00E2ss\u00E9es$"
   },
   {
-    "text": "\u002B# au Niveau des Gemmes ench\u00E2ss\u00E9es",
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ des\\ Gemmes\\ ench\u00E2ss\u00E9es$"
-  },
-  {
     "text": "\u002B# au Niveau des Gemmes Ench\u00E2ss\u00E9es",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ des\\ Gemmes\\ Ench\u00E2ss\u00E9es$"
+  },
+  {
+    "text": "\u002B# au Niveau des Gemmes ench\u00E2ss\u00E9es",
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ au\\ Niveau\\ des\\ Gemmes\\ ench\u00E2ss\u00E9es$"
   },
   {
     "text": "\u002B# au Niveau des Gemmes non vaal Ench\u00E2ss\u00E9es",
@@ -24394,14 +24902,6 @@
   },
   {
     "text": "Avec cet Arc, les Attaques R\u00E9p\u00E9tables se R\u00E9p\u00E8tent \u002B# fois si aucun ennemi n\u0027est dans votre Pr\u00E9sence",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2306588612"
-    ],
-    "pattern": "^Avec\\ cet\\ Arc,\\ les\\ Attaques\\ R\u00E9p\u00E9tables\\ se\\ R\u00E9p\u00E8tent\\ \\\u002B([-0-9,.]\u002B)\\ fois\\ si\\ aucun\\ ennemi\\ n\u0027est\\ dans\\ votre\\ Pr\u00E9sence$"
-  },
-  {
-    "text": "Avec cet Arc, les Attaques R\u00E9p\u00E9tables se R\u00E9p\u00E8tent \u002B# fois si aucun ennemi n\u0027est dans votre Pr\u00E9sence",
     "value": 1,
     "lines": 1,
     "tradeIds": [
@@ -25560,13 +26060,13 @@
   },
   {
     "text": "Chair et pierre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Chair\\ et\\ pierre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Chair et pierre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Chair\\ et\\ pierre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -25585,13 +26085,13 @@
   },
   {
     "text": "Chair et pierre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Chair\\ et\\ pierre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Chair et pierre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Chair\\ et\\ pierre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -26306,13 +26806,13 @@
   },
   {
     "text": "Clart\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Clart\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Clart\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Clart\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -26325,13 +26825,13 @@
   },
   {
     "text": "Clart\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Clart\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Clart\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Clart\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -26357,13 +26857,13 @@
   },
   {
     "text": "Col\u00E8re a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Col\u00E8re\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Col\u00E8re a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Col\u00E8re\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -26383,13 +26883,13 @@
   },
   {
     "text": "Col\u00E8re a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Col\u00E8re\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Col\u00E8re a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Col\u00E8re\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -28301,7 +28801,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ D\u00E9g\u00E2ts\\ avec\\ les\\ griffes\\ tant\\ que\\ votre\\ Vie\\ est\\ Basse$"
   },
@@ -28695,7 +29196,8 @@
     "text": "#% d\u0027Augmentation de D\u00E9g\u00E2ts tant que votre Vie est Basse",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ D\u00E9g\u00E2ts\\ tant\\ que\\ votre\\ Vie\\ est\\ Basse$"
   },
@@ -28704,7 +29206,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ D\u00E9g\u00E2ts\\ tant\\ que\\ votre\\ Vie\\ est\\ Pleine$"
   },
@@ -28713,7 +29216,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ D\u00E9g\u00E2ts\\ tant\\ que\\ votre\\ Vie\\ n\u0027est\\ pas\\ Basse$"
   },
@@ -29539,13 +30043,6 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Armure, de l\u0027\u00C9vasion et du Bouclier d\u0027\u00E9nergie pendant la Canalisation",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Armure,\\ de\\ l\u0027\u00C9vasion\\ et\\ du\\ Bouclier\\ d\u0027\u00E9nergie\\ pendant\\ la\\ Canalisation$"
-  },
-  {
-    "text": "#% d\u0027Augmentation de l\u0027Armure, de l\u0027\u00C9vasion et du Bouclier d\u0027\u00E9nergie pendant la Canalisation",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Armure,\\ de\\ l\u0027\u00C9vasion\\ et\\ du\\ Bouclier\\ d\u0027\u00E9nergie\\ pendant\\ la\\ Canalisation$"
@@ -29748,13 +30245,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Effet\\ b\u00E9n\u00E9fique\\ de\\ l\u0027Aspect\\ du\\ Rapace$"
-  },
-  {
-    "text": "#% d\u0027Augmentation de l\u0027Effet b\u00E9n\u00E9fique de Sang et sable",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Effet\\ b\u00E9n\u00E9fique\\ de\\ Sang\\ et\\ sable$"
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Effet b\u00E9n\u00E9fique de Sang et sable",
@@ -30177,7 +30667,6 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -30188,6 +30677,7 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -30198,6 +30688,7 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes d\u0027\u00C9tendard",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -30209,7 +30700,6 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes d\u0027\u00C9tendard",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -30221,6 +30711,7 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de H\u00E9raut",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -30233,7 +30724,6 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de H\u00E9raut",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -30246,13 +30736,13 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de Mal\u00E9diction projet\u00E9es sous forme d\u0027Aura",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ de\\ Mal\u00E9diction\\ projet\u00E9es\\ sous\\ forme\\ d\u0027Aura$"
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de Mal\u00E9diction projet\u00E9es sous forme d\u0027Aura",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ de\\ Mal\u00E9diction\\ projet\u00E9es\\ sous\\ forme\\ d\u0027Aura$"
@@ -30268,39 +30758,39 @@
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes modifi\u00E9es par Projection de sortil\u00E8ges",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ modifi\u00E9es\\ par\\ Projection\\ de\\ sortil\u00E8ges$"
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes modifi\u00E9es par Projection de sortil\u00E8ges",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ modifi\u00E9es\\ par\\ Projection\\ de\\ sortil\u00E8ges$"
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes permettant de jeter des Mines",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ permettant\\ de\\ jeter\\ des\\ Mines$"
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes permettant de jeter des Mines",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ permettant\\ de\\ jeter\\ des\\ Mines$"
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes tous les 250 de total de vos Attributs",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ tous\\ les\\ 250\\ de\\ total\\ de\\ vos\\ Attributs$"
   },
   {
     "text": "#% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes tous les 250 de total de vos Attributs",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ tous\\ les\\ 250\\ de\\ total\\ de\\ vos\\ Attributs$"
@@ -30377,7 +30867,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3350279336",
-      "explicit.stat_3350279336"
+      "explicit.stat_3350279336",
+      "fractured.stat_3350279336"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ des\\ Co\u00FBts\\ des\\ Attaques$"
   },
@@ -31956,13 +32447,6 @@
   },
   {
     "text": "#% d\u0027Augmentation de la Pr\u00E9cision avec les Aptitudes \u00E0 Zone d\u0027effet",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ Pr\u00E9cision\\ avec\\ les\\ Aptitudes\\ \u00E0\\ Zone\\ d\u0027effet$"
-  },
-  {
-    "text": "#% d\u0027Augmentation de la Pr\u00E9cision avec les Aptitudes \u00E0 Zone d\u0027effet",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ Pr\u00E9cision\\ avec\\ les\\ Aptitudes\\ \u00E0\\ Zone\\ d\u0027effet$"
@@ -32905,16 +33389,16 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ Taille\\ du\\ Golem$"
   },
   {
-    "text": "#% d\u0027Augmentation de la taille du personnage",
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ taille\\ du\\ personnage$"
-  },
-  {
     "text": "#% d\u0027Augmentation de la Taille du personnage",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ Taille\\ du\\ personnage$"
+  },
+  {
+    "text": "#% d\u0027Augmentation de la taille du personnage",
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ taille\\ du\\ personnage$"
   },
   {
     "text": "#% d\u0027Augmentation de la valeur de T\u00E9n\u00E8bres maximale",
@@ -34425,13 +34909,13 @@
   },
   {
     "text": "#% d\u0027Augmentation de la Vitesse de jet de Mine d\u0027\u00E9clats de glace",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ Vitesse\\ de\\ jet\\ de\\ Mine\\ d\u0027\u00E9clats\\ de\\ glace$"
   },
   {
     "text": "#% d\u0027Augmentation de la Vitesse de jet de Mine d\u0027\u00E9clats de glace",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ la\\ Vitesse\\ de\\ jet\\ de\\ Mine\\ d\u0027\u00E9clats\\ de\\ glace$"
@@ -40497,16 +40981,16 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ de\\ Zone\\ subis\\ au\\ Toucher$"
   },
   {
-    "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts de zone tous les 10 de Ferveur",
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ de\\ zone\\ tous\\ les\\ 10\\ de\\ Ferveur$"
-  },
-  {
     "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts de Zone tous les 10 de Ferveur",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ de\\ Zone\\ tous\\ les\\ 10\\ de\\ Ferveur$"
+  },
+  {
+    "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts de zone tous les 10 de Ferveur",
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ de\\ zone\\ tous\\ les\\ 10\\ de\\ Ferveur$"
   },
   {
     "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts de zone tous les 12 de Force",
@@ -41442,13 +41926,6 @@
   },
   {
     "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts physiques avec les Aptitudes de Sort",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ physiques\\ avec\\ les\\ Aptitudes\\ de\\ Sort$"
-  },
-  {
-    "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts physiques avec les Aptitudes de Sort",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ physiques\\ avec\\ les\\ Aptitudes\\ de\\ Sort$"
@@ -41911,13 +42388,6 @@
   },
   {
     "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts si vous avez Tu\u00E9 un Ennemi qui Saigne R\u00E9cemment",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ si\\ vous\\ avez\\ Tu\u00E9\\ un\\ Ennemi\\ qui\\ Saigne\\ R\u00E9cemment$"
-  },
-  {
-    "text": "#% d\u0027Augmentation des D\u00E9g\u00E2ts si vous avez Tu\u00E9 un Ennemi qui Saigne R\u00E9cemment",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ si\\ vous\\ avez\\ Tu\u00E9\\ un\\ Ennemi\\ qui\\ Saigne\\ R\u00E9cemment$"
@@ -42106,7 +42576,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ subis\\ tant\\ que\\ votre\\ Vie\\ est\\ Pleine$"
   },
@@ -45240,16 +45711,16 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ Davantage\\ de\\ chances\\ de\\ Bloquer$"
   },
   {
-    "text": "#% Davantage de chances de Touche critique",
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ Davantage\\ de\\ chances\\ de\\ Touche\\ critique$"
-  },
-  {
     "text": "#% Davantage de Chances de Touche critique",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ Davantage\\ de\\ Chances\\ de\\ Touche\\ critique$"
+  },
+  {
+    "text": "#% Davantage de chances de Touche critique",
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ Davantage\\ de\\ chances\\ de\\ Touche\\ critique$"
   },
   {
     "text": "#% Davantage de Chances de Touche critique contre les Ennemis dont la Vie est Basse",
@@ -46477,13 +46948,6 @@
   },
   {
     "text": "#% de chances d\u0027\u00C9craser au Toucher",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ d\u0027\u00C9craser\\ au\\ Toucher$"
-  },
-  {
-    "text": "#% de chances d\u0027\u00C9craser au Toucher",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ d\u0027\u00C9craser\\ au\\ Toucher$"
@@ -46587,13 +47051,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ d\u0027Empoisonner\\ au\\ Toucher\\ les\\ Ennemis\\ Maudits$"
-  },
-  {
-    "text": "#% de chances d\u0027Empoisonner au Toucher les Ennemis qui ne sont pas Empoisonn\u00E9s",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ d\u0027Empoisonner\\ au\\ Toucher\\ les\\ Ennemis\\ qui\\ ne\\ sont\\ pas\\ Empoisonn\u00E9s$"
   },
   {
     "text": "#% de chances d\u0027Empoisonner au Toucher les Ennemis qui ne sont pas Empoisonn\u00E9s",
@@ -47065,7 +47522,9 @@
   {
     "text": "\u002B#% de Chances de bloquer",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_4253454700"
+    ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ de\\ Chances\\ de\\ bloquer$"
   },
   {
@@ -48429,13 +48888,6 @@
   },
   {
     "text": "#% de chances de d\u00E9samorcer les Coffres Pi\u00E9g\u00E9s",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ d\u00E9samorcer\\ les\\ Coffres\\ Pi\u00E9g\u00E9s$"
-  },
-  {
-    "text": "#% de chances de d\u00E9samorcer les Coffres Pi\u00E9g\u00E9s",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ d\u00E9samorcer\\ les\\ Coffres\\ Pi\u00E9g\u00E9s$"
@@ -49669,15 +50121,6 @@
   },
   {
     "text": "#% de chances de ne pas subir de perte de R\u00E9solution lorsqu\u0027un Ennemi vous Touche si vous avez \u00E9t\u00E9 Touch\u00E9 R\u00E9cemment",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "sanctum.stat_2284543592"
-    ],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ ne\\ pas\\ subir\\ de\\ perte\\ de\\ R\u00E9solution\\ lorsqu\u0027un\\ Ennemi\\ vous\\ Touche\\ si\\ vous\\ avez\\ \u00E9t\u00E9\\ Touch\u00E9\\ R\u00E9cemment$"
-  },
-  {
-    "text": "#% de chances de ne pas subir de perte de R\u00E9solution lorsqu\u0027un Ennemi vous Touche si vous avez \u00E9t\u00E9 Touch\u00E9 R\u00E9cemment",
     "lines": 1,
     "tradeIds": [
       "sanctum.stat_2284543592"
@@ -49728,7 +50171,8 @@
       "explicit.stat_331731406",
       "explicit.stat_876831634",
       "fractured.stat_876831634",
-      "rune.stat_331731406"
+      "rune.stat_331731406",
+      "rune.stat_876831634"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ ne\\ pas\\ subir\\ l\u0027Empalement$"
   },
@@ -49751,16 +50195,16 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ ne\\ pas\\ subir\\ l\u0027\u00C9tourdissement\\ pendant\\ cet\\ Effet$"
   },
   {
-    "text": "#% de chances de ne pas subir l\u0027\u00C9tourdissement si vous avez tu\u00E9 R\u00E9cemment",
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ ne\\ pas\\ subir\\ l\u0027\u00C9tourdissement\\ si\\ vous\\ avez\\ tu\u00E9\\ R\u00E9cemment$"
-  },
-  {
     "text": "#% de chances de ne pas subir l\u0027\u00C9tourdissement si vous avez Tu\u00E9 R\u00E9cemment",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ ne\\ pas\\ subir\\ l\u0027\u00C9tourdissement\\ si\\ vous\\ avez\\ Tu\u00E9\\ R\u00E9cemment$"
+  },
+  {
+    "text": "#% de chances de ne pas subir l\u0027\u00C9tourdissement si vous avez tu\u00E9 R\u00E9cemment",
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ ne\\ pas\\ subir\\ l\u0027\u00C9tourdissement\\ si\\ vous\\ avez\\ tu\u00E9\\ R\u00E9cemment$"
   },
   {
     "text": "#% de chances de ne pas subir la Frigorification",
@@ -49782,7 +50226,8 @@
       "enchant.stat_1436284579",
       "explicit.stat_1436284579",
       "explicit.stat_876831634",
-      "fractured.stat_876831634"
+      "fractured.stat_876831634",
+      "rune.stat_876831634"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ ne\\ pas\\ subir\\ la\\ Mutilation$"
   },
@@ -49882,13 +50327,6 @@
       "explicit.stat_78985352"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ Perturber\\ les\\ Ennemis\\ au\\ Toucher\\ pendant\\ 4\\ secondes$"
-  },
-  {
-    "text": "#% de chances de Propagation du feu entre les Ennemis",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ Propagation\\ du\\ feu\\ entre\\ les\\ Ennemis$"
   },
   {
     "text": "#% de chances de Propagation du feu entre les Ennemis",
@@ -50759,7 +51197,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_311641062",
-      "explicit.stat_311641062"
+      "explicit.stat_311641062",
+      "fractured.stat_311641062"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ que\\ les\\ Flacons\\ que\\ vous\\ utilisez\\ ne\\ consomment\\ pas\\ de\\ Charges$"
   },
@@ -51400,18 +51839,18 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ Perte\\ de\\ chances\\ de\\ Bloquer$"
   },
   {
-    "text": "#% de Perte de chances de Touche critique",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ Perte\\ de\\ chances\\ de\\ Touche\\ critique$"
-  },
-  {
     "text": "#% de Perte de Chances de Touche critique",
     "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ Perte\\ de\\ Chances\\ de\\ Touche\\ critique$"
+  },
+  {
+    "text": "#% de Perte de chances de Touche critique",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ Perte\\ de\\ chances\\ de\\ Touche\\ critique$"
   },
   {
     "text": "#% de Perte de Chances de Touche critique contre les Ennemis dont la Vie est Basse",
@@ -53030,7 +53469,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ D\u00E9g\u00E2ts\\ avec\\ les\\ griffes\\ tant\\ que\\ votre\\ Vie\\ est\\ Basse$"
   },
@@ -53405,7 +53845,8 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ D\u00E9g\u00E2ts\\ tant\\ que\\ votre\\ Vie\\ est\\ Basse$"
   },
@@ -53415,7 +53856,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ D\u00E9g\u00E2ts\\ tant\\ que\\ votre\\ Vie\\ est\\ Pleine$"
   },
@@ -53425,7 +53867,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ D\u00E9g\u00E2ts\\ tant\\ que\\ votre\\ Vie\\ n\u0027est\\ pas\\ Basse$"
   },
@@ -54926,6 +55369,7 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -54936,7 +55380,6 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -54947,7 +55390,6 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes d\u0027\u00C9tendard",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -54959,6 +55401,7 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes d\u0027\u00C9tendard",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -54970,7 +55413,6 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de H\u00E9raut",
-    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -54983,6 +55425,7 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de H\u00E9raut",
+    "negate": true,
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
@@ -54995,13 +55438,13 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de Mal\u00E9diction projet\u00E9es sous forme d\u0027Aura",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ de\\ Mal\u00E9diction\\ projet\u00E9es\\ sous\\ forme\\ d\u0027Aura$"
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes de Mal\u00E9diction projet\u00E9es sous forme d\u0027Aura",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ de\\ Mal\u00E9diction\\ projet\u00E9es\\ sous\\ forme\\ d\u0027Aura$"
@@ -55018,39 +55461,39 @@
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes modifi\u00E9es par Projection de sortil\u00E8ges",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ modifi\u00E9es\\ par\\ Projection\\ de\\ sortil\u00E8ges$"
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes modifi\u00E9es par Projection de sortil\u00E8ges",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ modifi\u00E9es\\ par\\ Projection\\ de\\ sortil\u00E8ges$"
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes permettant de jeter des Mines",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ permettant\\ de\\ jeter\\ des\\ Mines$"
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes permettant de jeter des Mines",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ permettant\\ de\\ jeter\\ des\\ Mines$"
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes tous les 250 de total de vos Attributs",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ tous\\ les\\ 250\\ de\\ total\\ de\\ vos\\ Attributs$"
   },
   {
     "text": "#% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana des Aptitudes tous les 250 de total de vos Attributs",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana\\ des\\ Aptitudes\\ tous\\ les\\ 250\\ de\\ total\\ de\\ vos\\ Attributs$"
@@ -55125,7 +55568,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3350279336",
-      "explicit.stat_3350279336"
+      "explicit.stat_3350279336",
+      "fractured.stat_3350279336"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ des\\ Co\u00FBts\\ des\\ Attaques$"
   },
@@ -57625,18 +58069,18 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ la\\ Taille\\ du\\ Golem$"
   },
   {
-    "text": "#% de R\u00E9duction de la taille du personnage",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ la\\ taille\\ du\\ personnage$"
-  },
-  {
     "text": "#% de R\u00E9duction de la Taille du personnage",
     "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ la\\ Taille\\ du\\ personnage$"
+  },
+  {
+    "text": "#% de R\u00E9duction de la taille du personnage",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ la\\ taille\\ du\\ personnage$"
   },
   {
     "text": "#% de R\u00E9duction de la valeur de T\u00E9n\u00E8bres maximale",
@@ -59159,13 +59603,13 @@
   },
   {
     "text": "#% de R\u00E9duction de la Vitesse de jet de Mine d\u0027\u00E9clats de glace",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ la\\ Vitesse\\ de\\ jet\\ de\\ Mine\\ d\u0027\u00E9clats\\ de\\ glace$"
   },
   {
     "text": "#% de R\u00E9duction de la Vitesse de jet de Mine d\u0027\u00E9clats de glace",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ la\\ Vitesse\\ de\\ jet\\ de\\ Mine\\ d\u0027\u00E9clats\\ de\\ glace$"
@@ -65504,18 +65948,18 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ des\\ D\u00E9g\u00E2ts\\ de\\ Zone\\ subis\\ au\\ Toucher$"
   },
   {
-    "text": "#% de R\u00E9duction des D\u00E9g\u00E2ts de zone tous les 10 de Ferveur",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ des\\ D\u00E9g\u00E2ts\\ de\\ zone\\ tous\\ les\\ 10\\ de\\ Ferveur$"
-  },
-  {
     "text": "#% de R\u00E9duction des D\u00E9g\u00E2ts de Zone tous les 10 de Ferveur",
     "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ des\\ D\u00E9g\u00E2ts\\ de\\ Zone\\ tous\\ les\\ 10\\ de\\ Ferveur$"
+  },
+  {
+    "text": "#% de R\u00E9duction des D\u00E9g\u00E2ts de zone tous les 10 de Ferveur",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ des\\ D\u00E9g\u00E2ts\\ de\\ zone\\ tous\\ les\\ 10\\ de\\ Ferveur$"
   },
   {
     "text": "#% de R\u00E9duction des D\u00E9g\u00E2ts de zone tous les 12 de Force",
@@ -67164,7 +67608,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ des\\ D\u00E9g\u00E2ts\\ subis\\ tant\\ que\\ votre\\ Vie\\ est\\ Pleine$"
   },
@@ -69090,23 +69535,6 @@
   },
   {
     "text": "#% de Vie R\u00E9g\u00E9n\u00E9r\u00E9e par seconde",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_3325883026",
-      "enchant.stat_836936635",
-      "explicit.stat_3325883026",
-      "explicit.stat_836936635",
-      "fractured.stat_3325883026",
-      "implicit.stat_3325883026",
-      "implicit.stat_836936635",
-      "rune.stat_3325883026",
-      "rune.stat_836936635"
-    ],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ Vie\\ R\u00E9g\u00E9n\u00E9r\u00E9e\\ par\\ seconde$"
-  },
-  {
-    "text": "#% de Vie R\u00E9g\u00E9n\u00E9r\u00E9e par seconde",
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3325883026",
@@ -70370,7 +70798,6 @@
   },
   {
     "text": "#% des D\u00E9g\u00E2ts de Feu au Toucher sont subis sous forme de D\u00E9g\u00E2ts Physiques",
-    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3205239847"
@@ -70379,6 +70806,7 @@
   },
   {
     "text": "#% des D\u00E9g\u00E2ts de Feu au Toucher sont subis sous forme de D\u00E9g\u00E2ts Physiques",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3205239847"
@@ -70740,6 +71168,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ des\\ D\u00E9g\u00E2ts\\ \u00E9l\u00E9mentaires\\ subis\\ au\\ Toucher\\ traversent\\ le\\ Bouclier\\ d\u0027\u00E9nergie$"
+  },
+  {
+    "text": "#% des D\u00E9g\u00E2ts \u00E9l\u00E9mentaires subis retirent du Mana avant de retirer de la Vie",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2776884566"
+    ],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ des\\ D\u00E9g\u00E2ts\\ \u00E9l\u00E9mentaires\\ subis\\ retirent\\ du\\ Mana\\ avant\\ de\\ retirer\\ de\\ la\\ Vie$"
   },
   {
     "text": "#% des D\u00E9g\u00E2ts \u00C9l\u00E9mentaires subis sont Recouvr\u00E9s sous forme de Bouclier d\u0027\u00E9nergie",
@@ -71236,15 +71672,6 @@
   },
   {
     "text": "#% des D\u00E9g\u00E2ts subis pendant l\u0027effet sont Recouvr\u00E9s sous forme de Vie",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3598623697"
-    ],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ des\\ D\u00E9g\u00E2ts\\ subis\\ pendant\\ l\u0027effet\\ sont\\ Recouvr\u00E9s\\ sous\\ forme\\ de\\ Vie$"
-  },
-  {
-    "text": "#% des D\u00E9g\u00E2ts subis pendant l\u0027effet sont Recouvr\u00E9s sous forme de Vie",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3598623697"
@@ -71265,7 +71692,6 @@
   },
   {
     "text": "#% des D\u00E9g\u00E2ts subis sont Recouvr\u00E9s sous forme de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_472520716",
@@ -71277,6 +71703,7 @@
   },
   {
     "text": "#% des D\u00E9g\u00E2ts subis sont Recouvr\u00E9s sous forme de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_472520716",
@@ -71291,21 +71718,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ des\\ D\u00E9g\u00E2ts\\ subis\\ sont\\ Recouvr\u00E9s\\ sous\\ forme\\ de\\ Mana,\\ tous\\ les\\ 10\\ de\\ Tribut$"
-  },
-  {
-    "text": "#% des D\u00E9g\u00E2ts subis sont Recouvr\u00E9s sous forme de Vie",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_1444556985",
-      "desecrated.stat_1444556985",
-      "enchant.stat_1444556985",
-      "explicit.stat_1444556985",
-      "fractured.stat_1444556985",
-      "implicit.stat_1444556985",
-      "rune.stat_1444556985"
-    ],
-    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ des\\ D\u00E9g\u00E2ts\\ subis\\ sont\\ Recouvr\u00E9s\\ sous\\ forme\\ de\\ Vie$"
   },
   {
     "text": "#% des D\u00E9g\u00E2ts subis sont Recouvr\u00E9s sous forme de Vie",
@@ -71424,13 +71836,13 @@
   },
   {
     "text": "D\u00E9termination a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^D\u00E9termination\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "D\u00E9termination a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^D\u00E9termination\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -71450,13 +71862,13 @@
   },
   {
     "text": "D\u00E9termination a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^D\u00E9termination\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "D\u00E9termination a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^D\u00E9termination\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -71517,13 +71929,13 @@
   },
   {
     "text": "Discipline a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Discipline\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Discipline a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Discipline\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -72905,6 +73317,14 @@
     "pattern": "^\u00C9ruption\\ arcanique\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ d\u0027Effet\\ sur\\ vous\\ tant\\ que\\ Clart\u00E9\\ vous\\ affecte$"
   },
   {
+    "text": "\u00C9ruption arcanique a #% d\u0027Augmentation d\u0027Effet sur vous tous les 10% de Mana manquant",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4075649078"
+    ],
+    "pattern": "^\u00C9ruption\\ arcanique\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ d\u0027Effet\\ sur\\ vous\\ tous\\ les\\ 10%\\ de\\ Mana\\ manquant$"
+  },
+  {
     "text": "\u00C9ruption arcanique a #% d\u0027Augmentation d\u0027Effet sur vous tous les 200 de Mana d\u00E9pens\u00E9 R\u00E9cemment, jusqu\u0027\u00E0 un maximum de 50%",
     "lines": 1,
     "tradeIds": [],
@@ -73203,6 +73623,14 @@
     "pattern": "^\u00C9treinte\\ de\\ la\\ Nuit$"
   },
   {
+    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2262081212"
+    ],
+    "pattern": "^Every\\ 4\\ seconds,\\ Recover\\ 4\\ Life\\ for\\ every\\ 0\\.5\\ Life\\ Recovery\\ per\\ second\\ from\\ Regeneration$"
+  },
+  {
     "text": "Every Rage also Grants #% increased Freeze Buildup",
     "lines": 1,
     "tradeIds": [
@@ -73493,13 +73921,13 @@
   },
   {
     "text": "Fanatisme a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fanatisme\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Fanatisme a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fanatisme\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -73519,13 +73947,13 @@
   },
   {
     "text": "Fanatisme a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fanatisme\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Fanatisme a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fanatisme\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -73580,13 +74008,13 @@
   },
   {
     "text": "Fiert\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fiert\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Fiert\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fiert\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -73606,13 +74034,13 @@
   },
   {
     "text": "Fiert\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fiert\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Fiert\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fiert\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -74218,7 +74646,8 @@
       "explicit.forgemarked|16",
       "explicit.forgemarked|17",
       "explicit.forgemarked|18",
-      "explicit.forgemarked|19"
+      "explicit.forgemarked|19",
+      "fractured.forgemarked|18"
     ],
     "pattern": "^Forgemarque\\ am\u00E9liorante$"
   },
@@ -74578,13 +75007,13 @@
   },
   {
     "text": "Fureur a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fureur\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Fureur a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fureur\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -74604,13 +75033,13 @@
   },
   {
     "text": "Fureur a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fureur\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Fureur a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Fureur\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75427,13 +75856,13 @@
   },
   {
     "text": "Gr\u00E2ce a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gr\u00E2ce\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Gr\u00E2ce a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gr\u00E2ce\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75453,13 +75882,13 @@
   },
   {
     "text": "Gr\u00E2ce a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gr\u00E2ce\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Gr\u00E2ce a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Gr\u00E2ce\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75732,13 +76161,13 @@
   },
   {
     "text": "Haine a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Haine\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Haine a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Haine\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75771,13 +76200,13 @@
   },
   {
     "text": "Haine a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Haine\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Haine a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Haine\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75834,13 +76263,13 @@
   },
   {
     "text": "H\u00E2te a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E2te\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E2te a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E2te\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75853,13 +76282,13 @@
   },
   {
     "text": "H\u00E2te a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E2te\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E2te a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E2te\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75898,13 +76327,13 @@
   },
   {
     "text": "H\u00E9raut de l\u0027Agonie a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ l\u0027Agonie\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de l\u0027Agonie a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ l\u0027Agonie\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75923,13 +76352,13 @@
   },
   {
     "text": "H\u00E9raut de l\u0027Agonie a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ l\u0027Agonie\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de l\u0027Agonie a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ l\u0027Agonie\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75950,13 +76379,13 @@
   },
   {
     "text": "H\u00E9raut de la cendre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ cendre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de la cendre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ cendre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -75975,13 +76404,13 @@
   },
   {
     "text": "H\u00E9raut de la cendre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ cendre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de la cendre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ cendre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -76002,13 +76431,13 @@
   },
   {
     "text": "H\u00E9raut de la glace a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de la glace a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -76027,13 +76456,13 @@
   },
   {
     "text": "H\u00E9raut de la glace a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de la glace a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -76054,13 +76483,13 @@
   },
   {
     "text": "H\u00E9raut de la puret\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ puret\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de la puret\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ puret\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -76073,13 +76502,13 @@
   },
   {
     "text": "H\u00E9raut de la puret\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ puret\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut de la puret\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ de\\ la\\ puret\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -76093,13 +76522,13 @@
   },
   {
     "text": "H\u00E9raut du tonnerre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ du\\ tonnerre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut du tonnerre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ du\\ tonnerre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -76118,13 +76547,13 @@
   },
   {
     "text": "H\u00E9raut du tonnerre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ du\\ tonnerre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "H\u00E9raut du tonnerre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^H\u00E9raut\\ du\\ tonnerre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -76305,7 +76734,8 @@
     "text": "Hits Daze enemies that are on full life",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_973826230"
+      "explicit.stat_973826230",
+      "rune.stat_973826230"
     ],
     "pattern": "^Hits\\ Daze\\ enemies\\ that\\ are\\ on\\ full\\ life$"
   },
@@ -77469,7 +77899,8 @@
     "value": 1000,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3703496511"
+      "explicit.stat_3703496511",
+      "rune.stat_3703496511"
     ],
     "pattern": "^Intimide\\ les\\ Ennemis\\ pendant\\ (\\\u002B?[-0-9,.]\u002B)\\ seconde\\ lorsque\\ vous\\ Bloquez$"
   },
@@ -77477,7 +77908,8 @@
     "text": "Intimide les Ennemis pendant # secondes lorsque vous Bloquez",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3703496511"
+      "explicit.stat_3703496511",
+      "rune.stat_3703496511"
     ],
     "pattern": "^Intimide\\ les\\ Ennemis\\ pendant\\ (\\\u002B?[-0-9,.]\u002B)\\ secondes\\ lorsque\\ vous\\ Bloquez$"
   },
@@ -77492,13 +77924,13 @@
   },
   {
     "text": "Invocation d\u0027Arachnobots a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocation\\ d\u0027Arachnobots\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Invocation d\u0027Arachnobots a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocation\\ d\u0027Arachnobots\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -77517,13 +77949,13 @@
   },
   {
     "text": "Invocation d\u0027Arachnobots a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocation\\ d\u0027Arachnobots\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Invocation d\u0027Arachnobots a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Invocation\\ d\u0027Arachnobots\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -77805,13 +78237,13 @@
   },
   {
     "text": "Justesse a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Justesse\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Justesse a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Justesse\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -77831,13 +78263,13 @@
   },
   {
     "text": "Justesse a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Justesse\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Justesse a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Justesse\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -78864,15 +79296,6 @@
       "explicit.stat_752930724"
     ],
     "pattern": "^L\u0027\u00C9quipement\\ et\\ les\\ Gemmes\\ d\u0027aptitude\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ Pr\u00E9requis\\ d\u0027Attributs$"
-  },
-  {
-    "text": "L\u0027\u00C9quipement n\u0027a pas de Pr\u00E9requis d\u0027Attributs",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2480151124"
-    ],
-    "pattern": "^L\u0027\u00C9quipement\\ n\u0027a\\ pas\\ de\\ Pr\u00E9requis\\ d\u0027Attributs$"
   },
   {
     "text": "L\u0027\u00C9quipement n\u0027a pas de Pr\u00E9requis d\u0027Attributs",
@@ -84898,13 +85321,6 @@
   },
   {
     "text": "Le Rayon de Pi\u00E8ge siphonnant dirig\u00E9 vers vous octroie #% d\u0027Augmentation\ndes D\u00E9g\u00E2ts subis pour chaque Rayon d\u00E9bilitant actif",
-    "negate": true,
-    "lines": 2,
-    "tradeIds": [],
-    "pattern": "^Le\\ Rayon\\ de\\ Pi\u00E8ge\\ siphonnant\\ dirig\u00E9\\ vers\\ vous\\ octroie\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ndes\\ D\u00E9g\u00E2ts\\ subis\\ pour\\ chaque\\ Rayon\\ d\u00E9bilitant\\ actif$"
-  },
-  {
-    "text": "Le Rayon de Pi\u00E8ge siphonnant dirig\u00E9 vers vous octroie #% d\u0027Augmentation\ndes D\u00E9g\u00E2ts subis pour chaque Rayon d\u00E9bilitant actif",
     "lines": 2,
     "tradeIds": [],
     "pattern": "^Le\\ Rayon\\ de\\ Pi\u00E8ge\\ siphonnant\\ dirig\u00E9\\ vers\\ vous\\ octroie\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ndes\\ D\u00E9g\u00E2ts\\ subis\\ pour\\ chaque\\ Rayon\\ d\u00E9bilitant\\ actif$"
@@ -85114,6 +85530,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Le\\ Saignement\\ ne\\ peut\\ vous\\ \u00EAtre\\ inflig\u00E9$"
+  },
+  {
+    "text": "Le Saignement ne vous affecte pas",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3509044263"
+    ],
+    "pattern": "^Le\\ Saignement\\ ne\\ vous\\ affecte\\ pas$"
   },
   {
     "text": "Le Saignement que vous infligez aux cibles Maudites est Aggrav\u00E9",
@@ -85877,7 +86301,8 @@
     "text": "Les Alli\u00E9s dans votre Pr\u00E9sence R\u00E9g\u00E9n\u00E8rent un montant de Mana \u00E9quivalent \u00E0 #% de votre Mana maximal par seconde",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_420762674"
+      "explicit.stat_420762674",
+      "rune.stat_420762674"
     ],
     "pattern": "^Les\\ Alli\u00E9s\\ dans\\ votre\\ Pr\u00E9sence\\ R\u00E9g\u00E9n\u00E8rent\\ un\\ montant\\ de\\ Mana\\ \u00E9quivalent\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ votre\\ Mana\\ maximal\\ par\\ seconde$"
   },
@@ -85885,7 +86310,8 @@
     "text": "Les Alli\u00E9s dans votre Pr\u00E9sence R\u00E9g\u00E9n\u00E8rent un montant de Vie \u00E9quivalent \u00E0 #% de votre Vie maximale par seconde",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_839061788"
+      "explicit.stat_839061788",
+      "rune.stat_839061788"
     ],
     "pattern": "^Les\\ Alli\u00E9s\\ dans\\ votre\\ Pr\u00E9sence\\ R\u00E9g\u00E9n\u00E8rent\\ un\\ montant\\ de\\ Vie\\ \u00E9quivalent\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ votre\\ Vie\\ maximale\\ par\\ seconde$"
   },
@@ -86297,13 +86723,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Les\\ Alt\u00E9rations\\ n\u0027infligeant\\ pas\\ de\\ D\u00E9g\u00E2ts\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ d\u0027Effet\\ sur\\ vous\\ pendant\\ l\u0027Effet\\ de\\ n\u0027importe\\ quel\\ Flacon\\ de\\ Vie$"
-  },
-  {
-    "text": "Les Alt\u00E9rations n\u0027infligeant pas de D\u00E9g\u00E2ts ont #% d\u0027Augmentation d\u0027Effet sur vous tant qu\u0027\u00C9ruption arcanique vous affecte",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Les\\ Alt\u00E9rations\\ n\u0027infligeant\\ pas\\ de\\ D\u00E9g\u00E2ts\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ d\u0027Effet\\ sur\\ vous\\ tant\\ qu\u0027\u00C9ruption\\ arcanique\\ vous\\ affecte$"
   },
   {
     "text": "Les Alt\u00E9rations n\u0027infligeant pas de D\u00E9g\u00E2ts ont #% d\u0027Augmentation d\u0027Effet sur vous tant qu\u0027\u00C9ruption arcanique vous affecte",
@@ -87225,16 +87644,16 @@
     "pattern": "^Les\\ Aptitudes\\ de\\ d\u00E9placement\\ n\u0027infligent\\ pas\\ de\\ D\u00E9g\u00E2ts\\ physiques$"
   },
   {
-    "text": "Les Aptitudes de d\u00E9placement ne co\u00FBtent pas de Mana",
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Les\\ Aptitudes\\ de\\ d\u00E9placement\\ ne\\ co\u00FBtent\\ pas\\ de\\ Mana$"
-  },
-  {
     "text": "Les Aptitudes de d\u00E9placement ne Co\u00FBtent pas de Mana",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Les\\ Aptitudes\\ de\\ d\u00E9placement\\ ne\\ Co\u00FBtent\\ pas\\ de\\ Mana$"
+  },
+  {
+    "text": "Les Aptitudes de d\u00E9placement ne co\u00FBtent pas de Mana",
+    "lines": 1,
+    "tradeIds": [],
+    "pattern": "^Les\\ Aptitudes\\ de\\ d\u00E9placement\\ ne\\ co\u00FBtent\\ pas\\ de\\ Mana$"
   },
   {
     "text": "Les Aptitudes de D\u00E9tonation ont #% d\u0027Augmentation de D\u00E9g\u00E2ts",
@@ -90018,6 +90437,14 @@
     "pattern": "^Les\\ Attaques\\ avec\\ cette\\ Arme\\ ont\\ des\\ D\u00E9g\u00E2ts\\ de\\ Froid\\ suppl\u00E9mentaires\\ \u00E9quivalents\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)%\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ votre\\ Mana\\ maximal$"
   },
   {
+    "text": "Les Attaques avec cette Arme Rajoutent #% de leurs D\u00E9g\u00E2ts Physiques sous forme de D\u00E9g\u00E2ts de chaque \u00C9l\u00E9ment",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3620731914"
+    ],
+    "pattern": "^Les\\ Attaques\\ avec\\ cette\\ Arme\\ Rajoutent\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ leurs\\ D\u00E9g\u00E2ts\\ Physiques\\ sous\\ forme\\ de\\ D\u00E9g\u00E2ts\\ de\\ chaque\\ \u00C9l\u00E9ment$"
+  },
+  {
     "text": "Les Attaques avec cette arme Rajoutent #% de leurs D\u00E9g\u00E2ts Physiques sous forme de D\u00E9g\u00E2ts de chaque \u00C9l\u00E9ment",
     "matchedFuzzily": true,
     "lines": 1,
@@ -90025,14 +90452,6 @@
       "explicit.stat_3620731914"
     ],
     "pattern": "^Les\\ Attaques\\ avec\\ cette\\ arme\\ Rajoutent\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ leurs\\ D\u00E9g\u00E2ts\\ Physiques\\ sous\\ forme\\ de\\ D\u00E9g\u00E2ts\\ de\\ chaque\\ \u00C9l\u00E9ment$"
-  },
-  {
-    "text": "Les Attaques avec cette Arme Rajoutent #% de leurs D\u00E9g\u00E2ts Physiques sous forme de D\u00E9g\u00E2ts de chaque \u00C9l\u00E9ment",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3620731914"
-    ],
-    "pattern": "^Les\\ Attaques\\ avec\\ cette\\ Arme\\ Rajoutent\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ leurs\\ D\u00E9g\u00E2ts\\ Physiques\\ sous\\ forme\\ de\\ D\u00E9g\u00E2ts\\ de\\ chaque\\ \u00C9l\u00E9ment$"
   },
   {
     "text": "Les Attaques avec des Lames d\u0027\u00E9nergie Convertissent #% de leurs D\u00E9g\u00E2ts de foudre en D\u00E9g\u00E2ts de chaos",
@@ -92241,6 +92660,14 @@
       "explicit.stat_3384885789"
     ],
     "pattern": "^Les\\ Chances\\ de\\ Touche\\ critique\\ de\\ cette\\ arme\\ sont\\ de\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Les chances de Touche critique des Ennemis sont D\u00E9favorables contre vous",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1994321115"
+    ],
+    "pattern": "^Les\\ chances\\ de\\ Touche\\ critique\\ des\\ Ennemis\\ sont\\ D\u00E9favorables\\ contre\\ vous$"
   },
   {
     "text": "Les Chances de Touche critique maximales des Aptitudes modifi\u00E9es sont de #%",
@@ -96157,7 +96584,8 @@
     "text": "Les D\u00E9g\u00E2ts Physiques au Toucher Contribuent aussi aux chances d\u0027\u00C9lectrocuter",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3848047105"
+      "explicit.stat_3848047105",
+      "rune.stat_3848047105"
     ],
     "pattern": "^Les\\ D\u00E9g\u00E2ts\\ Physiques\\ au\\ Toucher\\ Contribuent\\ aussi\\ aux\\ chances\\ d\u0027\u00C9lectrocuter$"
   },
@@ -97761,6 +98189,14 @@
     "pattern": "^Les\\ Ennemis\\ dans\\ votre\\ Pr\u00E9sence\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ Taux\\ de\\ R\u00E9g\u00E9n\u00E9ration\\ de\\ Vie$"
   },
   {
+    "text": "Les Ennemis dans votre Pr\u00E9sence ont Exposition",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_724806967"
+    ],
+    "pattern": "^Les\\ Ennemis\\ dans\\ votre\\ Pr\u00E9sence\\ ont\\ Exposition$"
+  },
+  {
     "text": "Les ennemis dans votre Pr\u00E9sence ont Exposition",
     "matchedFuzzily": true,
     "lines": 1,
@@ -97768,14 +98204,6 @@
       "explicit.stat_724806967"
     ],
     "pattern": "^Les\\ ennemis\\ dans\\ votre\\ Pr\u00E9sence\\ ont\\ Exposition$"
-  },
-  {
-    "text": "Les Ennemis dans votre Pr\u00E9sence ont Exposition",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_724806967"
-    ],
-    "pattern": "^Les\\ Ennemis\\ dans\\ votre\\ Pr\u00E9sence\\ ont\\ Exposition$"
   },
   {
     "text": "Les Ennemis dans votre Pr\u00E9sence ont le double de Puissance",
@@ -99167,13 +99595,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Les\\ ennemis\\ se\\ tenant\\ sur\\ du\\ Sol\\ frigorifiant\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ de\\ Feu\\ subis$"
-  },
-  {
-    "text": "Les Ennemis situ\u00E9s \u00E0 port\u00E9e de la Sph\u00E8re du N\u00E9ant ont jusqu\u0027\u00E0 #% d\u0027Augmentation des D\u00E9g\u00E2ts subis, en fonction de leur distance par rapport \u00E0 la Sph\u00E8re du N\u00E9ant",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Les\\ Ennemis\\ situ\u00E9s\\ \u00E0\\ port\u00E9e\\ de\\ la\\ Sph\u00E8re\\ du\\ N\u00E9ant\\ ont\\ jusqu\u0027\u00E0\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ subis,\\ en\\ fonction\\ de\\ leur\\ distance\\ par\\ rapport\\ \u00E0\\ la\\ Sph\u00E8re\\ du\\ N\u00E9ant$"
   },
   {
     "text": "Les Ennemis situ\u00E9s \u00E0 port\u00E9e de la Sph\u00E8re du N\u00E9ant ont jusqu\u0027\u00E0 #% d\u0027Augmentation des D\u00E9g\u00E2ts subis, en fonction de leur distance par rapport \u00E0 la Sph\u00E8re du N\u00E9ant",
@@ -100658,15 +101079,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Les\\ Gemmes\\ d\u0027Aptitude\\ modifi\u00E9es\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Exp\u00E9rience\\ gagn\u00E9e$"
-  },
-  {
-    "text": "Les Gemmes d\u0027aptitude n\u0027ont pas de Pr\u00E9requis d\u0027Attributs",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_4245256219"
-    ],
-    "pattern": "^Les\\ Gemmes\\ d\u0027aptitude\\ n\u0027ont\\ pas\\ de\\ Pr\u00E9requis\\ d\u0027Attributs$"
   },
   {
     "text": "Les Gemmes d\u0027aptitude n\u0027ont pas de Pr\u00E9requis d\u0027Attributs",
@@ -104276,13 +104688,6 @@
   },
   {
     "text": "Les Monstres Abyssaux ont #% de R\u00E9duction d\u0027Efficacit\u00E9 pour chaque Fosse ferm\u00E9e",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Les\\ Monstres\\ Abyssaux\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ d\u0027Efficacit\u00E9\\ pour\\ chaque\\ Fosse\\ ferm\u00E9e$"
-  },
-  {
-    "text": "Les Monstres Abyssaux ont #% de R\u00E9duction d\u0027Efficacit\u00E9 pour chaque Fosse ferm\u00E9e",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Les\\ Monstres\\ Abyssaux\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ d\u0027Efficacit\u00E9\\ pour\\ chaque\\ Fosse\\ ferm\u00E9e$"
@@ -105182,15 +105587,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Les\\ Monstres\\ g\u00E9n\u00E8rent\\ du\\ Sol\\ br\u00FBlant\\ en\\ mourant$"
-  },
-  {
-    "text": "Les Monstres g\u00E9n\u00E9r\u00E9s par les Vestiges de V\u00E9risium c\u00E8dent #% d\u0027Augmentation de V\u00E9risium",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3520418269"
-    ],
-    "pattern": "^Les\\ Monstres\\ g\u00E9n\u00E9r\u00E9s\\ par\\ les\\ Vestiges\\ de\\ V\u00E9risium\\ c\u00E8dent\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ V\u00E9risium$"
   },
   {
     "text": "Les Monstres g\u00E9n\u00E9r\u00E9s par les Vestiges de V\u00E9risium c\u00E8dent #% d\u0027Augmentation de V\u00E9risium",
@@ -110848,6 +111244,14 @@
     "pattern": "^Les\\ Sorts\\ qui\\ font\\ \u00C9cho\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ Zone\\ d\u0027effet$"
   },
   {
+    "text": "Les Sorts qui ne consomment pas d\u00E9j\u00E0 de Charges de pouvoir consomment, si possible, une Charge de pouvoir pour infliger #% Davantage de D\u00E9g\u00E2ts",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_582172718"
+    ],
+    "pattern": "^Les\\ Sorts\\ qui\\ ne\\ consomment\\ pas\\ d\u00E9j\u00E0\\ de\\ Charges\\ de\\ pouvoir\\ consomment,\\ si\\ possible,\\ une\\ Charge\\ de\\ pouvoir\\ pour\\ infliger\\ (\\\u002B?[-0-9,.]\u002B)%\\ Davantage\\ de\\ D\u00E9g\u00E2ts$"
+  },
+  {
     "text": "Les Sorts qui ont gagn\u00E9 de l\u0027Intensit\u00E9 R\u00E9cemment gagnent 1 d\u0027Intensit\u00E9 toutes les # secondes",
     "lines": 1,
     "tradeIds": [],
@@ -115934,6 +116338,14 @@
     "pattern": "^Li\u00E9\\ :\\ Chaque\\ cumul\\ de\\ Rage\\ octroie\\ \u00E9galement\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ des\\ Sorts$"
   },
   {
+    "text": "Li\u00E9 : Charge un Carreau suppl\u00E9mentaire",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_770512872"
+    ],
+    "pattern": "^Li\u00E9\\ :\\ Charge\\ un\\ Carreau\\ suppl\u00E9mentaire$"
+  },
+  {
     "text": "Li\u00E9 : #% d\u0027Augmentation d\u0027Accumulation d\u0027\u00C9tourdissement",
     "lines": 1,
     "tradeIds": [
@@ -116374,6 +116786,14 @@
     "pattern": "^Li\u00E9\\ :\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ Chances\\ de\\ Touche\\ critique$"
   },
   {
+    "text": "Li\u00E9 : #% d\u0027Augmentation des chances de Touche critique avec les Aptitudes d\u0027Embuscade",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_759088670"
+    ],
+    "pattern": "^Li\u00E9\\ :\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ chances\\ de\\ Touche\\ critique\\ avec\\ les\\ Aptitudes\\ d\u0027Embuscade$"
+  },
+  {
     "text": "Li\u00E9 : #% d\u0027Augmentation des Chances de Touche critique tant que vous \u00EAtes M\u00E9tamorphos\u00E9",
     "lines": 1,
     "tradeIds": [
@@ -116436,6 +116856,14 @@
       "rune.stat_2233558630"
     ],
     "pattern": "^Li\u00E9\\ :\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ de\\ Froid$"
+  },
+  {
+    "text": "Li\u00E9 : #% d\u0027Augmentation des D\u00E9g\u00E2ts de Parade",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_2140782379"
+    ],
+    "pattern": "^Li\u00E9\\ :\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ de\\ Parade$"
   },
   {
     "text": "Li\u00E9 : #% d\u0027Augmentation des D\u00E9g\u00E2ts des Projectiles",
@@ -116564,6 +116992,14 @@
       "rune.stat_466741396"
     ],
     "pattern": "^Li\u00E9\\ :\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ du\\ Seuil\\ d\u0027\u00C9tourdissement$"
+  },
+  {
+    "text": "Li\u00E9 : #% d\u0027Augmentation du Taux de recharge du Bouclier d\u0027\u00E9nergie",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_2863421619"
+    ],
+    "pattern": "^Li\u00E9\\ :\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ du\\ Taux\\ de\\ recharge\\ du\\ Bouclier\\ d\u0027\u00E9nergie$"
   },
   {
     "text": "Li\u00E9 : # d\u0027Esprit",
@@ -117071,6 +117507,14 @@
     "pattern": "^Li\u00E9\\ :\\ Les\\ \u00C9pines\\ ont\\ (\\\u002B?[-0-9,.]\u002B)\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)\\ D\u00E9g\u00E2ts\\ Physiques$"
   },
   {
+    "text": "Li\u00E9 : Les \u00C9pines ont #% aux chances de Touche critique",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3257673347"
+    ],
+    "pattern": "^Li\u00E9\\ :\\ Les\\ \u00C9pines\\ ont\\ (\\\u002B?[-0-9,.]\u002B)%\\ aux\\ chances\\ de\\ Touche\\ critique$"
+  },
+  {
     "text": "Li\u00E9 : Les \u00C9pines ont #% d\u0027Augmentation de Bonus de D\u00E9g\u00E2ts critiques",
     "lines": 1,
     "tradeIds": [
@@ -117197,6 +117641,14 @@
       "rune.stat_3827088711"
     ],
     "pattern": "^Li\u00E9\\ :\\ Rajoute\\ (\\\u002B?[-0-9,.]\u002B)%\\ des\\ D\u00E9g\u00E2ts\\ sous\\ forme\\ de\\ D\u00E9g\u00E2ts\\ de\\ Chaos$"
+  },
+  {
+    "text": "Li\u00E9 : Rajoute #% des D\u00E9g\u00E2ts sous forme de D\u00E9g\u00E2ts de Froid",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_4153164936"
+    ],
+    "pattern": "^Li\u00E9\\ :\\ Rajoute\\ (\\\u002B?[-0-9,.]\u002B)%\\ des\\ D\u00E9g\u00E2ts\\ sous\\ forme\\ de\\ D\u00E9g\u00E2ts\\ de\\ Froid$"
   },
   {
     "text": "Li\u00E9 : Rajoute #% des D\u00E9g\u00E2ts sous forme de D\u00E9g\u00E2ts Physiques",
@@ -118635,13 +119087,13 @@
   },
   {
     "text": "Malfaisance a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malfaisance\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Malfaisance a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malfaisance\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -118661,13 +119113,13 @@
   },
   {
     "text": "Malfaisance a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malfaisance\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Malfaisance a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Malfaisance\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -118928,30 +119380,12 @@
   },
   {
     "text": "\u002B# m\u00E8tre de distance de Roulade si vous avez effectu\u00E9 une Roulade R\u00E9cemment",
-    "value": -10,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_57896763"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ m\u00E8tre\\ de\\ distance\\ de\\ Roulade\\ si\\ vous\\ avez\\ effectu\u00E9\\ une\\ Roulade\\ R\u00E9cemment$"
-  },
-  {
-    "text": "\u002B# m\u00E8tre de distance de Roulade si vous avez effectu\u00E9 une Roulade R\u00E9cemment",
     "value": 10,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_57896763"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ m\u00E8tre\\ de\\ distance\\ de\\ Roulade\\ si\\ vous\\ avez\\ effectu\u00E9\\ une\\ Roulade\\ R\u00E9cemment$"
-  },
-  {
-    "text": "\u002B# m\u00E8tre de distance de Roulade si vous n\u0027avez pas effectu\u00E9 de Roulade R\u00E9cemment",
-    "value": -10,
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3350232544"
-    ],
-    "pattern": "^\\\u002B([-0-9,.]\u002B)\\ m\u00E8tre\\ de\\ distance\\ de\\ Roulade\\ si\\ vous\\ n\u0027avez\\ pas\\ effectu\u00E9\\ de\\ Roulade\\ R\u00E9cemment$"
   },
   {
     "text": "\u002B# m\u00E8tre de distance de Roulade si vous n\u0027avez pas effectu\u00E9 de Roulade R\u00E9cemment",
@@ -123716,20 +124150,6 @@
     "pattern": "^Pas\\ de\\ D\u00E9g\u00E2ts\\ Physiques$"
   },
   {
-    "text": "Pas de D\u00E9g\u00E2ts Physiques",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [
-      "crafted.stat_1509134228",
-      "desecrated.stat_1509134228",
-      "enchant.stat_1509134228",
-      "explicit.stat_1509134228",
-      "fractured.stat_1509134228",
-      "rune.stat_1509134228"
-    ],
-    "pattern": "^Pas\\ de\\ D\u00E9g\u00E2ts\\ Physiques$"
-  },
-  {
     "text": "Pas de Dext\u00E9rit\u00E9 requise",
     "matchedFuzzily": true,
     "lines": 1,
@@ -125395,13 +125815,13 @@
   },
   {
     "text": "Puret\u00E9 de la foudre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ foudre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Puret\u00E9 de la foudre a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ foudre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -125414,13 +125834,13 @@
   },
   {
     "text": "Puret\u00E9 de la foudre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ foudre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Puret\u00E9 de la foudre a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ foudre\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -125440,13 +125860,13 @@
   },
   {
     "text": "Puret\u00E9 de la glace a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Puret\u00E9 de la glace a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -125459,13 +125879,13 @@
   },
   {
     "text": "Puret\u00E9 de la glace a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Puret\u00E9 de la glace a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ de\\ la\\ glace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -125504,13 +125924,13 @@
   },
   {
     "text": "Puret\u00E9 des \u00E9l\u00E9ments a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ des\\ \u00E9l\u00E9ments\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Puret\u00E9 des \u00E9l\u00E9ments a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ des\\ \u00E9l\u00E9ments\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -125542,13 +125962,13 @@
   },
   {
     "text": "Puret\u00E9 du feu a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ du\\ feu\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Puret\u00E9 du feu a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Puret\u00E9\\ du\\ feu\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -127864,39 +128284,39 @@
   },
   {
     "text": "Sang et sable a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ et\\ sable\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Sang et sable a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ et\\ sable\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Sang et sable a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ et\\ sable\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Sang et sable a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ et\\ sable\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Sang p\u00E9trifi\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ p\u00E9trifi\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Sang p\u00E9trifi\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ p\u00E9trifi\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -127909,13 +128329,13 @@
   },
   {
     "text": "Sang p\u00E9trifi\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ p\u00E9trifi\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Sang p\u00E9trifi\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sang\\ p\u00E9trifi\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -130039,13 +130459,6 @@
   },
   {
     "text": "Totem vorace a #% de chances de consommer un Cadavre suppl\u00E9mentaire",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Totem\\ vorace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ consommer\\ un\\ Cadavre\\ suppl\u00E9mentaire$"
-  },
-  {
-    "text": "Totem vorace a #% de chances de consommer un Cadavre suppl\u00E9mentaire",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Totem\\ vorace\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ de\\ consommer\\ un\\ Cadavre\\ suppl\u00E9mentaire$"
@@ -130750,20 +131163,9 @@
   },
   {
     "text": "Toutes les 4 secondes, vous R\u00E9cup\u00E9rez 1 de Vie tous les # de R\u00E9cup\u00E9ration de Vie par seconde d\u00E9coulant de la R\u00E9g\u00E9n\u00E9ration",
-    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_175767143"
-    ],
+    "tradeIds": [],
     "pattern": "^Toutes\\ les\\ 4\\ secondes,\\ vous\\ R\u00E9cup\u00E9rez\\ 1\\ de\\ Vie\\ tous\\ les\\ (\\\u002B?[-0-9,.]\u002B)\\ de\\ R\u00E9cup\u00E9ration\\ de\\ Vie\\ par\\ seconde\\ d\u00E9coulant\\ de\\ la\\ R\u00E9g\u00E9n\u00E9ration$"
-  },
-  {
-    "text": "Toutes les 4 secondes, vous R\u00E9cup\u00E9rez 4 de Vie tous les # de R\u00E9cup\u00E9ration de Vie par seconde d\u00E9coulant de la R\u00E9g\u00E9n\u00E9ration",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_175767143"
-    ],
-    "pattern": "^Toutes\\ les\\ 4\\ secondes,\\ vous\\ R\u00E9cup\u00E9rez\\ 4\\ de\\ Vie\\ tous\\ les\\ (\\\u002B?[-0-9,.]\u002B)\\ de\\ R\u00E9cup\u00E9ration\\ de\\ Vie\\ par\\ seconde\\ d\u00E9coulant\\ de\\ la\\ R\u00E9g\u00E9n\u00E9ration$"
   },
   {
     "text": "Toutes les 4 secondes, vous R\u00E9g\u00E9n\u00E9rez #% de Vie sur une p\u00E9riode de 1 seconde",
@@ -132177,13 +132579,13 @@
   },
   {
     "text": "Vitalit\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalit\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Vitalit\u00E9 a #% d\u0027Augmentation de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalit\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -132196,13 +132598,13 @@
   },
   {
     "text": "Vitalit\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalit\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
   },
   {
     "text": "Vitalit\u00E9 a #% de R\u00E9duction de l\u0027Efficacit\u00E9 de la R\u00E9servation de Mana",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vitalit\u00E9\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ de\\ l\u0027Efficacit\u00E9\\ de\\ la\\ R\u00E9servation\\ de\\ Mana$"
@@ -133318,13 +133720,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vos\\ cr\u00E9atures\\ ont\\ une\\ vitesse\\ de\\ recharge\\ r\u00E9duite\\ de\\ (\\\u002B?[-0-9,.]\u002B)\\ %\\ tous\\ les\\ 10\\ tributs\\.$"
-  },
-  {
-    "text": "Vos cr\u00E9atures perdent # % de points de vie tous les 10 tributs que vous poss\u00E9dez lorsqu\u0027elles suivent vos ordres.",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Vos\\ cr\u00E9atures\\ perdent\\ (\\\u002B?[-0-9,.]\u002B)\\ %\\ de\\ points\\ de\\ vie\\ tous\\ les\\ 10\\ tributs\\ que\\ vous\\ poss\u00E9dez\\ lorsqu\u0027elles\\ suivent\\ vos\\ ordres\\.$"
   },
   {
     "text": "Vos cr\u00E9atures perdent # % de points de vie tous les 10 tributs que vous poss\u00E9dez lorsqu\u0027elles suivent vos ordres.",
@@ -135806,7 +136201,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^Vous\\ avez\\ (\\\u002B?[-0-9,.]\u002B)%\\ d\u0027Augmentation\\ des\\ D\u00E9g\u00E2ts\\ subis\\ tant\\ que\\ votre\\ Vie\\ est\\ Basse$"
   },
@@ -135922,13 +136318,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vous\\ avez\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ chances\\ d\u0027ouvrir\\ les\\ Coffres\\ \u00E0\\ proximit\u00E9\\ lorsque\\ vous\\ Lancez\\ un\\ Sort$"
-  },
-  {
-    "text": "Vous avez # % de chances de contre attaquer avec vos \u00E9pines contre les d\u00E9g\u00E2ts instantan\u00E9s \u00E0 distance si vous avez au moins 200 tributs.",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Vous\\ avez\\ (\\\u002B?[-0-9,.]\u002B)\\ %\\ de\\ chances\\ de\\ contre\\ attaquer\\ avec\\ vos\\ \u00E9pines\\ contre\\ les\\ d\u00E9g\u00E2ts\\ instantan\u00E9s\\ \u00E0\\ distance\\ si\\ vous\\ avez\\ au\\ moins\\ 200\\ tributs\\.$"
   },
   {
     "text": "Vous avez # % de chances de contre attaquer avec vos \u00E9pines contre les d\u00E9g\u00E2ts instantan\u00E9s \u00E0 distance si vous avez au moins 200 tributs.",
@@ -136276,7 +136665,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1513447578"
+      "explicit.stat_1513447578",
+      "rune.stat_1513447578"
     ],
     "pattern": "^Vous\\ avez\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ R\u00E9duction\\ des\\ D\u00E9g\u00E2ts\\ subis\\ tant\\ que\\ votre\\ Vie\\ est\\ Basse$"
   },
@@ -136711,14 +137101,6 @@
   },
   {
     "text": "Vous copiez un Modificateur al\u00E9atoire de chaque ennemi dans votre Pr\u00E9sence lorsque\nvous vous M\u00E9tamorphosez en une forme Animale\nLes Modificateurs ainsi gagn\u00E9s sont perdus apr\u00E8s # secondes ou lors de votre prochaine M\u00E9tamorphose",
-    "lines": 3,
-    "tradeIds": [
-      "explicit.stat_885925163"
-    ],
-    "pattern": "^Vous\\ copiez\\ un\\ Modificateur\\ al\u00E9atoire\\ de\\ chaque\\ ennemi\\ dans\\ votre\\ Pr\u00E9sence\\ lorsque\\nvous\\ vous\\ M\u00E9tamorphosez\\ en\\ une\\ forme\\ Animale\\nLes\\ Modificateurs\\ ainsi\\ gagn\u00E9s\\ sont\\ perdus\\ apr\u00E8s\\ (\\\u002B?[-0-9,.]\u002B)\\ secondes\\ ou\\ lors\\ de\\ votre\\ prochaine\\ M\u00E9tamorphose$"
-  },
-  {
-    "text": "Vous copiez un Modificateur al\u00E9atoire de chaque ennemi dans votre Pr\u00E9sence lorsque\nvous vous M\u00E9tamorphosez en une forme Animale\nLes Modificateurs ainsi gagn\u00E9s sont perdus apr\u00E8s # secondes ou lors de votre prochaine M\u00E9tamorphose",
     "value": 1000,
     "lines": 3,
     "tradeIds": [
@@ -137062,13 +137444,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vous\\ et\\ vos\\ Alli\u00E9s\\ \u00E0\\ proximit\u00E9\\ avez\\ \\\u002B([-0-9,.]\u002B)%\\ \u00E0\\ la\\ R\u00E9sistance\\ au\\ chaos$"
-  },
-  {
-    "text": "Vous et vos Alli\u00E9s \u00E0 proximit\u00E9 avez \u002B#% \u00E0 toutes les R\u00E9sistances \u00E9l\u00E9mentaires",
-    "negate": true,
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Vous\\ et\\ vos\\ Alli\u00E9s\\ \u00E0\\ proximit\u00E9\\ avez\\ \\\u002B([-0-9,.]\u002B)%\\ \u00E0\\ toutes\\ les\\ R\u00E9sistances\\ \u00E9l\u00E9mentaires$"
   },
   {
     "text": "Vous et vos Alli\u00E9s \u00E0 proximit\u00E9 avez \u002B#% \u00E0 toutes les R\u00E9sistances \u00E9l\u00E9mentaires",
@@ -138084,14 +138459,6 @@
     "lines": 3,
     "tradeIds": [],
     "pattern": "^Vous\\ gagnez\\ de\\ la\\ Furie\\ d\u00E9cha\u00EEn\u00E9e\\ lorsque\\ vous\\ infligez\\ une\\ Alt\u00E9ration\\ \u00E9l\u00E9mentaire\\ au\\ Toucher\\ \u00E0\\ un\\ Ennemi\\nMaximum\\ 100\\ cumuls\\ de\\ Furie\\ d\u00E9cha\u00EEn\u00E9e\\nVous\\ ne\\ pouvez\\ pas\\ gagner\\ de\\ Furie\\ d\u00E9cha\u00EEn\u00E9e\\ tant\\ que\\ vous\\ \u00EAtes\\ D\u00E9cha\u00EEn\u00E9$"
-  },
-  {
-    "text": "Vous gagnez de la Vie maximale suppl\u00E9mentaire \u00E9quivalente \u00E0 #% du Bouclier d\u0027\u00E9nergie d\u0027objet de l\u0027Armure de torse \u00C9quip\u00E9e",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1428343098"
-    ],
-    "pattern": "^Vous\\ gagnez\\ de\\ la\\ Vie\\ maximale\\ suppl\u00E9mentaire\\ \u00E9quivalente\\ \u00E0\\ (\\\u002B?[-0-9,.]\u002B)%\\ du\\ Bouclier\\ d\u0027\u00E9nergie\\ d\u0027objet\\ de\\ l\u0027Armure\\ de\\ torse\\ \u00C9quip\u00E9e$"
   },
   {
     "text": "Vous gagnez de la Vie maximale suppl\u00E9mentaire \u00E9quivalente \u00E0 #% du Bouclier d\u0027\u00E9nergie d\u0027objet de l\u0027Armure de torse \u00C9quip\u00E9e",
@@ -140224,14 +140591,6 @@
   },
   {
     "text": "Vous ne pouvez pas \u00EAtre \u00C9lectrocut\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 \u00C9lectrocut\u00E9",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_215346464"
-    ],
-    "pattern": "^Vous\\ ne\\ pouvez\\ pas\\ \u00EAtre\\ \u00C9lectrocut\u00E9\\ pendant\\ (\\\u002B?[-0-9,.]\u002B)\\ secondes\\ apr\u00E8s\\ avoir\\ \u00E9t\u00E9\\ \u00C9lectrocut\u00E9$"
-  },
-  {
-    "text": "Vous ne pouvez pas \u00EAtre \u00C9lectrocut\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 \u00C9lectrocut\u00E9",
     "value": 1000,
     "lines": 1,
     "tradeIds": [
@@ -140286,14 +140645,6 @@
   },
   {
     "text": "Vous ne pouvez pas \u00EAtre Embras\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 Embras\u00E9",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_947072590"
-    ],
-    "pattern": "^Vous\\ ne\\ pouvez\\ pas\\ \u00EAtre\\ Embras\u00E9\\ pendant\\ (\\\u002B?[-0-9,.]\u002B)\\ secondes\\ apr\u00E8s\\ avoir\\ \u00E9t\u00E9\\ Embras\u00E9$"
-  },
-  {
-    "text": "Vous ne pouvez pas \u00EAtre Embras\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 Embras\u00E9",
     "value": 1000,
     "lines": 1,
     "tradeIds": [
@@ -140333,7 +140684,8 @@
       "explicit.stat_331731406",
       "explicit.stat_876831634",
       "fractured.stat_876831634",
-      "rune.stat_331731406"
+      "rune.stat_331731406",
+      "rune.stat_876831634"
     ],
     "pattern": "^Vous\\ ne\\ pouvez\\ pas\\ \u00EAtre\\ Empal\u00E9$"
   },
@@ -140465,14 +140817,6 @@
   },
   {
     "text": "Vous ne pouvez pas \u00EAtre Frigorifi\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 Frigorifi\u00E9",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2306924373"
-    ],
-    "pattern": "^Vous\\ ne\\ pouvez\\ pas\\ \u00EAtre\\ Frigorifi\u00E9\\ pendant\\ (\\\u002B?[-0-9,.]\u002B)\\ secondes\\ apr\u00E8s\\ avoir\\ \u00E9t\u00E9\\ Frigorifi\u00E9$"
-  },
-  {
-    "text": "Vous ne pouvez pas \u00EAtre Frigorifi\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 Frigorifi\u00E9",
     "value": 1000,
     "lines": 1,
     "tradeIds": [
@@ -140497,17 +140841,10 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_876831634",
-      "fractured.stat_876831634"
+      "fractured.stat_876831634",
+      "rune.stat_876831634"
     ],
     "pattern": "^Vous\\ ne\\ pouvez\\ pas\\ \u00EAtre\\ Gel\u00E9$"
-  },
-  {
-    "text": "Vous ne pouvez pas \u00EAtre Gel\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 Gel\u00E9",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3612464552"
-    ],
-    "pattern": "^Vous\\ ne\\ pouvez\\ pas\\ \u00EAtre\\ Gel\u00E9\\ pendant\\ (\\\u002B?[-0-9,.]\u002B)\\ secondes\\ apr\u00E8s\\ avoir\\ \u00E9t\u00E9\\ Gel\u00E9$"
   },
   {
     "text": "Vous ne pouvez pas \u00EAtre Gel\u00E9 pendant # secondes apr\u00E8s avoir \u00E9t\u00E9 Gel\u00E9",
@@ -140538,7 +140875,8 @@
       "enchant.stat_1436284579",
       "explicit.stat_1436284579",
       "explicit.stat_876831634",
-      "fractured.stat_876831634"
+      "fractured.stat_876831634",
+      "rune.stat_876831634"
     ],
     "pattern": "^Vous\\ ne\\ pouvez\\ pas\\ \u00EAtre\\ Mutil\u00E9$"
   },
@@ -141107,13 +141445,13 @@
   },
   {
     "text": "Vous perdez #% de Bouclier d\u0027\u00E9nergie en Tuant",
+    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vous\\ perdez\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ Bouclier\\ d\u0027\u00E9nergie\\ en\\ Tuant$"
   },
   {
     "text": "Vous perdez #% de Bouclier d\u0027\u00E9nergie en Tuant",
-    "negate": true,
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Vous\\ perdez\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ Bouclier\\ d\u0027\u00E9nergie\\ en\\ Tuant$"
@@ -141341,12 +141679,6 @@
   },
   {
     "text": "Vous Perdez #% de Vie en Tuant",
-    "lines": 1,
-    "tradeIds": [],
-    "pattern": "^Vous\\ Perdez\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ Vie\\ en\\ Tuant$"
-  },
-  {
-    "text": "Vous Perdez #% de Vie en Tuant",
     "negate": true,
     "lines": 1,
     "tradeIds": [
@@ -141356,6 +141688,12 @@
       "fractured.stat_2023107756",
       "rune.stat_2023107756"
     ],
+    "pattern": "^Vous\\ Perdez\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ Vie\\ en\\ Tuant$"
+  },
+  {
+    "text": "Vous Perdez #% de Vie en Tuant",
+    "lines": 1,
+    "tradeIds": [],
     "pattern": "^Vous\\ Perdez\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ Vie\\ en\\ Tuant$"
   },
   {
@@ -143740,7 +144078,8 @@
     "text": "Vous utilisez un Charme al\u00E9atoire lorsque vous D\u00E9viez une Touche",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1207517985"
+      "explicit.stat_1207517985",
+      "rune.stat_1207517985"
     ],
     "pattern": "^Vous\\ utilisez\\ un\\ Charme\\ al\u00E9atoire\\ lorsque\\ vous\\ D\u00E9viez\\ une\\ Touche$"
   },

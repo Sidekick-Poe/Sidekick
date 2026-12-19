@@ -721,6 +721,9 @@
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyUpgradeToMagicShard"
     ],
+    "ninjaExchange": [
+      "transmutation-shard"
+    ],
     "scout": [
       278
     ],
@@ -19940,6 +19943,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -20509,7 +20513,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -27760,6 +27765,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -34143,7 +34152,12 @@
       "Metadata/Items/Armours/Shields/FourShieldDex12Verisium"
     ],
     "name": "Runengeschmiedeter Geschm\u00FCckter Faustschild",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Runengeschmiedeter Geschm\u00FCckter Faustschild",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Runengeschmiedeter\\ Geschm\u00FCckter\\ Faustschild(?!\\p{L})"
   },
   {
@@ -54524,6 +54538,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -54980,7 +54995,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174
@@ -66316,7 +66332,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -68052,6 +68069,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -68062,6 +68083,13 @@
         "text": "Donnerschritt Nietenstiefel",
         "name": "Donnerschritt",
         "type": "Nietenstiefel",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "Donnerschritt Runenveredelte Nietenstiefel",
+        "name": "Donnerschritt",
+        "type": "Runenveredelte Nietenstiefel",
         "cat": "armour",
         "isUnique": true
       }
@@ -71269,8 +71297,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     ],
     "ninjaStash": [
       "pillar-of-the-caged-god-long-quarterstaff",
@@ -71291,22 +71319,22 @@
         "isUnique": true
       },
       {
-        "text": "Pfeiler des gefangenen Gottes Runengeschmiedeter Langer Kampfstab",
-        "name": "Pfeiler des gefangenen Gottes",
-        "type": "Runengeschmiedeter Langer Kampfstab",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Pfeiler des gefangenen Gottes Runenveredelter Langer Kampfstab",
         "name": "Pfeiler des gefangenen Gottes",
         "type": "Runenveredelter Langer Kampfstab",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Pfeiler des gefangenen Gottes Runengeschmiedeter Langer Kampfstab",
+        "name": "Pfeiler des gefangenen Gottes",
+        "type": "Runengeschmiedeter Langer Kampfstab",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Pfeiler\\ des\\ gefangenen\\ Gottes$",
-    "typePattern": "(?\u003C!\\p{L})Langer\\ Kampfstab|Runengeschmiedeter\\ Langer\\ Kampfstab|Runenveredelter\\ Langer\\ Kampfstab(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Langer\\ Kampfstab|Runenveredelter\\ Langer\\ Kampfstab|Runengeschmiedeter\\ Langer\\ Kampfstab(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -72238,7 +72266,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174,
@@ -73963,6 +73992,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -74292,6 +74322,7 @@
     "ninjaStash": [
       "hyrris-ire-adorned-coat",
       "hyrris-ire-armoured-vest",
+      "hyrris-ire-runemastered-adorned-coat",
       "hyrris-ire-runemastered-armoured-vest"
     ],
     "scout": [
@@ -79723,6 +79754,16 @@
     "typePattern": "(?\u003C!\\p{L})Maji-Plattenpanzer(?!\\p{L})"
   },
   {
+    "name": "Runenveredelte Nietenstiefel",
+    "tradeItems": [
+      {
+        "type": "Runenveredelte Nietenstiefel",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Runenveredelte\\ Nietenstiefel(?!\\p{L})"
+  },
+  {
     "name": "Federleichte Stiefel",
     "tradeItems": [
       {
@@ -80434,7 +80475,7 @@
   {
     "tradeStaticId": "crimson-leather",
     "name": "Blutleder",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
         "type": "Blutleder",
@@ -80506,7 +80547,7 @@
   {
     "tradeStaticId": "crimson-silver",
     "name": "Blutsilber",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
         "type": "Blutsilber",
@@ -80590,7 +80631,7 @@
   {
     "tradeStaticId": "crimson-copper",
     "name": "Blutkupfer",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
         "type": "Blutkupfer",
@@ -84606,24 +84647,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETE",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Einfacher Dolch",
-        "name": "INCOMPLETE",
-        "type": "Einfacher Dolch",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
     ],
     "scout": [
@@ -84641,20 +84664,8 @@
     "namePattern": "^INCOMPLETE$"
   },
   {
-    "name": "INCOMPLETE",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Anderthalbh\u00E4nder",
-        "name": "INCOMPLETE",
-        "type": "Anderthalbh\u00E4nder",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
     ],
     "scout": [
       243
@@ -84662,9 +84673,21 @@
     "name": "INCOMPLETE",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Splitterflegel",
+        "text": "INCOMPLETE Einfacher Dolch",
         "name": "INCOMPLETE",
-        "type": "Splitterflegel",
+        "type": "Einfacher Dolch",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "name": "INCOMPLETE",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Anderthalbh\u00E4nder",
+        "name": "INCOMPLETE",
+        "type": "Anderthalbh\u00E4nder",
         "cat": "weapon"
       }
     ],
@@ -84701,6 +84724,24 @@
         "text": "INCOMPLETE Gew\u00F6lbte Gro\u00DFaxt",
         "name": "INCOMPLETE",
         "type": "Gew\u00F6lbte Gro\u00DFaxt",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETE",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Splitterflegel",
+        "name": "INCOMPLETE",
+        "type": "Splitterflegel",
         "cat": "weapon"
       }
     ],

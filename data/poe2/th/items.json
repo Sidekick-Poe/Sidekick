@@ -721,6 +721,9 @@
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyUpgradeToMagicShard"
     ],
+    "ninjaExchange": [
+      "transmutation-shard"
+    ],
     "scout": [
       278
     ],
@@ -19605,6 +19608,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -20174,7 +20178,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -27461,6 +27466,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -33562,7 +33571,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium"
     ],
     "name": "Runeforged Aureate Targe",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Runeforged Aureate Targe",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Runeforged\\ Aureate\\ Targe(?!\\p{L})"
   },
   {
@@ -34017,7 +34031,12 @@
       "Metadata/Items/Armours/Shields/FourShieldDex12Verisium"
     ],
     "name": "Runeforged Array Buckler",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Runeforged Array Buckler",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Runeforged\\ Array\\ Buckler(?!\\p{L})"
   },
   {
@@ -54139,6 +54158,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -54595,7 +54615,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174
@@ -65128,7 +65149,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -66853,6 +66875,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -66863,6 +66889,13 @@
         "text": "Thunderstep Studded Boots",
         "name": "Thunderstep",
         "type": "Studded Boots",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "Thunderstep Runemastered Studded Boots",
+        "name": "Thunderstep",
+        "type": "Runemastered Studded Boots",
         "cat": "armour",
         "isUnique": true
       }
@@ -70072,8 +70105,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     ],
     "ninjaStash": [
       "pillar-of-the-caged-god-long-quarterstaff",
@@ -70094,22 +70127,22 @@
         "isUnique": true
       },
       {
-        "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
-        "name": "Pillar of the Caged God",
-        "type": "Runeforged Long Quarterstaff",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Pillar of the Caged God Runemastered Long Quarterstaff",
         "name": "Pillar of the Caged God",
         "type": "Runemastered Long Quarterstaff",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
+        "name": "Pillar of the Caged God",
+        "type": "Runeforged Long Quarterstaff",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Pillar\\ of\\ the\\ Caged\\ God$",
-    "typePattern": "(?\u003C!\\p{L})Long\\ Quarterstaff|Runeforged\\ Long\\ Quarterstaff|Runemastered\\ Long\\ Quarterstaff(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Long\\ Quarterstaff|Runemastered\\ Long\\ Quarterstaff|Runeforged\\ Long\\ Quarterstaff(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -71041,7 +71074,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174,
@@ -72766,6 +72800,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -73095,6 +73130,7 @@
     "ninjaStash": [
       "hyrris-ire-adorned-coat",
       "hyrris-ire-armoured-vest",
+      "hyrris-ire-runemastered-adorned-coat",
       "hyrris-ire-runemastered-armoured-vest"
     ],
     "scout": [
@@ -77812,10 +77848,10 @@
       "FourUniqueWand16_"
     ],
     "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique1",
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique2",
-      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3",
-      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2"
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3"
     ],
     "ninjaStash": [
       "runeseekers-call-runemastered-runic-fork",
@@ -77828,22 +77864,22 @@
     "image": "Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/RunicDiviner.png",
     "tradeItems": [
       {
-        "text": "Runeseeker\u0027s Call Runemastered Runic Fork",
-        "name": "Runeseeker\u0027s Call",
-        "type": "Runemastered Runic Fork",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Runeseeker\u0027s Call Runic Fork",
         "name": "Runeseeker\u0027s Call",
         "type": "Runic Fork",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Runeseeker\u0027s Call Runemastered Runic Fork",
+        "name": "Runeseeker\u0027s Call",
+        "type": "Runemastered Runic Fork",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Runeseeker\u0027s\\ Call$",
-    "typePattern": "(?\u003C!\\p{L})Runemastered\\ Runic\\ Fork|Runic\\ Fork(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Runic\\ Fork|Runemastered\\ Runic\\ Fork(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -78600,6 +78636,16 @@
     "typePattern": "(?\u003C!\\p{L})Maji\\ Platemail(?!\\p{L})"
   },
   {
+    "name": "Runemastered Studded Boots",
+    "tradeItems": [
+      {
+        "type": "Runemastered Studded Boots",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Runemastered\\ Studded\\ Boots(?!\\p{L})"
+  },
+  {
     "name": "Featherweight Boots",
     "tradeItems": [
       {
@@ -79301,7 +79347,7 @@
   {
     "tradeStaticId": "crimson-leather",
     "name": "\u0E2B\u0E19\u0E31\u0E07\u0E40\u0E25\u0E37\u0E2D\u0E14\u0E19\u0E01",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
         "type": "\u0E2B\u0E19\u0E31\u0E07\u0E40\u0E25\u0E37\u0E2D\u0E14\u0E19\u0E01",
@@ -79373,7 +79419,7 @@
   {
     "tradeStaticId": "crimson-silver",
     "name": "\u0E40\u0E07\u0E34\u0E19\u0E40\u0E25\u0E37\u0E2D\u0E14\u0E19\u0E01",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
         "type": "\u0E40\u0E07\u0E34\u0E19\u0E40\u0E25\u0E37\u0E2D\u0E14\u0E19\u0E01",
@@ -79457,7 +79503,7 @@
   {
     "tradeStaticId": "crimson-copper",
     "name": "\u0E17\u0E2D\u0E07\u0E41\u0E14\u0E07\u0E40\u0E25\u0E37\u0E2D\u0E14\u0E19\u0E01",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
         "type": "\u0E17\u0E2D\u0E07\u0E41\u0E14\u0E07\u0E40\u0E25\u0E37\u0E2D\u0E14\u0E19\u0E01",
@@ -86921,24 +86967,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETE",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Simple Dagger",
-        "name": "INCOMPLETE",
-        "type": "Simple Dagger",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
     ],
     "scout": [
@@ -86956,20 +86984,8 @@
     "namePattern": "^INCOMPLETE$"
   },
   {
-    "name": "INCOMPLETE",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETE Bastard Sword",
-        "name": "INCOMPLETE",
-        "type": "Bastard Sword",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETE$"
-  },
-  {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
     ],
     "scout": [
       243
@@ -86977,9 +86993,21 @@
     "name": "INCOMPLETE",
     "tradeItems": [
       {
-        "text": "INCOMPLETE Splintered Flail",
+        "text": "INCOMPLETE Simple Dagger",
         "name": "INCOMPLETE",
-        "type": "Splintered Flail",
+        "type": "Simple Dagger",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "name": "INCOMPLETE",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Bastard Sword",
+        "name": "INCOMPLETE",
+        "type": "Bastard Sword",
         "cat": "weapon"
       }
     ],
@@ -87016,6 +87044,24 @@
         "text": "INCOMPLETE Arched Greataxe",
         "name": "INCOMPLETE",
         "type": "Arched Greataxe",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETE$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETE",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETE Splintered Flail",
+        "name": "INCOMPLETE",
+        "type": "Splintered Flail",
         "cat": "weapon"
       }
     ],

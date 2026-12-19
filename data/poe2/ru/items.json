@@ -721,6 +721,9 @@
     "baseItemIds": [
       "Metadata/Items/Currency/CurrencyUpgradeToMagicShard"
     ],
+    "ninjaExchange": [
+      "transmutation-shard"
+    ],
     "scout": [
       278
     ],
@@ -20001,6 +20004,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -20569,7 +20573,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -27859,6 +27864,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -33975,7 +33984,12 @@
       "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium"
     ],
     "name": "\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u0437\u043E\u043B\u043E\u0447\u0451\u043D\u044B\u0439 \u0442\u0430\u0440\u0434\u0436\u0435\u0442",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u0437\u043E\u043B\u043E\u0447\u0451\u043D\u044B\u0439 \u0442\u0430\u0440\u0434\u0436\u0435\u0442",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439\\ \u0437\u043E\u043B\u043E\u0447\u0451\u043D\u044B\u0439\\ \u0442\u0430\u0440\u0434\u0436\u0435\u0442(?!\\p{L})"
   },
   {
@@ -34283,7 +34297,12 @@
       "Metadata/Items/Armours/Shields/FourShieldDex12Verisium"
     ],
     "name": "\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u043A\u043E\u043B\u044E\u0449\u0438\u0439 \u0431\u0430\u043A\u043B\u0435\u0440",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u043A\u043E\u043B\u044E\u0449\u0438\u0439 \u0431\u0430\u043A\u043B\u0435\u0440",
+        "cat": "armour"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439\\ \u043A\u043E\u043B\u044E\u0449\u0438\u0439\\ \u0431\u0430\u043A\u043B\u0435\u0440(?!\\p{L})"
   },
   {
@@ -54793,6 +54812,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -55249,7 +55269,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174
@@ -66498,7 +66519,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       118,
@@ -68223,6 +68245,10 @@
     "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsDex4Cruel"
     ],
+    "ninjaStash": [
+      "thunderstep-runemastered-studded-boots",
+      "thunderstep-studded-boots"
+    ],
     "scout": [
       205
     ],
@@ -68233,6 +68259,13 @@
         "text": "\u0413\u0440\u043E\u043C\u043E\u0432\u0430\u044F \u043F\u043E\u0441\u0442\u0443\u043F\u044C \u041A\u043B\u0451\u043F\u0430\u043D\u044B\u0435 \u0441\u0430\u043F\u043E\u0433\u0438",
         "name": "\u0413\u0440\u043E\u043C\u043E\u0432\u0430\u044F \u043F\u043E\u0441\u0442\u0443\u043F\u044C",
         "type": "\u041A\u043B\u0451\u043F\u0430\u043D\u044B\u0435 \u0441\u0430\u043F\u043E\u0433\u0438",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "\u0413\u0440\u043E\u043C\u043E\u0432\u0430\u044F \u043F\u043E\u0441\u0442\u0443\u043F\u044C \u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0435 \u043A\u043B\u0451\u043F\u0430\u043D\u044B\u0435 \u0441\u0430\u043F\u043E\u0433\u0438",
+        "name": "\u0413\u0440\u043E\u043C\u043E\u0432\u0430\u044F \u043F\u043E\u0441\u0442\u0443\u043F\u044C",
+        "type": "\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0435 \u043A\u043B\u0451\u043F\u0430\u043D\u044B\u0435 \u0441\u0430\u043F\u043E\u0433\u0438",
         "cat": "armour",
         "isUnique": true
       }
@@ -71442,8 +71475,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
-      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b"
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+      "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a"
     ],
     "ninjaStash": [
       "pillar-of-the-caged-god-long-quarterstaff",
@@ -71464,22 +71497,22 @@
         "isUnique": true
       },
       {
-        "text": "\u041E\u043F\u043E\u0440\u0430 \u043F\u043B\u0435\u043D\u0451\u043D\u043D\u043E\u0433\u043E \u0431\u043E\u0433\u0430 \u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u0434\u043B\u0438\u043D\u043D\u044B\u0439 \u0431\u043E\u0435\u0432\u043E\u0439 \u043F\u043E\u0441\u043E\u0445",
-        "name": "\u041E\u043F\u043E\u0440\u0430 \u043F\u043B\u0435\u043D\u0451\u043D\u043D\u043E\u0433\u043E \u0431\u043E\u0433\u0430",
-        "type": "\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u0434\u043B\u0438\u043D\u043D\u044B\u0439 \u0431\u043E\u0435\u0432\u043E\u0439 \u043F\u043E\u0441\u043E\u0445",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "\u041E\u043F\u043E\u0440\u0430 \u043F\u043B\u0435\u043D\u0451\u043D\u043D\u043E\u0433\u043E \u0431\u043E\u0433\u0430 \u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0439 \u0434\u043B\u0438\u043D\u043D\u044B\u0439 \u0431\u043E\u0435\u0432\u043E\u0439 \u043F\u043E\u0441\u043E\u0445",
         "name": "\u041E\u043F\u043E\u0440\u0430 \u043F\u043B\u0435\u043D\u0451\u043D\u043D\u043E\u0433\u043E \u0431\u043E\u0433\u0430",
         "type": "\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0439 \u0434\u043B\u0438\u043D\u043D\u044B\u0439 \u0431\u043E\u0435\u0432\u043E\u0439 \u043F\u043E\u0441\u043E\u0445",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "\u041E\u043F\u043E\u0440\u0430 \u043F\u043B\u0435\u043D\u0451\u043D\u043D\u043E\u0433\u043E \u0431\u043E\u0433\u0430 \u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u0434\u043B\u0438\u043D\u043D\u044B\u0439 \u0431\u043E\u0435\u0432\u043E\u0439 \u043F\u043E\u0441\u043E\u0445",
+        "name": "\u041E\u043F\u043E\u0440\u0430 \u043F\u043B\u0435\u043D\u0451\u043D\u043D\u043E\u0433\u043E \u0431\u043E\u0433\u0430",
+        "type": "\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439 \u0434\u043B\u0438\u043D\u043D\u044B\u0439 \u0431\u043E\u0435\u0432\u043E\u0439 \u043F\u043E\u0441\u043E\u0445",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^\u041E\u043F\u043E\u0440\u0430\\ \u043F\u043B\u0435\u043D\u0451\u043D\u043D\u043E\u0433\u043E\\ \u0431\u043E\u0433\u0430$",
-    "typePattern": "(?\u003C!\\p{L})\u0414\u043B\u0438\u043D\u043D\u044B\u0439\\ \u0431\u043E\u0435\u0432\u043E\u0439\\ \u043F\u043E\u0441\u043E\u0445|\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439\\ \u0434\u043B\u0438\u043D\u043D\u044B\u0439\\ \u0431\u043E\u0435\u0432\u043E\u0439\\ \u043F\u043E\u0441\u043E\u0445|\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0439\\ \u0434\u043B\u0438\u043D\u043D\u044B\u0439\\ \u0431\u043E\u0435\u0432\u043E\u0439\\ \u043F\u043E\u0441\u043E\u0445(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u0414\u043B\u0438\u043D\u043D\u044B\u0439\\ \u0431\u043E\u0435\u0432\u043E\u0439\\ \u043F\u043E\u0441\u043E\u0445|\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0439\\ \u0434\u043B\u0438\u043D\u043D\u044B\u0439\\ \u0431\u043E\u0435\u0432\u043E\u0439\\ \u043F\u043E\u0441\u043E\u0445|\u0420\u0443\u043D\u043D\u043E\u043A\u043E\u0432\u0430\u043D\u044B\u0439\\ \u0434\u043B\u0438\u043D\u043D\u044B\u0439\\ \u0431\u043E\u0435\u0432\u043E\u0439\\ \u043F\u043E\u0441\u043E\u0445(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -72407,7 +72440,8 @@
       "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1"
     ],
     "ninjaStash": [
-      "sandstorm-visage-chain-tiara"
+      "sandstorm-visage-chain-tiara",
+      "sandstorm-visage-runemastered-chain-tiara"
     ],
     "scout": [
       174,
@@ -74132,6 +74166,7 @@
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
+      "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
     ],
     "scout": [
@@ -74461,6 +74496,7 @@
     "ninjaStash": [
       "hyrris-ire-adorned-coat",
       "hyrris-ire-armoured-vest",
+      "hyrris-ire-runemastered-adorned-coat",
       "hyrris-ire-runemastered-armoured-vest"
     ],
     "scout": [
@@ -79157,10 +79193,10 @@
       "FourUniqueWand16_"
     ],
     "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique1",
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique2",
-      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3",
-      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2"
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3"
     ],
     "ninjaStash": [
       "runeseekers-call-runemastered-runic-fork",
@@ -79173,22 +79209,22 @@
     "image": "Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/RunicDiviner.png",
     "tradeItems": [
       {
-        "text": "\u041A\u043B\u0438\u0447 \u0438\u0441\u043A\u0430\u0442\u0435\u043B\u044F \u0440\u0443\u043D \u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F \u0440\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0432\u0438\u043B\u043A\u0430",
-        "name": "\u041A\u043B\u0438\u0447 \u0438\u0441\u043A\u0430\u0442\u0435\u043B\u044F \u0440\u0443\u043D",
-        "type": "\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F \u0440\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0432\u0438\u043B\u043A\u0430",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "\u041A\u043B\u0438\u0447 \u0438\u0441\u043A\u0430\u0442\u0435\u043B\u044F \u0440\u0443\u043D \u0420\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0432\u0438\u043B\u043A\u0430",
         "name": "\u041A\u043B\u0438\u0447 \u0438\u0441\u043A\u0430\u0442\u0435\u043B\u044F \u0440\u0443\u043D",
         "type": "\u0420\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0432\u0438\u043B\u043A\u0430",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "\u041A\u043B\u0438\u0447 \u0438\u0441\u043A\u0430\u0442\u0435\u043B\u044F \u0440\u0443\u043D \u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F \u0440\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0432\u0438\u043B\u043A\u0430",
+        "name": "\u041A\u043B\u0438\u0447 \u0438\u0441\u043A\u0430\u0442\u0435\u043B\u044F \u0440\u0443\u043D",
+        "type": "\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F \u0440\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0432\u0438\u043B\u043A\u0430",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^\u041A\u043B\u0438\u0447\\ \u0438\u0441\u043A\u0430\u0442\u0435\u043B\u044F\\ \u0440\u0443\u043D$",
-    "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F\\ \u0440\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F\\ \u0432\u0438\u043B\u043A\u0430|\u0420\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F\\ \u0432\u0438\u043B\u043A\u0430(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F\\ \u0432\u0438\u043B\u043A\u0430|\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0430\u044F\\ \u0440\u0443\u043D\u0438\u0447\u0435\u0441\u043A\u0430\u044F\\ \u0432\u0438\u043B\u043A\u0430(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -79903,6 +79939,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\u041B\u0430\u0442\u043D\u044B\u0439\\ \u0434\u043E\u0441\u043F\u0435\u0445\\ \u041C\u0430\u0434\u0436\u0438(?!\\p{L})"
+  },
+  {
+    "name": "\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0435 \u043A\u043B\u0451\u043F\u0430\u043D\u044B\u0435 \u0441\u0430\u043F\u043E\u0433\u0438",
+    "tradeItems": [
+      {
+        "type": "\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0435 \u043A\u043B\u0451\u043F\u0430\u043D\u044B\u0435 \u0441\u0430\u043F\u043E\u0433\u0438",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u0420\u0443\u043D\u043D\u043E\u043C\u0430\u0441\u0442\u0435\u0440\u0441\u043A\u0438\u0435\\ \u043A\u043B\u0451\u043F\u0430\u043D\u044B\u0435\\ \u0441\u0430\u043F\u043E\u0433\u0438(?!\\p{L})"
   },
   {
     "name": "\u041E\u043A\u0440\u044B\u043B\u0451\u043D\u043D\u044B\u0435 \u0441\u0430\u043F\u043E\u0433\u0438",
@@ -80649,7 +80695,7 @@
   {
     "tradeStaticId": "crimson-leather",
     "name": "\u0410\u043B\u0430\u044F \u043A\u043E\u0436\u0430",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
         "type": "\u0410\u043B\u0430\u044F \u043A\u043E\u0436\u0430",
@@ -80721,7 +80767,7 @@
   {
     "tradeStaticId": "crimson-silver",
     "name": "\u0410\u043B\u043E\u0435 \u0441\u0435\u0440\u0435\u0431\u0440\u043E",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
         "type": "\u0410\u043B\u043E\u0435 \u0441\u0435\u0440\u0435\u0431\u0440\u043E",
@@ -80805,7 +80851,7 @@
   {
     "tradeStaticId": "crimson-copper",
     "name": "\u0410\u043B\u0430\u044F \u043C\u0435\u0434\u044C",
-    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
         "type": "\u0410\u043B\u0430\u044F \u043C\u0435\u0434\u044C",
@@ -84657,24 +84703,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
-    "tradeItems": [
-      {
-        "text": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E \u041F\u0440\u043E\u0441\u0442\u043E\u0439 \u043A\u0438\u043D\u0436\u0430\u043B",
-        "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
-        "type": "\u041F\u0440\u043E\u0441\u0442\u043E\u0439 \u043A\u0438\u043D\u0436\u0430\u043B",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^\u041D\u0415\\ \u0413\u041E\u0422\u041E\u0412\u041E$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
     ],
     "scout": [
@@ -84692,20 +84720,8 @@
     "namePattern": "^\u041D\u0415\\ \u0413\u041E\u0422\u041E\u0412\u041E$"
   },
   {
-    "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
-    "tradeItems": [
-      {
-        "text": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E \u041C\u0435\u0447-\u0431\u0430\u0441\u0442\u0430\u0440\u0434",
-        "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
-        "type": "\u041C\u0435\u0447-\u0431\u0430\u0441\u0442\u0430\u0440\u0434",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^\u041D\u0415\\ \u0413\u041E\u0422\u041E\u0412\u041E$"
-  },
-  {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
     ],
     "scout": [
       243
@@ -84713,9 +84729,21 @@
     "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
     "tradeItems": [
       {
-        "text": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E \u041F\u043E\u0442\u0440\u0435\u0441\u043A\u0430\u0432\u0448\u0438\u0439\u0441\u044F \u043A\u0438\u0441\u0442\u0435\u043D\u044C",
+        "text": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E \u041F\u0440\u043E\u0441\u0442\u043E\u0439 \u043A\u0438\u043D\u0436\u0430\u043B",
         "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
-        "type": "\u041F\u043E\u0442\u0440\u0435\u0441\u043A\u0430\u0432\u0448\u0438\u0439\u0441\u044F \u043A\u0438\u0441\u0442\u0435\u043D\u044C",
+        "type": "\u041F\u0440\u043E\u0441\u0442\u043E\u0439 \u043A\u0438\u043D\u0436\u0430\u043B",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u041D\u0415\\ \u0413\u041E\u0422\u041E\u0412\u041E$"
+  },
+  {
+    "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
+    "tradeItems": [
+      {
+        "text": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E \u041C\u0435\u0447-\u0431\u0430\u0441\u0442\u0430\u0440\u0434",
+        "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
+        "type": "\u041C\u0435\u0447-\u0431\u0430\u0441\u0442\u0430\u0440\u0434",
         "cat": "weapon"
       }
     ],
@@ -84752,6 +84780,24 @@
         "text": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E \u0417\u0430\u0433\u043D\u0443\u0442\u044B\u0439 \u0431\u043E\u043B\u044C\u0448\u043E\u0439 \u0442\u043E\u043F\u043E\u0440",
         "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
         "type": "\u0417\u0430\u0433\u043D\u0443\u0442\u044B\u0439 \u0431\u043E\u043B\u044C\u0448\u043E\u0439 \u0442\u043E\u043F\u043E\u0440",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^\u041D\u0415\\ \u0413\u041E\u0422\u041E\u0412\u041E$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
+    "tradeItems": [
+      {
+        "text": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E \u041F\u043E\u0442\u0440\u0435\u0441\u043A\u0430\u0432\u0448\u0438\u0439\u0441\u044F \u043A\u0438\u0441\u0442\u0435\u043D\u044C",
+        "name": "\u041D\u0415 \u0413\u041E\u0422\u041E\u0412\u041E",
+        "type": "\u041F\u043E\u0442\u0440\u0435\u0441\u043A\u0430\u0432\u0448\u0438\u0439\u0441\u044F \u043A\u0438\u0441\u0442\u0435\u043D\u044C",
         "cat": "weapon"
       }
     ],
