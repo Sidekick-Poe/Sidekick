@@ -188,16 +188,20 @@ public sealed class KdeShortcuts(ILogger<KdeShortcuts> logger) : IDisposable
         try
         {
             // Sidekick closes on the UI thread, which can't continue the calls while it waits here.
-            Task.Run(async () =>
+            var released = Task.Run(async () =>
             {
                 // The semaphore stays taken, so a late focus change can't block the hotkeys again.
                 await updating.WaitAsync();
                 await ReleaseAsync();
             }).Wait(TimeSpan.FromSeconds(1));
+            if (!released)
+            {
+                logger.LogWarning("[KdeShortcuts] Releasing the hotkeys did not finish within 1 second, so KDE may keep them blocked after Sidekick quits.");
+            }
         }
         catch (Exception e)
         {
-            logger.LogDebug(e, "[KdeShortcuts] Could not release the hotkeys.");
+            logger.LogWarning(e, "[KdeShortcuts] Could not release the hotkeys.");
         }
 
         connection.Dispose();
