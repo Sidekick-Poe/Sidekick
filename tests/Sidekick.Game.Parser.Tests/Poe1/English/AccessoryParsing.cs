@@ -38,6 +38,7 @@ Corrupted
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Ruby Ring", actual.TradeItem?.Type);
 
+        Assert.Equal(36, actual.Properties.RequiresLevel);
         Assert.Equal(76, actual.Properties.ItemLevel);
         Assert.False(actual.Properties.Unidentified);
         Assert.True(actual.Properties.Corrupted);
@@ -80,6 +81,8 @@ While Berek slept.""
 
         Assert.Equal(ItemClass.Ring, actual.ItemClass.Type);
         Assert.False(actual.Properties.Unidentified);
+        Assert.Equal(20, actual.Properties.RequiresLevel);
+        Assert.Equal(84, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -113,6 +116,8 @@ Note: ~b/o 2 chaos
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Precursor's Emblem", actual.TradeItem?.Name);
         Assert.Equal("Ruby Ring", actual.TradeItem?.Type);
+        Assert.Equal(49, actual.Properties.RequiresLevel);
+        Assert.Equal(85, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -146,6 +151,8 @@ Note: ~b/o 20 chaos
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Precursor's Emblem", actual.TradeItem?.Name);
         Assert.Equal("Sapphire Ring", actual.TradeItem?.Type);
+        Assert.Equal(49, actual.Properties.RequiresLevel);
+        Assert.Equal(85, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -171,6 +178,7 @@ Mirrored
         Assert.Equal("Kalandra's Touch", actual.TradeItem?.Name);
         Assert.Equal("Ring", actual.TradeItem?.Type);
         Assert.True(actual.Properties.Mirrored);
+        Assert.Equal(85, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -203,6 +211,8 @@ Adds 8(6-9) to 15(13-15) Physical Damage to Attacks
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Pearlescent Amulet", actual.TradeItem?.Type);
+        Assert.Equal(35, actual.Properties.RequiresLevel);
+        Assert.Equal(72, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Physical Damage to Attacks", 8, 15);
         // Removed in 3.30 // fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Rarity of Items found", 9);
@@ -242,6 +252,9 @@ Corrupted
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Paua Ring", actual.TradeItem?.Type);
+        Assert.Equal(40, actual.Properties.RequiresLevel);
+        Assert.Equal(85, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
 
         fixture.AssertHasStat(actual, StatCategory.Implicit, "Hatred has #% increased Mana Reservation Efficiency", 22);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Physical Damage to Attacks", 9, 15);
@@ -284,6 +297,8 @@ so the people never forgot their roots.""
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Ursa Talisman", actual.TradeItem?.Type);
+        Assert.Equal(61, actual.Properties.RequiresLevel);
+        Assert.Equal(85, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "#% increased Effect of your Marks", 30);
     }
@@ -319,6 +334,8 @@ We were warned that there would be consequences...""
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Replica Dragonfang's Flight", actual.TradeItem?.Name);
         Assert.Equal("Onyx Amulet", actual.TradeItem?.Type);
+        Assert.Equal(56, actual.Properties.RequiresLevel);
+        Assert.Equal(77, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+# to Level of all Defiance Banner Gems", 3);
     }
@@ -357,6 +374,9 @@ Corrupted
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Citrine Amulet", actual.TradeItem?.Type);
+        Assert.Equal(44, actual.Properties.RequiresLevel);
+        Assert.Equal(80, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
 
         fixture.AssertHasStat(actual, StatCategory.Implicit, "#% increased Strength", 4);
         fixture.AssertHasStat(actual, StatCategory.Implicit, "#% increased Intelligence", 4);
@@ -397,6 +417,7 @@ Fractured Item
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Cord Belt", actual.TradeItem?.Type);
 
+        Assert.Equal(67, actual.Properties.RequiresLevel);
         Assert.Equal(83, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Split);
         Assert.True(actual.Properties.Fractured);
@@ -442,6 +463,7 @@ And Ventor met his latest trophy.
         Assert.Equal("Ventor's Gamble", actual.TradeItem?.Name);
         Assert.Equal("Gold Ring", actual.TradeItem?.Type);
 
+        Assert.Equal(65, actual.Properties.RequiresLevel);
         Assert.Equal(79, actual.Properties.ItemLevel);
 
         var stat = fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Mana Reservation Efficiency of Skills", -7);
@@ -483,6 +505,8 @@ The divine truth, however, is that both are one and the same.
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Atziri's Foible", actual.TradeItem?.Name);
         Assert.Equal("Paua Amulet", actual.TradeItem?.Type);
+        Assert.Equal(16, actual.Properties.RequiresLevel);
+        Assert.Equal(83, actual.Properties.ItemLevel);
         actual.AssertHasNinjaStash("atziris-foible-paua-amulet");
     }
 
@@ -517,6 +541,8 @@ made him drink the enemy's blood. He melted from the inside out.""
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Khatal's Weeping", actual.TradeItem?.Name);
         Assert.Equal("Lapis Amulet", actual.TradeItem?.Type);
+        Assert.Equal(56, actual.Properties.RequiresLevel);
+        Assert.Equal(85, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Foulborn);
         actual.AssertHasNinjaStash("foulborn-khatals-weeping-life-flask-charge-lapis-amulet");
     }
@@ -547,6 +573,8 @@ Twice Corrupted
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.False(actual.Properties.Corrupted);
         Assert.True(actual.Properties.TwiceCorrupted);
+        Assert.Equal(36, actual.Properties.RequiresLevel);
+        Assert.Equal(76, actual.Properties.ItemLevel);
         Assert.Equal(5, actual.Stats.Count);
         fixture.AssertHasStat(actual, StatCategory.Implicit, "Anger has #% increased Aura Effect", 18);
 

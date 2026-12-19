@@ -269,6 +269,7 @@ Right-click to add this to your bestiary.
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Farric Flame Hellion Alpha", actual.TradeItem?.Type);
+        Assert.Equal(82, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -291,6 +292,7 @@ Right-click to add this to your bestiary.");
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Saqawal, First of the Sky", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
+        Assert.Equal(70, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -320,6 +322,7 @@ Right-click to add this to your bestiary.
         Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Farric Chieftain", actual.TradeItem?.Type);
+        Assert.Equal(81, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -353,6 +356,7 @@ Note: ~b/o 450 chaos
         Assert.Equal(ItemClass.Unknown, actual.ItemClass.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Vivid Vulture", actual.TradeItem?.Type);
+        Assert.Equal(83, actual.Properties.ItemLevel);
         actual.AssertHasNinjaStash("vivid-vulture");
     }
 

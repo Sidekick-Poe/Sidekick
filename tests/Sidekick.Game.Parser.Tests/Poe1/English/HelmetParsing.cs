@@ -40,6 +40,12 @@ Hunter Item
         Assert.Equal(ItemClass.Helmet, actual.ItemClass.Type);
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Hunter Hood", actual.TradeItem?.Type);
+        Assert.Equal(231, actual.Properties.EvasionRating);
+        Assert.Equal(64, actual.Properties.RequiresLevel);
+        Assert.Equal(87, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Equal(80, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "You have Shocking Conflux for 3 seconds every 8 seconds");
         fixture.AssertDoesNotHaveStat(actual, StatCategory.Explicit, "You have Chilling Conflux for 3 seconds every 8 seconds");
@@ -85,6 +91,10 @@ Note: ~price 1 chaos
         Assert.False(actual.Properties.Unidentified);
         Assert.Equal(63, actual.Properties.ItemLevel);
         Assert.Equal(793, actual.Properties.EvasionRating);
+        Assert.Equal(60, actual.Properties.RequiresLevel);
+        Assert.Equal(138, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+# to Dexterity", 53);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Damage when on Low Life", -50);
@@ -146,6 +156,17 @@ Corrupted
         Assert.Equal(164, actual.Properties.Armour);
         Assert.Equal(164, actual.Properties.EvasionRating);
         Assert.Equal(0, actual.Properties.EnergyShield);
+        Assert.Equal(60, actual.Properties.RequiresLevel);
+        Assert.Equal(42, actual.Properties.RequiresStrength);
+        Assert.Equal(42, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[]
+        {
+            (0, SocketColour.Green),
+            (0, SocketColour.White),
+            (0, SocketColour.White),
+        }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Contains(nameof(ItemProperties.Armour), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Implicit, "Your Fire Damage can Shock but not Ignite");
     }
@@ -193,6 +214,10 @@ How it chokes the heart. Withers the soul. Judge me, and you judge yourself.""
         Assert.False(actual.Properties.Corrupted);
         Assert.Equal(85, actual.Properties.ItemLevel);
         Assert.Equal(195, actual.Properties.EnergyShield);
+        Assert.Equal(84, actual.Properties.RequiresLevel);
+        Assert.Equal(224, actual.Properties.RequiresIntelligence);
+        Assert.Equal(new[] { (0, SocketColour.Blue) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
 
         var stat = fixture.AssertHasStat(actual, StatCategory.Explicit, "Maximum number of Summoned Skeletons is Doubled\nCannot have Minions other than Summoned Skeletons");
         Assert.NotNull(stat);
@@ -230,6 +255,16 @@ Split Arrow fires 2 additional Projectiles (enchant)
 14% increased Rarity of Items found
 27% increased Stun and Block Recovery
 ");
+
+        Assert.Equal(234, actual.Properties.EvasionRating);
+        Assert.Equal(57, actual.Properties.EnergyShield);
+        Assert.Equal(63, actual.Properties.RequiresLevel);
+        Assert.Equal(58, actual.Properties.RequiresDexterity);
+        Assert.Equal(58, actual.Properties.RequiresIntelligence);
+        Assert.Equal(new[] { (0, SocketColour.Green) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.EvasionRating), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.EnergyShield), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Enchant, "Split Arrow fires an additional Projectile", 2);
     }

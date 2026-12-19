@@ -36,6 +36,7 @@ Right click to drink. Can only hold charges while in belt. Refill at Wells or by
         Assert.Equal("Ultimate Life Flask", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
 
+        Assert.Equal(60, actual.Properties.RequiresLevel);
         Assert.Equal(66, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% of Recovery applied Instantly", 23);

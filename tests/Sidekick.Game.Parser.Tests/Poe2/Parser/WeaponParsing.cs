@@ -29,9 +29,12 @@ Item Level: 60
 ");
 
         Assert.Equal(ItemClass.Staff, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Ashen Staff", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(60, actual.Properties.ItemLevel);
+        Assert.Equal(58, actual.Properties.RequiresLevel);
+        Assert.Equal(133, actual.Properties.RequiresIntelligence);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "# to maximum Mana", 148);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "# to Intelligence", 20);
@@ -74,6 +77,15 @@ Leeches 4.02% of Physical Damage as Mana
         Assert.Equal("Composite Bow", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(76, actual.Properties.ItemLevel);
+        Assert.Equal(14, actual.Properties.Quality);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.2, actual.Properties.AttacksPerSecond);
+        Assert.Equal(72, actual.Properties.RequiresLevel);
+        Assert.Equal(125, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.ColdDamage), actual.Properties.AugmentedProperties);
 
         // Verify physical damage
         Assert.Equal(177, actual.Properties.PhysicalDamage?.Min);
@@ -124,6 +136,12 @@ Grants 3 Life per Enemy Hit
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Bleak Crossbow", actual.TradeItem?.Type);
         Assert.Equal("Blood Core", actual.Name);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.6, actual.Properties.AttacksPerSecond);
+        Assert.Equal(62, actual.Properties.RequiresLevel);
+        Assert.Equal(78, actual.Properties.RequiresStrength);
+        Assert.Equal(78, actual.Properties.RequiresDexterity);
+        Assert.Equal(69, actual.Properties.ItemLevel);
 
         // Verify physical damage
         Assert.Equal(23, actual.Properties.PhysicalDamage?.Min);
@@ -151,7 +169,7 @@ Advanced Cultist Bow of the Parched
 --------
 Bow
 Chaos Damage: 41-69
-Critical Strike Chance: 5.00%
+Critical Hit Chance: 5.00%
 Attacks per Second: 1.20
 Weapon Range: 11
 --------
@@ -166,6 +184,11 @@ Leeches 5.82% of Physical Damage as Mana");
         Assert.Equal(ItemClass.Bow, actual.ItemClass.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Cultist Bow", actual.TradeItem?.Type);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.2, actual.Properties.AttacksPerSecond);
+        Assert.Equal(59, actual.Properties.RequiresLevel);
+        Assert.Equal(135, actual.Properties.RequiresDexterity);
+        Assert.Equal(60, actual.Properties.ItemLevel);
 
         // Verify the chaos damage range is parsed correctly
         Assert.Equal(41, actual.Properties.ChaosDamage?.Min);
@@ -200,6 +223,7 @@ Allies in your Presence deal 9 to 13 additional Attack Fire Damage
         Assert.Equal(117, actual.Properties.RequiresIntelligence);
 
         Assert.Equal(100, actual.Properties.Spirit);
+        Assert.Equal(70, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -227,6 +251,13 @@ Grants Skill: Spear Throw
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Ironhead Spear", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
+        Assert.Equal(7, actual.Properties.PhysicalDamage?.Min);
+        Assert.Equal(13, actual.Properties.PhysicalDamage?.Max);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.6, actual.Properties.AttacksPerSecond);
+        Assert.Equal(5, actual.Properties.RequiresLevel);
+        Assert.Equal(11, actual.Properties.RequiresDexterity);
+        Assert.Equal(5, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "# to Accuracy Rating", 32);
     }
@@ -267,6 +298,18 @@ Grants 3 Life per Enemy Hit
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Forked Spear", actual.TradeItem?.Type);
         Assert.Equal("Hypnotic Edge", actual.Name);
+        Assert.Equal(11, actual.Properties.Quality);
+        Assert.Equal(6.4, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.84, actual.Properties.AttacksPerSecond);
+        Assert.Equal(26, actual.Properties.RequiresLevel);
+        Assert.Equal(20, actual.Properties.RequiresStrength);
+        Assert.Equal(48, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[] { (0, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Equal(32, actual.Properties.ItemLevel);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.CriticalHitChance), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.AttacksPerSecond), actual.Properties.AugmentedProperties);
 
         // Verify physical damage
         Assert.Equal(31, actual.Properties.PhysicalDamage?.Min);
@@ -323,6 +366,18 @@ Corrupted
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Equal("Slicing Quarterstaff", actual.TradeItem?.Type);
         Assert.Equal("Kraken Pillar", actual.Name);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(10, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.65, actual.Properties.AttacksPerSecond);
+        Assert.Equal(33, actual.Properties.RequiresLevel);
+        Assert.Equal(60, actual.Properties.RequiresDexterity);
+        Assert.Equal(25, actual.Properties.RequiresIntelligence);
+        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Equal(35, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.AttacksPerSecond), actual.Properties.AugmentedProperties);
 
         // Verify physical damage
         Assert.Equal(45, actual.Properties.PhysicalDamage?.Min);
@@ -389,6 +444,16 @@ Note: ~price 1 mirror");
         Assert.Equal("Siege Crossbow", actual.TradeItem?.Type);
         Assert.Equal("Dragon Core", actual.Name);
         Assert.True(actual.Properties.Fractured);
+        Assert.Equal(29, actual.Properties.Quality);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(2.07, actual.Properties.AttacksPerSecond);
+        Assert.Equal(79, actual.Properties.RequiresLevel);
+        Assert.Equal(89, actual.Properties.RequiresStrength);
+        Assert.Equal(89, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.AttacksPerSecond), actual.Properties.AugmentedProperties);
 
         // Verify physical damage
         Assert.Equal(414, actual.Properties.PhysicalDamage?.Min);
@@ -472,6 +537,21 @@ Sanctified
 ");
 
         Assert.Equal(ItemClass.Crossbow, actual.ItemClass.Type);
+        Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
+        Assert.Equal("Gloom Core", actual.Name);
+        Assert.Equal("Elegant Crossbow", actual.TradeItem?.Type);
+        Assert.Equal(20, actual.Properties.Quality);
+        Assert.Equal(37, actual.Properties.PhysicalDamage?.Min);
+        Assert.Equal(148, actual.Properties.PhysicalDamage?.Max);
+        Assert.Equal(373, actual.Properties.FireDamage?.Min);
+        Assert.Equal(601, actual.Properties.FireDamage?.Max);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.65, actual.Properties.AttacksPerSecond);
+        Assert.Equal(78, actual.Properties.RequiresLevel);
+        Assert.Equal(89, actual.Properties.RequiresStrength);
+        Assert.Equal(89, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Equal(81, actual.Properties.ItemLevel);
 
         // Three fire prefixes are merged by the game; both min and max must be summed.
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Fire Damage", 373, 601);
@@ -508,6 +588,11 @@ Adds 3(2-4) to 7(5-7) Fire Damage
         Assert.Equal(ItemClass.Trap, actual.ItemClass.Type);
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Basket Trap", actual.TradeItem?.Type);
+        Assert.Equal(3, actual.Properties.FireDamage?.Min);
+        Assert.Equal(7, actual.Properties.FireDamage?.Max);
+        Assert.Equal(10, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.8, actual.Properties.AttacksPerSecond);
+        Assert.Equal(1, actual.Properties.ItemLevel);
 
         Assert.Equal(6, actual.Properties.PhysicalDamage?.Min);
         Assert.Equal(9, actual.Properties.PhysicalDamage?.Max);
@@ -560,6 +645,19 @@ Gain 21(21-27) Mana per enemy killed
         Assert.Equal("Empyrean Contraption", actual.Name);
         Assert.Equal("Hook Trap", actual.TradeItem?.Type);
         Assert.Equal(82, actual.Properties.ItemLevel);
+        Assert.Equal(8, actual.Properties.Quality);
+        Assert.Equal(82, actual.Properties.PhysicalDamage?.Min);
+        Assert.Equal(134, actual.Properties.PhysicalDamage?.Max);
+        Assert.Equal(6, actual.Properties.LightningDamage?.Min);
+        Assert.Equal(118, actual.Properties.LightningDamage?.Max);
+        Assert.Equal(10, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.7, actual.Properties.AttacksPerSecond);
+        Assert.Equal(76, actual.Properties.RequiresLevel);
+        Assert.Equal(87, actual.Properties.RequiresDexterity);
+        Assert.Equal(87, actual.Properties.RequiresIntelligence);
+        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "# to Level of all Trap Skills", 5);
     }
@@ -607,6 +705,12 @@ Note: ~price 1 exalted");
         Assert.Equal("Shiversting", actual.TradeItem?.Name);
         Assert.Equal("Bastard Sword", actual.TradeItem?.Type);
         Assert.Equal(20, actual.Properties.ItemLevel);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.25, actual.Properties.AttacksPerSecond);
+        Assert.Equal(5, actual.Properties.RequiresLevel);
+        Assert.Equal(9, actual.Properties.RequiresStrength);
+        Assert.Equal(8, actual.Properties.RequiresDexterity);
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
 
         Assert.Equal(21, actual.Properties.PhysicalDamage?.Min);
         Assert.Equal(39, actual.Properties.PhysicalDamage?.Max);
@@ -667,6 +771,16 @@ Fractured Item");
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal(63, actual.Properties.ItemLevel);
         Assert.True(actual.Properties.Fractured);
+        Assert.Equal(19, actual.Properties.Quality);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.45, actual.Properties.AttacksPerSecond);
+        Assert.Equal(58, actual.Properties.RequiresLevel);
+        Assert.Equal(68, actual.Properties.RequiresStrength);
+        Assert.Equal(48, actual.Properties.RequiresDexterity);
+        Assert.Equal(new[] { (0, SocketColour.PoE2), (1, SocketColour.PoE2) }, actual.Properties.Sockets!.Select(x => (x.Group, x.Colour)));
+        Assert.Contains(nameof(ItemProperties.Quality), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
+        Assert.Contains(nameof(ItemProperties.AttacksPerSecond), actual.Properties.AugmentedProperties);
 
         Assert.Equal(208, actual.Properties.PhysicalDamage?.Min);
         Assert.Equal(349, actual.Properties.PhysicalDamage?.Max);

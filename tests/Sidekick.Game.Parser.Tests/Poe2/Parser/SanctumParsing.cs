@@ -29,6 +29,7 @@ Place this item on the Relic Altar at the start of the Trial of the Sekhemas
         Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
         Assert.Equal("Urn Relic", actual.TradeItem?.Type);
         Assert.Null(actual.TradeItem?.Name);
+        Assert.Equal(22, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Sanctum, "Fountains have #% chance to grant double Sacred Water", 6);
         fixture.AssertHasStat(actual, StatCategory.Sanctum, "#% increased Honour restored", 9);

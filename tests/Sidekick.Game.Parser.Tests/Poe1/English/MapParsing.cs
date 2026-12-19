@@ -36,6 +36,10 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
         Assert.Equal(2, actual.Properties.MapTier);
+        Assert.Equal(71, actual.Properties.ItemLevel);
+        Assert.Equal(13, actual.Properties.ItemQuantity);
+        Assert.Equal(8, actual.Properties.ItemRarity);
+        Assert.Equal(5, actual.Properties.MonsterPackSize);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "+#% Monster Physical Damage Reduction", 20);
     }
@@ -71,6 +75,8 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Equal("Olmec's Sanctum", actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
         Assert.Equal(6, actual.Properties.MapTier);
+        Assert.Equal(73, actual.Properties.ItemLevel);
+        Assert.Equal(179, actual.Properties.ItemQuantity);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% more Monster Life", 42);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Monster Damage", 37);
@@ -152,6 +158,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Equal(16, actual.Properties.MapTier);
         Assert.Equal(50, actual.Properties.MoreCurrency);
         Assert.Equal(20, actual.Properties.QualityCurrency);
+        Assert.Equal(83, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -179,6 +186,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Equal(16, actual.Properties.MapTier);
         Assert.Equal(50, actual.Properties.MoreThreads);
         Assert.Equal(20, actual.Properties.QualityScarabs);
+        Assert.Equal(83, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -206,6 +214,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Equal(16, actual.Properties.MapTier);
         Assert.Equal(50, actual.Properties.MoreCards);
         Assert.Equal(20, actual.Properties.QualityCards);
+        Assert.Equal(83, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -233,6 +242,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Equal(16, actual.Properties.MapTier);
         Assert.Equal(10, actual.Properties.MonsterPackSize);
         Assert.Equal(20, actual.Properties.QualityPackSize);
+        Assert.Equal(83, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -260,6 +270,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Equal(16, actual.Properties.MapTier);
         Assert.Equal(40, actual.Properties.ItemRarity);
         Assert.Equal(20, actual.Properties.QualityRarity);
+        Assert.Equal(83, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -299,6 +310,8 @@ Modifiable only with Chaos Orbs, Vaal Orbs, Delirium Orbs and Chisels
         Assert.Equal(45, actual.Properties.ItemRarity);
         Assert.Equal(41, actual.Properties.MonsterPackSize);
         Assert.Equal(47, actual.Properties.MoreCurrency);
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.Equal(83, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Explicit, "#% more Monster Life", 93);
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Monsters reflect #% of Physical Damage", 18);
@@ -354,6 +367,8 @@ Corrupted
         Assert.Equal(72, actual.Properties.MonsterPackSize);
         Assert.Equal(35, actual.Properties.MoreMaps);
         Assert.Equal(64, actual.Properties.MoreCurrency);
+        Assert.Equal(85, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
 
         fixture.AssertHasStat(actual, StatCategory.Implicit, "Area is Influenced by the Originator's Memories");
     }
@@ -400,6 +415,7 @@ Foil (Celestial Amethyst)
         Assert.Equal("Foil The Dancing Dervish", actual.Properties.Reward);
         Assert.Equal(50, actual.Properties.ItemRarity);
         Assert.Equal(26, actual.Properties.MonsterPackSize);
+        Assert.Equal(100, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -430,6 +446,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.True(actual.Properties.Blighted);
         Assert.False(actual.Properties.BlightRavaged);
         Assert.Equal(13, actual.Properties.MapTier);
+        Assert.Equal(83, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -462,6 +479,7 @@ Note: ~b/o 1 chaos
         Assert.True(actual.Properties.Blighted);
         Assert.False(actual.Properties.BlightRavaged);
         Assert.Equal(3, actual.Properties.MapTier);
+        Assert.Equal(79, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -496,6 +514,7 @@ Travel to a Map of this tier or lower by using this in a personal Map Device. Ma
         Assert.False(actual.Properties.Blighted);
         Assert.True(actual.Properties.BlightRavaged);
         Assert.Equal(16, actual.Properties.MapTier);
+        Assert.Equal(82, actual.Properties.ItemLevel);
     }
 
     [Fact]
@@ -532,6 +551,9 @@ Travel to a Map of this tier or lower by using this in a personal Map Device. Ma
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
         Assert.Equal(6, actual.Properties.MapTier);
+        Assert.Equal(31, actual.Properties.ItemRarity);
+        Assert.Equal(20, actual.Properties.MonsterPackSize);
+        Assert.Equal(74, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.RareOnly, "Area contains a buried Stalker Sentinel");
     }
@@ -580,6 +602,9 @@ Travel to a Map of this tier or lower by using this in a personal Map Device. Ma
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
         Assert.Equal(16, actual.Properties.MapTier);
+        Assert.Equal(45, actual.Properties.ItemRarity);
+        Assert.Equal(29, actual.Properties.MonsterPackSize);
+        Assert.Equal(83, actual.Properties.ItemLevel);
 
         fixture.AssertHasStat(actual, StatCategory.Implicit, "Map contains Drox's Citadel");
     }
@@ -621,6 +646,11 @@ Corrupted
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
         Assert.Equal(16, actual.Properties.MapTier);
+        Assert.Equal(116, actual.Properties.ItemQuantity);
+        Assert.Equal(68, actual.Properties.ItemRarity);
+        Assert.Equal(44, actual.Properties.MonsterPackSize);
+        Assert.Equal(84, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
         actual.AssertHasNinjaStash("map-tier-16-t0-gen-24");
     }
 
@@ -665,6 +695,13 @@ Modifiable only with Chaos Orbs, Vaal Orbs, Delirium Orbs and Chisels
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Nightmare Map", actual.TradeItem?.Type);
+        Assert.Equal(110, actual.Properties.ItemQuantity);
+        Assert.Equal(111, actual.Properties.ItemRarity);
+        Assert.Equal(57, actual.Properties.MonsterPackSize);
+        Assert.Equal(35, actual.Properties.MoreMaps);
+        Assert.Equal(47, actual.Properties.MoreCurrency);
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
         actual.AssertHasNinjaStash("nightmare-map-t0-gen-24");
     }
 
@@ -699,6 +736,7 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.False(actual.Properties.Blighted);
         Assert.True(actual.Properties.BlightRavaged);
         Assert.Equal(16, actual.Properties.MapTier);
+        Assert.Equal(83, actual.Properties.ItemLevel);
         actual.AssertHasNinjaStash("blight-ravaged-map-tier-16-t0-gen-24");
     }
 
@@ -735,6 +773,10 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
         Assert.Equal(16, actual.Properties.MapTier);
+        Assert.Equal(68, actual.Properties.ItemQuantity);
+        Assert.Equal(41, actual.Properties.ItemRarity);
+        Assert.Equal(26, actual.Properties.MonsterPackSize);
+        Assert.Equal(83, actual.Properties.ItemLevel);
         actual.AssertHasNinjaStash("drox-map-tier-16-t0-gen-24");
     }
 
@@ -775,6 +817,11 @@ Corrupted
         Assert.Equal(Rarity.Rare, actual.Properties.Rarity);
         Assert.Null(actual.TradeItem?.Name);
         Assert.Equal("Shaper Guardian Map", actual.TradeItem?.Type);
+        Assert.Equal(104, actual.Properties.ItemQuantity);
+        Assert.Equal(61, actual.Properties.ItemRarity);
+        Assert.Equal(40, actual.Properties.MonsterPackSize);
+        Assert.Equal(83, actual.Properties.ItemLevel);
+        Assert.True(actual.Properties.Corrupted);
         actual.AssertHasNinjaStash("shaper-guardian-map-t0-gen-24");
     }
 
@@ -814,6 +861,10 @@ Travel to a Map by using this in a personal Map Device. Maps can only be used on
         Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
         Assert.Equal("Poorjoy's Asylum", actual.TradeItem?.Name);
         Assert.Equal("Map", actual.TradeItem?.Type);
+        Assert.Equal(16, actual.Properties.MapTier);
+        Assert.Equal(100, actual.Properties.ItemQuantity);
+        Assert.Equal(250, actual.Properties.ItemRarity);
+        Assert.Equal(85, actual.Properties.ItemLevel);
         actual.AssertHasNinjaStash("poorjoys-asylum-t0");
     }
 
