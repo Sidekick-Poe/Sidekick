@@ -2,6 +2,8 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Platform;
 using Avalonia.Threading;
+using Sidekick.Common.Settings;
+
 namespace Sidekick.Avalonia.Controls;
 
 public class SidekickWebView : NativeWebView
@@ -32,6 +34,12 @@ public class SidekickWebView : NativeWebView
         if (args is WindowsWebView2EnvironmentRequestedEventArgs webView2Args)
         {
             webView2Args.IsInPrivateModeEnabled = true;
+
+            var settingsService = App.RequiredServerAppHost.Application.Services.GetRequiredService<ISettingsService>();
+            if (!settingsService.GetBool(SettingKeys.UseHardwareAcceleration))
+            {
+                webView2Args.AdditionalBrowserArguments = "--disable-gpu";
+            }
         }
 
         if (args is AppleWKWebViewEnvironmentRequestedEventArgs appleArgs)

@@ -31,6 +31,15 @@
                                        Tooltip="@SettingsResources.OpenHomeOnLaunch_Hint"/>
             </FormFieldset>
 
+            @if (Configuration.Value.ApplicationType == SidekickApplicationType.Avalonia && OperatingSystem.IsWindows())
+            {
+                <FormFieldset Legend="@SettingsResources.Other_Settings">
+                    <SettingCheckboxEditor SettingKey="@SettingKeys.UseHardwareAcceleration"
+                                           Label="@SettingsResources.UseHardwareAcceleration"
+                                           Tooltip="@SettingsResources.RestartRequired"/>
+                </FormFieldset>
+            }
+
             <div class="flex justify-center mb-1">
                 <ButtonPrimary Disabled="!AreSettingsModified"
                                OnClick="RestoreDefaults">@UiResources.Restore_Defaults</ButtonPrimary>
@@ -57,6 +66,7 @@
         SettingKeys.SilentStart,
         SettingKeys.OpenHomeOnLaunch,
         SettingKeys.Zoom,
+        SettingKeys.UseHardwareAcceleration,
     ];
 
     protected override async Task OnInitializedAsync()

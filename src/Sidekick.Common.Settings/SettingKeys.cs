@@ -7,6 +7,7 @@ public static class SettingKeys
     public const string OpenHomeOnLaunch = nameof(OpenHomeOnLaunch);
     public const string SilentStart = nameof(SilentStart);
     public const string Zoom = nameof(Zoom);
+    public const string UseHardwareAcceleration = nameof(UseHardwareAcceleration);
 
     // Cloudflare settings
     public const string CloudflareUserAgent = nameof(CloudflareUserAgent);
