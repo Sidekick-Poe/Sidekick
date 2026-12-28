@@ -9,6 +9,7 @@ using Sidekick.Common.Platform.Linux;
 using Sidekick.Common.Platform.Linux.Dependencies;
 using Sidekick.Common.Platform.Linux.Wayland;
 using Sidekick.Common.Platform.Linux.WebKit;
+using Sidekick.Common.Platform.MacOS;
 using WaylandClipboard = Sidekick.Common.Platform.Linux.Wayland.WaylandClipboard;
 
 namespace Sidekick.Common.Platform;
@@ -30,6 +31,12 @@ public static class PlatformOrchestrator
     /// </summary>
     [SupportedOSPlatformGuard(PlatformNames.Linux)]
     public static bool IsLinux => OperatingSystem.IsLinux();
+
+    /// <summary>
+    /// Gets a value indicating whether the current platform is macOS.
+    /// </summary>
+    [SupportedOSPlatformGuard(PlatformNames.MacOS)]
+    public static bool IsMacOS => OperatingSystem.IsMacOS();
 
     /// <summary>
     /// Gets a value indicating whether the Wayland clipboard (wl-clipboard) should be used.
@@ -111,6 +118,10 @@ public static class PlatformOrchestrator
         {
             services.TryAddSingleton<IInterprocessService, LinuxInterprocessService>();
         }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IInterprocessService, MacOSInterprocessService>();
+        }
     }
 
     private static void RegisterProcessProvider(IServiceCollection services)
@@ -127,6 +138,12 @@ public static class PlatformOrchestrator
             services.TryAddSingleton<LinuxProcessProvider>(serviceProvider =>
                 (LinuxProcessProvider)serviceProvider.GetRequiredService<IProcessProvider>());
         }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.AddSidekickInitializableService<IProcessProvider, MacOSProcessProvider>();
+            services.TryAddSingleton<MacOSProcessProvider>(serviceProvider =>
+                (MacOSProcessProvider)serviceProvider.GetRequiredService<IProcessProvider>());
+        }
     }
 
     private static void RegisterHotkeyBlocker(IServiceCollection services)
@@ -142,6 +159,10 @@ public static class PlatformOrchestrator
         {
             services.TryAddSingleton<IHotkeyBlocker, Windows.WindowsHotkeyBlocker>();
         }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IHotkeyBlocker, MacOSHotkeyBlocker>();
+        }
     }
 
     private static void RegisterBrowserProvider(IServiceCollection services)
@@ -154,6 +175,10 @@ public static class PlatformOrchestrator
         {
             services.TryAddSingleton<IBrowserProvider, LinuxBrowserProvider>();
         }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IBrowserProvider, MacOSBrowserProvider>();
+        }
     }
 
     private static void RegisterFolderProvider(IServiceCollection services)
@@ -165,6 +190,10 @@ public static class PlatformOrchestrator
         else if (OperatingSystem.IsLinux())
         {
             services.TryAddSingleton<IFolderProvider, LinuxFolderProvider>();
+        }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IFolderProvider, MacOSFolderProvider>();
         }
     }
 
@@ -179,6 +208,10 @@ public static class PlatformOrchestrator
             services.TryAddSingleton<IOverlayProvider, LinuxOverlayProvider>();
             services.TryAddSingleton<LinuxOverlayProvider>(serviceProvider =>
                 (LinuxOverlayProvider)serviceProvider.GetRequiredService<IOverlayProvider>());
+        }
+        else if (OperatingSystem.IsMacOS())
+        {
+            services.TryAddSingleton<IOverlayProvider, MacOSOverlayProvider>();
         }
     }
 

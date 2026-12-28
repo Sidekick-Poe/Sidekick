@@ -52,6 +52,11 @@ public class LinuxOverlayProvider(X11Connection x11, LinuxProcessProvider proces
     }
 
     /// <inheritdoc/>
+    public void ReturnFocusToGame()
+    {
+    }
+
+    /// <inheritdoc/>
     /// <remarks>On Wayland, the global hook has no mouse position and reports clicks at 0, 0.</remarks>
     public bool IsMousePositionKnown(int x, int y) => !(WaylandSession.IsActive && x == 0 && y == 0);
 
