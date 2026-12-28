@@ -7,7 +7,7 @@ This file documents the architectural decisions and coding conventions for the S
 The solution is organized into three layers:
 
 - **`Sidekick.Common`** — Shared abstractions and interfaces only. No implementations. Contains interfaces (`IProcessProvider`, `IClipboardProvider`, etc.), base types, extension methods on `IServiceCollection`, and cross-cutting concerns (cache). Interfaces of services that differ per platform (`IBrowserProvider`, `IFolderProvider`, etc.) live in its `Platform/` folder.
-- **`Sidekick.Common.*`** — Infrastructure implementations. Platform-specific code (Windows/Linux), settings, dialogs, database, and UI abstractions live here. Each project extends `Sidekick.Common` with concrete implementations.
+- **`Sidekick.Common.*`** — Infrastructure implementations. Platform-specific code (Windows/Linux/macOS), settings, dialogs, database, and UI abstractions live here. Each project extends `Sidekick.Common` with concrete implementations.
 - **`Sidekick.Game.*`** — Domain logic. Item parsing, trade filters, price checking, and game-specific providers.
 - **`Sidekick.Apis.*`** — External API clients. Each API (PoeWiki, PoeNinja, PoePriceInfo, etc.) has its own project to keep dependencies isolated.
 - **`Sidekick.Modules.*`** — Feature modules. Each module (Items, Chat, Logs, Wealth, etc.) is self-contained with its own `StartupExtensions.cs`, localization resources, and keybind handlers.
@@ -26,15 +26,16 @@ The platform layer (`Sidekick.Common.Platform`) provides OS-specific implementat
 
 - **Windows-only code** lives in `Sidekick.Common.Platform/Windows/`. This includes P/Invoke wrappers (`DllImport/`) and Windows-specific implementations (`Processes/WindowsProcessProvider.cs`, `WindowsHotkeyBlocker.cs`, `WindowsOverlayProvider.cs`, `WindowsInterprocessService.cs`).
 - **Linux-only code** lives in `Sidekick.Common.Platform/Linux/`. This includes `LinuxProcessProvider`, `LinuxInterprocessService`, `LinuxHotkeyBlocker`, `KdeHotkeyService`, `KdeWheelService`, `LinuxOverlayProvider`, `LinuxDependencyChecker`, and the `X11/` and `Wayland/` (`WaylandSession`, `WaylandClipboard`, `KdeShortcuts`, `QtKeys`) subfolders.
+- **macOS-only code** lives in `Sidekick.Common.Platform/MacOS/`. This includes `MacOSProcessProvider`, `MacOSOverlayProvider`, `MacOSInterprocessService`, `MacOSHotkeyBlocker`, `MacOSBrowserProvider` and `MacOSFolderProvider`. AppKit is called through the Objective-C runtime, and those P/Invokes stay in the `AppKit/` subfolder.
 - **X11 wrapper isolation** — All X11 interactions are encapsulated in `Linux/X11/`: `X11Connection.cs` (display connection, window tracking, held modifiers, keyboard layout), `Xlib.cs` (P/Invoke wrappers for libX11), and `Libc.cs` (P/Invoke wrappers for libc functions like poll, pipe, setenv). The X11 layer is pure — it knows nothing about Sidekick's hotkey format or the game. Sidekick-specific services (`LinuxHotkeyBlocker`, `KdeHotkeyService`, `KdeWheelService`, `LinuxOverlayProvider`, `LinuxProcessProvider`) depend on `X11Connection`, not on raw X11 calls. Hotkey modifier names to X11 modifier mask mapping lives inside `LinuxHotkeyBlocker`, not in the X11 layer.
 - **Cross-platform code** lives at the root of the platform layer or in feature-specific folders (`Clipboard/`, `Input/`, `GameLogs/`).
-- **Never scatter platform-specific code** across the shared abstractions project (`Sidekick.Common`). If a type is Linux-only or Windows-only, it belongs in `Sidekick.Common.Platform`.
+- **Never scatter platform-specific code** across the shared abstractions project (`Sidekick.Common`). If a type is Linux-only, Windows-only or macOS-only, it belongs in `Sidekick.Common.Platform`.
 
 ### Platform-Specific Service Pattern
 
 When a service behaves differently on each platform, define an interface and provide platform-specific implementations:
-- **`IHotkeyBlocker`** — On Windows, `WindowsHotkeyBlocker` is a no-op (the global hook blocks hotkeys). On Linux, `LinuxHotkeyBlocker` leaves the modifiers the user still holds out of simulated keys. It needs no startup, so it isn't an `IInitializableService`. The hook can only watch keys on Linux, so on KDE Wayland the Linux-only `KdeHotkeyService` keeps the hotkeys from the game as KDE global shortcuts; on other desktops they also reach the game. On KDE, in Proton's Wayland mode, the default XRecord hook doesn't see the wheel, so the Linux-only `KdeWheelService` reads it from `/dev/input` when the user has access.
-- **`IOverlayProvider`** — Keeps the overlay above the game. On Windows, `WindowsOverlayProvider` is a no-op (the overlay's Topmost does it). On Linux, `LinuxOverlayProvider` uses `X11Connection` to mark the overlay as one of the game's dialogs, or as a KDE on-screen display when the game is a native Wayland window. It needs no startup, so it isn't an `IInitializableService`.
+- **`IHotkeyBlocker`** — On Windows and macOS, `WindowsHotkeyBlocker` and `MacOSHotkeyBlocker` are no-ops (the global hook blocks hotkeys). On Linux, `LinuxHotkeyBlocker` leaves the modifiers the user still holds out of simulated keys. It needs no startup, so it isn't an `IInitializableService`. The hook can only watch keys on Linux, so on KDE Wayland the Linux-only `KdeHotkeyService` keeps the hotkeys from the game as KDE global shortcuts; on other desktops they also reach the game. On KDE, in Proton's Wayland mode, the default XRecord hook doesn't see the wheel, so the Linux-only `KdeWheelService` reads it from `/dev/input` when the user has access.
+- **`IOverlayProvider`** — Keeps the overlay above the game. On Windows, `WindowsOverlayProvider` is a no-op (the overlay's Topmost does it). On Linux, `LinuxOverlayProvider` uses `X11Connection` to mark the overlay as one of the game's dialogs, or as a KDE on-screen display when the game is a native Wayland window. On macOS, `MacOSOverlayProvider` lets the overlay join the game's fullscreen space, and gives the focus back to the game after a focused overlay closes. It needs no startup, so it isn't an `IInitializableService`.
 - The orchestrator registers the correct implementation based on the platform.
 - When one platform needs a different implementation of an existing service, move the current implementation into the other platform's folder (e.g. `Windows/`), add the new one in its own folder, keep the interface in `Sidekick.Common/Platform/`, and register by platform in the orchestrator. Moving existing code is fine.
 - Don't inherit from another platform's implementation, don't add `protected virtual` hooks to override it, and don't use `services.Replace`. Each implementation stands alone and implements the interface.
@@ -45,7 +46,7 @@ All platform detection, initialization, and service selection is centralized in 
 
 - **`PlatformOrchestrator.Initialize()`** — Call this once at the start of `Program.Main`, before building the app. It performs all platform-specific startup (e.g., setting environment variables for native libraries on Linux, initializing the Wayland session, selecting SharpHook's Linux backend, which has to happen before any SharpHook call, and keeping GLib's SIGCHLD handler installed (`GLibChildWatch`), which has to happen before any process is started). It's a no-op on non-Linux platforms.
 - **`PlatformOrchestrator.AddSidekickCommonPlatform()`** — Registers all platform-specific services in DI. There is no separate `StartupExtensions.cs` in the platform layer.
-- Use `PlatformOrchestrator.IsWindows` or `PlatformOrchestrator.IsLinux` for platform checks.
+- Use `PlatformOrchestrator.IsWindows`, `PlatformOrchestrator.IsLinux` or `PlatformOrchestrator.IsMacOS` for platform checks.
 - Avoid inline `OperatingSystem.IsLinux()` checks in registration code — delegate to the orchestrator.
 
 ### Platform Attribute Marking
@@ -53,12 +54,13 @@ All platform detection, initialization, and service selection is centralized in 
 Mark platform-specific types with `[SupportedOSPlatform]` so the build catches unguarded calls:
 - `[SupportedOSPlatform(PlatformNames.Windows)]` for Windows-only code.
 - `[SupportedOSPlatform(PlatformNames.Linux)]` for Linux-only code.
+- `[SupportedOSPlatform(PlatformNames.MacOS)]` for macOS-only code.
 - `PlatformNames` constants live in `Sidekick.Common/Platform/PlatformNames.cs` and are shared by both projects.
 
 ### X11 vs Wayland Boundary
 
 The clipboard layer abstracts X11 and Wayland behind `ISystemClipboard`:
-- `TextCopyClipboard` is the default (Windows, and Linux via xsel), unless `WaylandClipboard` applies.
+- `TextCopyClipboard` is the default (Windows, macOS, and Linux via xsel), unless `WaylandClipboard` applies.
 - `WaylandClipboard` is Linux-only (`Linux/Wayland/`), used only on KDE Wayland when wl-clipboard is installed.
 - `ClipboardProvider` orchestrates clipboard operations without knowing about X11 or Wayland details.
 

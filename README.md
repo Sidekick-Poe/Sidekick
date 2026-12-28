@@ -34,6 +34,21 @@ The first time you price check, KDE asks whether Sidekick can control input devi
 
 If you start the game with `PROTON_ENABLE_WAYLAND=1` (normally needed for HDR), Ctrl + wheel over the inventory may not change stash tabs. KDE doesn't pass the mouse wheel to Sidekick in that mode, so Sidekick has to read it from the mouse itself (in `/dev/input`), which most distributions don't allow by default. If it doesn't work for you, start the game without `PROTON_ENABLE_WAYLAND=1`, or use Ctrl + wheel over the stash, where the game changes the tabs itself.
 
+## Running Sidekick on macOS
+
+There is no macOS release yet, so build the app yourself. Install the .NET 10 SDK and the Node.js version listed in `.node-version`, then run:
+
+```sh
+./scripts/build-macos-app.sh
+open publish/Sidekick.app
+```
+
+macOS asks whether Sidekick can control your Mac. Sidekick needs this for the hotkeys and to copy the item from the game. The setting is under **System Settings > Privacy & Security**, in **Accessibility** or, on newer versions, **System & App Protection Override**. The hotkeys start working as soon as you allow it.
+
+Sidekick runs in the menu bar and has no Dock icon. Automatic updates don't work in this build.
+
+By default, macOS asks for the permission again after every build. To keep it, sign the app with a certificate from your keychain: `CODESIGN_IDENTITY="Apple Development: ..." ./scripts/build-macos-app.sh`.
+
 ## Development
 We accept most PR and ideas. If you want a feature included, create an issue and we will discuss it. We are also available on [Discord](https://discord.gg/R9HyCpV).
 #### Running the code:
@@ -61,7 +76,7 @@ Then run `./scripts/run-appimage.sh`, or select **Build and Run AppImage** in Ri
 Closing the desktop window only hides it in the system tray. Exit Sidekick from the tray icon before building again, otherwise the build fails because its files are in use.
 
 #### Implementation Notes
-The interface is a Blazor web application. The desktop application (Avalonia) hosts it in a native WebView (WebView2 on Windows, WebKitGTK on Linux). Development can also be done using the Web project.
+The interface is a Blazor web application. The desktop application (Avalonia) hosts it in a native WebView (WebView2 on Windows, WebKitGTK on Linux, WKWebView on macOS). Development can also be done using the Web project.
 
 #### Running webapp in docker
 1. Clone the repository
