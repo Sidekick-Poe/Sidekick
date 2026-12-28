@@ -63,6 +63,8 @@ Closing the desktop window only hides it in the system tray. Exit Sidekick from 
 #### Implementation Notes
 The interface is a Blazor web application. The desktop application (Avalonia) hosts it in a native WebView (WebView2 on Windows, WebKitGTK on Linux). Development can also be done using the Web project.
 
+When updating [PoE 2 league data](data/poe2/leagues.json), keep `id` unchanged for settings and third-party APIs. Set `taiwanTradeId` to the matching league's exact `id` from the [Taiwan PoE 2 trade API](https://pathofexile.tw/api/trade2/data/leagues).
+
 #### Running webapp in docker
 1. Clone the repository
 2. Build an image using:

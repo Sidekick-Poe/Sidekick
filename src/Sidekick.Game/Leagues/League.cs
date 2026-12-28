@@ -9,6 +9,12 @@ public class League
 
     public required string Id { get; init; }
 
+    /// <summary>
+    /// The PoE 2 Taiwan trade ID. Omitted from serialization so it does not affect the league setup hash.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
+    public string? TaiwanTradeId { get; init; }
+
     public required string Text { get; init; }
 
     public ScoutLeague? ScoutLeague { get; init; }

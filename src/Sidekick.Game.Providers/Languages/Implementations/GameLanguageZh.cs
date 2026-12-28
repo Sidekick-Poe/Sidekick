@@ -8,8 +8,8 @@ public class GameLanguageZh : IGameLanguage
 
     public string PoeTradeBaseUrl => "http://www.pathofexile.tw/trade/";
     public string PoeTradeApiBaseUrl => "http://www.pathofexile.tw/api/trade/";
-    public string Poe2TradeBaseUrl => "http://www.pathofexile.tw/trade2/";
-    public string Poe2TradeApiBaseUrl => "http://www.pathofexile.tw/api/trade2/";
+    public string Poe2TradeBaseUrl => "https://pathofexile.tw/trade2/";
+    public string Poe2TradeApiBaseUrl => "https://pathofexile.tw/api/trade2/";
 
     public string DescriptionQualityCurrency => "";
     public string DescriptionQualityScarabs => "";
