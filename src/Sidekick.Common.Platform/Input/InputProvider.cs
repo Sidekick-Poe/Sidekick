@@ -7,6 +7,7 @@ using Microsoft.Extensions.Options;
 using SharpHook;
 using SharpHook.Data;
 using SharpHook.Logging;
+using SharpHook.Providers;
 using SharpHook.Simulation;
 using Sidekick.Common.Platform.EventArgs;
 using Sidekick.Common.Settings.Input;
@@ -503,10 +504,30 @@ public class InputProvider
         Hook.MouseMoved += OnMouseMoved;
         Hook.MousePressed += OnMousePressed;
 
-        HookTask = Hook.RunAsync();
+        HookTask = RunHookAsync(Hook);
 
         // Make sure we don't run this multiple times
         HasInitialized = true;
+    }
+
+    /// <summary>
+    /// macOS only lets the hook start once the user has allowed Sidekick to control the computer, so it is started as soon
+    /// as they do instead of after a restart.
+    /// </summary>
+    private static async Task RunHookAsync(SimpleGlobalHook hook)
+    {
+        if (PlatformOrchestrator.IsMacOS)
+        {
+            var prompt = true;
+            while (!UioHookProvider.Instance.IsAxApiEnabled(prompt))
+            {
+                prompt = false;
+                await Task.Delay(TimeSpan.FromSeconds(1)).ConfigureAwait(false);
+                if (hook.IsDisposed) return;
+            }
+        }
+
+        await hook.RunAsync().ConfigureAwait(false);
     }
 
     private readonly Regex ignoreHookLogs = new Regex("(?:dispatch_mouse_move|hook_get_multi_click_time|dispatch_event|win_hook_event_proc|dispatch_mouse_wheel|dispatch_button_press|dispatch_button_release)", RegexOptions.Compiled);

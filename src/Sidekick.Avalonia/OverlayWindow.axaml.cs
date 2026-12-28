@@ -116,6 +116,19 @@ public partial class OverlayWindow : BaseWindow
         Show();
     }
 
+    public override void CloseView()
+    {
+        Dispatcher.Invoke(() =>
+        {
+            var hadFocus = IsActive;
+            base.CloseView();
+            if (hadFocus)
+            {
+                overlayProvider.ReturnFocusToGame();
+            }
+        });
+    }
+
     protected override void OnClosed(EventArgs e)
     {
         inputProvider.OnMouseDown -= InputProvider_OnMouseDown;
@@ -158,7 +171,8 @@ public partial class OverlayWindow : BaseWindow
             var settingsService = ServiceProvider.GetRequiredService<ISettingsService>();
             if (settingsService.GetBool(SettingKeys.OverlayCloseWithMouse))
             {
-                CloseView();
+                // The click already decides which window gets the focus.
+                base.CloseView();
             }
         });
     }
