@@ -47,7 +47,7 @@ public class ItemTradeService
                 filter.PrepareTradeRequest(query, item);
             }
 
-            var uri = new Uri($"{currentGameLanguage.Language.GetTradeApiBaseUrl(item.Game)}search/{leagueProvider.Current.Id}");
+            var uri = new Uri($"{currentGameLanguage.Language.GetTradeApiBaseUrl(item.Game)}search/{GetTradeLeagueSegment(item.Game)}");
 
             var request = new QueryRequest()
             {
@@ -137,6 +137,24 @@ public class ItemTradeService
     public async Task<Uri> GetTradeUri(GameType game, string queryId)
     {
         var baseUri = new Uri(currentGameLanguage.Language.GetTradeBaseUrl(game) + "search/");
-        return new Uri(baseUri, $"{leagueProvider.Current.Id}/{queryId}");
+        return new Uri(baseUri, $"{GetTradeLeagueSegment(game)}/{queryId}");
+    }
+
+    private string GetTradeLeagueSegment(GameType game)
+    {
+        var league = leagueProvider.Current;
+        if (game != GameType.Poe2 || !currentGameLanguage.IsChinese())
+        {
+            return Uri.EscapeDataString(league.Id);
+        }
+
+        var taiwanTradeId = league.TaiwanTradeId;
+        if (string.IsNullOrWhiteSpace(taiwanTradeId))
+        {
+            logger.LogWarning("[Trade API] Missing Taiwan trade league ID for {LeagueId}.", league.Id);
+            throw new ApiErrorException();
+        }
+
+        return Uri.EscapeDataString(taiwanTradeId);
     }
 }
