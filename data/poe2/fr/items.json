@@ -7825,13 +7825,11 @@
     "ninjaExchange": [
       "panther-idol"
     ],
-    "name": "Idole-panth\u00E8re",
-    "tradeItems": [
-      {
-        "type": "Idole-panth\u00E8re",
-        "cat": "currency"
-      }
+    "scout": [
+      16367
     ],
+    "name": "Idole-panth\u00E8re",
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Idole-panth\u00E8re(?!\\p{L})"
   },
   {
@@ -7841,13 +7839,11 @@
     "ninjaExchange": [
       "hawk-idol"
     ],
-    "name": "Idole-faucon",
-    "tradeItems": [
-      {
-        "type": "Idole-faucon",
-        "cat": "currency"
-      }
+    "scout": [
+      16369
     ],
+    "name": "Idole-faucon",
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Idole-faucon(?!\\p{L})"
   },
   {
@@ -7857,13 +7853,11 @@
     "ninjaExchange": [
       "stoat-idol"
     ],
-    "name": "Idole-hermine",
-    "tradeItems": [
-      {
-        "type": "Idole-hermine",
-        "cat": "currency"
-      }
+    "scout": [
+      16371
     ],
+    "name": "Idole-hermine",
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Idole-hermine(?!\\p{L})"
   },
   {
@@ -8541,6 +8535,9 @@
   {
     "baseItemIds": [
       "Metadata/Items/SoulCores/SoulCoreVision"
+    ],
+    "ninjaExchange": [
+      "soul-core-of-vizoma"
     ],
     "name": "Noyau d\u0027\u00E2me de Vizoma",
     "tradeItems": [
@@ -15135,7 +15132,12 @@
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13"
     ],
     "name": "Lame sombre",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Lame sombre",
+        "cat": "weapon"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Lame\\ sombre(?!\\p{L})"
   },
   {
@@ -15244,7 +15246,12 @@
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12"
     ],
     "name": "\u00C9p\u00E9e longue d\u0027apparat",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e longue d\u0027apparat",
+        "cat": "weapon"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ d\u0027apparat(?!\\p{L})"
   },
   {
@@ -15744,6 +15751,9 @@
   {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8"
+    ],
+    "scout": [
+      16350
     ],
     "name": "Marteau \u00E9labor\u00E9",
     "tradeItems": [
@@ -17831,6 +17841,9 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
       "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame"
     ],
+    "scout": [
+      16349
+    ],
     "name": "Arbal\u00E8te solide",
     "tradeItems": [
       {
@@ -18488,6 +18501,9 @@
   {
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman13"
+    ],
+    "scout": [
+      16351
     ],
     "name": "Talisman condamn\u00E9",
     "tradeItems": [
@@ -19278,6 +19294,7 @@
     "ninjaStash": [
       "silks-of-veneration-arcane-raiment",
       "silks-of-veneration-enlightened-robe",
+      "silks-of-veneration-runemastered-arcane-raiment",
       "silks-of-veneration-runemastered-enlightened-robe"
     ],
     "scout": [
@@ -19383,7 +19400,8 @@
       "belly-of-the-beast-runemastered-explorer-armour",
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
-      "pragmatism-runemastered-explorer-armour"
+      "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail"
     ],
     "scout": [
       73,
@@ -19474,7 +19492,8 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9"
     ],
     "ninjaStash": [
-      "the-fallen-formation-lamellar-mail"
+      "the-fallen-formation-lamellar-mail",
+      "the-fallen-formation-runemastered-lamellar-mail"
     ],
     "scout": [
       509
@@ -19931,6 +19950,7 @@
     ],
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
+      "zerphis-serape-runemastered-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
       "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
@@ -19968,12 +19988,7 @@
       16024
     ],
     "name": "Tenue asc\u00E9tique",
-    "tradeItems": [
-      {
-        "type": "Tenue asc\u00E9tique",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Tenue\\ asc\u00E9tique(?!\\p{L})"
   },
   {
@@ -21845,6 +21860,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -21888,6 +21904,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -25723,7 +25740,8 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDexInt1"
     ],
     "ninjaStash": [
-      "ab-aeterno-grand-cuisses"
+      "ab-aeterno-grand-cuisses",
+      "ab-aeterno-runemastered-grand-cuisses"
     ],
     "scout": [
       59
@@ -30983,12 +31001,7 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Verisium"
     ],
     "name": "Tenue asc\u00E9tique runeforg\u00E9e",
-    "tradeItems": [
-      {
-        "type": "Tenue asc\u00E9tique runeforg\u00E9e",
-        "cat": "armour"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Tenue\\ asc\u00E9tique\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
@@ -36966,8 +36979,16 @@
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3"
     ],
+    "scout": [
+      16349
+    ],
     "name": "Arbal\u00E8te solide runeforg\u00E9e",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Arbal\u00E8te solide runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ solide\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
@@ -38837,7 +38858,12 @@
     "ninjaExchange": [
       "ravens-reflection"
     ],
+    "scout": [
+      16355
+    ],
+    "tradeStaticId": "ravens-reflection",
     "name": "Reflet du Corbeau",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UYW5nYW1henVLZXkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cbef895b25/TangamazuKey.png",
     "tradeItems": [
       {
         "type": "Reflet du Corbeau",
@@ -38854,7 +38880,12 @@
     "ninjaExchange": [
       "the-triskelion-reforged"
     ],
+    "scout": [
+      16359
+    ],
+    "tradeStaticId": "the-triskelion-reforged",
     "name": "Le Trisk\u00E8le reforg\u00E9",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9LYWxndXVyYW5Ucmlza2VsbGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8a2221960b/KalguuranTriskellion.png",
     "tradeItems": [
       {
         "type": "Le Trisk\u00E8le reforg\u00E9",
@@ -38871,7 +38902,12 @@
     "ninjaExchange": [
       "shattered-triskelion"
     ],
+    "scout": [
+      16357
+    ],
+    "tradeStaticId": "shattered-triskelion",
     "name": "Trisk\u00E8le bris\u00E9",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9EYW1hZ2VkS2FsZ3V1cmFuVHJpc2tlbGxpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1acf3960cf/DamagedKalguuranTriskellion.png",
     "tradeItems": [
       {
         "type": "Trisk\u00E8le bris\u00E9",
@@ -43184,6 +43220,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -43203,6 +43240,7 @@
     ],
     "ninjaStash": [
       "overseer-tablet-overseer-tablet-magic",
+      "overseer-tablet-overseer-tablet-normal",
       "overseer-tablet-overseer-tablet-rare"
     ],
     "scout": [
@@ -53737,7 +53775,8 @@
       "bristleboar-runemastered-leather-vest"
     ],
     "scout": [
-      86
+      86,
+      16145
     ],
     "name": "Tunique en cuir runoma\u00EEtris\u00E9e",
     "tradeItems": [
@@ -54266,7 +54305,8 @@
       "belly-of-the-beast-runemastered-explorer-armour",
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
-      "pragmatism-runemastered-explorer-armour"
+      "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail"
     ],
     "scout": [
       73,
@@ -54716,6 +54756,7 @@
     ],
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
+      "zerphis-serape-runemastered-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
       "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
@@ -55854,7 +55895,8 @@
       "empires-grasp-titan-mitts"
     ],
     "scout": [
-      497
+      497,
+      16021
     ],
     "name": "Paumelles de titan runoma\u00EEtris\u00E9es",
     "tradeItems": [
@@ -56308,6 +56350,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -56331,7 +56374,8 @@
       "hand-of-wisdom-and-action-spiral-wraps"
     ],
     "scout": [
-      130
+      130,
+      15913
     ],
     "name": "Mitaines en spirale runoma\u00EEtris\u00E9es",
     "tradeItems": [
@@ -57010,7 +57054,8 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDexInt1VerisiumUnique1"
     ],
     "ninjaStash": [
-      "ab-aeterno-grand-cuisses"
+      "ab-aeterno-grand-cuisses",
+      "ab-aeterno-runemastered-grand-cuisses"
     ],
     "scout": [
       59
@@ -57803,7 +57848,12 @@
       "blade_flurry_cooldown"
     ],
     "name": "Lames tourbillonnantes",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Lames tourbillonnantes",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Lames\\ tourbillonnantes(?!\\p{L})"
   },
   {
@@ -58022,7 +58072,12 @@
       "cobra_lash"
     ],
     "name": "Croc de cobra",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Croc de cobra",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Croc\\ de\\ cobra(?!\\p{L})"
   },
   {
@@ -58467,7 +58522,12 @@
       "ground_fire_self"
     ],
     "name": "Pi\u00E8ge incendiaire",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Pi\u00E8ge incendiaire",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ incendiaire(?!\\p{L})"
   },
   {
@@ -59203,7 +59263,12 @@
       "new_blade_vortex"
     ],
     "name": "Vortex de lames",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Vortex de lames",
+        "cat": "gem"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Vortex\\ de\\ lames(?!\\p{L})"
   },
   {
@@ -65551,7 +65616,8 @@
       "belly-of-the-beast-runemastered-explorer-armour",
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
-      "pragmatism-runemastered-explorer-armour"
+      "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail"
     ],
     "scout": [
       73,
@@ -67954,6 +68020,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -67971,9 +68038,9 @@
         "isUnique": true
       },
       {
-        "text": "Trouble-f\u00EAte Runemastered Buckled Wraps",
+        "text": "Trouble-f\u00EAte Mitaines \u00E0 boucles runoma\u00EEtris\u00E9es",
         "name": "Trouble-f\u00EAte",
-        "type": "Runemastered Buckled Wraps",
+        "type": "Mitaines \u00E0 boucles runoma\u00EEtris\u00E9es",
         "cat": "armour",
         "isUnique": true
       },
@@ -71188,8 +71255,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a"
     ],
     "ninjaStash": [
       "hoghunt-felled-greatclub",
@@ -71210,22 +71277,22 @@
         "isUnique": true
       },
       {
-        "text": "Porchasse Grand gourdin \u00E9lagu\u00E9 runeforg\u00E9",
-        "name": "Porchasse",
-        "type": "Grand gourdin \u00E9lagu\u00E9 runeforg\u00E9",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Porchasse Grand gourdin \u00E9lagu\u00E9 runoma\u00EEtris\u00E9",
         "name": "Porchasse",
         "type": "Grand gourdin \u00E9lagu\u00E9 runoma\u00EEtris\u00E9",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Porchasse Grand gourdin \u00E9lagu\u00E9 runeforg\u00E9",
+        "name": "Porchasse",
+        "type": "Grand gourdin \u00E9lagu\u00E9 runeforg\u00E9",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Porchasse$",
-    "typePattern": "(?\u003C!\\p{L})Grand\\ gourdin\\ \u00E9lagu\u00E9|Grand\\ gourdin\\ \u00E9lagu\u00E9\\ runeforg\u00E9|Grand\\ gourdin\\ \u00E9lagu\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Grand\\ gourdin\\ \u00E9lagu\u00E9|Grand\\ gourdin\\ \u00E9lagu\u00E9\\ runoma\u00EEtris\u00E9|Grand\\ gourdin\\ \u00E9lagu\u00E9\\ runeforg\u00E9(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -71314,8 +71381,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b"
     ],
     "ninjaStash": [
       "brain-rattler-runeforged-studded-greatclub",
@@ -71336,22 +71403,22 @@
         "isUnique": true
       },
       {
-        "text": "Secoueur de Cervelle Grand gourdin clout\u00E9 runoma\u00EEtris\u00E9",
-        "name": "Secoueur de Cervelle",
-        "type": "Grand gourdin clout\u00E9 runoma\u00EEtris\u00E9",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Secoueur de Cervelle Grand gourdin clout\u00E9 runeforg\u00E9",
         "name": "Secoueur de Cervelle",
         "type": "Grand gourdin clout\u00E9 runeforg\u00E9",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Secoueur de Cervelle Grand gourdin clout\u00E9 runoma\u00EEtris\u00E9",
+        "name": "Secoueur de Cervelle",
+        "type": "Grand gourdin clout\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Secoueur\\ de\\ Cervelle$",
-    "typePattern": "(?\u003C!\\p{L})Grand\\ gourdin\\ clout\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runoma\u00EEtris\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runeforg\u00E9(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Grand\\ gourdin\\ clout\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runeforg\u00E9|Grand\\ gourdin\\ clout\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -72325,7 +72392,8 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDexInt1VerisiumUnique1"
     ],
     "ninjaStash": [
-      "ab-aeterno-grand-cuisses"
+      "ab-aeterno-grand-cuisses",
+      "ab-aeterno-runemastered-grand-cuisses"
     ],
     "scout": [
       59
@@ -72475,6 +72543,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -73136,13 +73205,14 @@
       "FourUniqueRitual4"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5VerisiumUnique1",
-      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5"
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5VerisiumUnique1"
     ],
     "ninjaStash": [
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
       "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail",
       "belly-of-the-beast-explorer-armour",
       "belly-of-the-beast-runemastered-explorer-armour"
     ],
@@ -73161,9 +73231,9 @@
         "isUnique": true
       },
       {
-        "text": "Pragmatisme Armure d\u0027explorateur runoma\u00EEtris\u00E9e",
+        "text": "Pragmatisme Harnois maji runoma\u00EEtris\u00E9",
         "name": "Pragmatisme",
-        "type": "Armure d\u0027explorateur runoma\u00EEtris\u00E9e",
+        "type": "Harnois maji runoma\u00EEtris\u00E9",
         "cat": "armour",
         "isUnique": true
       },
@@ -73174,10 +73244,18 @@
         "cat": "armour",
         "disc": "legacy",
         "isUnique": true
+      },
+      {
+        "text": "Pragmatisme Armure d\u0027explorateur runoma\u00EEtris\u00E9e (Legacy)",
+        "name": "Pragmatisme",
+        "type": "Armure d\u0027explorateur runoma\u00EEtris\u00E9e",
+        "cat": "armour",
+        "disc": "legacy",
+        "isUnique": true
       }
     ],
     "namePattern": "^Pragmatisme$",
-    "typePattern": "(?\u003C!\\p{L})Armure\\ d\u0027explorateur\\ runoma\u00EEtris\u00E9e|Armure\\ d\u0027explorateur(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Armure\\ d\u0027explorateur|Armure\\ d\u0027explorateur\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -74162,6 +74240,7 @@
     ],
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
+      "zerphis-serape-runemastered-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
       "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
@@ -74180,9 +74259,9 @@
         "isUnique": true
       },
       {
-        "text": "Sarape de Zerphi Runemastered Torment Jacket",
+        "text": "Sarape de Zerphi Veste de justicier runoma\u00EEtris\u00E9e",
         "name": "Sarape de Zerphi",
-        "type": "Runemastered Torment Jacket",
+        "type": "Veste de justicier runoma\u00EEtris\u00E9e",
         "cat": "armour",
         "isUnique": true
       },
@@ -74250,7 +74329,8 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9"
     ],
     "ninjaStash": [
-      "the-fallen-formation-lamellar-mail"
+      "the-fallen-formation-lamellar-mail",
+      "the-fallen-formation-runemastered-lamellar-mail"
     ],
     "scout": [
       509
@@ -74262,6 +74342,13 @@
         "text": "La Formation d\u00E9chue Cotte de mailles lamellaire",
         "name": "La Formation d\u00E9chue",
         "type": "Cotte de mailles lamellaire",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "La Formation d\u00E9chue Cotte de mailles lamellaire runoma\u00EEtris\u00E9e",
+        "name": "La Formation d\u00E9chue",
+        "type": "Cotte de mailles lamellaire runoma\u00EEtris\u00E9e",
         "cat": "armour",
         "isUnique": true
       }
@@ -74615,6 +74702,7 @@
     "ninjaStash": [
       "silks-of-veneration-arcane-raiment",
       "silks-of-veneration-enlightened-robe",
+      "silks-of-veneration-runemastered-arcane-raiment",
       "silks-of-veneration-runemastered-enlightened-robe"
     ],
     "scout": [
@@ -74649,6 +74737,7 @@
     "ninjaStash": [
       "vis-mortis-plated-raiment",
       "vis-mortis-runemastered-plated-raiment",
+      "vis-mortis-runemastered-scholars-raiment",
       "vis-mortis-scholars-raiment"
     ],
     "scout": [
@@ -79555,42 +79644,62 @@
     "typePattern": "(?\u003C!\\p{L})Ceinture\\ utilitaire(?!\\p{L})"
   },
   {
-    "name": "Scarlet Pendant",
+    "name": "Pendentif \u00E9carlate",
     "tradeItems": [
       {
-        "type": "Scarlet Pendant",
+        "type": "Pendentif \u00E9carlate",
         "cat": "accessory"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Scarlet\\ Pendant(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pendentif\\ \u00E9carlate(?!\\p{L})"
   },
   {
-    "name": "Prospero\u0027s Coin",
+    "name": "Amulette pourpre enrichie",
     "tradeItems": [
       {
-        "type": "Prospero\u0027s Coin",
+        "type": "Amulette pourpre enrichie",
         "cat": "accessory"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Prospero\u0027s\\ Coin(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Amulette\\ pourpre\\ enrichie(?!\\p{L})"
   },
   {
-    "name": "Loaded Belt",
+    "name": "Amulette de pierre de sang enrichie",
     "tradeItems": [
       {
-        "type": "Loaded Belt",
+        "type": "Amulette de pierre de sang enrichie",
         "cat": "accessory"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Loaded\\ Belt(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Amulette\\ de\\ pierre\\ de\\ sang\\ enrichie(?!\\p{L})"
+  },
+  {
+    "name": "Pi\u00E8ce de Prosp\u00E9ro",
+    "tradeItems": [
+      {
+        "type": "Pi\u00E8ce de Prosp\u00E9ro",
+        "cat": "accessory"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ce\\ de\\ Prosp\u00E9ro(?!\\p{L})"
+  },
+  {
+    "name": "Ceinture charg\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Ceinture charg\u00E9e",
+        "cat": "accessory"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Ceinture\\ charg\u00E9e(?!\\p{L})"
   },
   {
     "name": "Cartouchi\u00E8re de Belmund",
     "tradeItems": [
       {
-        "text": "Cartouchi\u00E8re de Belmund Loaded Belt",
+        "text": "Cartouchi\u00E8re de Belmund Ceinture charg\u00E9e",
         "name": "Cartouchi\u00E8re de Belmund",
-        "type": "Loaded Belt",
+        "type": "Ceinture charg\u00E9e",
         "cat": "accessory"
       }
     ],
@@ -79751,9 +79860,9 @@
     "name": "R\u00EAnes du Seigneur",
     "tradeItems": [
       {
-        "text": "R\u00EAnes du Seigneur Scarlet Pendant",
+        "text": "R\u00EAnes du Seigneur Pendentif \u00E9carlate",
         "name": "R\u00EAnes du Seigneur",
-        "type": "Scarlet Pendant",
+        "type": "Pendentif \u00E9carlate",
         "cat": "accessory"
       }
     ],
@@ -79901,14 +80010,14 @@
     "typePattern": "(?\u003C!\\p{L})Veste\\ de\\ justicier\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Runemastered Torment Jacket",
+    "name": "Veste de justicier runoma\u00EEtris\u00E9e",
     "tradeItems": [
       {
-        "type": "Runemastered Torment Jacket",
+        "type": "Veste de justicier runoma\u00EEtris\u00E9e",
         "cat": "armour"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Runemastered\\ Torment\\ Jacket(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Veste\\ de\\ justicier\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
     "name": "Tenue de l\u0027Umbra",
@@ -79929,6 +80038,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Tenue\\ de\\ l\u0027Umbra\\ runeforg\u00E9e(?!\\p{L})"
+  },
+  {
+    "name": "Tenue d\u0027asc\u00E8te runeforg\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Tenue d\u0027asc\u00E8te runeforg\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Tenue\\ d\u0027asc\u00E8te\\ runeforg\u00E9e(?!\\p{L})"
+  },
+  {
+    "name": "Tenue d\u0027asc\u00E8te runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Tenue d\u0027asc\u00E8te runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Tenue\\ d\u0027asc\u00E8te\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
     "name": "V\u00EAtement d\u0027\u00E9rudit",
@@ -79981,6 +80110,26 @@
     "typePattern": "(?\u003C!\\p{L})V\u00EAtement\\ arcanique\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
+    "name": "Cuirasse de chef tribal runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Cuirasse de chef tribal runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Cuirasse\\ de\\ chef\\ tribal\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+  },
+  {
+    "name": "Armure de gladiateur runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Armure de gladiateur runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Armure\\ de\\ gladiateur\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+  },
+  {
     "name": "Armure surblind\u00E9e",
     "tradeItems": [
       {
@@ -80001,6 +80150,16 @@
     "typePattern": "(?\u003C!\\p{L})Armure\\ surblind\u00E9e\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
+    "name": "Cotte de mailles lamellaire runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Cotte de mailles lamellaire runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Cotte\\ de\\ mailles\\ lamellaire\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+  },
+  {
     "name": "Harnois maji",
     "tradeItems": [
       {
@@ -80009,6 +80168,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Harnois\\ maji(?!\\p{L})"
+  },
+  {
+    "name": "Harnois maji runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "Harnois maji runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Harnois\\ maji\\ runoma\u00EEtris\u00E9(?!\\p{L})"
   },
   {
     "name": "Bottes clout\u00E9es runoma\u00EEtris\u00E9es",
@@ -80021,14 +80190,54 @@
     "typePattern": "(?\u003C!\\p{L})Bottes\\ clout\u00E9es\\ runoma\u00EEtris\u00E9es(?!\\p{L})"
   },
   {
-    "name": "Featherweight Boots",
+    "name": "Chaussures us\u00E9es runoma\u00EEtris\u00E9es",
     "tradeItems": [
       {
-        "type": "Featherweight Boots",
+        "type": "Chaussures us\u00E9es runoma\u00EEtris\u00E9es",
         "cat": "armour"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Featherweight\\ Boots(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Chaussures\\ us\u00E9es\\ runoma\u00EEtris\u00E9es(?!\\p{L})"
+  },
+  {
+    "name": "Bottes l\u00E9g\u00E8res",
+    "tradeItems": [
+      {
+        "type": "Bottes l\u00E9g\u00E8res",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Bottes\\ l\u00E9g\u00E8res(?!\\p{L})"
+  },
+  {
+    "name": "Bottes l\u00E9g\u00E8res runoma\u00EEtris\u00E9es",
+    "tradeItems": [
+      {
+        "type": "Bottes l\u00E9g\u00E8res runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Bottes\\ l\u00E9g\u00E8res\\ runoma\u00EEtris\u00E9es(?!\\p{L})"
+  },
+  {
+    "name": "Gr\u00E8ves monumentales runoma\u00EEtris\u00E9es",
+    "tradeItems": [
+      {
+        "type": "Gr\u00E8ves monumentales runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Gr\u00E8ves\\ monumentales\\ runoma\u00EEtris\u00E9es(?!\\p{L})"
+  },
+  {
+    "name": "Solerets massifs runoma\u00EEtris\u00E9s",
+    "tradeItems": [
+      {
+        "type": "Solerets massifs runoma\u00EEtris\u00E9s",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Solerets\\ massifs\\ runoma\u00EEtris\u00E9s(?!\\p{L})"
   },
   {
     "name": "Focus radieux",
@@ -80051,14 +80260,14 @@
     "typePattern": "(?\u003C!\\p{L})Focus\\ oraculaire(?!\\p{L})"
   },
   {
-    "name": "Runemastered Buckled Wraps",
+    "name": "Mitaines \u00E0 boucles runoma\u00EEtris\u00E9es",
     "tradeItems": [
       {
-        "type": "Runemastered Buckled Wraps",
+        "type": "Mitaines \u00E0 boucles runoma\u00EEtris\u00E9es",
         "cat": "armour"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Runemastered\\ Buckled\\ Wraps(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Mitaines\\ \u00E0\\ boucles\\ runoma\u00EEtris\u00E9es(?!\\p{L})"
   },
   {
     "name": "Paumelles de destructeur",
@@ -80079,6 +80288,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Paumelles\\ de\\ destructeur\\ runeforg\u00E9es(?!\\p{L})"
+  },
+  {
+    "name": "Paumelles de destructeur runoma\u00EEtris\u00E9es",
+    "tradeItems": [
+      {
+        "type": "Paumelles de destructeur runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Paumelles\\ de\\ destructeur\\ runoma\u00EEtris\u00E9es(?!\\p{L})"
   },
   {
     "name": "Capuchon \u00E0 plumes",
@@ -80121,6 +80340,66 @@
     "typePattern": "(?\u003C!\\p{L})Capuche\\ en\\ dentelle\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
+    "name": "Masque nuanc\u00E9 runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "Masque nuanc\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Masque\\ nuanc\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
+    "name": "Heaume de goliath runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "Heaume de goliath runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Heaume\\ de\\ goliath\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
+    "name": "Casque ferm\u00E9 runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "Casque ferm\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Casque\\ ferm\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
+    "name": "Couronne somptueuse runoma\u00EEtris\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Couronne somptueuse runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Couronne\\ somptueuse\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
+  },
+  {
+    "name": "Bocle lamin\u00E9 runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "Bocle lamin\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Bocle\\ lamin\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
+    "name": "\u00C9cu d\u00E9ifi\u00E9 runoma\u00EEtris\u00E9",
+    "tradeItems": [
+      {
+        "type": "\u00C9cu d\u00E9ifi\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9cu\\ d\u00E9ifi\u00E9\\ runoma\u00EEtris\u00E9(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetStr10"
     ],
@@ -80139,6 +80418,18 @@
     "namePattern": "^Abyssus$"
   },
   {
+    "name": "Abyssus",
+    "tradeItems": [
+      {
+        "text": "Abyssus Heaume de goliath runoma\u00EEtris\u00E9",
+        "name": "Abyssus",
+        "type": "Heaume de goliath runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Abyssus$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Shields/FourShieldStrInt11"
     ],
@@ -80151,6 +80442,18 @@
         "text": "\u00C9gide de l\u0027aurore \u00C9cu d\u00E9ifi\u00E9",
         "name": "\u00C9gide de l\u0027aurore",
         "type": "\u00C9cu d\u00E9ifi\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u00C9gide\\ de\\ l\u0027aurore$"
+  },
+  {
+    "name": "\u00C9gide de l\u0027aurore",
+    "tradeItems": [
+      {
+        "text": "\u00C9gide de l\u0027aurore \u00C9cu d\u00E9ifi\u00E9 runoma\u00EEtris\u00E9",
+        "name": "\u00C9gide de l\u0027aurore",
+        "type": "\u00C9cu d\u00E9ifi\u00E9 runoma\u00EEtris\u00E9",
         "cat": "armour"
       }
     ],
@@ -80217,6 +80520,29 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesStr7VerisiumUnique1"
+    ],
+    "ninjaStash": [
+      "empires-grasp-runemastered-titan-mitts",
+      "empires-grasp-titan-mitts"
+    ],
+    "scout": [
+      497,
+      16021
+    ],
+    "name": "Caged Mammoth",
+    "tradeItems": [
+      {
+        "text": "Caged Mammoth Paumelles de titan runoma\u00EEtris\u00E9es",
+        "name": "Caged Mammoth",
+        "type": "Paumelles de titan runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Caged\\ Mammoth$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10"
     ],
     "scout": [
@@ -80228,6 +80554,18 @@
         "text": "D\u00E9fi de Daresso Armure de gladiateur",
         "name": "D\u00E9fi de Daresso",
         "type": "Armure de gladiateur",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^D\u00E9fi\\ de\\ Daresso$"
+  },
+  {
+    "name": "D\u00E9fi de Daresso",
+    "tradeItems": [
+      {
+        "text": "D\u00E9fi de Daresso Armure de gladiateur runoma\u00EEtris\u00E9e",
+        "name": "D\u00E9fi de Daresso",
+        "type": "Armure de gladiateur runoma\u00EEtris\u00E9e",
         "cat": "armour"
       }
     ],
@@ -80277,6 +80615,29 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique1"
+    ],
+    "ninjaStash": [
+      "hand-of-wisdom-and-action-runemastered-spiral-wraps",
+      "hand-of-wisdom-and-action-spiral-wraps"
+    ],
+    "scout": [
+      130,
+      15913
+    ],
+    "name": "B\u00E9n\u00E9diction du R\u00EAveur",
+    "tradeItems": [
+      {
+        "text": "B\u00E9n\u00E9diction du R\u00EAveur Mitaines en spirale runoma\u00EEtris\u00E9es",
+        "name": "B\u00E9n\u00E9diction du R\u00EAveur",
+        "type": "Mitaines en spirale runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^B\u00E9n\u00E9diction\\ du\\ R\u00EAveur$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsStrDex6"
     ],
     "scout": [
@@ -80288,6 +80649,18 @@
         "text": "Peste-nuit Solerets massifs",
         "name": "Peste-nuit",
         "type": "Solerets massifs",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Peste-nuit$"
+  },
+  {
+    "name": "Peste-nuit",
+    "tradeItems": [
+      {
+        "text": "Peste-nuit Solerets massifs runoma\u00EEtris\u00E9s",
+        "name": "Peste-nuit",
+        "type": "Solerets massifs runoma\u00EEtris\u00E9s",
         "cat": "armour"
       }
     ],
@@ -80306,6 +80679,18 @@
         "text": "Fidelio Masque nuanc\u00E9",
         "name": "Fidelio",
         "type": "Masque nuanc\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Fidelio$"
+  },
+  {
+    "name": "Fidelio",
+    "tradeItems": [
+      {
+        "text": "Fidelio Masque nuanc\u00E9 runoma\u00EEtris\u00E9",
+        "name": "Fidelio",
+        "type": "Masque nuanc\u00E9 runoma\u00EEtris\u00E9",
         "cat": "armour"
       }
     ],
@@ -80376,6 +80761,18 @@
     "namePattern": "^Racines\\ de\\ Kaom$"
   },
   {
+    "name": "Racines de Kaom",
+    "tradeItems": [
+      {
+        "text": "Racines de Kaom Gr\u00E8ves monumentales runoma\u00EEtris\u00E9es",
+        "name": "Racines de Kaom",
+        "type": "Gr\u00E8ves monumentales runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Racines\\ de\\ Kaom$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStr7"
     ],
@@ -80430,6 +80827,18 @@
     "namePattern": "^R\u00F4denuit$"
   },
   {
+    "name": "R\u00F4denuit",
+    "tradeItems": [
+      {
+        "text": "R\u00F4denuit Chaussures us\u00E9es runoma\u00EEtris\u00E9es",
+        "name": "R\u00F4denuit",
+        "type": "Chaussures us\u00E9es runoma\u00EEtris\u00E9es",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^R\u00F4denuit$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Shields/FourShieldStrInt2"
     ],
@@ -80477,9 +80886,21 @@
     "name": "Foul\u00E9es de sept lieues",
     "tradeItems": [
       {
-        "text": "Foul\u00E9es de sept lieues Featherweight Boots",
+        "text": "Foul\u00E9es de sept lieues Bottes l\u00E9g\u00E8res",
         "name": "Foul\u00E9es de sept lieues",
-        "type": "Featherweight Boots",
+        "type": "Bottes l\u00E9g\u00E8res",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Foul\u00E9es\\ de\\ sept\\ lieues$"
+  },
+  {
+    "name": "Foul\u00E9es de sept lieues",
+    "tradeItems": [
+      {
+        "text": "Foul\u00E9es de sept lieues Bottes l\u00E9g\u00E8res runoma\u00EEtris\u00E9es",
+        "name": "Foul\u00E9es de sept lieues",
+        "type": "Bottes l\u00E9g\u00E8res runoma\u00EEtris\u00E9es",
         "cat": "armour"
       }
     ],
@@ -80487,7 +80908,7 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8"
+      "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1Cruel"
     ],
     "scout": [
       16024
@@ -80495,9 +80916,21 @@
     "name": "Linceul du chagrin",
     "tradeItems": [
       {
-        "text": "Linceul du chagrin Tenue asc\u00E9tique",
+        "text": "Linceul du chagrin Tenue d\u0027asc\u00E8te",
         "name": "Linceul du chagrin",
-        "type": "Tenue asc\u00E9tique",
+        "type": "Tenue d\u0027asc\u00E8te",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Linceul\\ du\\ chagrin$"
+  },
+  {
+    "name": "Linceul du chagrin",
+    "tradeItems": [
+      {
+        "text": "Linceul du chagrin Tenue d\u0027asc\u00E8te runoma\u00EEtris\u00E9e",
+        "name": "Linceul du chagrin",
+        "type": "Tenue d\u0027asc\u00E8te runoma\u00EEtris\u00E9e",
         "cat": "armour"
       }
     ],
@@ -80544,12 +80977,36 @@
     "namePattern": "^Ode\\ au\\ fid\u00E8le$"
   },
   {
+    "name": "Ode au fid\u00E8le",
+    "tradeItems": [
+      {
+        "text": "Ode au fid\u00E8le Bocle lamin\u00E9 runoma\u00EEtris\u00E9",
+        "name": "Ode au fid\u00E8le",
+        "type": "Bocle lamin\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Ode\\ au\\ fid\u00E8le$"
+  },
+  {
     "name": "L\u0027Attache c\u00E9leste",
     "tradeItems": [
       {
         "text": "L\u0027Attache c\u00E9leste Paumelles de destructeur",
         "name": "L\u0027Attache c\u00E9leste",
         "type": "Paumelles de destructeur",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^L\u0027Attache\\ c\u00E9leste$"
+  },
+  {
+    "name": "L\u0027Attache c\u00E9leste",
+    "tradeItems": [
+      {
+        "text": "L\u0027Attache c\u00E9leste Paumelles de destructeur runoma\u00EEtris\u00E9es",
+        "name": "L\u0027Attache c\u00E9leste",
+        "type": "Paumelles de destructeur runoma\u00EEtris\u00E9es",
         "cat": "armour"
       }
     ],
@@ -80610,6 +81067,18 @@
     "namePattern": "^Le\\ Monarque\\ sacr\u00E9$"
   },
   {
+    "name": "Le Monarque sacr\u00E9",
+    "tradeItems": [
+      {
+        "text": "Le Monarque sacr\u00E9 Couronne somptueuse runoma\u00EEtris\u00E9e",
+        "name": "Le Monarque sacr\u00E9",
+        "type": "Couronne somptueuse runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Le\\ Monarque\\ sacr\u00E9$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetStrDex6"
     ],
@@ -80632,6 +81101,18 @@
     "namePattern": "^Les\\ D\u00E9funts\\ honor\u00E9s$"
   },
   {
+    "name": "Les D\u00E9funts honor\u00E9s",
+    "tradeItems": [
+      {
+        "text": "Les D\u00E9funts honor\u00E9s Casque ferm\u00E9 runoma\u00EEtris\u00E9",
+        "name": "Les D\u00E9funts honor\u00E9s",
+        "type": "Casque ferm\u00E9 runoma\u00EEtris\u00E9",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Les\\ D\u00E9funts\\ honor\u00E9s$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStr10"
     ],
@@ -80644,6 +81125,18 @@
         "text": "Le L\u00E9viathan Cuirasse de chef tribal",
         "name": "Le L\u00E9viathan",
         "type": "Cuirasse de chef tribal",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Le\\ L\u00E9viathan$"
+  },
+  {
+    "name": "Le L\u00E9viathan",
+    "tradeItems": [
+      {
+        "text": "Le L\u00E9viathan Cuirasse de chef tribal runoma\u00EEtris\u00E9e",
+        "name": "Le L\u00E9viathan",
+        "type": "Cuirasse de chef tribal runoma\u00EEtris\u00E9e",
         "cat": "armour"
       }
     ],
@@ -80710,6 +81203,29 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex1VerisiumUnique1"
+    ],
+    "ninjaStash": [
+      "bristleboar-leather-vest",
+      "bristleboar-runemastered-leather-vest"
+    ],
+    "scout": [
+      86,
+      16145
+    ],
+    "name": "Le Vagabond",
+    "tradeItems": [
+      {
+        "text": "Le Vagabond Tunique en cuir runoma\u00EEtris\u00E9e",
+        "name": "Le Vagabond",
+        "type": "Tunique en cuir runoma\u00EEtris\u00E9e",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Le\\ Vagabond$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsStr6"
     ],
     "scout": [
@@ -80763,16 +81279,16 @@
     "typePattern": "(?\u003C!\\p{L})Peau\\ \u00E9carlate(?!\\p{L})"
   },
   {
-    "tradeStaticId": "crimson-leather",
-    "name": "Cuir cramoisi",
+    "tradeStaticId": "sanguar-thread",
+    "name": "Fil sanguar",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
-        "type": "Cuir cramoisi",
+        "type": "Fil sanguar",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Cuir\\ cramoisi(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Fil\\ sanguar(?!\\p{L})"
   },
   {
     "tradeStaticId": "bloodvial-of-eldra",
@@ -80835,16 +81351,16 @@
     "typePattern": "(?\u003C!\\p{L})Or\\ vermillon(?!\\p{L})"
   },
   {
-    "tradeStaticId": "crimson-silver",
-    "name": "Argent cramoisi",
+    "tradeStaticId": "sanguar-oil",
+    "name": "Huile sanguar",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
-        "type": "Argent cramoisi",
+        "type": "Huile sanguar",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Argent\\ cramoisi(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Huile\\ sanguar(?!\\p{L})"
   },
   {
     "tradeStaticId": "bloodvial-of-komaki",
@@ -80919,16 +81435,40 @@
     "typePattern": "(?\u003C!\\p{L})Fer\\ cramoisi(?!\\p{L})"
   },
   {
-    "tradeStaticId": "crimson-copper",
-    "name": "Cuivre cramoisi",
+    "tradeStaticId": "sanguar-resin",
+    "name": "R\u00E9sine sanguar",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
-        "type": "Cuivre cramoisi",
+        "type": "R\u00E9sine sanguar",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Cuivre\\ cramoisi(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})R\u00E9sine\\ sanguar(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "bloodbound-essence",
+    "name": "Essence sangli\u00E9e",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9CbG9vZGJvdW5kRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1d6fae9eaf/BloodboundEssence.png",
+    "tradeItems": [
+      {
+        "type": "Essence sangli\u00E9e",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Essence\\ sangli\u00E9e(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "essence-of-the-sanguar",
+    "name": "Essence des Sanguars",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TYW5ndWFyRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/779e8bde71/SanguarEssence.png",
+    "tradeItems": [
+      {
+        "type": "Essence des Sanguars",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Essence\\ des\\ Sanguars(?!\\p{L})"
   },
   {
     "name": "[DNT] Incursion Gemcutter\u0027s Prism (not visible to players)",
@@ -80951,6 +81491,54 @@
     "typePattern": "(?\u003C!\\p{L})\\[DNT]\\ Not\\ Shown\\ To\\ Players(?!\\p{L})"
   },
   {
+    "tradeStaticId": "bat-idol",
+    "name": "Idole chauve-souris",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvSWRvbG9mQmF0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52d5209933/IdolofBat.png",
+    "tradeItems": [
+      {
+        "type": "Idole chauve-souris",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Idole\\ chauve-souris(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "hawk-idol",
+    "name": "Idole faucon",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZUhhd2siLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/da82362302/AzmeriSocketableHawk.png",
+    "tradeItems": [
+      {
+        "type": "Idole faucon",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Idole\\ faucon(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "panther-idol",
+    "name": "Idole panth\u00E8re",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVBhbnRoZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/81e28aeb30/AzmeriSocketablePanther.png",
+    "tradeItems": [
+      {
+        "type": "Idole panth\u00E8re",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Idole\\ panth\u00E8re(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "stoat-idol",
+    "name": "Idole hermine",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVN0b2F0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ce6512360f/AzmeriSocketableStoat.png",
+    "tradeItems": [
+      {
+        "type": "Idole hermine",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Idole\\ hermine(?!\\p{L})"
+  },
+  {
     "tradeStaticId": "rune-of-acrobatics",
     "name": "Rune de la Lib\u00E9ration",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRWFybHlNeXRoaWNSdW5lMyIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/88b5625697/EarlyMythicRune3.png",
@@ -80964,59 +81552,59 @@
   },
   {
     "tradeStaticId": "ancient-rune-of-extraction",
-    "name": "Ancient Rune of Extraction",
+    "name": "Rune antique de l\u0027Extraction",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUxIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c42839c4a9/EndgameRune1.png",
     "tradeItems": [
       {
-        "type": "Ancient Rune of Extraction",
+        "type": "Rune antique de l\u0027Extraction",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ancient\\ Rune\\ of\\ Extraction(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Rune\\ antique\\ de\\ l\u0027Extraction(?!\\p{L})"
   },
   {
     "tradeStaticId": "ancient-rune-of-blades",
-    "name": "Ancient Rune of Blades",
+    "name": "Rune antique des Lames",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2ffedf320b/EndgameRune2.png",
     "tradeItems": [
       {
-        "type": "Ancient Rune of Blades",
+        "type": "Rune antique des Lames",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ancient\\ Rune\\ of\\ Blades(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Rune\\ antique\\ des\\ Lames(?!\\p{L})"
   },
   {
     "tradeStaticId": "ancient-rune-of-mechanism",
-    "name": "Ancient Rune of Mechanism",
+    "name": "Rune antique du M\u00E9canisme",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2f9ef606d4/EndgameRune3.png",
     "tradeItems": [
       {
-        "type": "Ancient Rune of Mechanism",
+        "type": "Rune antique du M\u00E9canisme",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ancient\\ Rune\\ of\\ Mechanism(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Rune\\ antique\\ du\\ M\u00E9canisme(?!\\p{L})"
   },
   {
-    "name": "Legacy of Aegis Aurora",
+    "name": "H\u00E9ritage de \u00AB \u00C9gide de l\u0027aurore \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Aegis Aurora",
+        "type": "H\u00E9ritage de \u00AB \u00C9gide de l\u0027aurore \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Aegis\\ Aurora(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ \u00C9gide\\ de\\ l\u0027aurore\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Bluetongue",
+    "name": "H\u00E9ritage de \u00AB Languebleue \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Bluetongue",
+        "type": "H\u00E9ritage de \u00AB Languebleue \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Bluetongue(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Languebleue\\ \u00BB(?!\\p{L})"
   },
   {
     "name": "H\u00E9ritage de \u00AB Pilier de Chernobog \u00BB",
@@ -81029,34 +81617,34 @@
     "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Pilier\\ de\\ Chernobog\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Ervig\u0027s Cane",
+    "name": "H\u00E9ritage de \u00AB Canne d\u0027Ervig \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Ervig\u0027s Cane",
+        "type": "H\u00E9ritage de \u00AB Canne d\u0027Ervig \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Ervig\u0027s\\ Cane(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Canne\\ d\u0027Ervig\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Gatecrasher",
+    "name": "H\u00E9ritage de \u00AB Briseportes \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Gatecrasher",
+        "type": "H\u00E9ritage de \u00AB Briseportes \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Gatecrasher(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Briseportes\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Greentusk",
+    "name": "H\u00E9ritage de \u00AB D\u00E9fenseverte \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Greentusk",
+        "type": "H\u00E9ritage de \u00AB D\u00E9fenseverte \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Greentusk(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ D\u00E9fenseverte\\ \u00BB(?!\\p{L})"
   },
   {
     "name": "H\u00E9ritage de \u00AB Cornes de Brynden \u00BB",
@@ -81079,86 +81667,86 @@
     "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Ch\u00EAneli\u00E9\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Redbeak",
+    "name": "H\u00E9ritage de \u00AB Rougebec \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Redbeak",
+        "type": "H\u00E9ritage de \u00AB Rougebec \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Redbeak(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Rougebec\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Seske\u0027s Spoon",
+    "name": "H\u00E9ritage de \u00AB Cuill\u00E8re de Seske \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Seske\u0027s Spoon",
+        "type": "H\u00E9ritage de \u00AB Cuill\u00E8re de Seske \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Seske\u0027s\\ Spoon(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Cuill\u00E8re\\ de\\ Seske\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Shiversting",
+    "name": "H\u00E9ritage de \u00AB Piq\u00FBre frissonnante \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Shiversting",
+        "type": "H\u00E9ritage de \u00AB Piq\u00FBre frissonnante \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Shiversting(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Piq\u00FBre\\ frissonnante\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of The Fallen Formation",
+    "name": "H\u00E9ritage de \u00AB La Formation d\u00E9chue \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of The Fallen Formation",
+        "type": "H\u00E9ritage de \u00AB La Formation d\u00E9chue \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ The\\ Fallen\\ Formation(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ La\\ Formation\\ d\u00E9chue\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Legacy of Winter\u0027s Bite",
+    "name": "H\u00E9ritage de \u00AB Morsure de l\u0027hiver \u00BB",
     "tradeItems": [
       {
-        "type": "Legacy of Winter\u0027s Bite",
+        "type": "H\u00E9ritage de \u00AB Morsure de l\u0027hiver \u00BB",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Legacy\\ of\\ Winter\u0027s\\ Bite(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})H\u00E9ritage\\ de\\ \u00AB\\ Morsure\\ de\\ l\u0027hiver\\ \u00BB(?!\\p{L})"
   },
   {
-    "name": "Anemic Flask",
+    "name": "Flacon an\u00E9mique",
     "tradeItems": [
       {
-        "type": "Anemic Flask",
+        "type": "Flacon an\u00E9mique",
         "cat": "flask"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Anemic\\ Flask(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Flacon\\ an\u00E9mique(?!\\p{L})"
   },
   {
     "name": "Berceau de Sang",
     "tradeItems": [
       {
-        "text": "Berceau de Sang Anemic Flask",
+        "text": "Berceau de Sang Flacon an\u00E9mique",
         "name": "Berceau de Sang",
-        "type": "Anemic Flask",
+        "type": "Flacon an\u00E9mique",
         "cat": "flask"
       }
     ],
     "namePattern": "^Berceau\\ de\\ Sang$"
   },
   {
-    "name": "Arcane Parry",
+    "name": "Parade arcanique",
     "tradeItems": [
       {
-        "type": "Arcane Parry",
+        "type": "Parade arcanique",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Arcane\\ Parry(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Parade\\ arcanique(?!\\p{L})"
   },
   {
     "name": "Convalescence",
@@ -81191,24 +81779,24 @@
     "typePattern": "(?\u003C!\\p{L})Mirage\\ projet\u00E9(?!\\p{L})"
   },
   {
-    "name": "Molten Forge",
+    "name": "Forge en fusion",
     "tradeItems": [
       {
-        "type": "Molten Forge",
+        "type": "Forge en fusion",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Molten\\ Forge(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Forge\\ en\\ fusion(?!\\p{L})"
   },
   {
-    "name": "Scrap Collector",
+    "name": "Collecteur de d\u00E9bris",
     "tradeItems": [
       {
-        "type": "Scrap Collector",
+        "type": "Collecteur de d\u00E9bris",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Scrap\\ Collector(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Collecteur\\ de\\ d\u00E9bris(?!\\p{L})"
   },
   {
     "name": "Assaut ombreux",
@@ -81261,14 +81849,14 @@
     "typePattern": "(?\u003C!\\p{L})Brise-armure(?!\\p{L})"
   },
   {
-    "name": "Blade Conduit",
+    "name": "Lame conductrice",
     "tradeItems": [
       {
-        "type": "Blade Conduit",
+        "type": "Lame conductrice",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Blade\\ Conduit(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Lame\\ conductrice(?!\\p{L})"
   },
   {
     "name": "Lame de la nuit",
@@ -81291,16 +81879,6 @@
     "typePattern": "(?\u003C!\\p{L})Plong\u00E9e\\ de\\ lame(?!\\p{L})"
   },
   {
-    "name": "Blade Vortex",
-    "tradeItems": [
-      {
-        "type": "Blade Vortex",
-        "cat": "gem"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Blade\\ Vortex(?!\\p{L})"
-  },
-  {
     "name": "Lame ensanglant\u00E9e",
     "tradeItems": [
       {
@@ -81311,14 +81889,14 @@
     "typePattern": "(?\u003C!\\p{L})Lame\\ ensanglant\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Blood Rage",
+    "name": "Rage sanguinaire ",
     "tradeItems": [
       {
-        "type": "Blood Rage",
+        "type": "Rage sanguinaire ",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Blood\\ Rage(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Rage\\ sanguinaire\\ (?!\\p{L})"
   },
   {
     "name": "Taillade charg\u00E9e",
@@ -81331,34 +81909,24 @@
     "typePattern": "(?\u003C!\\p{L})Taillade\\ charg\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Cloak of Darkness",
+    "name": "Voile des t\u00E9n\u00E8bres",
     "tradeItems": [
       {
-        "type": "Cloak of Darkness",
+        "type": "Voile des t\u00E9n\u00E8bres",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Cloak\\ of\\ Darkness(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Voile\\ des\\ t\u00E9n\u00E8bres(?!\\p{L})"
   },
   {
-    "name": "Cluster Trap",
+    "name": "Pi\u00E8ge \u00E0 dispersion",
     "tradeItems": [
       {
-        "type": "Cluster Trap",
+        "type": "Pi\u00E8ge \u00E0 dispersion",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Cluster\\ Trap(?!\\p{L})"
-  },
-  {
-    "name": "Cobra Lash",
-    "tradeItems": [
-      {
-        "type": "Cobra Lash",
-        "cat": "gem"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Cobra\\ Lash(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ \u00E0\\ dispersion(?!\\p{L})"
   },
   {
     "name": "Pi\u00E8ge percutant",
@@ -81371,34 +81939,34 @@
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ percutant(?!\\p{L})"
   },
   {
-    "name": "Contingency Plan",
+    "name": "Plan de secours",
     "tradeItems": [
       {
-        "type": "Contingency Plan",
+        "type": "Plan de secours",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Contingency\\ Plan(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Plan\\ de\\ secours(?!\\p{L})"
   },
   {
-    "name": "Detonate",
+    "name": "D\u00E9tonation",
     "tradeItems": [
       {
-        "type": "Detonate",
+        "type": "D\u00E9tonation",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Detonate(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})D\u00E9tonation(?!\\p{L})"
   },
   {
-    "name": "Duplicity",
+    "name": "Duplicit\u00E9",
     "tradeItems": [
       {
-        "type": "Duplicity",
+        "type": "Duplicit\u00E9",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Duplicity(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Duplicit\u00E9(?!\\p{L})"
   },
   {
     "name": "Entaille tellurique",
@@ -81411,34 +81979,34 @@
     "typePattern": "(?\u003C!\\p{L})Entaille\\ tellurique(?!\\p{L})"
   },
   {
-    "name": "Echoing Strikes",
+    "name": "Frappes r\u00E9sonnantes",
     "tradeItems": [
       {
-        "type": "Echoing Strikes",
+        "type": "Frappes r\u00E9sonnantes",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Echoing\\ Strikes(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Frappes\\ r\u00E9sonnantes(?!\\p{L})"
   },
   {
-    "name": "Eclipse",
+    "name": "\u00C9clipse",
     "tradeItems": [
       {
-        "type": "Eclipse",
+        "type": "\u00C9clipse",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Eclipse(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9clipse(?!\\p{L})"
   },
   {
-    "name": "Electrocution Trap",
+    "name": "Pi\u00E8ge foudroyant",
     "tradeItems": [
       {
-        "type": "Electrocution Trap",
+        "type": "Pi\u00E8ge foudroyant",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Electrocution\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ foudroyant(?!\\p{L})"
   },
   {
     "name": "Engagement",
@@ -81451,24 +82019,14 @@
     "typePattern": "(?\u003C!\\p{L})Engagement(?!\\p{L})"
   },
   {
-    "name": "Eviscerate",
+    "name": "\u00C9visc\u00E9ration",
     "tradeItems": [
       {
-        "type": "Eviscerate",
+        "type": "\u00C9visc\u00E9ration",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Eviscerate(?!\\p{L})"
-  },
-  {
-    "name": "Fire Trap",
-    "tradeItems": [
-      {
-        "type": "Fire Trap",
-        "cat": "gem"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Fire\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9visc\u00E9ration(?!\\p{L})"
   },
   {
     "name": "Pi\u00E8ge gelant",
@@ -81481,24 +82039,24 @@
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ gelant(?!\\p{L})"
   },
   {
-    "name": "Gladiator\u0027s Prowess",
+    "name": "Prouesse du gladiateur",
     "tradeItems": [
       {
-        "type": "Gladiator\u0027s Prowess",
+        "type": "Prouesse du gladiateur",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Gladiator\u0027s\\ Prowess(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Prouesse\\ du\\ gladiateur(?!\\p{L})"
   },
   {
-    "name": "Grim Bargain",
+    "name": "March\u00E9 sinistre",
     "tradeItems": [
       {
-        "type": "Grim Bargain",
+        "type": "March\u00E9 sinistre",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Grim\\ Bargain(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})March\u00E9\\ sinistre(?!\\p{L})"
   },
   {
     "name": "H\u00E9morragie",
@@ -81521,24 +82079,24 @@
     "typePattern": "(?\u003C!\\p{L})Frappe\\ de\\ glace(?!\\p{L})"
   },
   {
-    "name": "Intimidate",
+    "name": "Intimidation",
     "tradeItems": [
       {
-        "type": "Intimidate",
+        "type": "Intimidation",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Intimidate(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Intimidation(?!\\p{L})"
   },
   {
-    "name": "Jagged Edge",
+    "name": "Tranchant dentel\u00E9",
     "tradeItems": [
       {
-        "type": "Jagged Edge",
+        "type": "Tranchant dentel\u00E9",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Jagged\\ Edge(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Tranchant\\ dentel\u00E9(?!\\p{L})"
   },
   {
     "name": "Cauchemar",
@@ -81551,44 +82109,44 @@
     "typePattern": "(?\u003C!\\p{L})Cauchemar(?!\\p{L})"
   },
   {
-    "name": "Null Trap",
+    "name": "Pi\u00E8ge du n\u00E9ant",
     "tradeItems": [
       {
-        "type": "Null Trap",
+        "type": "Pi\u00E8ge du n\u00E9ant",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Null\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ du\\ n\u00E9ant(?!\\p{L})"
   },
   {
-    "name": "Pestilent Volley",
+    "name": "Vol\u00E9e pestilentielle",
     "tradeItems": [
       {
-        "type": "Pestilent Volley",
+        "type": "Vol\u00E9e pestilentielle",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Pestilent\\ Volley(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Vol\u00E9e\\ pestilentielle(?!\\p{L})"
   },
   {
-    "name": "Poison Trap",
+    "name": "Pi\u00E8ge de poison",
     "tradeItems": [
       {
-        "type": "Poison Trap",
+        "type": "Pi\u00E8ge de poison",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Poison\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ de\\ poison(?!\\p{L})"
   },
   {
-    "name": "Rain of Steel",
+    "name": "Pluie d\u0027acier",
     "tradeItems": [
       {
-        "type": "Rain of Steel",
+        "type": "Pluie d\u0027acier",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Rain\\ of\\ Steel(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pluie\\ d\u0027acier(?!\\p{L})"
   },
   {
     "name": "Ru\u00E9e lac\u00E9rante",
@@ -81601,14 +82159,14 @@
     "typePattern": "(?\u003C!\\p{L})Ru\u00E9e\\ lac\u00E9rante(?!\\p{L})"
   },
   {
-    "name": "Sandblast",
+    "name": "Vortex de sable",
     "tradeItems": [
       {
-        "type": "Sandblast",
+        "type": "Vortex de sable",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Sandblast(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Vortex\\ de\\ sable(?!\\p{L})"
   },
   {
     "name": "Balayage de sable",
@@ -81621,34 +82179,34 @@
     "typePattern": "(?\u003C!\\p{L})Balayage\\ de\\ sable(?!\\p{L})"
   },
   {
-    "name": "Seething Metal",
+    "name": "M\u00E9tal bouillonnant",
     "tradeItems": [
       {
-        "type": "Seething Metal",
+        "type": "M\u00E9tal bouillonnant",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Seething\\ Metal(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})M\u00E9tal\\ bouillonnant(?!\\p{L})"
   },
   {
-    "name": "Shadow Extraction",
+    "name": "Extraction ombreuse",
     "tradeItems": [
       {
-        "type": "Shadow Extraction",
+        "type": "Extraction ombreuse",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Shadow\\ Extraction(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Extraction\\ ombreuse(?!\\p{L})"
   },
   {
-    "name": "Shock and Awe",
+    "name": "\u00C9lectrocution et sid\u00E9ration",
     "tradeItems": [
       {
-        "type": "Shock and Awe",
+        "type": "\u00C9lectrocution et sid\u00E9ration",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Shock\\ and\\ Awe(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9lectrocution\\ et\\ sid\u00E9ration(?!\\p{L})"
   },
   {
     "name": "Linceul",
@@ -81731,94 +82289,84 @@
     "typePattern": "(?\u003C!\\p{L})Mages\\ de\\ l\u0027orage\\ squelettiques(?!\\p{L})"
   },
   {
-    "name": "Skewer",
+    "name": "Embrochement",
     "tradeItems": [
       {
-        "type": "Skewer",
+        "type": "Embrochement",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Skewer(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Embrochement(?!\\p{L})"
   },
   {
-    "name": "Slicing Winds",
+    "name": "Vents tranchants",
     "tradeItems": [
       {
-        "type": "Slicing Winds",
+        "type": "Vents tranchants",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Slicing\\ Winds(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Vents\\ tranchants(?!\\p{L})"
   },
   {
-    "name": "Soul Extraction",
+    "name": "Extraction d\u0027\u00E2me",
     "tradeItems": [
       {
-        "type": "Soul Extraction",
+        "type": "Extraction d\u0027\u00E2me",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Soul\\ Extraction(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Extraction\\ d\u0027\u00E2me(?!\\p{L})"
   },
   {
-    "name": "Spirits of Solerai",
+    "name": "Esprits de Sol\u00E9ra\u00EF",
     "tradeItems": [
       {
-        "type": "Spirits of Solerai",
+        "type": "Esprits de Sol\u00E9ra\u00EF",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Spirits\\ of\\ Solerai(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Esprits\\ de\\ Sol\u00E9ra\u00EF(?!\\p{L})"
   },
   {
-    "name": "Viper\u0027s Bite",
+    "name": "Morsure de vip\u00E8re",
     "tradeItems": [
       {
-        "type": "Viper\u0027s Bite",
+        "type": "Morsure de vip\u00E8re",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Viper\u0027s\\ Bite(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Morsure\\ de\\ vip\u00E8re(?!\\p{L})"
   },
   {
-    "name": "Weaver\u0027s Trap",
+    "name": "Pi\u00E8ge du tisseur",
     "tradeItems": [
       {
-        "type": "Weaver\u0027s Trap",
+        "type": "Pi\u00E8ge du tisseur",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Weaver\u0027s\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ du\\ tisseur(?!\\p{L})"
   },
   {
-    "name": "Whirling Blades",
+    "name": "Murmures des damn\u00E9s",
     "tradeItems": [
       {
-        "type": "Whirling Blades",
+        "type": "Murmures des damn\u00E9s",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Whirling\\ Blades(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Murmures\\ des\\ damn\u00E9s(?!\\p{L})"
   },
   {
-    "name": "Whispers of the Damned",
+    "name": "Tranche-monde",
     "tradeItems": [
       {
-        "type": "Whispers of the Damned",
+        "type": "Tranche-monde",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Whispers\\ of\\ the\\ Damned(?!\\p{L})"
-  },
-  {
-    "name": "Worldcutter",
-    "tradeItems": [
-      {
-        "type": "Worldcutter",
-        "cat": "gem"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Worldcutter(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Tranche-monde(?!\\p{L})"
   },
   {
     "name": "Acc\u00E9l\u00E9ration des projectiles",
@@ -82011,24 +82559,24 @@
     "typePattern": "(?\u003C!\\p{L})Brutalit\u00E9\\ pure(?!\\p{L})"
   },
   {
-    "name": "Calculated Traps",
+    "name": "Pi\u00E8ges contr\u00F4l\u00E9s",
     "tradeItems": [
       {
-        "type": "Calculated Traps",
+        "type": "Pi\u00E8ges contr\u00F4l\u00E9s",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Calculated\\ Traps(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ges\\ contr\u00F4l\u00E9s(?!\\p{L})"
   },
   {
-    "name": "Chain Reaction",
+    "name": "R\u00E9action en cha\u00EEne",
     "tradeItems": [
       {
-        "type": "Chain Reaction",
+        "type": "R\u00E9action en cha\u00EEne",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Chain\\ Reaction(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})R\u00E9action\\ en\\ cha\u00EEne(?!\\p{L})"
   },
   {
     "name": "Posture d\u0027envergure",
@@ -82041,14 +82589,14 @@
     "typePattern": "(?\u003C!\\p{L})Posture\\ d\u0027envergure(?!\\p{L})"
   },
   {
-    "name": "Cloud Of Vipers",
+    "name": "Nuage de vip\u00E8res",
     "tradeItems": [
       {
-        "type": "Cloud Of Vipers",
+        "type": "Nuage de vip\u00E8res",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Cloud\\ Of\\ Vipers(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Nuage\\ de\\ vip\u00E8res(?!\\p{L})"
   },
   {
     "name": "P\u00E9n\u00E9tration \u00E9l\u00E9mentaire",
@@ -82081,14 +82629,14 @@
     "typePattern": "(?\u003C!\\p{L})Crescendo\\ ancestral(?!\\p{L})"
   },
   {
-    "name": "Dark Torture",
+    "name": "Sombre torture",
     "tradeItems": [
       {
-        "type": "Dark Torture",
+        "type": "Sombre torture",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Dark\\ Torture(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sombre\\ torture(?!\\p{L})"
   },
   {
     "name": "H\u00E9raut mortel",
@@ -82169,16 +82717,6 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Durabilit\u00E9\\ II(?!\\p{L})"
-  },
-  {
-    "name": "Elemental Penetration",
-    "tradeItems": [
-      {
-        "type": "Elemental Penetration",
-        "cat": "gem"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Elemental\\ Penetration(?!\\p{L})"
   },
   {
     "name": "\u00C9tincelles charg\u00E9es",
@@ -82411,14 +82949,14 @@
     "typePattern": "(?\u003C!\\p{L})Am\u00E9lioration\\ infernale(?!\\p{L})"
   },
   {
-    "name": "Inner Rage",
+    "name": "Rage int\u00E9rieure",
     "tradeItems": [
       {
-        "type": "Inner Rage",
+        "type": "Rage int\u00E9rieure",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Inner\\ Rage(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Rage\\ int\u00E9rieure(?!\\p{L})"
   },
   {
     "name": "Sol irr\u00E9gulier",
@@ -82481,14 +83019,14 @@
     "typePattern": "(?\u003C!\\p{L})Attaques\\ rapides\\ fr\u00E9n\u00E9tiques(?!\\p{L})"
   },
   {
-    "name": "Multitrap",
+    "name": "Pi\u00E8ges multiples",
     "tradeItems": [
       {
-        "type": "Multitrap",
+        "type": "Pi\u00E8ges multiples",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Multitrap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ges\\ multiples(?!\\p{L})"
   },
   {
     "name": "Feu de Ngamahu",
@@ -82701,14 +83239,14 @@
     "typePattern": "(?\u003C!\\p{L})Ombres\\ r\u00E9sistantes\\ II(?!\\p{L})"
   },
   {
-    "name": "Sand and Death",
+    "name": "Sable et mort",
     "tradeItems": [
       {
-        "type": "Sand and Death",
+        "type": "Sable et mort",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Sand\\ and\\ Death(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Sable\\ et\\ mort(?!\\p{L})"
   },
   {
     "name": "Temp\u00EAte de sable",
@@ -82719,6 +83257,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Temp\u00EAte\\ de\\ sable(?!\\p{L})"
+  },
+  {
+    "name": "Fragments dispers\u00E9s",
+    "tradeItems": [
+      {
+        "type": "Fragments dispers\u00E9s",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Fragments\\ dispers\u00E9s(?!\\p{L})"
   },
   {
     "name": "Flamme calcinante III",
@@ -82841,14 +83389,14 @@
     "typePattern": "(?\u003C!\\p{L})Bris\\ d\u0027armure(?!\\p{L})"
   },
   {
-    "name": "Stunforged",
+    "name": "Forg\u00E9 par l\u0027\u00E9tourdissement",
     "tradeItems": [
       {
-        "type": "Stunforged",
+        "type": "Forg\u00E9 par l\u0027\u00E9tourdissement",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Stunforged(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Forg\u00E9\\ par\\ l\u0027\u00E9tourdissement(?!\\p{L})"
   },
   {
     "name": "Ivresse meurtri\u00E8re I",
@@ -82981,14 +83529,14 @@
     "typePattern": "(?\u003C!\\p{L})Reproche\\ de\\ Sombrelangue(?!\\p{L})"
   },
   {
-    "name": "Deatheater",
+    "name": "N\u00E9crophage",
     "tradeItems": [
       {
-        "type": "Deatheater",
+        "type": "N\u00E9crophage",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Deatheater(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})N\u00E9crophage(?!\\p{L})"
   },
   {
     "name": "Durabilit\u00E9 I",
@@ -83221,6 +83769,16 @@
     "typePattern": "(?\u003C!\\p{L})Affliction\\ aigu\u00EB(?!\\p{L})"
   },
   {
+    "name": "R\u00E9sidu toxique",
+    "tradeItems": [
+      {
+        "type": "R\u00E9sidu toxique",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})R\u00E9sidu\\ toxique(?!\\p{L})"
+  },
+  {
     "name": "Soul\u00E8vement",
     "tradeItems": [
       {
@@ -83241,14 +83799,14 @@
     "typePattern": "(?\u003C!\\p{L})Soul\u00E8vement\\ sismique(?!\\p{L})"
   },
   {
-    "name": "Wasting Hex",
+    "name": "Calamit\u00E9 d\u00E9bilitante",
     "tradeItems": [
       {
-        "type": "Wasting Hex",
+        "type": "Calamit\u00E9 d\u00E9bilitante",
         "cat": "gem"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Wasting\\ Hex(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Calamit\u00E9\\ d\u00E9bilitante(?!\\p{L})"
   },
   {
     "baseItemIds": [
@@ -83514,6 +84072,32 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/TowerAugment/GenericAugment"
+    ],
+    "ninjaStash": [
+      "irradiated-tablet-irradiated-tablet-magic",
+      "irradiated-tablet-irradiated-tablet-normal",
+      "irradiated-tablet-irradiated-tablet-rare"
+    ],
+    "scout": [
+      16341,
+      14563,
+      522,
+      553
+    ],
+    "name": "Anoint in Blood",
+    "tradeItems": [
+      {
+        "text": "Anoint in Blood Tablette irradi\u00E9e",
+        "name": "Anoint in Blood",
+        "type": "Tablette irradi\u00E9e",
+        "cat": "map"
+      }
+    ],
+    "namePattern": "^Anoint\\ in\\ Blood$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/TowerAugment/DeliriumAugment"
     ],
     "ninjaStash": [
@@ -83541,6 +84125,7 @@
     ],
     "ninjaStash": [
       "overseer-tablet-overseer-tablet-magic",
+      "overseer-tablet-overseer-tablet-normal",
       "overseer-tablet-overseer-tablet-rare"
     ],
     "scout": [
@@ -83614,6 +84199,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -83635,6 +84221,7 @@
     ],
     "ninjaStash": [
       "overseer-tablet-overseer-tablet-magic",
+      "overseer-tablet-overseer-tablet-normal",
       "overseer-tablet-overseer-tablet-rare"
     ],
     "scout": [
@@ -83662,6 +84249,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -83710,6 +84298,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -83759,14 +84348,14 @@
     "typePattern": "(?\u003C!\\p{L})Kriss\\ fant\u00F4me(?!\\p{L})"
   },
   {
-    "name": "Spectral Kris",
+    "name": "Kriss spectral",
     "tradeItems": [
       {
-        "type": "Spectral Kris",
+        "type": "Kriss spectral",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Spectral\\ Kris(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Kriss\\ spectral(?!\\p{L})"
   },
   {
     "name": "Poignard charg\u00E9",
@@ -83779,94 +84368,124 @@
     "typePattern": "(?\u003C!\\p{L})Poignard\\ charg\u00E9(?!\\p{L})"
   },
   {
-    "name": "Storm Dagger",
+    "name": "Dague orageuse",
     "tradeItems": [
       {
-        "type": "Storm Dagger",
+        "type": "Dague orageuse",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Storm\\ Dagger(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Dague\\ orageuse(?!\\p{L})"
   },
   {
-    "name": "Hexed Blade",
+    "name": "Lame ensorcel\u00E9e",
     "tradeItems": [
       {
-        "type": "Hexed Blade",
+        "type": "Lame ensorcel\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Hexed\\ Blade(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Lame\\ ensorcel\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Honed Dagger",
+    "name": "Dague aff\u00FBt\u00E9e",
     "tradeItems": [
       {
-        "type": "Honed Dagger",
+        "type": "Dague aff\u00FBt\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Honed\\ Dagger(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Dague\\ aff\u00FBt\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Crescent Dagger",
+    "name": "Dague falciforme",
     "tradeItems": [
       {
-        "type": "Crescent Dagger",
+        "type": "Dague falciforme",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Crescent\\ Dagger(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Dague\\ falciforme(?!\\p{L})"
   },
   {
-    "name": "Ornate Knife",
+    "name": "Couteau orn\u00E9",
     "tradeItems": [
       {
-        "type": "Ornate Knife",
+        "type": "Couteau orn\u00E9",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ornate\\ Knife(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Couteau\\ orn\u00E9(?!\\p{L})"
   },
   {
-    "name": "Midnight Dirk",
+    "name": "Poignard de minuit",
     "tradeItems": [
       {
-        "type": "Midnight Dirk",
+        "type": "Poignard de minuit",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Midnight\\ Dirk(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Poignard\\ de\\ minuit(?!\\p{L})"
   },
   {
-    "name": "Ritual Dagger",
+    "name": "Dague rituelle",
     "tradeItems": [
       {
-        "type": "Ritual Dagger",
+        "type": "Dague rituelle",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ritual\\ Dagger(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Dague\\ rituelle(?!\\p{L})"
   },
   {
-    "name": "Plate Piercer",
+    "name": "Perce-plaques",
     "tradeItems": [
       {
-        "type": "Plate Piercer",
+        "type": "Perce-plaques",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Plate\\ Piercer(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Perce-plaques(?!\\p{L})"
   },
   {
-    "name": "Winged Dagger",
+    "name": "Dague ail\u00E9e",
     "tradeItems": [
       {
-        "type": "Winged Dagger",
+        "type": "Dague ail\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Winged\\ Dagger(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Dague\\ ail\u00E9e(?!\\p{L})"
+  },
+  {
+    "name": "Surin en verre runeforg\u00E9",
+    "tradeItems": [
+      {
+        "type": "Surin en verre runeforg\u00E9",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Surin\\ en\\ verre\\ runeforg\u00E9(?!\\p{L})"
+  },
+  {
+    "name": "Couteau de m\u00E9g\u00E8re runeforg\u00E9",
+    "tradeItems": [
+      {
+        "type": "Couteau de m\u00E9g\u00E8re runeforg\u00E9",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Couteau\\ de\\ m\u00E9g\u00E8re\\ runeforg\u00E9(?!\\p{L})"
+  },
+  {
+    "name": "Dague de saign\u00E9e runeforg\u00E9e",
+    "tradeItems": [
+      {
+        "type": "Dague de saign\u00E9e runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Dague\\ de\\ saign\u00E9e\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
     "name": "Lance \u00E0 lame",
@@ -83879,24 +84498,24 @@
     "typePattern": "(?\u003C!\\p{L})Lance\\ \u00E0\\ lame(?!\\p{L})"
   },
   {
-    "name": "Temple Spear",
+    "name": "Lance du temple",
     "tradeItems": [
       {
-        "type": "Temple Spear",
+        "type": "Lance du temple",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Temple\\ Spear(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Lance\\ du\\ temple(?!\\p{L})"
   },
   {
-    "name": "Kalguuran Shortsword",
+    "name": "\u00C9p\u00E9e courte kalguurienne",
     "tradeItems": [
       {
-        "type": "Kalguuran Shortsword",
+        "type": "\u00C9p\u00E9e courte kalguurienne",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Kalguuran\\ Shortsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ courte\\ kalguurienne(?!\\p{L})"
   },
   {
     "name": "Kopis",
@@ -83909,64 +84528,54 @@
     "typePattern": "(?\u003C!\\p{L})Kopis(?!\\p{L})"
   },
   {
-    "name": "Imperial Sword",
+    "name": "\u00C9p\u00E9e imp\u00E9riale",
     "tradeItems": [
       {
-        "type": "Imperial Sword",
+        "type": "\u00C9p\u00E9e imp\u00E9riale",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Imperial\\ Sword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ imp\u00E9riale(?!\\p{L})"
   },
   {
-    "name": "Gothic Sword",
+    "name": "\u00C9p\u00E9e gothique",
     "tradeItems": [
       {
-        "type": "Gothic Sword",
+        "type": "\u00C9p\u00E9e gothique",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Gothic\\ Sword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ gothique(?!\\p{L})"
   },
   {
-    "name": "Vampiric Sword",
+    "name": "\u00C9p\u00E9e vampirique",
     "tradeItems": [
       {
-        "type": "Vampiric Sword",
+        "type": "\u00C9p\u00E9e vampirique",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Vampiric\\ Sword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ vampirique(?!\\p{L})"
   },
   {
-    "name": "Dark Blade",
+    "name": "\u00C9p\u00E9e du sanctuaire",
     "tradeItems": [
       {
-        "type": "Dark Blade",
+        "type": "\u00C9p\u00E9e du sanctuaire",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Dark\\ Blade(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ du\\ sanctuaire(?!\\p{L})"
   },
   {
-    "name": "Lame du sanctuaire",
+    "name": "\u00C9p\u00E9e mortuaire",
     "tradeItems": [
       {
-        "type": "Lame du sanctuaire",
+        "type": "\u00C9p\u00E9e mortuaire",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Lame\\ du\\ sanctuaire(?!\\p{L})"
-  },
-  {
-    "name": "Mortuary Sword",
-    "tradeItems": [
-      {
-        "type": "Mortuary Sword",
-        "cat": "weapon"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Mortuary\\ Sword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ mortuaire(?!\\p{L})"
   },
   {
     "name": "Sabre",
@@ -83979,14 +84588,14 @@
     "typePattern": "(?\u003C!\\p{L})Sabre(?!\\p{L})"
   },
   {
-    "name": "Molten Shortsword",
+    "name": "\u00C9p\u00E9e courte incandescente",
     "tradeItems": [
       {
-        "type": "Molten Shortsword",
+        "type": "\u00C9p\u00E9e courte incandescente",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Molten\\ Shortsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ courte\\ incandescente(?!\\p{L})"
   },
   {
     "name": "Lame meurtri\u00E8re",
@@ -83999,14 +84608,34 @@
     "typePattern": "(?\u003C!\\p{L})Lame\\ meurtri\u00E8re(?!\\p{L})"
   },
   {
-    "name": "Machete",
+    "name": "Machette",
     "tradeItems": [
       {
-        "type": "Machete",
+        "type": "Machette",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Machete(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Machette(?!\\p{L})"
+  },
+  {
+    "name": "\u00C9p\u00E9e courte runeforg\u00E9e",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e courte runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ courte\\ runeforg\u00E9e(?!\\p{L})"
+  },
+  {
+    "name": "\u00C9p\u00E9e du sanctuaire runeforg\u00E9e",
+    "tradeItems": [
+      {
+        "type": "\u00C9p\u00E9e du sanctuaire runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ du\\ sanctuaire\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
     "name": "Sceptre chronal",
@@ -84019,44 +84648,44 @@
     "typePattern": "(?\u003C!\\p{L})Sceptre\\ chronal(?!\\p{L})"
   },
   {
-    "name": "Searing Wand",
+    "name": "Baguette calcinante",
     "tradeItems": [
       {
-        "type": "Searing Wand",
+        "type": "Baguette calcinante",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Searing\\ Wand(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Baguette\\ calcinante(?!\\p{L})"
   },
   {
-    "name": "Chieftain Bow",
+    "name": "Arc de chef tribal",
     "tradeItems": [
       {
-        "type": "Chieftain Bow",
+        "type": "Arc de chef tribal",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Chieftain\\ Bow(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Arc\\ de\\ chef\\ tribal(?!\\p{L})"
   },
   {
-    "name": "Warbow",
+    "name": "Arc de guerre",
     "tradeItems": [
       {
-        "type": "Warbow",
+        "type": "Arc de guerre",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Warbow(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Arc\\ de\\ guerre(?!\\p{L})"
   },
   {
-    "name": "Extravagant Crossbow",
+    "name": "Arbal\u00E8te extravagante",
     "tradeItems": [
       {
-        "type": "Extravagant Crossbow",
+        "type": "Arbal\u00E8te extravagante",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Extravagant\\ Crossbow(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ extravagante(?!\\p{L})"
   },
   {
     "name": "Arbal\u00E8te r\u00E9sistante",
@@ -84069,44 +84698,54 @@
     "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ r\u00E9sistante(?!\\p{L})"
   },
   {
-    "name": "Intricate Crossbow",
+    "name": "Arbal\u00E8te sophistiqu\u00E9e",
     "tradeItems": [
       {
-        "type": "Intricate Crossbow",
+        "type": "Arbal\u00E8te sophistiqu\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Intricate\\ Crossbow(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ sophistiqu\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Infernal Crossbow",
+    "name": "Arbal\u00E8te infernale",
     "tradeItems": [
       {
-        "type": "Infernal Crossbow",
+        "type": "Arbal\u00E8te infernale",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Infernal\\ Crossbow(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ infernale(?!\\p{L})"
   },
   {
-    "name": "Conscripted Instrument",
+    "name": "Instrument conscrit",
     "tradeItems": [
       {
-        "type": "Conscripted Instrument",
+        "type": "Instrument conscrit",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Conscripted\\ Instrument(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Instrument\\ conscrit(?!\\p{L})"
   },
   {
-    "name": "Pious Quarterstaff",
+    "name": "Arbal\u00E8te transper\u00E7ante runeforg\u00E9e",
     "tradeItems": [
       {
-        "type": "Pious Quarterstaff",
+        "type": "Arbal\u00E8te transper\u00E7ante runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Pious\\ Quarterstaff(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Arbal\u00E8te\\ transper\u00E7ante\\ runeforg\u00E9e(?!\\p{L})"
+  },
+  {
+    "name": "B\u00E2ton de combat pieux",
+    "tradeItems": [
+      {
+        "type": "B\u00E2ton de combat pieux",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})B\u00E2ton\\ de\\ combat\\ pieux(?!\\p{L})"
   },
   {
     "name": "B\u00E2ton de combat \u00E9onique",
@@ -84139,24 +84778,24 @@
     "typePattern": "(?\u003C!\\p{L})Rame\\ de\\ bois-pourri(?!\\p{L})"
   },
   {
-    "name": "Pi\u00E8ge-panier",
+    "name": "Pi\u00E8ge panier",
     "tradeItems": [
       {
-        "type": "Pi\u00E8ge-panier",
+        "type": "Pi\u00E8ge panier",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge-panier(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ panier(?!\\p{L})"
   },
   {
-    "name": "Heavy Trap",
+    "name": "Pi\u00E8ge lourd",
     "tradeItems": [
       {
-        "type": "Heavy Trap",
+        "type": "Pi\u00E8ge lourd",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Heavy\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ lourd(?!\\p{L})"
   },
   {
     "name": "Pi\u00E8ge m\u00E9canique",
@@ -84169,24 +84808,24 @@
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ m\u00E9canique(?!\\p{L})"
   },
   {
-    "name": "Mechanised Trap",
+    "name": "Pi\u00E8ge m\u00E9canis\u00E9",
     "tradeItems": [
       {
-        "type": "Mechanised Trap",
+        "type": "Pi\u00E8ge m\u00E9canis\u00E9",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Mechanised\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ m\u00E9canis\u00E9(?!\\p{L})"
   },
   {
-    "name": "Masterwork Trap",
+    "name": "Pi\u00E8ge magistral",
     "tradeItems": [
       {
-        "type": "Masterwork Trap",
+        "type": "Pi\u00E8ge magistral",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Masterwork\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ magistral(?!\\p{L})"
   },
   {
     "name": "Pi\u00E8ge d\u0027argile",
@@ -84199,24 +84838,24 @@
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ d\u0027argile(?!\\p{L})"
   },
   {
-    "name": "Jaw Trap",
+    "name": "Pi\u00E8ge mordant",
     "tradeItems": [
       {
-        "type": "Jaw Trap",
+        "type": "Pi\u00E8ge mordant",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Jaw\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ mordant(?!\\p{L})"
   },
   {
-    "name": "Amphora Trap",
+    "name": "Pi\u00E8ge amphore",
     "tradeItems": [
       {
-        "type": "Amphora Trap",
+        "type": "Pi\u00E8ge amphore",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Amphora\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ amphore(?!\\p{L})"
   },
   {
     "name": "Pi\u00E8ge brasero",
@@ -84229,24 +84868,24 @@
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ brasero(?!\\p{L})"
   },
   {
-    "name": "Arsonist\u0027s Trap",
+    "name": "Pi\u00E8ge de l\u0027incendiaire",
     "tradeItems": [
       {
-        "type": "Arsonist\u0027s Trap",
+        "type": "Pi\u00E8ge de l\u0027incendiaire",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Arsonist\u0027s\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ de\\ l\u0027incendiaire(?!\\p{L})"
   },
   {
-    "name": "Lethal Trap",
+    "name": "Pi\u00E8ge l\u00E9tal",
     "tradeItems": [
       {
-        "type": "Lethal Trap",
+        "type": "Pi\u00E8ge l\u00E9tal",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Lethal\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ l\u00E9tal(?!\\p{L})"
   },
   {
     "name": "Pi\u00E8ge conducteur",
@@ -84259,14 +84898,14 @@
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ conducteur(?!\\p{L})"
   },
   {
-    "name": "Voltaic Trap",
+    "name": "Pi\u00E8ge volta\u00EFque",
     "tradeItems": [
       {
-        "type": "Voltaic Trap",
+        "type": "Pi\u00E8ge volta\u00EFque",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Voltaic\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ volta\u00EFque(?!\\p{L})"
   },
   {
     "name": "Pi\u00E8ge entravant",
@@ -84279,14 +84918,14 @@
     "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ entravant(?!\\p{L})"
   },
   {
-    "name": "Hook Trap",
+    "name": "Pi\u00E8ge \u00E0 crochet",
     "tradeItems": [
       {
-        "type": "Hook Trap",
+        "type": "Pi\u00E8ge \u00E0 crochet",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Hook\\ Trap(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Pi\u00E8ge\\ \u00E0\\ crochet(?!\\p{L})"
   },
   {
     "name": "\u00C9p\u00E9e de chef tribal",
@@ -84299,14 +84938,14 @@
     "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ de\\ chef\\ tribal(?!\\p{L})"
   },
   {
-    "name": "Ancestral Sword",
+    "name": "\u00C9p\u00E9e ancestrale",
     "tradeItems": [
       {
-        "type": "Ancestral Sword",
+        "type": "\u00C9p\u00E9e ancestrale",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ancestral\\ Sword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ ancestrale(?!\\p{L})"
   },
   {
     "name": "Claymore",
@@ -84329,14 +84968,14 @@
     "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ du\\ cr\u00E9puscule(?!\\p{L})"
   },
   {
-    "name": "Ornate Longsword",
+    "name": "\u00C9p\u00E9e longue orn\u00E9e",
     "tradeItems": [
       {
-        "type": "Ornate Longsword",
+        "type": "\u00C9p\u00E9e longue orn\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Ornate\\ Longsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ orn\u00E9e(?!\\p{L})"
   },
   {
     "name": "Montante",
@@ -84349,54 +84988,44 @@
     "typePattern": "(?\u003C!\\p{L})Montante(?!\\p{L})"
   },
   {
-    "name": "Regalia Longsword",
+    "name": "\u00C9p\u00E9e longue sacr\u00E9e",
     "tradeItems": [
       {
-        "type": "Regalia Longsword",
+        "type": "\u00C9p\u00E9e longue sacr\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Regalia\\ Longsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ sacr\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Holy Longsword",
+    "name": "\u00C9p\u00E9e longue de l\u0027effroi",
     "tradeItems": [
       {
-        "type": "Holy Longsword",
+        "type": "\u00C9p\u00E9e longue de l\u0027effroi",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Holy\\ Longsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ de\\ l\u0027effroi(?!\\p{L})"
   },
   {
-    "name": "Dread Longsword",
+    "name": "Lame de tyran",
     "tradeItems": [
       {
-        "type": "Dread Longsword",
+        "type": "Lame de tyran",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Dread\\ Longsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Lame\\ de\\ tyran(?!\\p{L})"
   },
   {
-    "name": "Tyrant Blade",
+    "name": "Espadon",
     "tradeItems": [
       {
-        "type": "Tyrant Blade",
+        "type": "Espadon",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Tyrant\\ Blade(?!\\p{L})"
-  },
-  {
-    "name": "Greatsword",
-    "tradeItems": [
-      {
-        "type": "Greatsword",
-        "cat": "weapon"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Greatsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Espadon(?!\\p{L})"
   },
   {
     "name": "\u00C9p\u00E9e b\u00E2tarde",
@@ -84419,14 +85048,14 @@
     "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ vampirique(?!\\p{L})"
   },
   {
-    "name": "Hungering Longsword",
+    "name": "\u00C9p\u00E9e longue vorace",
     "tradeItems": [
       {
-        "type": "Hungering Longsword",
+        "type": "\u00C9p\u00E9e longue vorace",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Hungering\\ Longsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ vorace(?!\\p{L})"
   },
   {
     "name": "\u00C9p\u00E9e longue ondul\u00E9e",
@@ -84469,34 +85098,24 @@
     "typePattern": "(?\u003C!\\p{L})Khanda(?!\\p{L})"
   },
   {
-    "name": "Lithe Blade",
+    "name": "Lame \u00E9lanc\u00E9e",
     "tradeItems": [
       {
-        "type": "Lithe Blade",
+        "type": "Lame \u00E9lanc\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Lithe\\ Blade(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Lame\\ \u00E9lanc\u00E9e(?!\\p{L})"
   },
   {
-    "name": "\u00C9p\u00E9e longue orn\u00E9e",
+    "name": "\u00C9p\u00E9e longue \u00E9quilibr\u00E9e",
     "tradeItems": [
       {
-        "type": "\u00C9p\u00E9e longue orn\u00E9e",
+        "type": "\u00C9p\u00E9e longue \u00E9quilibr\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ orn\u00E9e(?!\\p{L})"
-  },
-  {
-    "name": "Balanced Longsword",
-    "tradeItems": [
-      {
-        "type": "Balanced Longsword",
-        "cat": "weapon"
-      }
-    ],
-    "typePattern": "(?\u003C!\\p{L})Balanced\\ Longsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ \u00E9quilibr\u00E9e(?!\\p{L})"
   },
   {
     "name": "Lame de scie",
@@ -84519,54 +85138,54 @@
     "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ d\u0027armement(?!\\p{L})"
   },
   {
-    "name": "Covetous Blade",
+    "name": "Lame avide",
     "tradeItems": [
       {
-        "type": "Covetous Blade",
+        "type": "Lame avide",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Covetous\\ Blade(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Lame\\ avide(?!\\p{L})"
   },
   {
-    "name": "Cursed Blade",
+    "name": "Lame maudite",
     "tradeItems": [
       {
-        "type": "Cursed Blade",
+        "type": "Lame maudite",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Cursed\\ Blade(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Lame\\ maudite(?!\\p{L})"
   },
   {
-    "name": "Runeforged Bastard Sword",
+    "name": "\u00C9p\u00E9e b\u00E2tarde runeforg\u00E9e",
     "tradeItems": [
       {
-        "type": "Runeforged Bastard Sword",
+        "type": "\u00C9p\u00E9e b\u00E2tarde runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Runeforged\\ Bastard\\ Sword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ b\u00E2tarde\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Runemastered Vampiric Longsword",
+    "name": "\u00C9p\u00E9e longue vampirique runoma\u00EEtris\u00E9e",
     "tradeItems": [
       {
-        "type": "Runemastered Vampiric Longsword",
+        "type": "\u00C9p\u00E9e longue vampirique runoma\u00EEtris\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Runemastered\\ Vampiric\\ Longsword(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ vampirique\\ runoma\u00EEtris\u00E9e(?!\\p{L})"
   },
   {
-    "name": "Runeforged Arced Blade",
+    "name": "\u00C9p\u00E9e longue arqu\u00E9e runeforg\u00E9e",
     "tradeItems": [
       {
-        "type": "Runeforged Arced Blade",
+        "type": "\u00C9p\u00E9e longue arqu\u00E9e runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Runeforged\\ Arced\\ Blade(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00C9p\u00E9e\\ longue\\ arqu\u00E9e\\ runeforg\u00E9e(?!\\p{L})"
   },
   {
     "name": "Agnar",
@@ -84584,9 +85203,9 @@
     "name": "Agnar",
     "tradeItems": [
       {
-        "text": "Agnar Runemastered Vampiric Longsword",
+        "text": "Agnar \u00C9p\u00E9e longue vampirique runoma\u00EEtris\u00E9e",
         "name": "Agnar",
-        "type": "Runemastered Vampiric Longsword",
+        "type": "\u00C9p\u00E9e longue vampirique runoma\u00EEtris\u00E9e",
         "cat": "weapon"
       }
     ],
@@ -84629,12 +85248,24 @@
     "namePattern": "^Arbal\u00E8te\\ ancestrale$"
   },
   {
+    "name": "Arbal\u00E8te ancestrale",
+    "tradeItems": [
+      {
+        "text": "Arbal\u00E8te ancestrale Arbal\u00E8te transper\u00E7ante runeforg\u00E9e",
+        "name": "Arbal\u00E8te ancestrale",
+        "type": "Arbal\u00E8te transper\u00E7ante runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Arbal\u00E8te\\ ancestrale$"
+  },
+  {
     "name": "Mande-cendres",
     "tradeItems": [
       {
-        "text": "Mande-cendres Searing Wand",
+        "text": "Mande-cendres Baguette calcinante",
         "name": "Mande-cendres",
-        "type": "Searing Wand",
+        "type": "Baguette calcinante",
         "cat": "weapon"
       }
     ],
@@ -84644,9 +85275,9 @@
     "name": "Fl\u00E9au de Belmund",
     "tradeItems": [
       {
-        "text": "Fl\u00E9au de Belmund Winged Dagger",
+        "text": "Fl\u00E9au de Belmund Dague ail\u00E9e",
         "name": "Fl\u00E9au de Belmund",
-        "type": "Winged Dagger",
+        "type": "Dague ail\u00E9e",
         "cat": "weapon"
       }
     ],
@@ -84690,6 +85321,18 @@
     "namePattern": "^Languebleue$"
   },
   {
+    "name": "Languebleue",
+    "tradeItems": [
+      {
+        "text": "Languebleue \u00C9p\u00E9e courte runeforg\u00E9e",
+        "name": "Languebleue",
+        "type": "\u00C9p\u00E9e courte runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Languebleue$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8"
     ],
@@ -84717,6 +85360,18 @@
         "text": "Lame de la Confluence \u00C9p\u00E9e longue arqu\u00E9e",
         "name": "Lame de la Confluence",
         "type": "\u00C9p\u00E9e longue arqu\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Lame\\ de\\ la\\ Confluence$"
+  },
+  {
+    "name": "Lame de la Confluence",
+    "tradeItems": [
+      {
+        "text": "Lame de la Confluence \u00C9p\u00E9e longue arqu\u00E9e runeforg\u00E9e",
+        "name": "Lame de la Confluence",
+        "type": "\u00C9p\u00E9e longue arqu\u00E9e runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
@@ -84754,6 +85409,61 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame"
+    ],
+    "scout": [
+      16349
+    ],
+    "name": "Briseportes",
+    "tradeItems": [
+      {
+        "text": "Briseportes Arbal\u00E8te solide",
+        "name": "Briseportes",
+        "type": "Arbal\u00E8te solide",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Briseportes$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3"
+    ],
+    "scout": [
+      16349
+    ],
+    "name": "Briseportes",
+    "tradeItems": [
+      {
+        "text": "Briseportes Arbal\u00E8te solide runeforg\u00E9e",
+        "name": "Briseportes",
+        "type": "Arbal\u00E8te solide runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Briseportes$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8"
+    ],
+    "scout": [
+      16350
+    ],
+    "name": "Fa\u00E7onne-or",
+    "tradeItems": [
+      {
+        "text": "Fa\u00E7onne-or Marteau \u00E9labor\u00E9",
+        "name": "Fa\u00E7onne-or",
+        "type": "Marteau \u00E9labor\u00E9",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Fa\u00E7onne-or$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6"
     ],
     "scout": [
@@ -84774,9 +85484,21 @@
     "name": "D\u00E9fenseverte",
     "tradeItems": [
       {
-        "text": "D\u00E9fenseverte Lame du sanctuaire",
+        "text": "D\u00E9fenseverte \u00C9p\u00E9e du sanctuaire",
         "name": "D\u00E9fenseverte",
-        "type": "Lame du sanctuaire",
+        "type": "\u00C9p\u00E9e du sanctuaire",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^D\u00E9fenseverte$"
+  },
+  {
+    "name": "D\u00E9fenseverte",
+    "tradeItems": [
+      {
+        "text": "D\u00E9fenseverte \u00C9p\u00E9e du sanctuaire runeforg\u00E9e",
+        "name": "D\u00E9fenseverte",
+        "type": "\u00C9p\u00E9e du sanctuaire runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
@@ -84823,13 +85545,49 @@
     "name": "Lame nue",
     "tradeItems": [
       {
-        "text": "Lame nue Runeforged Arced Blade",
+        "text": "Lame nue \u00C9p\u00E9e longue arqu\u00E9e runeforg\u00E9e",
         "name": "Lame nue",
-        "type": "Runeforged Arced Blade",
+        "type": "\u00C9p\u00E9e longue arqu\u00E9e runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
     "namePattern": "^Lame\\ nue$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET Hachette \u00E9mouss\u00E9e",
+        "name": "INCOMPLET",
+        "type": "Hachette \u00E9mouss\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET Hache \u00E0 crochet",
+        "name": "INCOMPLET",
+        "type": "Hache \u00E0 crochet",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
   },
   {
     "baseItemIds": [
@@ -84869,24 +85627,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET Hachette \u00E9mouss\u00E9e",
-        "name": "INCOMPLET",
-        "type": "Hachette \u00E9mouss\u00E9e",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2"
     ],
     "scout": [
@@ -84917,42 +85657,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET Fl\u00E9au d\u0027armes en cha\u00EEnes",
-        "name": "INCOMPLET",
-        "type": "Fl\u00E9au d\u0027armes en cha\u00EEnes",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET Hache \u00E0 crochet",
-        "name": "INCOMPLET",
-        "type": "Hache \u00E0 crochet",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1"
     ],
     "scout": [
@@ -84970,20 +85674,8 @@
     "namePattern": "^INCOMPLET$"
   },
   {
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET \u00C9p\u00E9e rituelle",
-        "name": "INCOMPLET",
-        "type": "\u00C9p\u00E9e rituelle",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2"
     ],
     "scout": [
       243
@@ -84991,39 +85683,9 @@
     "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET \u00C9p\u00E9e large",
+        "text": "INCOMPLET Fl\u00E9au d\u0027armes en cha\u00EEnes",
         "name": "INCOMPLET",
-        "type": "\u00C9p\u00E9e large",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET Dague simple",
-        "name": "INCOMPLET",
-        "type": "Dague simple",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET \u00C9p\u00E9e b\u00E2tarde",
-        "name": "INCOMPLET",
-        "type": "\u00C9p\u00E9e b\u00E2tarde",
+        "type": "Fl\u00E9au d\u0027armes en cha\u00EEnes",
         "cat": "weapon"
       }
     ],
@@ -85049,7 +85711,7 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1"
     ],
     "scout": [
       243
@@ -85057,9 +85719,39 @@
     "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Grande hache arqu\u00E9e",
+        "text": "INCOMPLET Grande hache \u00E0 fendre",
         "name": "INCOMPLET",
-        "type": "Grande hache arqu\u00E9e",
+        "type": "Grande hache \u00E0 fendre",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET \u00C9p\u00E9e rituelle",
+        "name": "INCOMPLET",
+        "type": "\u00C9p\u00E9e rituelle",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET Dague simple",
+        "name": "INCOMPLET",
+        "type": "Dague simple",
         "cat": "weapon"
       }
     ],
@@ -85085,24 +85777,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLET",
-    "tradeItems": [
-      {
-        "text": "INCOMPLET Dague lunaire",
-        "name": "INCOMPLET",
-        "type": "Dague lunaire",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLET$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3"
     ],
     "scout": [
@@ -85121,7 +85795,7 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1"
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
     ],
     "scout": [
       243
@@ -85129,9 +85803,57 @@
     "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Grande hache \u00E0 fendre",
+        "text": "INCOMPLET \u00C9p\u00E9e large",
         "name": "INCOMPLET",
-        "type": "Grande hache \u00E0 fendre",
+        "type": "\u00C9p\u00E9e large",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET \u00C9p\u00E9e b\u00E2tarde",
+        "name": "INCOMPLET",
+        "type": "\u00C9p\u00E9e b\u00E2tarde",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET Grande hache arqu\u00E9e",
+        "name": "INCOMPLET",
+        "type": "Grande hache arqu\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLET$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLET",
+    "tradeItems": [
+      {
+        "text": "INCOMPLET Dague lunaire",
+        "name": "INCOMPLET",
+        "type": "Dague lunaire",
         "cat": "weapon"
       }
     ],
@@ -85253,9 +85975,9 @@
     "name": "INCOMPLET",
     "tradeItems": [
       {
-        "text": "INCOMPLET Lame du sanctuaire",
+        "text": "INCOMPLET \u00C9p\u00E9e du sanctuaire",
         "name": "INCOMPLET",
-        "type": "Lame du sanctuaire",
+        "type": "\u00C9p\u00E9e du sanctuaire",
         "cat": "weapon"
       }
     ],
@@ -85347,9 +86069,9 @@
     "name": "Makoto",
     "tradeItems": [
       {
-        "text": "Makoto Cursed Blade",
+        "text": "Makoto Lame maudite",
         "name": "Makoto",
-        "type": "Cursed Blade",
+        "type": "Lame maudite",
         "cat": "weapon"
       }
     ],
@@ -85371,9 +86093,9 @@
     "name": "Penance",
     "tradeItems": [
       {
-        "text": "Penance Conscripted Instrument",
+        "text": "Penance Instrument conscrit",
         "name": "Penance",
-        "type": "Conscripted Instrument",
+        "type": "Instrument conscrit",
         "cat": "weapon"
       }
     ],
@@ -85393,6 +86115,18 @@
         "text": "Rougebec \u00C9p\u00E9e courte",
         "name": "Rougebec",
         "type": "\u00C9p\u00E9e courte",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Rougebec$"
+  },
+  {
+    "name": "Rougebec",
+    "tradeItems": [
+      {
+        "text": "Rougebec \u00C9p\u00E9e courte runeforg\u00E9e",
+        "name": "Rougebec",
+        "type": "\u00C9p\u00E9e courte runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
@@ -85420,9 +86154,9 @@
     "name": "Lame de sable",
     "tradeItems": [
       {
-        "text": "Lame de sable Covetous Blade",
+        "text": "Lame de sable Lame avide",
         "name": "Lame de sable",
-        "type": "Covetous Blade",
+        "type": "Lame avide",
         "cat": "weapon"
       }
     ],
@@ -85454,16 +86188,28 @@
       243,
       15847
     ],
-    "name": "Seske\u0027s Spoon",
+    "name": "Cuill\u00E8re de Seske",
     "tradeItems": [
       {
-        "text": "Seske\u0027s Spoon Couteau de m\u00E9g\u00E8re",
-        "name": "Seske\u0027s Spoon",
+        "text": "Cuill\u00E8re de Seske Couteau de m\u00E9g\u00E8re",
+        "name": "Cuill\u00E8re de Seske",
         "type": "Couteau de m\u00E9g\u00E8re",
         "cat": "weapon"
       }
     ],
-    "namePattern": "^Seske\u0027s\\ Spoon$"
+    "namePattern": "^Cuill\u00E8re\\ de\\ Seske$"
+  },
+  {
+    "name": "Cuill\u00E8re de Seske",
+    "tradeItems": [
+      {
+        "text": "Cuill\u00E8re de Seske Couteau de m\u00E9g\u00E8re runeforg\u00E9",
+        "name": "Cuill\u00E8re de Seske",
+        "type": "Couteau de m\u00E9g\u00E8re runeforg\u00E9",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Cuill\u00E8re\\ de\\ Seske$"
   },
   {
     "baseItemIds": [
@@ -85499,9 +86245,9 @@
     "name": "Piq\u00FBre frissonnante",
     "tradeItems": [
       {
-        "text": "Piq\u00FBre frissonnante Runeforged Bastard Sword",
+        "text": "Piq\u00FBre frissonnante \u00C9p\u00E9e b\u00E2tarde runeforg\u00E9e",
         "name": "Piq\u00FBre frissonnante",
-        "type": "Runeforged Bastard Sword",
+        "type": "\u00C9p\u00E9e b\u00E2tarde runeforg\u00E9e",
         "cat": "weapon"
       }
     ],
@@ -85586,6 +86332,18 @@
     "namePattern": "^Viper\u0027s\\ Pledge$"
   },
   {
+    "name": "Viper\u0027s Pledge",
+    "tradeItems": [
+      {
+        "text": "Viper\u0027s Pledge Dague de saign\u00E9e runeforg\u00E9e",
+        "name": "Viper\u0027s Pledge",
+        "type": "Dague de saign\u00E9e runeforg\u00E9e",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Viper\u0027s\\ Pledge$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11"
     ],
@@ -85620,6 +86378,36 @@
       }
     ],
     "namePattern": "^Morsure\\ de\\ l\u0027hiver$"
+  },
+  {
+    "name": "Morsure de l\u0027hiver",
+    "tradeItems": [
+      {
+        "text": "Morsure de l\u0027hiver Surin en verre runeforg\u00E9",
+        "name": "Morsure de l\u0027hiver",
+        "type": "Surin en verre runeforg\u00E9",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Morsure\\ de\\ l\u0027hiver$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman13"
+    ],
+    "scout": [
+      16351
+    ],
+    "name": "Courroux de Zalatl",
+    "tradeItems": [
+      {
+        "text": "Courroux de Zalatl Talisman condamn\u00E9",
+        "name": "Courroux de Zalatl",
+        "type": "Talisman condamn\u00E9",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Courroux\\ de\\ Zalatl$"
   },
   {
     "baseItemIds": [

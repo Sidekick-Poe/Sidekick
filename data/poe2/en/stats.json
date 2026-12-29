@@ -2611,6 +2611,14 @@
     "pattern": "^All\\ Elemental\\ Damage\\ from\\ Hits\\ Contributes\\ to\\ Shock\\ Chance$"
   },
   {
+    "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4103496559"
+    ],
+    "pattern": "^All\\ Extra\\ Content\\ in\\ (?:area|Area|map|Map)\\ has\\ a\\ chance\\ to\\ be\\ infuenced\\ by\\ the\\ Sanguar$"
+  },
+  {
     "text": "All items dropped are converted to Gold",
     "lines": 1,
     "tradeIds": [],
@@ -3054,7 +3062,10 @@
   {
     "text": "Allies in your Presence Regenerate # Rage per second if you have gained Rage Recently",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_678416802",
+      "fractured.stat_678416802"
+    ],
     "pattern": "^Allies\\ in\\ your\\ Presence\\ Regenerate\\ (\\\u002B?[-0-9,.]\u002B)\\ Rage\\ per\\ second\\ if\\ you\\ have\\ gained\\ Rage\\ Recently$"
   },
   {
@@ -3108,7 +3119,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16330"
+      "crafted.stat_2954116742|16330",
+      "enchant.stat_2954116742|16330",
+      "explicit.stat_2954116742|16330"
     ],
     "pattern": "^Allocates\\ A\\ Thirst\\ for\\ (?:less|Less)$"
   },
@@ -3121,7 +3134,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16330"
+      "crafted.stat_2954116742|16330",
+      "enchant.stat_2954116742|16330",
+      "explicit.stat_2954116742|16330"
     ],
     "pattern": "^Allocates\\ A\\ Thirst\\ for\\ More$"
   },
@@ -3495,7 +3510,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|6681"
+      "crafted.stat_2954116742|6681",
+      "enchant.stat_2954116742|6681",
+      "explicit.stat_2954116742|6681"
     ],
     "pattern": "^Allocates\\ Ancestral\\ Blockade$"
   },
@@ -3508,7 +3525,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|27049"
+      "crafted.stat_2954116742|27049",
+      "enchant.stat_2954116742|27049",
+      "explicit.stat_2954116742|27049"
     ],
     "pattern": "^Allocates\\ Ancestral\\ Boon$"
   },
@@ -3568,7 +3587,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|2226"
+      "crafted.stat_2954116742|2226",
+      "enchant.stat_2954116742|2226",
+      "explicit.stat_2954116742|2226"
     ],
     "pattern": "^Allocates\\ Apostle\\ of\\ Decay$"
   },
@@ -4037,7 +4058,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|3608"
+      "crafted.stat_2954116742|3608",
+      "enchant.stat_2954116742|3608",
+      "explicit.stat_2954116742|3608"
     ],
     "pattern": "^Allocates\\ Battle\\ Dance$"
   },
@@ -4191,7 +4214,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|143"
+      "crafted.stat_2954116742|143",
+      "enchant.stat_2954116742|143",
+      "explicit.stat_2954116742|143"
     ],
     "pattern": "^Allocates\\ Blackfire\\ Brew$"
   },
@@ -4204,7 +4229,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|21816"
+      "crafted.stat_2954116742|21816",
+      "enchant.stat_2954116742|21816",
+      "explicit.stat_2954116742|21816"
     ],
     "pattern": "^Allocates\\ Blade\\ Capacitor$"
   },
@@ -4249,7 +4276,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|49770"
+      "crafted.stat_2954116742|49770",
+      "enchant.stat_2954116742|49770",
+      "explicit.stat_2954116742|49770"
     ],
     "pattern": "^Allocates\\ Blade\\ Transistor$"
   },
@@ -4275,7 +4304,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|32979"
+      "crafted.stat_2954116742|32979",
+      "enchant.stat_2954116742|32979",
+      "explicit.stat_2954116742|32979"
     ],
     "pattern": "^Allocates\\ Blademaster$"
   },
@@ -5012,7 +5043,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|35324",
       "enchant.stat_2954116742|35324",
-      "explicit.stat_2954116742|35324"
+      "explicit.stat_2954116742|35324",
+      "fractured.stat_2954116742|35324"
     ],
     "pattern": "^Allocates\\ Burnout$"
   },
@@ -5118,7 +5150,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|54603"
+      "crafted.stat_2954116742|54603",
+      "enchant.stat_2954116742|54603",
+      "explicit.stat_2954116742|54603"
     ],
     "pattern": "^Allocates\\ Cataclysm$"
   },
@@ -5176,7 +5210,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|54425"
+      "crafted.stat_2954116742|54425",
+      "enchant.stat_2954116742|54425",
+      "explicit.stat_2954116742|54425"
     ],
     "pattern": "^Allocates\\ Celestial\\ Concoction$"
   },
@@ -5331,7 +5367,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|23537"
+      "crafted.stat_2954116742|23537",
+      "enchant.stat_2954116742|23537",
+      "explicit.stat_2954116742|23537"
     ],
     "pattern": "^Allocates\\ Champion\\ of\\ Theopolis$"
   },
@@ -5692,7 +5730,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|32094"
+      "crafted.stat_2954116742|32094",
+      "enchant.stat_2954116742|32094",
+      "explicit.stat_2954116742|32094"
     ],
     "pattern": "^Allocates\\ Congelation$"
   },
@@ -5720,7 +5760,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15740"
+      "crafted.stat_2954116742|15740",
+      "enchant.stat_2954116742|15740",
+      "explicit.stat_2954116742|15740"
     ],
     "pattern": "^Allocates\\ Conjurer\u0027s\\ Cocktail$"
   },
@@ -6018,7 +6060,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|7706"
+      "crafted.stat_2954116742|7706",
+      "enchant.stat_2954116742|7706",
+      "explicit.stat_2954116742|7706"
     ],
     "pattern": "^Allocates\\ Crypt\\ Acolyte$"
   },
@@ -6158,7 +6202,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|64326"
+      "crafted.stat_2954116742|64326",
+      "enchant.stat_2954116742|64326",
+      "explicit.stat_2954116742|64326"
     ],
     "pattern": "^Allocates\\ Danger\\ Close$"
   },
@@ -6173,7 +6219,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|7128",
       "enchant.stat_2954116742|7128",
-      "explicit.stat_2954116742|7128"
+      "explicit.stat_2954116742|7128",
+      "fractured.stat_2954116742|7128"
     ],
     "pattern": "^Allocates\\ Dangerous\\ Blossom$"
   },
@@ -6435,7 +6482,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|24387"
+      "crafted.stat_2954116742|24387",
+      "enchant.stat_2954116742|24387",
+      "explicit.stat_2954116742|24387"
     ],
     "pattern": "^Allocates\\ Dekhara\\ Swiftness$"
   },
@@ -6585,9 +6634,11 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|1155",
       "crafted.stat_2954116742|48006",
       "enchant.stat_2954116742|1155",
       "enchant.stat_2954116742|48006",
+      "explicit.stat_2954116742|1155",
       "explicit.stat_2954116742|48006",
       "fractured.stat_2954116742|48006"
     ],
@@ -6681,7 +6732,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|5207"
+      "crafted.stat_2954116742|5207",
+      "enchant.stat_2954116742|5207",
+      "explicit.stat_2954116742|5207"
     ],
     "pattern": "^Allocates\\ Dissimulation$"
   },
@@ -7824,7 +7877,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|2967"
+      "crafted.stat_2954116742|2967",
+      "enchant.stat_2954116742|2967",
+      "explicit.stat_2954116742|2967"
     ],
     "pattern": "^Allocates\\ Eternal\\ Agony$"
   },
@@ -7916,7 +7971,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52977"
+      "crafted.stat_2954116742|52977",
+      "enchant.stat_2954116742|52977",
+      "explicit.stat_2954116742|52977"
     ],
     "pattern": "^Allocates\\ Excruciation$"
   },
@@ -7999,6 +8056,21 @@
       "fractured.stat_2954116742|21206"
     ],
     "pattern": "^Allocates\\ Explosive\\ Impact$"
+  },
+  {
+    "text": "Allocates Explosives Expert",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion10",
+      "Metadata/Items/Currency/DistilledEmotion5",
+      "Metadata/Items/Currency/DistilledEmotion5"
+    ],
+    "tradeIds": [
+      "crafted.stat_2954116742|27417",
+      "enchant.stat_2954116742|27417",
+      "explicit.stat_2954116742|27417"
+    ],
+    "pattern": "^Allocates\\ Explosives\\ Expert$"
   },
   {
     "text": "Allocates Exposed to the Cosmos",
@@ -8262,7 +8334,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|41601"
+      "crafted.stat_2954116742|41601",
+      "enchant.stat_2954116742|41601",
+      "explicit.stat_2954116742|41601"
     ],
     "pattern": "^Allocates\\ Festering\\ Wounds$"
   },
@@ -8604,7 +8678,10 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|44424"
+      "crafted.stat_2954116742|44424",
+      "enchant.stat_2954116742|44424",
+      "explicit.stat_2954116742|44424",
+      "fractured.stat_2954116742|44424"
     ],
     "pattern": "^Allocates\\ For\\ Battle$"
   },
@@ -8617,7 +8694,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47490"
+      "crafted.stat_2954116742|47490",
+      "enchant.stat_2954116742|47490",
+      "explicit.stat_2954116742|47490"
     ],
     "pattern": "^Allocates\\ For\\ Honour$"
   },
@@ -8630,7 +8709,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16981"
+      "crafted.stat_2954116742|16981",
+      "enchant.stat_2954116742|16981",
+      "explicit.stat_2954116742|16981"
     ],
     "pattern": "^Allocates\\ For\\ Justice$"
   },
@@ -8721,7 +8802,10 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29875"
+      "crafted.stat_2954116742|29875",
+      "enchant.stat_2954116742|29875",
+      "explicit.stat_2954116742|29875",
+      "fractured.stat_2954116742|29875"
     ],
     "pattern": "^Allocates\\ Fortified\\ Flask$"
   },
@@ -9253,7 +9337,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|10048"
+      "crafted.stat_2954116742|10048",
+      "enchant.stat_2954116742|10048",
+      "explicit.stat_2954116742|10048"
     ],
     "pattern": "^Allocates\\ Greatsword$"
   },
@@ -9327,7 +9413,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|19195"
+      "crafted.stat_2954116742|19195",
+      "enchant.stat_2954116742|19195",
+      "explicit.stat_2954116742|19195"
     ],
     "pattern": "^Allocates\\ Grounded\\ Chalice$"
   },
@@ -9422,7 +9510,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|44974",
       "enchant.stat_2954116742|44974",
-      "explicit.stat_2954116742|44974"
+      "explicit.stat_2954116742|44974",
+      "fractured.stat_2954116742|44974"
     ],
     "pattern": "^Allocates\\ Hail$"
   },
@@ -9488,6 +9577,19 @@
       "fractured.stat_2954116742|40480"
     ],
     "pattern": "^Allocates\\ Harmonic\\ Generator$"
+  },
+  {
+    "text": "Allocates Harmony of Elements",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion2",
+      "Metadata/Items/Currency/DistilledEmotion4"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|16395"
+    ],
+    "pattern": "^Allocates\\ Harmony\\ of\\ Elements$"
   },
   {
     "text": "Allocates Harness the Elements",
@@ -9561,7 +9663,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16820"
+      "crafted.stat_2954116742|16820",
+      "enchant.stat_2954116742|16820",
+      "explicit.stat_2954116742|16820"
     ],
     "pattern": "^Allocates\\ Heart\\ of\\ the\\ Brave$"
   },
@@ -10363,6 +10467,21 @@
     "pattern": "^Allocates\\ Infernal\\ Limit$"
   },
   {
+    "text": "Allocates Infinite Incantation",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion1",
+      "Metadata/Items/Currency/DistilledEmotion2"
+    ],
+    "tradeIds": [
+      "crafted.stat_2954116742|64037",
+      "enchant.stat_2954116742|64037",
+      "explicit.stat_2954116742|64037"
+    ],
+    "pattern": "^Allocates\\ Infinite\\ Incantation$"
+  },
+  {
     "text": "Allocates Infused Edge",
     "lines": 1,
     "recipe": [
@@ -10803,7 +10922,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|60955"
+      "crafted.stat_2954116742|60955",
+      "enchant.stat_2954116742|60955",
+      "explicit.stat_2954116742|60955"
     ],
     "pattern": "^Allocates\\ Kaom\u0027s\\ Roar$"
   },
@@ -11430,7 +11551,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|53835"
+      "crafted.stat_2954116742|53835",
+      "enchant.stat_2954116742|53835",
+      "explicit.stat_2954116742|53835"
     ],
     "pattern": "^Allocates\\ Lunaris\u0027\\ Despair$"
   },
@@ -11727,7 +11850,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|1403"
+      "crafted.stat_2954116742|1403",
+      "enchant.stat_2954116742|1403",
+      "explicit.stat_2954116742|1403"
     ],
     "pattern": "^Allocates\\ Mechanical\\ Genius$"
   },
@@ -11835,7 +11960,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15287"
+      "crafted.stat_2954116742|15287",
+      "enchant.stat_2954116742|15287",
+      "explicit.stat_2954116742|15287"
     ],
     "pattern": "^Allocates\\ Might\\ of\\ the\\ Ossuary$"
   },
@@ -12114,7 +12241,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|14799"
+      "crafted.stat_2954116742|14799",
+      "enchant.stat_2954116742|14799",
+      "explicit.stat_2954116742|14799"
     ],
     "pattern": "^Allocates\\ Necrolyte$"
   },
@@ -12583,6 +12712,7 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|56366",
       "enchant.stat_2954116742|56366",
       "explicit.stat_2954116742|56366"
     ],
@@ -12661,7 +12791,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15435"
+      "crafted.stat_2954116742|15435",
+      "enchant.stat_2954116742|15435",
+      "explicit.stat_2954116742|15435"
     ],
     "pattern": "^Allocates\\ Perpetual\\ Motion$"
   },
@@ -13267,13 +13399,14 @@
     "text": "Allocates Prospero\u0027s Pact",
     "lines": 1,
     "recipe": [
-      "Metadata/Items/Currency/DistilledEmotion10",
-      "Metadata/Items/Currency/DistilledEmotion5",
-      "Metadata/Items/Currency/DistilledEmotion5"
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|27417",
-      "explicit.stat_2954116742|27417"
+      "crafted.stat_2954116742|9609",
+      "enchant.stat_2954116742|9609",
+      "explicit.stat_2954116742|9609"
     ],
     "pattern": "^Allocates\\ Prospero\u0027s\\ Pact$"
   },
@@ -13444,7 +13577,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|43791",
       "enchant.stat_2954116742|43791",
-      "explicit.stat_2954116742|43791"
+      "explicit.stat_2954116742|43791",
+      "fractured.stat_2954116742|43791"
     ],
     "pattern": "^Allocates\\ Rallying\\ Icon$"
   },
@@ -13585,7 +13719,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52308"
+      "crafted.stat_2954116742|52308",
+      "enchant.stat_2954116742|52308",
+      "explicit.stat_2954116742|52308"
     ],
     "pattern": "^Allocates\\ Ready\\ to\\ Strike$"
   },
@@ -13992,7 +14128,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|13693",
       "enchant.stat_2954116742|13693",
-      "explicit.stat_2954116742|13693"
+      "explicit.stat_2954116742|13693",
+      "fractured.stat_2954116742|13693"
     ],
     "pattern": "^Allocates\\ Rhythm\\ of\\ Ice$"
   },
@@ -14126,7 +14263,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|35220"
+      "crafted.stat_2954116742|35220",
+      "enchant.stat_2954116742|35220",
+      "explicit.stat_2954116742|35220"
     ],
     "pattern": "^Allocates\\ Ruination$"
   },
@@ -14218,7 +14357,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|61197"
+      "crafted.stat_2954116742|61197",
+      "enchant.stat_2954116742|61197",
+      "explicit.stat_2954116742|61197"
     ],
     "pattern": "^Allocates\\ Sanguine\\ Rite$"
   },
@@ -15035,7 +15176,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29530"
+      "crafted.stat_2954116742|29530",
+      "enchant.stat_2954116742|29530",
+      "explicit.stat_2954116742|29530"
     ],
     "pattern": "^Allocates\\ Solaris\u0027\\ Wrath$"
   },
@@ -15095,7 +15238,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55114"
+      "crafted.stat_2954116742|55114",
+      "enchant.stat_2954116742|55114",
+      "explicit.stat_2954116742|55114"
     ],
     "pattern": "^Allocates\\ Specialty\\ Sapper$"
   },
@@ -15591,7 +15736,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|64321"
+      "crafted.stat_2954116742|64321",
+      "enchant.stat_2954116742|64321",
+      "explicit.stat_2954116742|64321"
     ],
     "pattern": "^Allocates\\ Stomped$"
   },
@@ -15604,7 +15751,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55449"
+      "crafted.stat_2954116742|55449",
+      "enchant.stat_2954116742|55449",
+      "explicit.stat_2954116742|55449"
     ],
     "pattern": "^Allocates\\ Stopping\\ Power$"
   },
@@ -15773,9 +15922,11 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|19183",
       "crafted.stat_2954116742|45177",
       "enchant.stat_2954116742|19183",
       "enchant.stat_2954116742|45177",
+      "explicit.stat_2954116742|19183",
       "explicit.stat_2954116742|45177"
     ],
     "pattern": "^Allocates\\ Strike\\ True$"
@@ -15791,7 +15942,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|33922",
       "enchant.stat_2954116742|33922",
-      "explicit.stat_2954116742|33922"
+      "explicit.stat_2954116742|33922",
+      "fractured.stat_2954116742|33922"
     ],
     "pattern": "^Allocates\\ Stripped\\ Defences$"
   },
@@ -15804,7 +15956,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29274"
+      "crafted.stat_2954116742|29274",
+      "enchant.stat_2954116742|29274",
+      "explicit.stat_2954116742|29274"
     ],
     "pattern": "^Allocates\\ Strong\\ Brew$"
   },
@@ -16007,7 +16161,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|19391"
+      "crafted.stat_2954116742|19391",
+      "enchant.stat_2954116742|19391",
+      "explicit.stat_2954116742|19391"
     ],
     "pattern": "^Allocates\\ Sweeping\\ Flame$"
   },
@@ -16761,7 +16917,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|18357"
+      "crafted.stat_2954116742|18357",
+      "enchant.stat_2954116742|18357",
+      "explicit.stat_2954116742|18357"
     ],
     "pattern": "^Allocates\\ Torturer\u0027s\\ Thrill$"
   },
@@ -17325,7 +17483,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|49467"
+      "crafted.stat_2954116742|49467",
+      "enchant.stat_2954116742|49467",
+      "explicit.stat_2954116742|49467"
     ],
     "pattern": "^Allocates\\ Vampiric\\ Embrace$"
   },
@@ -17338,7 +17498,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52880"
+      "crafted.stat_2954116742|52880",
+      "enchant.stat_2954116742|52880",
+      "explicit.stat_2954116742|52880"
     ],
     "pattern": "^Allocates\\ Vampiric\\ Transfusion$"
   },
@@ -17366,7 +17528,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|36776"
+      "crafted.stat_2954116742|36776",
+      "enchant.stat_2954116742|36776",
+      "explicit.stat_2954116742|36776"
     ],
     "pattern": "^Allocates\\ Veil\\ Beyond\\ Death$"
   },
@@ -17801,7 +17965,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|26363"
+      "crafted.stat_2954116742|26363",
+      "enchant.stat_2954116742|26363",
+      "explicit.stat_2954116742|26363"
     ],
     "pattern": "^Allocates\\ Weary\\ Traveller$"
   },
@@ -17862,7 +18028,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|21877"
+      "crafted.stat_2954116742|21877",
+      "enchant.stat_2954116742|21877",
+      "explicit.stat_2954116742|21877"
     ],
     "pattern": "^Allocates\\ Whispers\\ from\\ the\\ Dark$"
   },
@@ -22348,11 +22516,9 @@
   },
   {
     "text": "Attacks Gain #% of Damage as extra Chaos Damage",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1484500028",
-      "explicit.stat_261503687"
+      "explicit.stat_1288439911"
     ],
     "pattern": "^Attacks\\ Gain\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ as\\ extra\\ Chaos\\ Damage$"
   },
@@ -22426,15 +22592,9 @@
   },
   {
     "text": "Attacks Gain #% of Damage as Extra Physical Damage",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "crafted.stat_4019237939",
-      "desecrated.stat_4019237939",
-      "explicit.stat_1049080093",
-      "explicit.stat_1484500028",
-      "explicit.stat_4019237939",
-      "fractured.stat_4019237939"
+      "explicit.stat_2707870225"
     ],
     "pattern": "^Attacks\\ Gain\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ as\\ Extra\\ Physical\\ Damage$"
   },
@@ -26971,6 +27131,23 @@
     "pattern": "^Bonded:\\ (\\\u002B?[-0-9,.]\u002B)%\\ increased\\ Parry\\ Damage$"
   },
   {
+    "text": "Bonded: #% increased Parry Hit Area of Effect",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
+    "pattern": "^Bonded:\\ (\\\u002B?[-0-9,.]\u002B)%\\ (?:reduced|Reduced)\\ Parry\\ Hit\\ (?:area|Area|map|Map)\\ of\\ Effect$"
+  },
+  {
+    "text": "Bonded: #% increased Parry Hit Area of Effect",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
+    "pattern": "^Bonded:\\ (\\\u002B?[-0-9,.]\u002B)%\\ increased\\ Parry\\ Hit\\ (?:area|Area|map|Map)\\ of\\ Effect$"
+  },
+  {
     "text": "Bonded: #% increased Parry Range",
     "negate": true,
     "lines": 1,
@@ -27545,6 +27722,14 @@
     "pattern": "^Bonded:\\ Minions\\ have\\ (\\\u002B?[-0-9,.]\u002B)%\\ to\\ all\\ Elemental\\ Resistances$"
   },
   {
+    "text": "Bonded: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+    "lines": 2,
+    "tradeIds": [
+      "rune.stat_3555293444"
+    ],
+    "pattern": "^Bonded:\\ Minions\\ Leeching\\ Life\\ from\\ their\\ Hits\\ also\\ causes\\nyou\\ to\\ Leech\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ that\\ much\\ Life$"
+  },
+  {
     "text": "Bonded: Minions Revive #% faster",
     "negate": true,
     "lines": 1,
@@ -27696,6 +27881,14 @@
       "rune.stat_1981392722"
     ],
     "pattern": "^Bonded:\\ Regenerate\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ maximum\\ Life\\ per\\ second$"
+  },
+  {
+    "text": "Bonded: Regenerate #% of maximum Life per second while Sprinting",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_839196018"
+    ],
+    "pattern": "^Bonded:\\ Regenerate\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ maximum\\ Life\\ per\\ second\\ while\\ Sprinting$"
   },
   {
     "text": "Bonded: Regenerate #% of maximum Life per second while Surrounded",
@@ -29495,6 +29688,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Cannot\\ Adapt\\ to\\ Lightning\\ Damage$"
+  },
+  {
+    "text": "Cannot be applied to Hunting Grounds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3674114622"
+    ],
+    "pattern": "^Cannot\\ be\\ applied\\ to\\ Hunting\\ Grounds$"
   },
   {
     "text": "Cannot be Blinded",
@@ -34803,7 +35004,8 @@
     "text": "#% chance to inflict Exposure on Hit",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ chance\\ to\\ inflict\\ Exposure\\ on\\ Hit$"
   },
@@ -38206,6 +38408,14 @@
     "pattern": "^Contains\\ an\\ additional\\ Pirate\\ Unique\\ item$"
   },
   {
+    "text": "Contains an additional Shrine to Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_900830418"
+    ],
+    "pattern": "^Contains\\ an\\ additional\\ Shrine\\ to\\ Romira$"
+  },
+  {
     "text": "Contains buried treasure",
     "lines": 1,
     "tradeIds": [],
@@ -39008,6 +39218,16 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Critical\\ Hits\\ with\\ Spells\\ inflict\\ Impale$"
+  },
+  {
+    "text": "Critical Hits with this weapon are Corrupting",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3731939127",
+      "explicit.stat_3731939127",
+      "fractured.stat_3731939127"
+    ],
+    "pattern": "^Critical\\ Hits\\ with\\ this\\ weapon\\ are\\ Corrupting$"
   },
   {
     "text": "Critical Strikes have Culling Strike",
@@ -42004,6 +42224,14 @@
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ Dream\\ Furnace\\ slots$"
   },
   {
+    "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+    "lines": 2,
+    "tradeIds": [
+      "rune.stat_1931730620"
+    ],
+    "pattern": "^Drop\\ Blood\\ Ground\\ while\\ moving,\\ dealing\\ 25%\\ of\\ your\\nmaximum\\ Life\\ per\\ second\\ as\\ Physical\\ Damage$"
+  },
+  {
     "text": "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to #% of your maximum Life",
     "lines": 1,
     "tradeIds": [
@@ -42679,6 +42907,15 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Empowered\\ Attacks\\ Overwhelm\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Physical\\ Damage\\ Reduction$"
+  },
+  {
+    "text": "Empowered Spells are Corrupting",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_1027907703",
+      "explicit.stat_1027907703"
+    ],
+    "pattern": "^Empowered\\ Spells\\ are\\ Corrupting$"
   },
   {
     "text": "Empowers the Map Boss of a Map \n# use remaining",
@@ -44584,6 +44821,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Essence\\ Drain\\ and\\ Soulrend\\ fire\\ an\\ additional\\ Projectile$"
+  },
+  {
+    "text": "Essence Monsters in Map are Bloodbound",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1987995822"
+    ],
+    "pattern": "^Essence\\ Monsters\\ in\\ (?:area|Area|map|Map)\\ are\\ Bloodbound$"
   },
   {
     "text": "Essences found are a tier higher",
@@ -47072,6 +47317,7 @@
       "explicit.forgemarked|7",
       "fractured.forgemarked|1",
       "fractured.forgemarked|10",
+      "fractured.forgemarked|4",
       "fractured.forgemarked|7"
     ],
     "pattern": "^Forgemark$"
@@ -47213,12 +47459,21 @@
     "pattern": "^Freezes\\ Enemies\\ that\\ are\\ on\\ Full\\ Life$"
   },
   {
-    "text": "Freezes targets with Opening Blows",
+    "text": "Freezes targets with Opening Blows, no more than once per enemy",
+    "negate": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_4029077262"
     ],
-    "pattern": "^Freezes\\ targets\\ with\\ Opening\\ Blows$"
+    "pattern": "^Freezes\\ targets\\ with\\ Opening\\ Blows,\\ no\\ (?:less|Less)\\ than\\ once\\ per\\ enemy$"
+  },
+  {
+    "text": "Freezes targets with Opening Blows, no more than once per enemy",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4029077262"
+    ],
+    "pattern": "^Freezes\\ targets\\ with\\ Opening\\ Blows,\\ no\\ more\\ than\\ once\\ per\\ enemy$"
   },
   {
     "text": "Freezing an Enemy Chills Enemies in # metre radius",
@@ -49572,6 +49827,14 @@
       "rune.stat_3278136794"
     ],
     "pattern": "^Gain\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ as\\ Extra\\ Lightning\\ Damage$"
+  },
+  {
+    "text": "Gain #% of Damage as Extra Lightning Damage against Frozen targets",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1629698196"
+    ],
+    "pattern": "^Gain\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ as\\ Extra\\ Lightning\\ Damage\\ against\\ Frozen\\ targets$"
   },
   {
     "text": "Gain #% of Damage as Extra Lightning Damage if you have Shapeshifted to Human form Recently",
@@ -53801,6 +54064,14 @@
     "pattern": "^Grants\\ Skill:\\ Level\\ (\\\u002B?[-0-9,.]\u002B)\\ Jagged\\ Edge$"
   },
   {
+    "text": "Grants Skill: Level # Kinetic Overload",
+    "lines": 1,
+    "tradeIds": [
+      "skill.kinetic_overload"
+    ],
+    "pattern": "^Grants\\ Skill:\\ Level\\ (\\\u002B?[-0-9,.]\u002B)\\ Kinetic\\ Overload$"
+  },
+  {
     "text": "Grants Skill: Level # Life Remnants",
     "lines": 1,
     "tradeIds": [
@@ -54441,6 +54712,14 @@
       "skill.byrnabas_tornado_lightning"
     ],
     "pattern": "^Grants\\ Skill:\\ Level\\ (\\\u002B?[-0-9,.]\u002B)\\ Storm\\ Caster$"
+  },
+  {
+    "text": "Grants Skill: Level # Stormhunt",
+    "lines": 1,
+    "tradeIds": [
+      "skill.stormhunt"
+    ],
+    "pattern": "^Grants\\ Skill:\\ Level\\ (\\\u002B?[-0-9,.]\u002B)\\ Stormhunt$"
   },
   {
     "text": "Grants Skill: Level # Suspend in Time",
@@ -57650,6 +57929,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Holy\\ Flame\\ Totem\\ has\\ (\\\u002B?[-0-9,.]\u002B)%\\ reduced\\ Projectile\\ Speed$"
+  },
+  {
+    "text": "Hulking Form",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3444701933"
+    ],
+    "pattern": "^Hulking\\ Form$"
   },
   {
     "text": "Humanoid Monsters have #% increased Effectiveness",
@@ -65297,7 +65584,8 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1482170859"
+      "explicit.stat_1482170859",
+      "rune.stat_1482170859"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ (?:reduced|Reduced)\\ Damage\\ while\\ on\\ Low\\ Mana$"
   },
@@ -65305,7 +65593,8 @@
     "text": "#% increased Damage while on Low Mana",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1482170859"
+      "explicit.stat_1482170859",
+      "rune.stat_1482170859"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ increased\\ Damage\\ while\\ on\\ Low\\ Mana$"
   },
@@ -67049,7 +67338,10 @@
   {
     "text": "#% increased Effect of Puppet Master",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
+    ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ increased\\ Effect\\ of\\ Puppet\\ Master$"
   },
   {
@@ -73529,8 +73821,11 @@
   },
   {
     "text": "#% increased Parry Hit Area of Effect",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ increased\\ Parry\\ Hit\\ (?:area|Area|map|Map)\\ of\\ Effect$"
   },
   {
@@ -76169,7 +76464,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1482170859",
-      "explicit.stat_2462683918"
+      "explicit.stat_2462683918",
+      "rune.stat_1482170859"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ increased\\ Spell\\ Damage\\ while\\ not\\ on\\ Low\\ Mana$"
   },
@@ -77985,7 +78281,8 @@
     "text": "Inflict Exposure on Hit",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^Inflict\\ Exposure\\ on\\ Hit$"
   },
@@ -78229,6 +78526,14 @@
       "explicit.stat_359380213"
     ],
     "pattern": "^Inflicts\\ Elemental\\ Exposure\\ when\\ this\\ Weapon\\ Fully\\ Breaks\\ Armour$"
+  },
+  {
+    "text": "Inflicts Molten Gold on Hit if you have Heavy Stunned a target in the past 10 seconds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1095321948"
+    ],
+    "pattern": "^Inflicts\\ Molten\\ Gold\\ on\\ Hit\\ if\\ you\\ have\\ Heavy\\ Stunned\\ a\\ target\\ in\\ the\\ past\\ 10\\ seconds$"
   },
   {
     "text": "Inflicts Runefather\u0027s Challenge on enemies # metres in front of you when Raised, no more than once every 2 seconds",
@@ -83238,6 +83543,14 @@
     "pattern": "^(?:area|Area|map|Map)\\ Bosses\\ have\\ (\\\u002B?[-0-9,.]\u002B)\\ additional\\ Modifiers$"
   },
   {
+    "text": "Map contains a Bloodbound Feeder",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_856054164"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ a\\ Bloodbound\\ Feeder$"
+  },
+  {
     "text": "Map contains # additional Abysses",
     "lines": 1,
     "tradeIds": [
@@ -83335,6 +83648,14 @@
     "pattern": "^(?:area|Area|map|Map)\\ contains\\ an\\ additional\\ Azmeri\\ Spirit$"
   },
   {
+    "text": "Map contains an additional Bloodbound Rogue Exile",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3289741000"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ an\\ additional\\ Bloodbound\\ Rogue\\ Exile$"
+  },
+  {
     "text": "Map contains an additional Breach",
     "lines": 1,
     "tradeIds": [
@@ -83397,6 +83718,22 @@
     "pattern": "^(?:area|Area|map|Map)\\ contains\\ Baran\u0027s\\ Citadel\\nItem\\ Quantity\\ increases\\ amount\\ of\\ Rewards\\ Baran\\ drops\\ by\\ 20%\\ of\\ its\\ value$"
   },
   {
+    "text": "Map contains Caedron, the Hyena Lord and many packs of lesser beasts",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1869653754"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ Caedron,\\ the\\ Hyena\\ Lord\\ and\\ many\\ packs\\ of\\ lesser\\ beasts$"
+  },
+  {
+    "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2389318376"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ Chetza,\\ the\\ Feathered\\ Plague\\ and\\ many\\ packs\\ of\\ mutated\\ wildlife$"
+  },
+  {
     "text": "Map contains Drox\u0027s Citadel\nItem Quantity increases amount of Rewards Drox drops by 20% of its value",
     "lines": 2,
     "tradeIds": [],
@@ -83411,6 +83748,14 @@
     "pattern": "^(?:area|Area|map|Map)\\ contains\\ four\\ additional\\ Abysses$"
   },
   {
+    "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_286272493"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ Gorian,\\ the\\ Moving\\ Earth\\ and\\ many\\ packs\\ of\\ their\\ brood\\ of\\ vermin$"
+  },
+  {
     "text": "Map contains #% increased number of Runic Monster Markers",
     "lines": 1,
     "tradeIds": [
@@ -83418,6 +83763,14 @@
       "implicit.stat_1640965354"
     ],
     "pattern": "^(?:area|Area|map|Map)\\ contains\\ (\\\u002B?[-0-9,.]\u002B)%\\ increased\\ number\\ of\\ Runic\\ Monster\\ Markers$"
+  },
+  {
+    "text": "Map contains Karash, The Dune Dweller and many packs of arachnoids",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3289135505"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ Karash,\\ The\\ Dune\\ Dweller\\ and\\ many\\ packs\\ of\\ arachnoids$"
   },
   {
     "text": "Map contains #% reduced number of Runic Monster Markers",
@@ -83428,6 +83781,30 @@
       "implicit.stat_1640965354"
     ],
     "pattern": "^(?:area|Area|map|Map)\\ contains\\ (\\\u002B?[-0-9,.]\u002B)%\\ reduced\\ number\\ of\\ Runic\\ Monster\\ Markers$"
+  },
+  {
+    "text": "Map contains The Black Crow and many packs of bramble beasts",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1592393706"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ The\\ Black\\ Crow\\ and\\ many\\ packs\\ of\\ bramble\\ beasts$"
+  },
+  {
+    "text": "Map contains The Crimson Wildwood",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2862642443"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ The\\ Crimson\\ Wildwood$"
+  },
+  {
+    "text": "Map contains The Sandstrider and many packs aquatic mutations",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2331158889"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ The\\ Sandstrider\\ and\\ many\\ packs\\ aquatic\\ mutations$"
   },
   {
     "text": "Map contains three additional Breaches",
@@ -83442,6 +83819,22 @@
     "lines": 2,
     "tradeIds": [],
     "pattern": "^(?:area|Area|map|Map)\\ contains\\ Veritania\u0027s\\ Citadel\\nItem\\ Quantity\\ increases\\ amount\\ of\\ Rewards\\ Veritania\\ drops\\ by\\ 20%\\ of\\ its\\ value$"
+  },
+  {
+    "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2771409108"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ Xilozoma,\\ the\\ Maw-Beast\\ and\\ many\\ packs\\ of\\ beasts\\ infused\\ with\\ the\\ elements$"
+  },
+  {
+    "text": "Map contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1269385073"
+    ],
+    "pattern": "^(?:area|Area|map|Map)\\ contains\\ Zekoa,\\ the\\ Headcrusher\\ and\\ many\\ packs\\ of\\ brutish\\ quadrapeds$"
   },
   {
     "text": "Map has a Vaal Side Area",
@@ -86249,6 +86642,14 @@
       "explicit.stat_78985352"
     ],
     "pattern": "^Minions\\ Intimidate\\ Enemies\\ for\\ 4\\ seconds\\ on\\ Hit$"
+  },
+  {
+    "text": "Minions Leech #% of Physical Attack Damage as Life",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3097991065"
+    ],
+    "pattern": "^Minions\\ Leech\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Physical\\ Attack\\ Damage\\ as\\ Life$"
   },
   {
     "text": "Minions lose #% Life per 10 Tribute you have when following Commands",
@@ -90737,8 +91138,11 @@
   },
   {
     "text": "Non-Channelling Attacks cost an additional #% of your maximum Mana",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
     "pattern": "^Non-Channelling\\ Attacks\\ cost\\ an\\ additional\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ your\\ maximum\\ Mana$"
   },
   {
@@ -90857,6 +91261,14 @@
     "pattern": "^Non-Channelling\\ Spells\\ cost\\ an\\ additional\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ your\\ maximum\\ Life$"
   },
   {
+    "text": "Non-Channelling Spells cost an additional #% of your maximum Mana",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
+    "pattern": "^Non-Channelling\\ Spells\\ cost\\ an\\ additional\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ your\\ maximum\\ Mana$"
+  },
+  {
     "text": "Non-Channelling Spells cost Double Mana and Critically Hit",
     "lines": 1,
     "tradeIds": [],
@@ -90912,6 +91324,14 @@
       "explicit.stat_3843734793"
     ],
     "pattern": "^Non-Channelling\\ Spells\\ deal\\ (\\\u002B?[-0-9,.]\u002B)%\\ reduced\\ Damage\\ per\\ 100\\ maximum\\ Mana$"
+  },
+  {
+    "text": "Non-Channelling Spells Gain #% of Damage as extra Fire damage for each 100 current Mana you have",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2095463804"
+    ],
+    "pattern": "^Non-Channelling\\ Spells\\ Gain\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ as\\ extra\\ Fire\\ damage\\ for\\ each\\ 100\\ current\\ Mana\\ you\\ have$"
   },
   {
     "text": "Non-Channelling Spells have #% chance to cost Double Mana and Critically Hit",
@@ -93490,6 +93910,14 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ from\\ Hits\\ is\\ taken\\ from\\ your\\ Damageable\\ Companion\u0027s\\ Life\\ before\\ you$"
   },
   {
+    "text": "#% of Damage from Hits is taken from your nearest Shade\u0027s Life before you",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_240994661"
+    ],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ from\\ Hits\\ is\\ taken\\ from\\ your\\ nearest\\ Shade\u0027s\\ Life\\ before\\ you$"
+  },
+  {
     "text": "#% of Damage from Hits is taken from your nearest Totem\u0027s Life before you",
     "lines": 1,
     "tradeIds": [
@@ -93697,6 +94125,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ taken\\ while\\ affected\\ by\\ Clarity\\ Recouped\\ as\\ Mana$"
+  },
+  {
+    "text": "#% of Damage with Werewolf and Ice Fragment Skills Converted to Lightning Damage",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4158776678"
+    ],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ of\\ Damage\\ with\\ Werewolf\\ and\\ Ice\\ Fragment\\ Skills\\ Converted\\ to\\ Lightning\\ Damage$"
   },
   {
     "text": "#% of Elemental Damage Converted to Chaos Damage",
@@ -95095,7 +95531,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1156833964",
-      "implicit.stat_1156833964"
+      "implicit.stat_1156833964",
+      "rune.stat_1156833964"
     ],
     "pattern": "^Parried\\ Debuff\\ lasts\\ for\\ an\\ additional\\ (\\\u002B?[-0-9,.]\u002B)\\ second$"
   },
@@ -108646,7 +109083,10 @@
     "text": "#% reduced Effect of Puppet Master",
     "negate": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
+    ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ reduced\\ Effect\\ of\\ Puppet\\ Master$"
   },
   {
@@ -115003,8 +115443,11 @@
   {
     "text": "#% reduced Parry Hit Area of Effect",
     "negate": true,
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ reduced\\ Parry\\ Hit\\ (?:area|Area|map|Map)\\ of\\ Effect$"
   },
   {
@@ -117570,7 +118013,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1482170859",
-      "explicit.stat_2462683918"
+      "explicit.stat_2462683918",
+      "rune.stat_1482170859"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ reduced\\ Spell\\ Damage\\ while\\ not\\ on\\ Low\\ Mana$"
   },
@@ -120340,12 +120784,21 @@
     "pattern": "^Require\\ (\\\u002B?[-0-9,.]\u002B)\\ fewer\\ enemies\\ to\\ be\\ Surrounded$"
   },
   {
-    "text": "Requires no charge to use",
-    "lines": 1,
+    "text": "Requires no charge to use\nCannot be used more than once per second",
+    "negate": true,
+    "lines": 2,
     "tradeIds": [
       "explicit.stat_239702896"
     ],
-    "pattern": "^Requires\\ no\\ charge\\ to\\ use$"
+    "pattern": "^Requires\\ no\\ charge\\ to\\ use\\nCannot\\ be\\ used\\ (?:less|Less)\\ than\\ once\\ per\\ second$"
+  },
+  {
+    "text": "Requires no charge to use\nCannot be used more than once per second",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_239702896"
+    ],
+    "pattern": "^Requires\\ no\\ charge\\ to\\ use\\nCannot\\ be\\ used\\ more\\ than\\ once\\ per\\ second$"
   },
   {
     "text": "Rerolling Favours at Ritual Altars costs #% increased Tribute",
@@ -122558,6 +123011,23 @@
     "pattern": "^Skills\\ deal\\ (\\\u002B?[-0-9,.]\u002B)%\\ reduced\\ Damage\\ per\\ Connected\\ Red\\ Support\\ Gem$"
   },
   {
+    "text": "Skills detonated by Detonators deal #% more Damage",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_7517087"
+    ],
+    "pattern": "^Skills\\ detonated\\ by\\ Detonators\\ deal\\ (\\\u002B?[-0-9,.]\u002B)%\\ (?:less|Less)\\ Damage$"
+  },
+  {
+    "text": "Skills detonated by Detonators deal #% more Damage",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_7517087"
+    ],
+    "pattern": "^Skills\\ detonated\\ by\\ Detonators\\ deal\\ (\\\u002B?[-0-9,.]\u002B)%\\ more\\ Damage$"
+  },
+  {
     "text": "Skills Fire # additional Projectile for 4 seconds after\nyou consume a total of 12 Steel Shards",
     "lines": 2,
     "tradeIds": [],
@@ -123226,7 +123696,18 @@
     "pattern": "^Skills\\ which\\ throw\\ Traps\\ Cost\\ Life\\ instead\\ of\\ Mana$"
   },
   {
+    "text": "Skills which Throw Traps have \u002B# Cooldown use",
+    "lines": 1,
+    "tradeIds": [
+      "desecrated.stat_4001105802",
+      "explicit.stat_4001105802",
+      "implicit.stat_4001105802"
+    ],
+    "pattern": "^Skills\\ which\\ Throw\\ Traps\\ have\\ \\\u002B([-0-9,.]\u002B)\\ Cooldown\\ use$"
+  },
+  {
     "text": "Skills which Throw Traps have \u002B# Cooldown Use",
+    "matchedFuzzily": true,
     "value": 1,
     "lines": 1,
     "tradeIds": [
@@ -123238,6 +123719,7 @@
   },
   {
     "text": "Skills which Throw Traps have \u002B# Cooldown Uses",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_4001105802",
@@ -128443,6 +128925,14 @@
     "pattern": "^Strongboxes\\ in\\ (?:area|Area|map|Map)\\ have\\ (\\\u002B?[-0-9,.]\u002B)%\\ chance\\ to\\ contain\\ an\\ additional\\ Vaal\\ Orb$"
   },
   {
+    "text": "Strongboxes in Map summon Bloodbound Rare monsters",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2392272770"
+    ],
+    "pattern": "^Strongboxes\\ in\\ (?:area|Area|map|Map)\\ summon\\ Bloodbound\\ Rare\\ monsters$"
+  },
+  {
     "text": "Stun Threshold is based on Energy Shield instead of Life",
     "lines": 1,
     "tradeIds": [],
@@ -129219,6 +129709,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Summoning\\ Circle\\ Bosses\\ have\\ a\\ (\\\u002B?[-0-9,.]\u002B)%\\ chance\\ to\\ have\\ an\\ additional\\ Monster\\ Modifier$"
+  },
+  {
+    "text": "Summoning Circles are bent to the will of Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4095432077"
+    ],
+    "pattern": "^Summoning\\ Circles\\ are\\ bent\\ to\\ the\\ will\\ of\\ Romira$"
   },
   {
     "text": "Summoning Circles have a #% chance to be encrusted with Essences, adding multiple Essences to the boss",
@@ -136329,7 +136827,8 @@
     "tradeIds": [
       "desecrated.stat_480796730",
       "enchant.stat_480796730",
-      "explicit.stat_480796730"
+      "explicit.stat_480796730",
+      "fractured.stat_480796730"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ to\\ maximum\\ Block\\ chance$"
   },
@@ -136880,7 +137379,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ to\\ maximum\\ number\\ of\\ Summoned\\ Ballista\\ Totems$"
   },
@@ -136889,7 +137389,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ to\\ maximum\\ number\\ of\\ Summoned\\ Golems$"
   },
@@ -136904,7 +137405,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ to\\ maximum\\ number\\ of\\ Summoned\\ Holy\\ Relics$"
   },
@@ -136919,7 +137421,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ to\\ maximum\\ number\\ of\\ Summoned\\ Phantasms$"
   },
@@ -136927,7 +137430,8 @@
     "text": "\u002B# to maximum number of Summoned Totems",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ to\\ maximum\\ number\\ of\\ Summoned\\ Totems$"
   },
@@ -143625,10 +144129,26 @@
     "pattern": "^You\\ are\\ Unaffected\\ by\\ Freeze\\ if\\ you\u0027ve\\ cast\\ Frostbite\\ in\\ the\\ past\\ 10\\ seconds$"
   },
   {
+    "text": "You are Unaffected by Ignite",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2635869389"
+    ],
+    "pattern": "^You\\ are\\ Unaffected\\ by\\ Ignite$"
+  },
+  {
     "text": "You are Unaffected by Ignite if you\u0027ve cast Flammability in the past 10 seconds",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^You\\ are\\ Unaffected\\ by\\ Ignite\\ if\\ you\u0027ve\\ cast\\ Flammability\\ in\\ the\\ past\\ 10\\ seconds$"
+  },
+  {
+    "text": "You are Unaffected by Poison",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1953432004"
+    ],
+    "pattern": "^You\\ are\\ Unaffected\\ by\\ Poison$"
   },
   {
     "text": "You are Unaffected by Shock if you\u0027ve cast Conductivity in the past 10 seconds",
@@ -146590,6 +147110,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Your\\ Skills\\ can\\ have\\ an\\ additional\\ Brand\\ Attached\\ to\\ an\\ Enemy$"
+  },
+  {
+    "text": "Your Skills treat Electrocuted targets as though also Frozen\nCan Consume Electrocution from targets as though it was Freeze",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_1956823238"
+    ],
+    "pattern": "^Your\\ Skills\\ treat\\ Electrocuted\\ targets\\ as\\ though\\ also\\ Frozen\\nCan\\ Consume\\ Electrocution\\ from\\ targets\\ as\\ though\\ it\\ was\\ Freeze$"
   },
   {
     "text": "Your Smothering Towers also grant #% chance to be Frozen, Shocked and Ignited",

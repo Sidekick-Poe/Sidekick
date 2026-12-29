@@ -118,14 +118,6 @@
     "pattern": "^8\u79D2\u5167\u4F60\u6BCF\u51B0\u51CD\u4E00\u540D\u6575\u4EBA\uFF0C\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6280\u80FD\u6548\u679C\u6301\u7E8C\u6642\u9593\uFF0C\u81F3\u591A40%$"
   },
   {
-    "text": "Ambushing Hits inflict Poison",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2540310085"
-    ],
-    "pattern": "^Ambushing\\ Hits\\ inflict\\ Poison$"
-  },
-  {
     "text": "Bulwark",
     "lines": 1,
     "tradeIds": [
@@ -134,12 +126,28 @@
     "pattern": "^Bulwark$"
   },
   {
+    "text": "Cannot be applied to Hunting Grounds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3674114622"
+    ],
+    "pattern": "^Cannot\\ be\\ applied\\ to\\ Hunting\\ Grounds$"
+  },
+  {
     "text": "Conduit",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3831171903|13"
     ],
     "pattern": "^Conduit$"
+  },
+  {
+    "text": "Contains an additional Shrine to Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_900830418"
+    ],
+    "pattern": "^Contains\\ an\\ additional\\ Shrine\\ to\\ Romira$"
   },
   {
     "text": "DNT-UNUSED Life Recovery from Flasks applies to Runic Ward instead during Effect",
@@ -198,14 +206,6 @@
     "pattern": "^DNT-UNUSED\u932F\u8AA4\u503C$"
   },
   {
-    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2262081212"
-    ],
-    "pattern": "^Every\\ 4\\ seconds,\\ Recover\\ 4\\ Life\\ for\\ every\\ 0\\.5\\ Life\\ Recovery\\ per\\ second\\ from\\ Regeneration$"
-  },
-  {
     "text": "Heartstopper",
     "lines": 1,
     "tradeIds": [
@@ -214,12 +214,60 @@
     "pattern": "^Heartstopper$"
   },
   {
+    "text": "Hulking Form",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3444701933"
+    ],
+    "pattern": "^Hulking\\ Form$"
+  },
+  {
+    "text": "Map contains The Crimson Wildwood",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2862642443"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Crimson\\ Wildwood$"
+  },
+  {
+    "text": "Map contains The Sandstrider and many packs aquatic mutations",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2331158889"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Sandstrider\\ and\\ many\\ packs\\ aquatic\\ mutations$"
+  },
+  {
+    "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2771409108"
+    ],
+    "pattern": "^Map\\ contains\\ Xilozoma,\\ the\\ Maw-Beast\\ and\\ many\\ packs\\ of\\ beasts\\ infused\\ with\\ the\\ elements$"
+  },
+  {
     "text": "Oasis",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3831171903|19"
     ],
     "pattern": "^Oasis$"
+  },
+  {
+    "text": "Strongboxes in Map summon Bloodbound Rare monsters",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2392272770"
+    ],
+    "pattern": "^Strongboxes\\ in\\ Map\\ summon\\ Bloodbound\\ Rare\\ monsters$"
+  },
+  {
+    "text": "Summoning Circles are bent to the will of Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4095432077"
+    ],
+    "pattern": "^Summoning\\ Circles\\ are\\ bent\\ to\\ the\\ will\\ of\\ Romira$"
   },
   {
     "text": "\u4E00\u500B\u88AB\u5F81\u670D\u7684\u6838\u5FC3\u5929\u8CE6\u6210\u70BA#",
@@ -310,6 +358,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\u4E0D\u53D7\u5143\u7D20\u8981\u5BB3\u5F71\u97FF$"
+  },
+  {
+    "text": "\u4E0D\u53D7\u6D41\u8840\u5F71\u97FF",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3509044263"
+    ],
+    "pattern": "^\u4E0D\u53D7\u6D41\u8840\u5F71\u97FF$"
   },
   {
     "text": "\u4E0D\u53D7\u81F4\u76F2\u5F71\u97FF",
@@ -1886,6 +1942,14 @@
     "pattern": "^\u4F0F\u64CA\u6280\u80FD\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u7981\u932E\u7D2F\u7A4D$"
   },
   {
+    "text": "\u4F0F\u64CA\u64CA\u4E2D\u6703\u65BD\u52A0\u4E2D\u6BD2",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2540310085"
+    ],
+    "pattern": "^\u4F0F\u64CA\u64CA\u4E2D\u6703\u65BD\u52A0\u4E2D\u6BD2$"
+  },
+  {
     "text": "\u4F0F\u64CA\u64CA\u4E2D\u70BA\u8150\u5316",
     "lines": 1,
     "tradeIds": [
@@ -2081,6 +2145,14 @@
       "explicit.stat_1776968075"
     ],
     "pattern": "^\u4F60\u4E0D\u5177\u6709\u5143\u7D20\u6297\u6027$"
+  },
+  {
+    "text": "\u4F60\u4E0D\u53D7\u9EDE\u71C3\u5F71\u97FF",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2635869389"
+    ],
+    "pattern": "^\u4F60\u4E0D\u53D7\u9EDE\u71C3\u5F71\u97FF$"
   },
   {
     "text": "\u4F60\u4E0D\u5728\u8CA7\u9B54\u72C0\u614B\u6642\uFF0C\u4F60\u5B58\u5728\u7BC4\u570D\u5167\u7684\u53CB\u65B9\u64C1\u6709\u4E0D\u6F54\u4E4B\u529B",
@@ -2532,7 +2604,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3379340589",
-      "explicit.stat_3379340589"
+      "explicit.stat_3379340589",
+      "fractured.stat_3379340589"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)\u4F60\u53EF\u4EE5\u5728\u76EE\u6A19\u8EAB\u4E0A\u65BD\u52A0\u7684\u6700\u5927\u7A7F\u523A\u6578\u91CF$"
   },
@@ -3323,7 +3396,8 @@
     "text": "\u4F60\u5B58\u5728\u7BC4\u570D\u5167\u7684\u53CB\u65B9\u6703\u6BCF\u79D2\u56DE\u5FA9\u7B49\u540C\u65BC\u4F60#%\u6700\u5927\u751F\u547D\u7684\u751F\u547D",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_839061788"
+      "explicit.stat_839061788",
+      "rune.stat_839061788"
     ],
     "pattern": "^\u4F60\u5B58\u5728\u7BC4\u570D\u5167\u7684\u53CB\u65B9\u6703\u6BCF\u79D2\u56DE\u5FA9\u7B49\u540C\u65BC\u4F60(\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u751F\u547D\u7684\u751F\u547D$"
   },
@@ -3331,7 +3405,8 @@
     "text": "\u4F60\u5B58\u5728\u7BC4\u570D\u5167\u7684\u53CB\u65B9\u6703\u6BCF\u79D2\u56DE\u5FA9\u7B49\u540C\u65BC\u4F60#%\u6700\u5927\u9B54\u529B\u7684\u9B54\u529B",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_420762674"
+      "explicit.stat_420762674",
+      "rune.stat_420762674"
     ],
     "pattern": "^\u4F60\u5B58\u5728\u7BC4\u570D\u5167\u7684\u53CB\u65B9\u6703\u6BCF\u79D2\u56DE\u5FA9\u7B49\u540C\u65BC\u4F60(\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u9B54\u529B\u7684\u9B54\u529B$"
   },
@@ -5083,6 +5158,14 @@
     "pattern": "^\u4F60\u7522\u751F\u7684\u75D5\u8DE1\u88AB\u62FE\u8D77\u6642\u6703\u540C\u6642\u5F71\u97FF\u4F60\u8207\u4F60\u5B58\u5728\u7BC4\u570D\u5167\u7684\u53CB\u65B9$"
   },
   {
+    "text": "\u4F60\u7576\u4E0B\u6BCF\u6709100\u9B54\u529B\uFF0C\u975E\u5F15\u5C0E\u6CD5\u8853\u6703\u7372\u5F97\u7B49\u540C\u65BC#%\u50B7\u5BB3\u7684\u984D\u5916\u706B\u7130\u50B7\u5BB3",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2095463804"
+    ],
+    "pattern": "^\u4F60\u7576\u4E0B\u6BCF\u6709100\u9B54\u529B\uFF0C\u975E\u5F15\u5C0E\u6CD5\u8853\u6703\u7372\u5F97\u7B49\u540C\u65BC(\\\u002B?[-0-9,.]\u002B)%\u50B7\u5BB3\u7684\u984D\u5916\u706B\u7130\u50B7\u5BB3$"
+  },
+  {
     "text": "\u4F60\u7576\u524D\u6BCF\u6709\u4E00\u5C64\u6F54\u6DE8\u578B\u614B\uFF0C\u5373\u7372\u5F97\u7B49\u540C\u65BC#%\u50B7\u5BB3\u7684\u9583\u96FB\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [],
@@ -5793,6 +5876,14 @@
     "pattern": "^\u4F60\u7684\u6280\u80FD\u53EF\u4EE5\u5C0D\u6575\u4EBA\u9644\u8457(\\\u002B?[-0-9,.]\u002B)\u500B\u984D\u5916\u70D9$"
   },
   {
+    "text": "\u4F60\u7684\u6280\u80FD\u6703\u4F7F\u4F60\u7684\u6280\u80FD\u6703\u5C07\u611F\u96FB\u76EE\u6A19\u8996\u540C\u6642\u8655\u65BC\u51B0\u51CD\u72C0\u614B\n\u53EF\u5C07\u76EE\u6A19\u8EAB\u4E0A\u7684\u611F\u96FB\u8996\u70BA\u51B0\u51CD\u6D88\u8017",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_1956823238"
+    ],
+    "pattern": "^\u4F60\u7684\u6280\u80FD\u6703\u4F7F\u4F60\u7684\u6280\u80FD\u6703\u5C07\u611F\u96FB\u76EE\u6A19\u8996\u540C\u6642\u8655\u65BC\u51B0\u51CD\u72C0\u614B\\n\u53EF\u5C07\u76EE\u6A19\u8EAB\u4E0A\u7684\u611F\u96FB\u8996\u70BA\u51B0\u51CD\u6D88\u8017$"
+  },
+  {
     "text": "\u4F60\u7684\u64CA\u4E2D\u4E0D\u80FD\u7A7F\u900F\u6216\u7121\u8996\u5143\u7D20\u6297\u6027",
     "lines": 1,
     "tradeIds": [],
@@ -5858,7 +5949,8 @@
     "tradeIds": [
       "desecrated.stat_2653955271",
       "enchant.stat_2653955271",
-      "explicit.stat_2653955271"
+      "explicit.stat_2653955271",
+      "fractured.stat_2653955271"
     ],
     "pattern": "^\u4F60\u7684\u64CA\u4E2D\u6703\u5C07\u706B\u7130\u6297\u6027\u8996\u70BA\u6BD4\u5BE6\u969B\u503C\u9AD8(\\\u002B?[-0-9,.]\u002B)%$"
   },
@@ -11355,7 +11447,8 @@
     "lines": 1,
     "tradeIds": [
       "crafted.stat_2101383955",
-      "explicit.stat_2101383955"
+      "explicit.stat_2101383955",
+      "fractured.stat_2101383955"
     ],
     "pattern": "^\u50B7\u5BB3\u7A7F\u900F(\\\u002B?[-0-9,.]\u002B)%\u5143\u7D20\u6297\u6027$"
   },
@@ -11400,7 +11493,8 @@
     "tradeIds": [
       "desecrated.stat_2653955271",
       "enchant.stat_2653955271",
-      "explicit.stat_2653955271"
+      "explicit.stat_2653955271",
+      "fractured.stat_2653955271"
     ],
     "pattern": "^\u50B7\u5BB3\u7A7F\u900F(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u6297\u6027$"
   },
@@ -11510,6 +11604,7 @@
     "tradeIds": [
       "crafted.stat_718638445",
       "explicit.stat_718638445",
+      "fractured.stat_718638445",
       "implicit.stat_718638445",
       "rune.stat_718638445"
     ],
@@ -11532,6 +11627,7 @@
     "tradeIds": [
       "crafted.stat_718638445",
       "explicit.stat_718638445",
+      "fractured.stat_718638445",
       "implicit.stat_718638445",
       "rune.stat_718638445"
     ],
@@ -12364,12 +12460,9 @@
   },
   {
     "text": "\u002B#\u5168\u90E8\u5371\u96AA\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "desecrated.stat_4283407333",
-      "enchant.stat_4283407333",
-      "explicit.stat_4283407333"
+      "rune.stat_1078570138"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\u5168\u90E8\u5371\u96AA\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A$"
   },
@@ -12679,13 +12772,8 @@
   },
   {
     "text": "\u002B#\u5168\u90E8\u5F13\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A",
-    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_4283407333",
-      "enchant.stat_4283407333",
-      "explicit.stat_4283407333"
-    ],
+    "tradeIds": [],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\u5168\u90E8\u5F13\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A$"
   },
   {
@@ -12812,84 +12900,32 @@
   },
   {
     "text": "\u5168\u90E8\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A\u002B#",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "desecrated.stat_4283407333",
-      "enchant.stat_4283407333",
-      "explicit.stat_4283407333"
+      "explicit.stat_2148999925",
+      "explicit.stat_653358410",
+      "fractured.stat_2148999925",
+      "fractured.stat_653358410",
+      "rune.stat_1062190843",
+      "rune.stat_1078570138",
+      "rune.stat_1839315243",
+      "rune.stat_2148999925",
+      "rune.stat_2296009672",
+      "rune.stat_2305301734",
+      "rune.stat_3148103963",
+      "rune.stat_3268281424",
+      "rune.stat_653358410"
     ],
     "pattern": "^\u5168\u90E8\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A\\\u002B([-0-9,.]\u002B)$"
   },
   {
     "text": "\u5168\u90E8#\u6280\u80FD\u002B#\u7B49\u7D1A",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "crafted.stat_124131830",
-      "crafted.stat_3035140377",
-      "desecrated.stat_124131830",
-      "desecrated.stat_1992191903",
       "desecrated.stat_4283407333",
       "enchant.stat_4283407333",
-      "explicit.stat_1078455967",
-      "explicit.stat_1147690586",
-      "explicit.stat_124131830",
-      "explicit.stat_1992191903",
-      "explicit.stat_3035140377",
-      "explicit.stat_4283407333",
-      "explicit.stat_448592698|10",
-      "explicit.stat_448592698|100",
-      "explicit.stat_448592698|111",
-      "explicit.stat_448592698|115",
-      "explicit.stat_448592698|12",
-      "explicit.stat_448592698|134",
-      "explicit.stat_448592698|145",
-      "explicit.stat_448592698|147",
-      "explicit.stat_448592698|154",
-      "explicit.stat_448592698|158",
-      "explicit.stat_448592698|159",
-      "explicit.stat_448592698|163",
-      "explicit.stat_448592698|183",
-      "explicit.stat_448592698|19",
-      "explicit.stat_448592698|191",
-      "explicit.stat_448592698|197",
-      "explicit.stat_448592698|219",
-      "explicit.stat_448592698|221",
-      "explicit.stat_448592698|222",
-      "explicit.stat_448592698|230",
-      "explicit.stat_448592698|234",
-      "explicit.stat_448592698|261",
-      "explicit.stat_448592698|263",
-      "explicit.stat_448592698|273",
-      "explicit.stat_448592698|276",
-      "explicit.stat_448592698|290",
-      "explicit.stat_448592698|292",
-      "explicit.stat_448592698|3",
-      "explicit.stat_448592698|37",
-      "explicit.stat_448592698|39",
-      "explicit.stat_448592698|45",
-      "explicit.stat_448592698|46",
-      "explicit.stat_448592698|48",
-      "explicit.stat_448592698|5",
-      "explicit.stat_448592698|57",
-      "explicit.stat_448592698|63",
-      "explicit.stat_448592698|77",
-      "explicit.stat_448592698|80",
-      "explicit.stat_448592698|81",
-      "explicit.stat_448592698|82",
-      "explicit.stat_448592698|83",
-      "explicit.stat_448592698|91",
-      "explicit.stat_448592698|98",
-      "explicit.stat_448592698|99",
-      "explicit.stat_67169579",
-      "explicit.stat_805298720",
-      "fractured.stat_124131830",
-      "fractured.stat_1992191903",
-      "fractured.stat_3035140377",
-      "implicit.stat_1078455967",
-      "rune.stat_1147690586",
-      "rune.stat_124131830",
-      "rune.stat_805298720"
+      "explicit.stat_4283407333"
     ],
     "pattern": "^\u5168\u90E8(\\\u002B?[-0-9,.]\u002B)\u6280\u80FD\\\u002B([-0-9,.]\u002B)\u7B49\u7D1A$"
   },
@@ -13688,13 +13724,8 @@
   },
   {
     "text": "\u002B#\u5168\u90E8\u74E6\u723E\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A",
-    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_4283407333",
-      "enchant.stat_4283407333",
-      "explicit.stat_4283407333"
-    ],
+    "tradeIds": [],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\u5168\u90E8\u74E6\u723E\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A$"
   },
   {
@@ -14217,13 +14248,8 @@
   },
   {
     "text": "\u002B#\u5168\u90E8\u9023\u7D50\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A",
-    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_4283407333",
-      "enchant.stat_4283407333",
-      "explicit.stat_4283407333"
-    ],
+    "tradeIds": [],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\u5168\u90E8\u9023\u7D50\u6280\u80FD\u5BF6\u77F3\u7B49\u7D1A$"
   },
   {
@@ -15190,7 +15216,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_275498888",
-      "implicit.stat_275498888"
+      "implicit.stat_275498888",
+      "rune.stat_275498888"
     ],
     "pattern": "^\u6700\u5927\u54C1\u8CEA\u70BA(\\\u002B?[-0-9,.]\u002B)%$"
   },
@@ -16674,7 +16701,8 @@
     "text": "\u5224\u5B9A\u7A7F\u523A\u5E45\u5EA6\u6642\u6703\u5C07\u51B0\u51B7\u50B7\u5BB3\u8996\u540C\u70BA\u7269\u7406",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_2244366478"
+      "explicit.stat_2244366478",
+      "rune.stat_2244366478"
     ],
     "pattern": "^\u5224\u5B9A\u7A7F\u523A\u5E45\u5EA6\u6642\u6703\u5C07\u51B0\u51B7\u50B7\u5BB3\u8996\u540C\u70BA\u7269\u7406$"
   },
@@ -16841,6 +16869,7 @@
     "tradeIds": [
       "desecrated.stat_2544540062",
       "explicit.stat_2544540062",
+      "fractured.stat_2544540062",
       "implicit.stat_2544540062"
     ],
     "pattern": "^\u5275\u9020\u88C2\u7E2B\u7684\u6280\u80FD\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u5275\u9020\u984D\u5916\u4E00\u9053\u88C2\u7E2B$"
@@ -18675,18 +18704,14 @@
   {
     "text": "\u5340\u57DF\u4E2D\u88AB\u737B\u796D\u81F3\u796D\u7940\u795E\u58C7\u7684\u602A\u7269\uFF0C\u589E\u52A0#%\u8CA2\u79AE",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_159726667"
-    ],
+    "tradeIds": [],
     "pattern": "^\u5340\u57DF\u4E2D\u88AB\u737B\u796D\u81F3\u796D\u7940\u795E\u58C7\u7684\u602A\u7269\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u8CA2\u79AE$"
   },
   {
     "text": "\u5340\u57DF\u4E2D\u88AB\u737B\u796D\u81F3\u796D\u7940\u795E\u58C7\u7684\u602A\u7269\uFF0C\u6E1B\u5C11#%\u8CA2\u79AE",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_159726667"
-    ],
+    "tradeIds": [],
     "pattern": "^\u5340\u57DF\u4E2D\u88AB\u737B\u796D\u81F3\u796D\u7940\u795E\u58C7\u7684\u602A\u7269\uFF0C\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u8CA2\u79AE$"
   },
   {
@@ -20906,7 +20931,8 @@
     "tradeIds": [
       "explicit.forgemarked|16",
       "explicit.forgemarked|17",
-      "explicit.forgemarked|18"
+      "explicit.forgemarked|18",
+      "explicit.forgemarked|19"
     ],
     "pattern": "^\u5347\u968E\u7194\u7210\u6A19\u8A18$"
   },
@@ -21010,7 +21036,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3459470913",
-      "explicit.stat_3459470913"
+      "explicit.stat_3459470913",
+      "fractured.stat_3459470913"
     ],
     "pattern": "^\u5371\u96AA\u6709(\\\u002B?[-0-9,.]\u002B)%\u6EFF\u6EA2\u6A5F\u7387\u518D\u6B21\u6B66\u88DD$"
   },
@@ -22068,7 +22095,8 @@
     "text": "\u002B#\u53EC\u559A\u5716\u9A30\u6700\u5927\u6578\u91CF",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\u53EC\u559A\u5716\u9A30\u6700\u5927\u6578\u91CF$"
   },
@@ -22156,7 +22184,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^\u53EC\u559A\u5F29\u5175\u64CA\u4E2D\u6642\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u9020\u6210\u9583\u96FB\u66DD\u66EC$"
   },
@@ -23562,7 +23591,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\u53EC\u559A\u7832\u5854\u5716\u9A30\u6700\u5927\u6578\u91CF\\\u002B([-0-9,.]\u002B)$"
   },
@@ -24857,6 +24887,14 @@
     "pattern": "^\u547D\u5B9A:\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6575\u4EBA\u8EAB\u4E0A\u7684\u5143\u7D20\u7570\u5E38\u72C0\u614B\u6301\u7E8C\u6642\u9593$"
   },
   {
+    "text": "\u547D\u5B9A: \u589E\u52A0#%\u6575\u4EBA\u9EDE\u71C3\u6301\u7E8C\u6642\u9593",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3374444303"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6575\u4EBA\u9EDE\u71C3\u6301\u7E8C\u6642\u9593$"
+  },
+  {
     "text": "\u547D\u5B9A: \u589E\u52A0#%\u65BD\u52A0\u7684\u8150\u8755",
     "lines": 1,
     "tradeIds": [
@@ -25129,6 +25167,14 @@
     "pattern": "^\u547D\u5B9A:\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u8010\u529B\u7403\u6301\u7E8C\u6642\u9593$"
   },
   {
+    "text": "\u547D\u5B9A: \u589E\u52A0#%\u80FD\u91CF\u8B77\u76FE\u5145\u80FD\u7387",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_2863421619"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u80FD\u91CF\u8B77\u76FE\u5145\u80FD\u7387$"
+  },
+  {
     "text": "\u547D\u5B9A: \u589E\u52A0#%\u81F4\u76F2\u6548\u679C",
     "lines": 1,
     "tradeIds": [
@@ -25257,6 +25303,22 @@
     "pattern": "^\u547D\u5B9A:\\ \u5C0D\u4F60\u7684\u64CA\u4E2D\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210$"
   },
   {
+    "text": "\u547D\u5B9A: #\u5C64\u6700\u5927\u76DB\u6012",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_10502714"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ (\\\u002B?[-0-9,.]\u002B)\u5C64\u6700\u5927\u76DB\u6012$"
+  },
+  {
+    "text": "\u547D\u5B9A: \u5F9E\u6E96\u5099\u59FF\u614B\u4E0B\u4F7F\u7528\u7684\u528D\u6280\u80FD\u6709#%\u6A5F\u7387\u6703\u88AB\u8FF4\u97FF",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3493515042"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ \u5F9E\u6E96\u5099\u59FF\u614B\u4E0B\u4F7F\u7528\u7684\u528D\u6280\u80FD\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u6703\u88AB\u8FF4\u97FF$"
+  },
+  {
     "text": "\u547D\u5B9A: \u627F\u53D7\u7684#%\u50B7\u5BB3\u88DC\u511F\u70BA\u751F\u547D",
     "lines": 1,
     "tradeIds": [
@@ -25375,6 +25437,14 @@
       "rune.stat_3793026369"
     ],
     "pattern": "^\u547D\u5B9A:\\ \u690D\u7269\u5728\u9996\u6B21\u9032\u5165\u4F60\u7684\u5B58\u5728\u7BC4\u570D\u6642\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u7ACB\u5373\u904E\u5EA6\u751F\u9577$"
+  },
+  {
+    "text": "\u547D\u5B9A: \u6BCF15\u9EDE\u529B\u91CF\u589E\u52A0#%\u50B7\u5BB3",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_1524834794"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ \u6BCF15\u9EDE\u529B\u91CF\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u50B7\u5BB3$"
   },
   {
     "text": "\u547D\u5B9A: \u6BCF1\u76DB\u6012\u540C\u6642\u589E\u52A0#%\u6CD5\u8853\u50B7\u5BB3",
@@ -25503,6 +25573,14 @@
       "rune.stat_1479161975"
     ],
     "pattern": "^\u547D\u5B9A:\\ \u751F\u547D\u503C\u6240\u53D7\u7684(\\\u002B?[-0-9,.]\u002B)%\u50B7\u5BB3\u7531\u9B54\u529B\u6263\u9664$"
+  },
+  {
+    "text": "\u547D\u5B9A: \u7531\u4F60\u81EA\u8EAB\u4F7F\u7528\u7684\u91CD\u64CA\u6280\u80FD\u6709#%\u6EFF\u6EA2\u6A5F\u7387\u9020\u6210\u9918\u9707",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_1457312571"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ \u7531\u4F60\u81EA\u8EAB\u4F7F\u7528\u7684\u91CD\u64CA\u6280\u80FD\u6709(\\\u002B?[-0-9,.]\u002B)%\u6EFF\u6EA2\u6A5F\u7387\u9020\u6210\u9918\u9707$"
   },
   {
     "text": "\u547D\u5B9A: \u7576\u4F60\u4F7F\u7528\u8B77\u7B26\u6642\uFF0C\u6709#%\u6A5F\u7387\u4E0D\u6D88\u8017\u5145\u80FD",
@@ -25689,6 +25767,14 @@
     "pattern": "^\u547D\u5B9A:\\ \u82E5\u4F60\u8FD1\u671F\u672A\u9583\u907F\u7FFB\u6EFE\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u8B77\u7532\u503C$"
   },
   {
+    "text": "\u547D\u5B9A: #%\u834A\u68D8\u7684\u66B4\u64CA\u7387",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3257673347"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ (\\\u002B?[-0-9,.]\u002B)%\u834A\u68D8\u7684\u66B4\u64CA\u7387$"
+  },
+  {
     "text": "\u547D\u5B9A: \u8655\u65BC\u4F60\u7684\u5B58\u5728\u7BC4\u570D\u4E2D\u7684\u53CB\u65B9\u6BCF\u79D2\u56DE\u5FA9#%\u6700\u5927\u751F\u547D",
     "lines": 1,
     "tradeIds": [
@@ -25703,6 +25789,14 @@
       "rune.stat_3842722415"
     ],
     "pattern": "^\u547D\u5B9A:\\ \u885D\u523A\u6642\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u79FB\u52D5\u901F\u5EA6$"
+  },
+  {
+    "text": "\u547D\u5B9A: \u885D\u523A\u6642\u6BCF\u79D2\u56DE\u5FA9#%\u6700\u5927\u751F\u547D",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_839196018"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ \u885D\u523A\u6642\u6BCF\u79D2\u56DE\u5FA9(\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u751F\u547D$"
   },
   {
     "text": "\u547D\u5B9A: \u88C2\u7E2B\u6280\u80FD\u002B#\u4E0A\u9650",
@@ -25777,6 +25871,14 @@
     "pattern": "^\u547D\u5B9A:\\ \u8CA7\u9B54\u72C0\u614B\u6642\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u9B54\u529B\u6D88\u8017\u6548\u7528$"
   },
   {
+    "text": "\u547D\u5B9A: \u8CE6\u80FD\u653B\u64CA\u7684\u6280\u80FD\u6709#%\u6A5F\u7387\u4E0D\u8A08\u8A72\u6B21\u653B\u64CA",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_2721126863"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ \u8CE6\u80FD\u653B\u64CA\u7684\u6280\u80FD\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u4E0D\u8A08\u8A72\u6B21\u653B\u64CA$"
+  },
+  {
     "text": "\u547D\u5B9A: \u8FD1\u6230\u64CA\u4E2D\u6642\uFF0C\u7372\u5F97#\u5C64\u76DB\u6012",
     "lines": 1,
     "tradeIds": [
@@ -25823,6 +25925,14 @@
       "rune.stat_943343122"
     ],
     "pattern": "^\u547D\u5B9A:\\ (\\\u002B?[-0-9,.]\u002B)\u9EDE\u529B\u91CF$"
+  },
+  {
+    "text": "\u547D\u5B9A: #\u9EDE\u654F\u6377",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_1261474324"
+    ],
+    "pattern": "^\u547D\u5B9A:\\ (\\\u002B?[-0-9,.]\u002B)\u9EDE\u654F\u6377$"
   },
   {
     "text": "\u5492\u8853\u6280\u80FD\u589E\u52A0#%\u6280\u80FD\u6548\u679C\u6301\u7E8C\u6642\u9593",
@@ -26469,7 +26579,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u548C\u65BD\u6CD5\u901F\u5EA6$"
   },
@@ -26478,7 +26589,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u901F\u5EA6$"
   },
@@ -26487,7 +26599,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u65BD\u653E\u901F\u5EA6$"
   },
@@ -26495,7 +26608,8 @@
     "text": "\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u589E\u52A0#%\u65BD\u6CD5\u901F\u5EA6",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u65BD\u6CD5\u901F\u5EA6$"
   },
@@ -26525,7 +26639,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u79FB\u52D5\u901F\u5EA6$"
   },
@@ -26629,7 +26744,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u548C\u65BD\u6CD5\u901F\u5EA6$"
   },
@@ -26639,7 +26755,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u901F\u5EA6$"
   },
@@ -26654,7 +26771,8 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u65BD\u6CD5\u901F\u5EA6$"
   },
@@ -26681,7 +26799,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u79FB\u52D5\u901F\u5EA6$"
   },
@@ -26743,7 +26862,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u9B54\u529B\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u548C\u65BD\u6CD5\u901F\u5EA6$"
   },
@@ -26753,7 +26873,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_145581225"
+      "explicit.stat_145581225",
+      "fractured.stat_145581225"
     ],
     "pattern": "^\u5728\u4EFB\u4F55\u9B54\u529B\u85E5\u5291\u6548\u679C\u671F\u9593\uFF0C\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u548C\u65BD\u6CD5\u901F\u5EA6$"
   },
@@ -26942,6 +27063,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\u5728\u4F60\u8CE6\u4E88\u5854\u7BC4\u570D\u5167\u7684\u6240\u6709\u9632\u5B88\u5854\uFF0C\u9020\u62102\u500D\u50B7\u5BB3$"
+  },
+  {
+    "text": "\u5728\u5077\u53D6#\u6642\uFF0C\u6703\u6539\u70BA\u88AB\u4E00\u500B\u96A8\u6A5F\u7684\u963F\u8332\u83AB\u91CC\u9B42\u9748\u9644\u8EAB\uFF0C\u6301\u7E8C20\u79D2",
+    "lines": 1,
+    "tradeIds": [
+      "enchant.stat_4029996157"
+    ],
+    "pattern": "^\u5728\u5077\u53D6(\\\u002B?[-0-9,.]\u002B)\u6642\uFF0C\u6703\u6539\u70BA\u88AB\u4E00\u500B\u96A8\u6A5F\u7684\u963F\u8332\u83AB\u91CC\u9B42\u9748\u9644\u8EAB\uFF0C\u6301\u7E8C20\u79D2$"
   },
   {
     "text": "\u5728\u5077\u53D6\u671F\u9593\uFF0C\u589E\u52A0#%\u8B77\u7532\u503C\u548C\u9583\u907F\u503C",
@@ -28844,7 +28973,8 @@
     "lines": 1,
     "tradeIds": [
       "crafted.stat_2101383955",
-      "explicit.stat_2101383955"
+      "explicit.stat_2101383955",
+      "fractured.stat_2101383955"
     ],
     "pattern": "^\u5730\u96F7\u50B7\u5BB3\u7A7F\u900F(\\\u002B?[-0-9,.]\u002B)%\u5143\u7D20\u6297\u6027$"
   },
@@ -30042,7 +30172,10 @@
   {
     "text": "\u589E\u52A0#%\u5080\u5121\u5927\u5E2B\u7684\u6548\u679C",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
+    ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5080\u5121\u5927\u5E2B\u7684\u6548\u679C$"
   },
   {
@@ -30509,6 +30642,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -30719,6 +30853,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -30910,6 +31045,7 @@
     "text": "\u589E\u52A0#%\u5315\u9996\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_3586984690",
       "explicit.stat_3586984690",
       "fractured.stat_3586984690"
     ],
@@ -31077,6 +31213,14 @@
       "explicit.stat_2694800111"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5340\u57DF\u4E2D\u7A00\u6709\u63A2\u96AA\u602A\u7269$"
+  },
+  {
+    "text": "\u589E\u52A0#%\u5340\u57DF\u4E2D\u88AB\u737B\u796D\u81F3\u796D\u7940\u795E\u58C7\u7684\u602A\u7269\u6240\u8CE6\u4E88\u7684\u8CA2\u79AE",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_159726667"
+    ],
+    "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5340\u57DF\u4E2D\u88AB\u737B\u796D\u81F3\u796D\u7940\u795E\u58C7\u7684\u602A\u7269\u6240\u8CE6\u4E88\u7684\u8CA2\u79AE$"
   },
   {
     "text": "\u589E\u52A0#%\u5340\u57DF\u4E2D\u88C2\u75D5\u602A\u7269\u6389\u843D\u7684\u88C2\u75D5\u65B7\u7247\u6578\u91CF",
@@ -31763,16 +31907,15 @@
   {
     "text": "\u589E\u52A0#%\u5728\u5730\u5716\u5167\u7684\u796D\u7940\u795E\u58C7\u6240\u737B\u796D\u7684\u602A\u7269\u63D0\u4F9B\u7684\u8CA2\u79AE\u6578\u91CF",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_159726667"
-    ],
+    "tradeIds": [],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5728\u5730\u5716\u5167\u7684\u796D\u7940\u795E\u58C7\u6240\u737B\u796D\u7684\u602A\u7269\u63D0\u4F9B\u7684\u8CA2\u79AE\u6578\u91CF$"
   },
   {
     "text": "\u589E\u52A0#%\u5728\u578B\u614B\u4E4B\u9593\u8B8A\u5F62\u6240\u7372\u5F97\u7684\u52A0\u6210",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1745542449"
+      "explicit.stat_1745542449",
+      "fractured.stat_1745542449"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5728\u578B\u614B\u4E4B\u9593\u8B8A\u5F62\u6240\u7372\u5F97\u7684\u52A0\u6210$"
   },
@@ -31781,7 +31924,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_227374493",
-      "explicit.stat_227374493"
+      "explicit.stat_227374493",
+      "rune.stat_227374493"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5728\u6E96\u5099\u59FF\u614B\u4E0B\u79FB\u52D5\u7684\u79FB\u52D5\u901F\u5EA6\u61F2\u7F70$"
   },
@@ -32572,7 +32716,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_2301718443",
-      "explicit.stat_2301718443"
+      "explicit.stat_2301718443",
+      "fractured.stat_2301718443"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5C0D\u5B8C\u5168\u7834\u7532\u6575\u4EBA\u9020\u6210\u7684\u50B7\u5BB3$"
   },
@@ -34253,6 +34398,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -34602,7 +34748,8 @@
       "explicit.stat_2843214518",
       "explicit.stat_3962278098",
       "fractured.stat_2843214518",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u706B\u7130\u50B7\u5BB3$"
   },
@@ -34867,6 +35014,7 @@
     "text": "\u589E\u52A0#%\u65BD\u52A0\u7684\u8150\u8755",
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_3659499601",
       "explicit.stat_3659499601",
       "fractured.stat_3659499601"
     ],
@@ -35333,7 +35481,8 @@
       "crafted.stat_3962278098",
       "desecrated.stat_3962278098",
       "explicit.stat_3962278098",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6B66\u5668\u706B\u7130\u50B7\u5BB3$"
   },
@@ -35463,41 +35612,31 @@
   {
     "text": "\u589E\u52A0#%\u6BCF\u500B\u9023\u63A5\u7684\u7D05\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u50B7\u5BB3",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3947148752"
-    ],
+    "tradeIds": [],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9023\u63A5\u7684\u7D05\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u50B7\u5BB3$"
   },
   {
     "text": "\u589E\u52A0#%\u6BCF\u500B\u9023\u63A5\u7684\u7DA0\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u6280\u80FD\u901F\u5EA6",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1943936136"
-    ],
+    "tradeIds": [],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9023\u63A5\u7684\u7DA0\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u6280\u80FD\u901F\u5EA6$"
   },
   {
     "text": "\u589E\u52A0#%\u6BCF\u500B\u9023\u63A5\u7684\u85CD\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u66B4\u64CA\u7387",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_610095670"
-    ],
+    "tradeIds": [],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9023\u63A5\u7684\u85CD\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u66B4\u64CA\u7387$"
   },
   {
     "text": "\u589E\u52A0#%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u627E\u5230\u7684\u7269\u54C1\u7A00\u6709\u5EA6",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_313223231"
-    ],
+    "tradeIds": [],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u627E\u5230\u7684\u7269\u54C1\u7A00\u6709\u5EA6$"
   },
   {
     "text": "\u589E\u52A0#%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u80FD\u529B\u503C",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2513318031"
-    ],
+    "tradeIds": [],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u80FD\u529B\u503C$"
   },
   {
@@ -35515,6 +35654,7 @@
   },
   {
     "text": "\u589E\u52A0#%\u6BCF\u6709\u4E00\u9846\u72C2\u6012\u7403\uFF0C\u79FB\u52D5\u901F\u5EA6",
+    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1541516339"
@@ -35530,9 +35670,7 @@
   {
     "text": "\u589E\u52A0#%\u6BCF\u9846\u66B4\u64CA\u7403\u4F7F\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210",
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_4164870816"
-    ],
+    "tradeIds": [],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u9846\u66B4\u64CA\u7403\u4F7F\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210$"
   },
   {
@@ -35628,7 +35766,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_2745872050",
-      "explicit.stat_2745872050"
+      "explicit.stat_2745872050",
+      "fractured.stat_2745872050"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6C99\u76E4\u7684\u79FB\u52D5\u8DDD\u96E2$"
   },
@@ -35953,7 +36092,8 @@
       "crafted.stat_3962278098",
       "desecrated.stat_3962278098",
       "explicit.stat_3962278098",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u50B7\u5BB3$"
   },
@@ -35965,7 +36105,8 @@
       "crafted.stat_3962278098",
       "desecrated.stat_3962278098",
       "explicit.stat_3962278098",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u6280\u80FD\u50B7\u5BB3$"
   },
@@ -36026,7 +36167,8 @@
       "explicit.stat_3962278098",
       "fractured.stat_2974417149",
       "fractured.stat_3962278098",
-      "rune.stat_2974417149"
+      "rune.stat_2974417149",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u6CD5\u8853\u50B7\u5BB3$"
   },
@@ -36042,11 +36184,13 @@
     "lines": 1,
     "tradeIds": [
       "crafted.stat_3962278098",
+      "desecrated.stat_2941585404",
       "desecrated.stat_3962278098",
       "explicit.stat_2941585404",
       "explicit.stat_3962278098",
       "fractured.stat_2941585404",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u9677\u9631\u50B7\u5BB3$"
   },
@@ -37032,7 +37176,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3127297696",
-      "explicit.stat_3127297696"
+      "explicit.stat_3127297696",
+      "fractured.stat_3127297696"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u788E\u7247\u6280\u80FD\u7684\u50B7\u5BB3$"
   },
@@ -37063,6 +37208,7 @@
     "text": "\u589E\u52A0#%\u7948\u9858\u6280\u80FD\u7684\u6700\u5927\u80FD\u91CF",
     "lines": 1,
     "tradeIds": [
+      "crafted.stat_1615901249",
       "desecrated.stat_1615901249",
       "explicit.stat_1615901249"
     ],
@@ -37283,7 +37429,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_859094198",
-      "explicit.stat_859094198"
+      "explicit.stat_859094198",
+      "fractured.stat_859094198"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u7A7F\u523A\u5E45\u5EA6$"
   },
@@ -37362,6 +37509,7 @@
     "tradeIds": [
       "desecrated.stat_3102607795",
       "explicit.stat_3102607795",
+      "fractured.stat_3102607795",
       "rune.stat_3102607795"
     ],
     "pattern": "^\u589E\u52A0\u7B49\u540C\u65BC\u4F60(\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u80FD\u91CF\u8B77\u76FE\u7684\u6688\u7729\u9580\u6ABB$"
@@ -38085,6 +38233,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_3586984690",
       "explicit.stat_3586984690",
       "fractured.stat_3586984690"
     ],
@@ -39005,7 +39154,8 @@
       "explicit.stat_1002362373",
       "explicit.stat_3962278098",
       "fractured.stat_1002362373",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u8FD1\u6230\u706B\u7130\u50B7\u5BB3$"
   },
@@ -39697,6 +39847,7 @@
     "text": "\u589E\u52A0#%\u9677\u9631\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -40281,7 +40432,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3590792340",
-      "explicit.stat_3590792340"
+      "explicit.stat_3590792340",
+      "fractured.stat_3590792340"
     ],
     "pattern": "^\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u9B54\u529B\u85E5\u5291\u5145\u80FD\u7372\u53D6$"
   },
@@ -40984,7 +41136,10 @@
   {
     "text": "\u5982\u679C\u4F60\u8FD1\u671F\u7372\u5F97\u76DB\u6012\uFF0C\u4F60\u5B58\u5728\u4E2D\u7684\u53CB\u65B9\u6BCF\u79D2\u7372\u5F97#\u76DB\u6012",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_678416802",
+      "fractured.stat_678416802"
+    ],
     "pattern": "^\u5982\u679C\u4F60\u8FD1\u671F\u7372\u5F97\u76DB\u6012\uFF0C\u4F60\u5B58\u5728\u4E2D\u7684\u53CB\u65B9\u6BCF\u79D2\u7372\u5F97(\\\u002B?[-0-9,.]\u002B)\u76DB\u6012$"
   },
   {
@@ -41316,6 +41471,7 @@
       "explicit.forgemarked|6",
       "explicit.forgemarked|9",
       "fractured.forgemarked|3",
+      "fractured.forgemarked|6",
       "fractured.forgemarked|9"
     ],
     "pattern": "^\u5B8C\u7F8E\u7194\u7210\u6A19\u8A18$"
@@ -42729,7 +42885,8 @@
     "text": "\u5C0D\u88AB\u64CA\u6BBA\u6575\u4EBA2\u516C\u5C3A\u5167\u7684\u6575\u4EBA\u9020\u6210\u7B49\u540C\u65BC\u6EA2\u51FA\u50B7\u5BB3#%\u7684\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1993713050"
+      "explicit.stat_1993713050",
+      "rune.stat_1993713050"
     ],
     "pattern": "^\u5C0D\u88AB\u64CA\u6BBA\u6575\u4EBA2\u516C\u5C3A\u5167\u7684\u6575\u4EBA\u9020\u6210\u7B49\u540C\u65BC\u6EA2\u51FA\u50B7\u5BB3(\\\u002B?[-0-9,.]\u002B)%\u7684\u50B7\u5BB3$"
   },
@@ -45663,11 +45820,17 @@
   {
     "text": "\u602A\u7269\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684#%\u7269\u7406\u50B7\u5BB3",
     "lines": 1,
+    "tradeIds": [],
+    "pattern": "^\u602A\u7269\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684(\\\u002B?[-0-9,.]\u002B)%\u7269\u7406\u50B7\u5BB3$"
+  },
+  {
+    "text": "\u602A\u7269\u7834\u58DE\u7B49\u540C\u65BC#%\u9020\u6210\u7269\u7406\u50B7\u5BB3\u7684\u8B77\u7532\u503C",
+    "lines": 1,
     "tradeIds": [
       "desecrated.stat_1879340377",
       "explicit.stat_1879340377"
     ],
-    "pattern": "^\u602A\u7269\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684(\\\u002B?[-0-9,.]\u002B)%\u7269\u7406\u50B7\u5BB3$"
+    "pattern": "^\u602A\u7269\u7834\u58DE\u7B49\u540C\u65BC(\\\u002B?[-0-9,.]\u002B)%\u9020\u6210\u7269\u7406\u50B7\u5BB3\u7684\u8B77\u7532\u503C$"
   },
   {
     "text": "\u602A\u7269\u7FA4\u6709#%\u6A5F\u7387\u5347\u7D1A\u70BA\u7A00\u6709\u602A\u7269",
@@ -46832,6 +46995,14 @@
       "explicit.stat_2896115339"
     ],
     "pattern": "^\u627F\u53D7\u5143\u7D20\u50B7\u5BB3\u7684(\\\u002B?[-0-9,.]\u002B)%\u88DC\u511F\u70BA\u80FD\u91CF\u8B77\u76FE$"
+  },
+  {
+    "text": "\u627F\u53D7\u64CA\u4E2D\u50B7\u5BB3\u7684#%\u6703\u5148\u7531\u96E2\u4F60\u6700\u8FD1\u7684\u5E7D\u5F71\u751F\u547D\u6263\u9664",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_240994661"
+    ],
+    "pattern": "^\u627F\u53D7\u64CA\u4E2D\u50B7\u5BB3\u7684(\\\u002B?[-0-9,.]\u002B)%\u6703\u5148\u7531\u96E2\u4F60\u6700\u8FD1\u7684\u5E7D\u5F71\u751F\u547D\u6263\u9664$"
   },
   {
     "text": "\u627F\u53D7\u64CA\u4E2D#%\u7684\u6DF7\u6C8C\u50B7\u5BB3\u6703\u6539\u70BA\u627F\u53D7\u4E00\u7A2E\u96A8\u6A5F\u5143\u7D20\u50B7\u5BB3",
@@ -51971,6 +52142,15 @@
     "pattern": "^\u64CA\u4E2D\u6642\u65BD\u52A0\u66B4\u64CA\u5F31\u9EDE$"
   },
   {
+    "text": "\u64CA\u4E2D\u6642\u65BD\u52A0\u7B49\u540C\u65BC#%\u9020\u6210\u7269\u7406\u50B7\u5BB3\u7684\u8150\u5316\u4E4B\u8840",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4272554393",
+      "fractured.stat_4272554393"
+    ],
+    "pattern": "^\u64CA\u4E2D\u6642\u65BD\u52A0\u7B49\u540C\u65BC(\\\u002B?[-0-9,.]\u002B)%\u9020\u6210\u7269\u7406\u50B7\u5BB3\u7684\u8150\u5316\u4E4B\u8840$"
+  },
+  {
     "text": "\u64CA\u4E2D\u6642\u65BD\u52A0\u7F3A\u8840\n\u7F3A\u8840\u5141\u8A31\u6575\u4EBA\u88AB\u65BD\u52A0\u002B#\u5C64\u8150\u5316\u4E4B\u8840\u6E1B\u76CA",
     "lines": 2,
     "tradeIds": [],
@@ -52438,7 +52618,8 @@
     "text": "\u64CA\u4E2D\u6642\u6709#%\u6A5F\u7387\u9020\u6210\u9583\u96FB\u66DD\u66EC",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^\u64CA\u4E2D\u6642\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u9020\u6210\u9583\u96FB\u66DD\u66EC$"
   },
@@ -52829,7 +53010,8 @@
     "text": "\u64CA\u4E2D\u6642\u9020\u6210\u9583\u96FB\u66DD\u66EC",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^\u64CA\u4E2D\u6642\u9020\u6210\u9583\u96FB\u66DD\u66EC$"
   },
@@ -55495,13 +55677,9 @@
   },
   {
     "text": "\u653B\u64CA\u7372\u5F97\u7B49\u540C\u65BC#%\u50B7\u5BB3\u7684\u984D\u5916\u7269\u7406\u50B7\u5BB3",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "crafted.stat_4019237939",
-      "desecrated.stat_4019237939",
-      "explicit.stat_4019237939",
-      "fractured.stat_4019237939"
+      "explicit.stat_2707870225"
     ],
     "pattern": "^\u653B\u64CA\u7372\u5F97\u7B49\u540C\u65BC(\\\u002B?[-0-9,.]\u002B)%\u50B7\u5BB3\u7684\u984D\u5916\u7269\u7406\u50B7\u5BB3$"
   },
@@ -57360,7 +57538,8 @@
     "text": "\u6613\u71C3\u5E45\u5EA6\u52A0\u500D",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1540254896"
+      "explicit.stat_1540254896",
+      "rune.stat_1540254896"
     ],
     "pattern": "^\u6613\u71C3\u5E45\u5EA6\u52A0\u500D$"
   },
@@ -60900,7 +61079,8 @@
     "text": "\u683C\u64CB\u6642\u64C1\u6709\u5169\u500D\u7684\u6688\u7729\u9580\u6ABB",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3686997387"
+      "explicit.stat_3686997387",
+      "rune.stat_3686997387"
     ],
     "pattern": "^\u683C\u64CB\u6642\u64C1\u6709\u5169\u500D\u7684\u6688\u7729\u9580\u6ABB$"
   },
@@ -60982,13 +61162,9 @@
   },
   {
     "text": "\u002B#%\u683C\u64CB\u7387",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "desecrated.stat_1702195217",
-      "explicit.stat_1702195217",
-      "implicit.stat_1702195217",
-      "rune.stat_1702195217"
+      "rune.stat_4253454700"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\u683C\u64CB\u7387$"
   },
@@ -61741,7 +61917,10 @@
   {
     "text": "\u6B64\u6B66\u5668\u7684\u653B\u64CA\u7A7F\u900F#%\u7684\u6DF7\u6C8C\u6297\u6027",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "desecrated.stat_3762412853",
+      "explicit.stat_3762412853"
+    ],
     "pattern": "^\u6B64\u6B66\u5668\u7684\u653B\u64CA\u7A7F\u900F(\\\u002B?[-0-9,.]\u002B)%\u7684\u6DF7\u6C8C\u6297\u6027$"
   },
   {
@@ -63339,7 +63518,8 @@
     "text": "\u6BCF1\u529B\u91CF\u002B1\u8B77\u7532\u503C",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1291132817"
+      "explicit.stat_1291132817",
+      "rune.stat_1291132817"
     ],
     "pattern": "^\u6BCF1\u529B\u91CF\\\u002B1\u8B77\u7532\u503C$"
   },
@@ -64063,6 +64243,14 @@
     "pattern": "^\u6BCF4\u79D2\uFF0C\u6839\u64DA\u6BCF(\\\u002B?[-0-9,.]\u002B)\u6BCF\u79D2\u56DE\u5FA9\u7684\u751F\u547D\u6062\u5FA91\u751F\u547D$"
   },
   {
+    "text": "\u6BCF4\u79D2\uFF0C\u6BCF\u79D2\u6BCF\u5F9E\u751F\u547D\u56DE\u5FA9\u6062\u5FA90.5\u751F\u547D\uFF0C\u5373\u6062\u5FA94\u751F\u547D",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2262081212"
+    ],
+    "pattern": "^\u6BCF4\u79D2\uFF0C\u6BCF\u79D2\u6BCF\u5F9E\u751F\u547D\u56DE\u5FA9\u6062\u5FA90\\.5\u751F\u547D\uFF0C\u5373\u6062\u5FA94\u751F\u547D$"
+  },
+  {
     "text": "\u6BCF4\u79D2\u57281\u79D2\u5167\u56DE\u5FA9#%\u751F\u547D",
     "lines": 1,
     "tradeIds": [],
@@ -64611,7 +64799,8 @@
     "text": "\u6BCF\u4E00\u76DB\u6012\u540C\u6642\u6703\u8CE6\u4E88#\u6BCF\u79D2\u751F\u547D\u56DE\u5FA9",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_990861711"
+      "explicit.stat_990861711",
+      "rune.stat_990861711"
     ],
     "pattern": "^\u6BCF\u4E00\u76DB\u6012\u540C\u6642\u6703\u8CE6\u4E88(\\\u002B?[-0-9,.]\u002B)\u6BCF\u79D2\u751F\u547D\u56DE\u5FA9$"
   },
@@ -65528,6 +65717,30 @@
     "pattern": "^\u6BCF\u500B\u88C2\u75D5\u5305\u542B\u4E00\u4F4D\u88C2\u75D5\u9818\u4E3B$"
   },
   {
+    "text": "\u6BCF\u500B\u9023\u63A5\u7684\u7D05\u8272\u8F14\u52A9\u5BF6\u77F3\u90FD\u6703\u589E\u52A0#%\u6280\u80FD\u50B7\u5BB3",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3947148752"
+    ],
+    "pattern": "^\u6BCF\u500B\u9023\u63A5\u7684\u7D05\u8272\u8F14\u52A9\u5BF6\u77F3\u90FD\u6703\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6280\u80FD\u50B7\u5BB3$"
+  },
+  {
+    "text": "\u6BCF\u500B\u9023\u63A5\u7684\u7DA0\u8272\u8F14\u52A9\u5BF6\u77F3\u90FD\u6703\u589E\u52A0#%\u6280\u80FD\u901F\u5EA6",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1943936136"
+    ],
+    "pattern": "^\u6BCF\u500B\u9023\u63A5\u7684\u7DA0\u8272\u8F14\u52A9\u5BF6\u77F3\u90FD\u6703\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6280\u80FD\u901F\u5EA6$"
+  },
+  {
+    "text": "\u6BCF\u500B\u9023\u63A5\u7684\u85CD\u8272\u8F14\u52A9\u5BF6\u77F3\u90FD\u6703\u589E\u52A0#%\u6280\u80FD\u66B4\u64CA\u7387",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_610095670"
+    ],
+    "pattern": "^\u6BCF\u500B\u9023\u63A5\u7684\u85CD\u8272\u8F14\u52A9\u5BF6\u77F3\u90FD\u6703\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6280\u80FD\u66B4\u64CA\u7387$"
+  },
+  {
     "text": "\u6BCF\u500B\u9023\u7D50\u76EE\u6A19\u589E\u52A0#%\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [],
@@ -65669,6 +65882,22 @@
       "explicit.stat_911712882"
     ],
     "pattern": "^\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u9B54\u529B$"
+  },
+  {
+    "text": "\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u90FD\u6703\u589E\u52A0#%\u627E\u5230\u7684\u7269\u54C1\u7A00\u6709\u5EA6",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_313223231"
+    ],
+    "pattern": "^\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u90FD\u6703\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u627E\u5230\u7684\u7269\u54C1\u7A00\u6709\u5EA6$"
+  },
+  {
+    "text": "\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u90FD\u6703\u589E\u52A0#%\u80FD\u529B\u503C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2513318031"
+    ],
+    "pattern": "^\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u90FD\u6703\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u80FD\u529B\u503C$"
   },
   {
     "text": "\u6BCF\u500B\u9644\u8FD1\u7684\u5C4D\u9AD4\uFF0C\u4F7F\u4F60\u548C\u9644\u8FD1\u53CB\u65B9\u6BCF\u79D2\u56DE\u5FA9#\u9B54\u529B\uFF0C\u6700\u591A\u6BCF\u79D250",
@@ -66105,10 +66334,9 @@
   },
   {
     "text": "\u6BCF\u64C1\u67092%\u683C\u64CB\u7387\uFF0C\u7372\u5F97\u7B49\u540C\u65BC#%\u50B7\u5BB3\u7684\u706B\u7130\u50B7\u5BB3",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_2771095426"
+      "rune.stat_2621116283"
     ],
     "pattern": "^\u6BCF\u64C1\u67092%\u683C\u64CB\u7387\uFF0C\u7372\u5F97\u7B49\u540C\u65BC(\\\u002B?[-0-9,.]\u002B)%\u50B7\u5BB3\u7684\u706B\u7130\u50B7\u5BB3$"
   },
@@ -67542,6 +67770,14 @@
     "pattern": "^\u6BCF\u6709\u4E00\u9846\u72C2\u6012\u7403\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6688\u7729\u6062\u5FA9$"
   },
   {
+    "text": "\u6BCF\u6709\u4E00\u9846\u72C2\u6012\u7403\uFF0C\u589E\u52A0#%\u79FB\u52D5\u901F\u5EA6",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1541516339"
+    ],
+    "pattern": "^\u6BCF\u6709\u4E00\u9846\u72C2\u6012\u7403\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u79FB\u52D5\u901F\u5EA6$"
+  },
+  {
     "text": "\u6BCF\u6709\u4E00\u9846\u72C2\u6012\u7403\uFF0C\u6BCF\u79D2\u56DE\u5FA9#%\u6700\u5927\u751F\u547D",
     "lines": 1,
     "tradeIds": [],
@@ -68885,6 +69121,14 @@
     "pattern": "^\u6BCF\u9846\u66B4\u64CA\u7403\u70BA\u6CD5\u8853\u9644\u52A0(\\\u002B?[-0-9,.]\u002B)\u81F3(\\\u002B?[-0-9,.]\u002B)\u51B0\u51B7\u50B7\u5BB3$"
   },
   {
+    "text": "\u6BCF\u9846\u66B4\u64CA\u7403\u90FD\u6703\u589E\u52A0#%\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4164870816"
+    ],
+    "pattern": "^\u6BCF\u9846\u66B4\u64CA\u7403\u90FD\u6703\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210$"
+  },
+  {
     "text": "\u6BCF\u9846\u72C2\u6012\u3001\u66B4\u64CA\u6216\u8010\u529B\u7403\u589E\u52A0#%\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [],
@@ -69399,7 +69643,8 @@
     "text": "\u6C34\u9280\u4E4B\u907A",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_264262054|8"
+      "explicit.stat_264262054|8",
+      "fractured.stat_264262054|8"
     ],
     "pattern": "^\u6C34\u9280\u4E4B\u907A$"
   },
@@ -72457,7 +72702,10 @@
     "text": "\u6E1B\u5C11#%\u5080\u5121\u5927\u5E2B\u7684\u6548\u679C",
     "negate": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
+    ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u5080\u5121\u5927\u5E2B\u7684\u6548\u679C$"
   },
   {
@@ -72929,6 +73177,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -73167,6 +73416,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -73332,6 +73582,7 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_3586984690",
       "explicit.stat_3586984690",
       "fractured.stat_3586984690"
     ],
@@ -74127,9 +74378,7 @@
     "text": "\u6E1B\u5C11#%\u5728\u5730\u5716\u5167\u7684\u796D\u7940\u795E\u58C7\u6240\u737B\u796D\u7684\u602A\u7269\u63D0\u4F9B\u7684\u8CA2\u79AE\u6578\u91CF",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_159726667"
-    ],
+    "tradeIds": [],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u5728\u5730\u5716\u5167\u7684\u796D\u7940\u795E\u58C7\u6240\u737B\u796D\u7684\u602A\u7269\u63D0\u4F9B\u7684\u8CA2\u79AE\u6578\u91CF$"
   },
   {
@@ -74855,7 +75104,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_2301718443",
-      "explicit.stat_2301718443"
+      "explicit.stat_2301718443",
+      "fractured.stat_2301718443"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u5C0D\u5B8C\u5168\u7834\u7532\u6575\u4EBA\u9020\u6210\u7684\u50B7\u5BB3$"
   },
@@ -76460,6 +76710,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -76810,7 +77061,8 @@
       "explicit.stat_2843214518",
       "explicit.stat_3962278098",
       "fractured.stat_2843214518",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u653B\u64CA\u706B\u7130\u50B7\u5BB3$"
   },
@@ -77568,7 +77820,8 @@
       "crafted.stat_3962278098",
       "desecrated.stat_3962278098",
       "explicit.stat_3962278098",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6B66\u5668\u706B\u7130\u50B7\u5BB3$"
   },
@@ -77712,45 +77965,35 @@
     "text": "\u6E1B\u5C11#%\u6BCF\u500B\u9023\u63A5\u7684\u7D05\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u50B7\u5BB3",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3947148752"
-    ],
+    "tradeIds": [],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9023\u63A5\u7684\u7D05\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u50B7\u5BB3$"
   },
   {
     "text": "\u6E1B\u5C11#%\u6BCF\u500B\u9023\u63A5\u7684\u7DA0\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u6280\u80FD\u901F\u5EA6",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1943936136"
-    ],
+    "tradeIds": [],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9023\u63A5\u7684\u7DA0\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u6280\u80FD\u901F\u5EA6$"
   },
   {
     "text": "\u6E1B\u5C11#%\u6BCF\u500B\u9023\u63A5\u7684\u85CD\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u66B4\u64CA\u7387",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_610095670"
-    ],
+    "tradeIds": [],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9023\u63A5\u7684\u85CD\u8272\u8F14\u52A9\u5BF6\u77F3\u4F7F\u6280\u80FD\u66B4\u64CA\u7387$"
   },
   {
     "text": "\u6E1B\u5C11#%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u627E\u5230\u7684\u7269\u54C1\u7A00\u6709\u5EA6",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_313223231"
-    ],
+    "tradeIds": [],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u627E\u5230\u7684\u7269\u54C1\u7A00\u6709\u5EA6$"
   },
   {
     "text": "\u6E1B\u5C11#%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u80FD\u529B\u503C",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2513318031"
-    ],
+    "tradeIds": [],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u500B\u9472\u5D4C\u7684\u63D2\u69FD\u4F7F\u80FD\u529B\u503C$"
   },
   {
@@ -77771,9 +78014,7 @@
     "text": "\u6E1B\u5C11#%\u6BCF\u9846\u66B4\u64CA\u7403\u4F7F\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210",
     "negate": true,
     "lines": 1,
-    "tradeIds": [
-      "explicit.stat_4164870816"
-    ],
+    "tradeIds": [],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6BCF\u9846\u66B4\u64CA\u7403\u4F7F\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210$"
   },
   {
@@ -78232,7 +78473,8 @@
       "crafted.stat_3962278098",
       "desecrated.stat_3962278098",
       "explicit.stat_3962278098",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u50B7\u5BB3$"
   },
@@ -78245,7 +78487,8 @@
       "crafted.stat_3962278098",
       "desecrated.stat_3962278098",
       "explicit.stat_3962278098",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u6280\u80FD\u50B7\u5BB3$"
   },
@@ -78313,7 +78556,8 @@
       "explicit.stat_3962278098",
       "fractured.stat_2974417149",
       "fractured.stat_3962278098",
-      "rune.stat_2974417149"
+      "rune.stat_2974417149",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u6CD5\u8853\u50B7\u5BB3$"
   },
@@ -78331,11 +78575,13 @@
     "lines": 1,
     "tradeIds": [
       "crafted.stat_3962278098",
+      "desecrated.stat_2941585404",
       "desecrated.stat_3962278098",
       "explicit.stat_2941585404",
       "explicit.stat_3962278098",
       "fractured.stat_2941585404",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u706B\u7130\u9677\u9631\u50B7\u5BB3$"
   },
@@ -79395,6 +79641,7 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
+      "crafted.stat_1615901249",
       "desecrated.stat_1615901249",
       "explicit.stat_1615901249"
     ],
@@ -79597,7 +79844,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_859094198",
-      "explicit.stat_859094198"
+      "explicit.stat_859094198",
+      "fractured.stat_859094198"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u7A7F\u523A\u5E45\u5EA6$"
   },
@@ -80428,6 +80676,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_3586984690",
       "explicit.stat_3586984690",
       "fractured.stat_3586984690"
     ],
@@ -81400,7 +81649,8 @@
       "explicit.stat_1002362373",
       "explicit.stat_3962278098",
       "fractured.stat_1002362373",
-      "fractured.stat_3962278098"
+      "fractured.stat_3962278098",
+      "rune.stat_3962278098"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u8FD1\u6230\u706B\u7130\u50B7\u5BB3$"
   },
@@ -82103,6 +82353,7 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_2941585404",
       "explicit.stat_2941585404",
       "fractured.stat_2941585404"
     ],
@@ -82746,7 +82997,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_3590792340",
-      "explicit.stat_3590792340"
+      "explicit.stat_3590792340",
+      "fractured.stat_3590792340"
     ],
     "pattern": "^\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u9B54\u529B\u85E5\u5291\u5145\u80FD\u7372\u53D6$"
   },
@@ -82949,6 +83201,7 @@
     "text": "#%\u6EFF\u6EA2\u6A5F\u7387\u5275\u9020\u4E00\u500B\u984D\u5916\u88C2\u7E2B",
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_202130147",
       "explicit.stat_202130147",
       "fractured.stat_202130147"
     ],
@@ -84044,7 +84297,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1683578560",
-      "explicit.stat_3831171903|3"
+      "explicit.stat_3831171903|3",
+      "rune.stat_1683578560"
     ],
     "pattern": "^\u70C8\u58EB\u610F\u5FD7$"
   },
@@ -84969,6 +85223,7 @@
       "explicit.forgemarked|10",
       "explicit.forgemarked|4",
       "explicit.forgemarked|7",
+      "fractured.forgemarked|1",
       "fractured.forgemarked|7"
     ],
     "pattern": "^\u7194\u7210\u6A19\u8A18$"
@@ -85832,7 +86087,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_2041668411",
-      "implicit.stat_2041668411"
+      "implicit.stat_2041668411",
+      "rune.stat_2041668411"
     ],
     "pattern": "^\u7269\u7406\u50B7\u5BB3\u9020\u6210\u91D8\u8EAB$"
   },
@@ -86050,6 +86306,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\u72D9\u64CA\u8005\u5370\u8A18\u6E1B\u5C11(\\\u002B?[-0-9,.]\u002B)%\u6301\u7E8C\u6642\u9593$"
+  },
+  {
+    "text": "\u72FC\u4EBA\u548C\u51B0\u971C\u788E\u7247\u6280\u80FD\u6240\u9020\u6210\u50B7\u5BB3\u7684#%\u6703\u8F49\u63DB\u70BA\u9583\u96FB\u50B7\u5BB3",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4158776678"
+    ],
+    "pattern": "^\u72FC\u4EBA\u548C\u51B0\u971C\u788E\u7247\u6280\u80FD\u6240\u9020\u6210\u50B7\u5BB3\u7684(\\\u002B?[-0-9,.]\u002B)%\u6703\u8F49\u63DB\u70BA\u9583\u96FB\u50B7\u5BB3$"
   },
   {
     "text": "\u731B\u653B",
@@ -88345,6 +88609,15 @@
     "pattern": "^\u745E\u745F\u74E6\u7684\u9BAE\u8840\u6A19\u8A18$"
   },
   {
+    "text": "\u745F\u8587\u62C9\u7684\u9BAE\u8840\u6A19\u8A18",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.forgemarked|14",
+      "fractured.forgemarked|14"
+    ],
+    "pattern": "^\u745F\u8587\u62C9\u7684\u9BAE\u8840\u6A19\u8A18$"
+  },
+  {
     "text": "\u74E6\u723E\uFF0E\u708E\u706B\u8108\u52D5\u548C\u74E6\u723E\uFF0E\u7194\u5CA9\u4E4B\u64CA\uFF0C\u589E\u52A0#%\u505C\u6B62\u7372\u5F97\u9748\u9B42\u6301\u7E8C\u6642\u9593",
     "lines": 1,
     "tradeIds": [],
@@ -88939,6 +89212,7 @@
     "tradeIds": [
       "desecrated.stat_2045949233",
       "explicit.stat_2045949233",
+      "fractured.stat_2045949233",
       "rune.stat_2045949233"
     ],
     "pattern": "^\u7531\u4F60\u81EA\u8EAB\u4F7F\u7528\u7684\u91CD\u64CA\u6280\u80FD\u6709(\\\u002B?[-0-9,.]\u002B)%\u6EFF\u6EA2\u6A5F\u7387\u9020\u6210\u9918\u9707$"
@@ -88951,6 +89225,14 @@
       "explicit.stat_3950000557"
     ],
     "pattern": "^\u7531\u4F60\u81EA\u8EAB\u4F7F\u7528\u7684\u9318\u91CD\u64CA\u6280\u80FD\u6709(\\\u002B?[-0-9,.]\u002B)%\u6EFF\u6EA2\u6A5F\u7387\u9020\u6210\u9918\u9707$"
+  },
+  {
+    "text": "\u7531\u5F15\u7206\u5668\u6240\u5F15\u7206\u7684\u6280\u80FD\u6703\u9020\u6210#%\u66F4\u591A\u50B7\u5BB3",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_7517087"
+    ],
+    "pattern": "^\u7531\u5F15\u7206\u5668\u6240\u5F15\u7206\u7684\u6280\u80FD\u6703\u9020\u6210(\\\u002B?[-0-9,.]\u002B)%\u66F4\u591A\u50B7\u5BB3$"
   },
   {
     "text": "\u7531\u6B64\u6B66\u5668\u65BD\u52A0\u7684\u9EDE\u71C3\u6703\u64F4\u6563\u81F3\u57282 \u516C\u5C3A\u5167\u505C\u7559\n0.5 \u79D2\u7684\u5176\u4ED6\u6575\u4EBA",
@@ -90541,13 +90823,18 @@
   {
     "text": "\u7576\u4F60\u64CA\u4E2D\u50B3\u5947\u6575\u4EBA\u541E\u566C1\u500B\u9748\u9B42\uFF0C\u6BCF#\u79D2\u4E0D\u8D85\u904E1\u6B21",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2103621252"
+    ],
     "pattern": "^\u7576\u4F60\u64CA\u4E2D\u50B3\u5947\u6575\u4EBA\u541E\u566C1\u500B\u9748\u9B42\uFF0C\u6BCF(\\\u002B?[-0-9,.]\u002B)\u79D2\u4E0D\u8D85\u904E1\u6B21$"
   },
   {
     "text": "\u7576\u4F60\u64CA\u4E2D\u50B3\u5947\u6575\u4EBA\u541E\u566C1\u500B\u9748\u9B42\uFF0C\u6BCF\u79D2\u4E0D\u8D85\u904E1\u6B21",
+    "value": 1000,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2103621252"
+    ],
     "pattern": "^\u7576\u4F60\u64CA\u4E2D\u50B3\u5947\u6575\u4EBA\u541E\u566C1\u500B\u9748\u9B42\uFF0C\u6BCF\u79D2\u4E0D\u8D85\u904E1\u6B21$"
   },
   {
@@ -91698,6 +91985,7 @@
     "tradeIds": [
       "desecrated.stat_3537994888",
       "explicit.stat_3537994888",
+      "fractured.stat_3537994888",
       "rune.stat_3537994888"
     ],
     "pattern": "^\u7576\u4F60\u7372\u5F97\u4E00\u9846\u66B4\u64CA\u7403\u6642\uFF0C\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u7372\u5F97\u4E00\u9846\u984D\u5916\u7684\u66B4\u64CA\u7403$"
@@ -91708,6 +91996,7 @@
     "tradeIds": [
       "desecrated.stat_3537994888",
       "explicit.stat_3537994888",
+      "fractured.stat_3537994888",
       "rune.stat_3537994888"
     ],
     "pattern": "^\u7576\u4F60\u7372\u5F97\u4E00\u9846\u66B4\u64CA\u7403\u6642\uFF0C\u7372\u5F97\u4E00\u9846\u984D\u5916\u7684\u66B4\u64CA\u7403$"
@@ -94633,7 +94922,8 @@
     "text": "\u771F\u9280\u4E4B\u907A",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_264262054|11"
+      "explicit.stat_264262054|11",
+      "fractured.stat_264262054|11"
     ],
     "pattern": "^\u771F\u9280\u4E4B\u907A$"
   },
@@ -94720,22 +95010,24 @@
   },
   {
     "text": "\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684#%\u64CA\u4E2D\u50B7\u5BB3",
-    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [
-      "desecrated.stat_1103616075",
-      "explicit.stat_1103616075"
-    ],
+    "tradeIds": [],
     "pattern": "^\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684(\\\u002B?[-0-9,.]\u002B)%\u64CA\u4E2D\u50B7\u5BB3$"
   },
   {
     "text": "\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684#%\u7269\u7406\u50B7\u5BB3",
     "lines": 1,
+    "tradeIds": [],
+    "pattern": "^\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684(\\\u002B?[-0-9,.]\u002B)%\u7269\u7406\u50B7\u5BB3$"
+  },
+  {
+    "text": "\u7834\u58DE\u7B49\u540C\u65BC#%\u9020\u6210\u7269\u7406\u50B7\u5BB3\u7684\u8B77\u7532\u503C",
+    "lines": 1,
     "tradeIds": [
       "desecrated.stat_1103616075",
       "explicit.stat_1103616075"
     ],
-    "pattern": "^\u7834\u58DE\u7684\u8B77\u7532\u503C\u7B49\u540C\u65BC\u9020\u6210\u7684(\\\u002B?[-0-9,.]\u002B)%\u7269\u7406\u50B7\u5BB3$"
+    "pattern": "^\u7834\u58DE\u7B49\u540C\u65BC(\\\u002B?[-0-9,.]\u002B)%\u9020\u6210\u7269\u7406\u50B7\u5BB3\u7684\u8B77\u7532\u503C$"
   },
   {
     "text": "\u7834\u7A7A\u65AC\u589E\u52A0#%\u66B4\u64CA\u7387",
@@ -95502,6 +95794,14 @@
       "explicit.stat_1327522346"
     ],
     "pattern": "^\u79FB\u52D5\u6642\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u9B54\u529B\u56DE\u5FA9\u7387$"
+  },
+  {
+    "text": "\u79FB\u52D5\u6642\u6389\u843D\u9BAE\u8840\u5730\u9762\uFF0C\u6BCF\u79D2\u9020\u6210\u7B49\u540C\u65BC\n\u4F6025%\u6700\u5927\u751F\u547D\u7684\u7269\u7406\u50B7\u5BB3",
+    "lines": 2,
+    "tradeIds": [
+      "rune.stat_1931730620"
+    ],
+    "pattern": "^\u79FB\u52D5\u6642\u6389\u843D\u9BAE\u8840\u5730\u9762\uFF0C\u6BCF\u79D2\u9020\u6210\u7B49\u540C\u65BC\\n\u4F6025%\u6700\u5927\u751F\u547D\u7684\u7269\u7406\u50B7\u5BB3$"
   },
   {
     "text": "\u79FB\u52D5\u6642\u6703\u6389\u843D\u6301\u7E8C8\u79D2\u7684\u611F\u96FB\u5730\u9762",
@@ -96352,7 +96652,8 @@
     "text": "\u7B26\u6587\u6E67\u52D5",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_998711981"
+      "explicit.stat_998711981",
+      "rune.stat_998711981"
     ],
     "pattern": "^\u7B26\u6587\u6E67\u52D5$"
   },
@@ -96932,7 +97233,8 @@
     "tradeIds": [
       "crafted.stat_1417267954",
       "desecrated.stat_1417267954",
-      "explicit.stat_1417267954"
+      "explicit.stat_1417267954",
+      "fractured.stat_1417267954"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5168\u57DF\u7269\u7406\u50B7\u5BB3$"
   },
@@ -96988,6 +97290,7 @@
     "text": "\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 \u589E\u52A0#%\u528D\u7684\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_1417549986",
       "explicit.stat_1417549986"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u528D\u7684\u50B7\u5BB3$"
@@ -97092,7 +97395,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_1834658952",
-      "explicit.stat_1834658952"
+      "explicit.stat_1834658952",
+      "fractured.stat_1834658952"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5C0D\u5B8C\u5168\u7834\u7532\u6575\u4EBA\u9020\u6210\u7684\u50B7\u5BB3$"
   },
@@ -97111,7 +97415,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_4042144317",
-      "explicit.stat_4042144317"
+      "explicit.stat_4042144317",
+      "fractured.stat_4042144317"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u5E7D\u5F71\u6301\u7E8C\u6642\u9593$"
   },
@@ -97150,7 +97455,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_1160637284",
-      "explicit.stat_1160637284"
+      "explicit.stat_1160637284",
+      "fractured.stat_1160637284"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6230\u543C\u50B7\u5BB3$"
   },
@@ -97221,7 +97527,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_484792219",
-      "explicit.stat_484792219"
+      "explicit.stat_484792219",
+      "fractured.stat_484792219"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6688\u7729\u9580\u6ABB$"
   },
@@ -97310,6 +97617,7 @@
     "text": "\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 \u589E\u52A0#%\u7A7F\u523A\u5E45\u5EA6",
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_4122481434",
       "explicit.stat_4122481434"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u7A7F\u523A\u5E45\u5EA6$"
@@ -97328,7 +97636,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_316295639",
-      "explicit.stat_316295639"
+      "explicit.stat_316295639",
+      "fractured.stat_316295639"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0\u7B49\u540C\u65BC\u4F60(\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u80FD\u91CF\u8B77\u76FE\u7684\u7570\u5E38\u72C0\u614B\u9580\u6ABB$"
   },
@@ -97356,7 +97665,9 @@
     "text": "\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 \u589E\u52A0#%\u834A\u68D8\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1320662475"
+      "desecrated.stat_1320662475",
+      "explicit.stat_1320662475",
+      "fractured.stat_1320662475"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u834A\u68D8\u50B7\u5BB3$"
   },
@@ -97488,7 +97799,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_836472423",
-      "explicit.stat_836472423"
+      "explicit.stat_836472423",
+      "fractured.stat_836472423"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u9677\u9631\u50B7\u5BB3$"
   },
@@ -97684,7 +97996,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_1892122971",
-      "explicit.stat_1892122971"
+      "explicit.stat_1892122971",
+      "fractured.stat_1892122971"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u5C0F\u578B\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u82E5\u4F60\u8FD1\u671F\u6D88\u8017\u904E\u5C4D\u9AD4\uFF0C\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u50B7\u5BB3$"
   },
@@ -97974,6 +98287,15 @@
     "pattern": "^\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ (\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u9583\u96FB\u6297\u6027$"
   },
   {
+    "text": "\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 #%\u51B0\u51B7\u6297\u6027",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3946450303",
+      "explicit.stat_3946450303"
+    ],
+    "pattern": "^\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ (\\\u002B?[-0-9,.]\u002B)%\u51B0\u51B7\u6297\u6027$"
+  },
+  {
     "text": "\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 \u5371\u96AA\u6709#%\u6EFF\u6EA2\u6A5F\u7387\u518D\u6B21\u6B66\u88DD",
     "lines": 1,
     "tradeIds": [
@@ -98118,6 +98440,7 @@
     "text": "\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 \u589E\u52A0#%\u4F86\u81EA\u88DD\u5099\u76FE\u724C\u7684\u8B77\u7532\u3001\u9583\u907F\u8207\u80FD\u91CF\u8B77\u76FE",
     "lines": 1,
     "tradeIds": [
+      "desecrated.stat_3429148113",
       "explicit.stat_3429148113",
       "fractured.stat_3429148113"
     ],
@@ -98278,6 +98601,7 @@
     "text": "\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 \u589E\u52A0#%\u6280\u80FD\u6548\u679C\u6301\u7E8C\u6642\u9593",
     "lines": 1,
     "tradeIds": [
+      "crafted.stat_3113764475",
       "desecrated.stat_3113764475",
       "explicit.stat_3113764475",
       "fractured.stat_3113764475"
@@ -98299,7 +98623,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_93265040",
-      "explicit.stat_93265040"
+      "explicit.stat_93265040",
+      "fractured.stat_93265040"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6295\u64F2\u9677\u9631\u7684\\ \u51B7\u537B\u6642\u9593\u6062\u5FA9\u7387$"
   },
@@ -98449,7 +98774,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_4260011184",
-      "explicit.stat_4260011184"
+      "explicit.stat_4260011184",
+      "fractured.stat_4260011184"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u6C99\u76E4\u7684\u79FB\u52D5\u8DDD\u96E2$"
   },
@@ -98726,6 +99052,7 @@
     "text": "\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 #%\u6280\u80FD\u9B54\u529B\u6D88\u8017\u8F49\u63DB\u70BA\u751F\u547D\u6D88\u8017",
     "lines": 1,
     "tradeIds": [
+      "crafted.stat_3386297724",
       "desecrated.stat_3386297724",
       "explicit.stat_3386297724",
       "fractured.stat_3386297724"
@@ -98816,7 +99143,8 @@
     "lines": 1,
     "tradeIds": [
       "desecrated.stat_2087242495",
-      "explicit.stat_2087242495"
+      "explicit.stat_2087242495",
+      "fractured.stat_2087242495"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u6C99\u76E4\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u7BC4\u570D\u6548\u679C$"
   },
@@ -98954,6 +99282,15 @@
       "fractured.stat_2131720304"
     ],
     "pattern": "^\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ \u906D\u6575\u4EBA\u64CA\u4E2D\u6642\uFF0C\u7372\u5F97(\\\u002B?[-0-9,.]\u002B)\u5C64\u76DB\u6012$"
+  },
+  {
+    "text": "\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 #%\u9583\u96FB\u6297\u6027",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_1687542781",
+      "explicit.stat_1687542781"
+    ],
+    "pattern": "^\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88\\ (\\\u002B?[-0-9,.]\u002B)%\u9583\u96FB\u6297\u6027$"
   },
   {
     "text": "\u7BC4\u570D\u5167\u6838\u5FC3\u5929\u8CE6\u4E5F\u6703\u8CE6\u4E88 \u9B25\u65D7\u6280\u80FD\u589E\u52A0#%\u751F\u6210\u7684\u69AE\u8000",
@@ -100376,7 +100713,8 @@
     "text": "\u7D05\u7389\u4E4B\u907A",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_264262054|9"
+      "explicit.stat_264262054|9",
+      "fractured.stat_264262054|9"
     ],
     "pattern": "^\u7D05\u7389\u4E4B\u907A$"
   },
@@ -101214,7 +101552,8 @@
     "tradeIds": [
       "desecrated.stat_480796730",
       "enchant.stat_480796730",
-      "explicit.stat_480796730"
+      "explicit.stat_480796730",
+      "fractured.stat_480796730"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\u81F3\u6700\u5927\u683C\u64CB\u6A5F\u7387$"
   },
@@ -101235,74 +101574,11 @@
   {
     "text": "#\u81F3\u6240\u6709#\u6280\u80FD\u7684\u7B49\u7D1A",
     "negate": true,
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "crafted.stat_124131830",
-      "crafted.stat_3035140377",
-      "desecrated.stat_124131830",
-      "desecrated.stat_1992191903",
       "desecrated.stat_4283407333",
       "enchant.stat_4283407333",
-      "explicit.stat_1078455967",
-      "explicit.stat_1147690586",
-      "explicit.stat_124131830",
-      "explicit.stat_1992191903",
-      "explicit.stat_3035140377",
-      "explicit.stat_4283407333",
-      "explicit.stat_448592698|10",
-      "explicit.stat_448592698|100",
-      "explicit.stat_448592698|111",
-      "explicit.stat_448592698|115",
-      "explicit.stat_448592698|12",
-      "explicit.stat_448592698|134",
-      "explicit.stat_448592698|145",
-      "explicit.stat_448592698|147",
-      "explicit.stat_448592698|154",
-      "explicit.stat_448592698|158",
-      "explicit.stat_448592698|159",
-      "explicit.stat_448592698|163",
-      "explicit.stat_448592698|183",
-      "explicit.stat_448592698|19",
-      "explicit.stat_448592698|191",
-      "explicit.stat_448592698|197",
-      "explicit.stat_448592698|219",
-      "explicit.stat_448592698|221",
-      "explicit.stat_448592698|222",
-      "explicit.stat_448592698|230",
-      "explicit.stat_448592698|234",
-      "explicit.stat_448592698|261",
-      "explicit.stat_448592698|263",
-      "explicit.stat_448592698|273",
-      "explicit.stat_448592698|276",
-      "explicit.stat_448592698|290",
-      "explicit.stat_448592698|292",
-      "explicit.stat_448592698|3",
-      "explicit.stat_448592698|37",
-      "explicit.stat_448592698|39",
-      "explicit.stat_448592698|45",
-      "explicit.stat_448592698|46",
-      "explicit.stat_448592698|48",
-      "explicit.stat_448592698|5",
-      "explicit.stat_448592698|57",
-      "explicit.stat_448592698|63",
-      "explicit.stat_448592698|77",
-      "explicit.stat_448592698|80",
-      "explicit.stat_448592698|81",
-      "explicit.stat_448592698|82",
-      "explicit.stat_448592698|83",
-      "explicit.stat_448592698|91",
-      "explicit.stat_448592698|98",
-      "explicit.stat_448592698|99",
-      "explicit.stat_67169579",
-      "explicit.stat_805298720",
-      "fractured.stat_124131830",
-      "fractured.stat_1992191903",
-      "fractured.stat_3035140377",
-      "implicit.stat_1078455967",
-      "rune.stat_1147690586",
-      "rune.stat_124131830",
-      "rune.stat_805298720"
+      "explicit.stat_4283407333"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)\u81F3\u6240\u6709(\\\u002B?[-0-9,.]\u002B)\u6280\u80FD\u7684\u7B49\u7D1A$"
   },
@@ -101646,6 +101922,14 @@
     "pattern": "^\u82E5\u4F60\u5728\u904E\u53BB10\u79D2\u5167\u4F7F\u7528\u904E\u9B54\u529B\u85E5\u5291\uFF0C\u653B\u64CA\u6BCF\u64CA\u4E2D\u4E00\u500B\u6575\u4EBA\u7372\u5F97(\\\u002B?[-0-9,.]\u002B)\u9B54\u529B$"
   },
   {
+    "text": "\u82E5\u4F60\u5728\u904E\u53BB10\u79D2\u5167\u5C0D\u4E00\u540D\u76EE\u6A19\u9020\u6210\u6C89\u91CD\u6688\u7729\uFF0C\u64CA\u4E2D\u6642\u65BD\u52A0\u7194\u91D1",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1095321948"
+    ],
+    "pattern": "^\u82E5\u4F60\u5728\u904E\u53BB10\u79D2\u5167\u5C0D\u4E00\u540D\u76EE\u6A19\u9020\u6210\u6C89\u91CD\u6688\u7729\uFF0C\u64CA\u4E2D\u6642\u65BD\u52A0\u7194\u91D1$"
+  },
+  {
     "text": "\u82E5\u4F60\u5728\u904E\u53BB10\u79D2\u5167\u65BD\u653E\u904E\u7D55\u671B\uFF0C\u5247\u514D\u75AB\u8A5B\u5492",
     "lines": 1,
     "tradeIds": [],
@@ -101766,6 +102050,7 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
+      "crafted.stat_797289402",
       "desecrated.stat_797289402",
       "explicit.stat_797289402"
     ],
@@ -101795,6 +102080,7 @@
     "text": "\u82E5\u4F60\u5728\u904E\u53BB8\u79D2\u5167\u62FE\u8D77\u904E\u4E00\u500B\u9583\u96FB\u704C\u6CE8\uFF0C\u589E\u52A0#%\u9583\u96FB\u50B7\u5BB3",
     "lines": 1,
     "tradeIds": [
+      "crafted.stat_797289402",
       "desecrated.stat_797289402",
       "explicit.stat_797289402"
     ],
@@ -102648,6 +102934,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\u82E5\u4F60\u8FD1\u671F\u4EE5\u6377\u5149\u74B0\u6280\u80FD\u9020\u6210\u66B4\u64CA\uFF0C\\\u002B([-0-9,.]\u002B)%\u66B4\u64CA\u50B7\u5BB3\u52A0\u6210$"
+  },
+  {
+    "text": "\u82E5\u4F60\u8FD1\u671F\u4EE5\u683C\u64CB\u6280\u80FD\u683C\u64CB\u4E86\u4E00\u6B21\u64CA\u4E2D\uFF0C#%\u6700\u5927\u683C\u64CB\u6A5F\u7387",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3617372509"
+    ],
+    "pattern": "^\u82E5\u4F60\u8FD1\u671F\u4EE5\u683C\u64CB\u6280\u80FD\u683C\u64CB\u4E86\u4E00\u6B21\u64CA\u4E2D\uFF0C(\\\u002B?[-0-9,.]\u002B)%\u6700\u5927\u683C\u64CB\u6A5F\u7387$"
   },
   {
     "text": "\u82E5\u4F60\u8FD1\u671F\u4EE5\u6B64\u6B66\u5668\u9020\u6210\u66B4\u64CA\uFF0C\u6BCF\u79D2\u56DE\u5FA9#%\u6700\u5927\u80FD\u91CF\u8B77\u76FE",
@@ -106861,7 +107155,8 @@
     "text": "\u85CD\u7389\u4E4B\u907A",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_264262054|10"
+      "explicit.stat_264262054|10",
+      "fractured.stat_264262054|10"
     ],
     "pattern": "^\u85CD\u7389\u4E4B\u907A$"
   },
@@ -107613,14 +107908,6 @@
     "pattern": "^\u865F\u53EC\u589E\u52A0(\\\u002B?[-0-9,.]\u002B)%\u51B7\u537B\u6642\u9593\u6062\u5FA9\u7387$"
   },
   {
-    "text": "\u865F\u53EC#%\u6B66\u5668\u50B7\u5BB3",
-    "lines": 1,
-    "tradeIds": [
-      "implicit.stat_4196525409"
-    ],
-    "pattern": "^\u865F\u53EC(\\\u002B?[-0-9,.]\u002B)%\u6B66\u5668\u50B7\u5BB3$"
-  },
-  {
     "text": "\u865F\u53EC\u6E1B\u5C11#%\u51B7\u537B\u6642\u9593\u6062\u5FA9\u7387",
     "negate": true,
     "matchedFuzzily": true,
@@ -107910,6 +108197,15 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\u884C\u52D5\u901F\u5EA6\u4E0D\u80FD\u88AB\u8ABF\u6574\u81F3\u4F4E\u65BC\u57FA\u790E\u503C$"
+  },
+  {
+    "text": "\u884C\u8D70\u707D\u5384\u6703\u65BC\u72FC\u4EBA\u548C\u98DB\u9F8D\u578B\u614B\u671F\u9593\u4FDD\u6301\u555F\u7528",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1516616862",
+      "fractured.stat_1516616862"
+    ],
+    "pattern": "^\u884C\u8D70\u707D\u5384\u6703\u65BC\u72FC\u4EBA\u548C\u98DB\u9F8D\u578B\u614B\u671F\u9593\u4FDD\u6301\u555F\u7528$"
   },
   {
     "text": "\u885D\u523A\u6642\u589E\u52A0#%\u79FB\u52D5\u901F\u5EA6",
@@ -113527,780 +113823,628 @@
     "pattern": "^\u8CE6\u4E881\u500B\u984D\u5916\u6280\u80FD\u69FD$"
   },
   {
-    "text": "\u8CE6\u4E88Greater Aegis Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|11"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Aegis\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Agility Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|13"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Agility\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Anima Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|8"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Anima\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Arcana Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|16"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Arcana\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Assault Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|15"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Assault\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Bewitchment Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|19"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Bewitchment\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Defiance Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|17"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Defiance\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Elusion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|10"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Elusion\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Entropy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|4"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Entropy\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Fulmination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|3"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Fulmination\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Glacial Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|2"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Glacial\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Impact Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|5"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Impact\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Influence Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|14"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Influence\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Leadership Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|6"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Leadership\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Menace Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|12"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Menace\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Molten Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|1"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Molten\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Resilience Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|9"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Resilience\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Vitae Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|7"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Vitae\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Greater Wasting Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|18"
-    ],
-    "pattern": "^\u8CE6\u4E88Greater\\ Wasting\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Aegis Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|11"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Aegis\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Agility Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|13"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Agility\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Anima Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|8"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Anima\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Arcana Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|16"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Arcana\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Assault Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|15"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Assault\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Bewitchment Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|19"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Bewitchment\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Defiance Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|17"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Defiance\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Elusion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|10"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Elusion\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Entropy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|4"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Entropy\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Fulmination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|3"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Fulmination\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Glacial Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|2"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Glacial\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Impact Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|5"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Impact\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Influence Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|14"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Influence\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Leadership Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|6"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Leadership\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Menace Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|12"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Menace\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Molten Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|1"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Molten\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Resilience Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|9"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Resilience\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Vitae Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|7"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Vitae\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Lesser Wasting Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|18"
-    ],
-    "pattern": "^\u8CE6\u4E88Lesser\\ Wasting\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Adjuration Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|20"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Adjuration\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Aegis Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|30"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Aegis\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Agility Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|35"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Agility\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Alacrity Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|37"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Alacrity\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Anemia Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|56"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Anemia\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Anima Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|25"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Anima\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Arctic Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|5"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Arctic\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Bastion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|42"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Bastion\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Berserk Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|43"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Berserk\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Bewitchment Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|57"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Bewitchment\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Boast Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|45"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Boast\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Bond Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|19"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Bond\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Charged Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|9"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Charged\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Conduction Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|53"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Conduction\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Crushing Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|14"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Crushing\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Dispersion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|51"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Dispersion\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Elusion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|29"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Elusion\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Enhancement Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|41"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Enhancement\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Entropy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|10"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Entropy\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Flow Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|44"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Flow\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Fulmination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|7"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Fulmination\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Gelid Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|6"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Gelid\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Glacial Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|4"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Glacial\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Horde Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|18"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Horde\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Hunger Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|23"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Hunger\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Idolatry Affinity",
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5076\u50CF\u89AA\u548C",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3850797892|49"
     ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Idolatry\\ Affinity$"
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5076\u50CF\u89AA\u548C$"
   },
   {
-    "text": "\u8CE6\u4E88Moderate Infernal Affinity",
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u50B3\u5C0E\u89AA\u548C",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3850797892|3"
+      "explicit.stat_3850797892|53"
     ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Infernal\\ Affinity$"
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u50B3\u5C0E\u89AA\u548C$"
   },
   {
-    "text": "\u8CE6\u4E88Moderate Influence Affinity",
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5145\u80FD\u89AA\u548C",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3850797892|38"
+      "explicit.stat_3850797892|9"
     ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Influence\\ Affinity$"
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5145\u80FD\u89AA\u548C$"
   },
   {
-    "text": "\u8CE6\u4E88Moderate Initiative Affinity",
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5148\u624B\u89AA\u548C",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3850797892|31"
     ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Initiative\\ Affinity$"
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5148\u624B\u89AA\u548C$"
   },
   {
-    "text": "\u8CE6\u4E88Moderate Insulation Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|52"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Insulation\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Lancing Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|12"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Lancing\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Leadership Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|17"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Leadership\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Liturgy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|59"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Liturgy\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Marksman Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|32"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Marksman\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Molten Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|1"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Molten\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Monument Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|46"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Monument\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Morale Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|40"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Morale\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Order Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|54"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Order\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Osteomancy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|15"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Osteomancy\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Principle Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|50"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Principle\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Reaper Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|33"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Reaper\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Resilience Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|28"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Resilience\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Root Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|16"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Root\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Ruination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|58"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Ruination\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Sanguimancy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|24"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Sanguimancy\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Satiety Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|27"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Satiety\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Scorching Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|2"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Scorching\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Siege Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|47"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Siege\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Skulking Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|34"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Skulking\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Slinger Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|48"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Slinger\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Static Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|8"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Static\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Subdual Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|13"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Subdual\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Thirst Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|22"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Thirst\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Tumble Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|36"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Tumble\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Vigour Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|39"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Vigour\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Virulence Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|55"
-    ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Virulence\\ Affinity$"
-  },
-  {
-    "text": "\u8CE6\u4E88Moderate Viscera Affinity",
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5167\u81DF\u89AA\u548C",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3850797892|11"
     ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Viscera\\ Affinity$"
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5167\u81DF\u89AA\u548C$"
   },
   {
-    "text": "\u8CE6\u4E88Moderate Vitae Affinity",
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u51B0\u51B7\u89AA\u548C",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3850797892|21"
+      "explicit.stat_3850797892|6"
     ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Vitae\\ Affinity$"
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u51B0\u51B7\u89AA\u548C$"
   },
   {
-    "text": "\u8CE6\u4E88Moderate Welling Affinity",
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u51B0\u5DDD\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|4"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u51B0\u5DDD\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5236\u670D\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|13"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5236\u670D\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5287\u6BD2\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|55"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5287\u6BD2\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u539F\u5247\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|50"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u539F\u5247\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5821\u58D8\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|42"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5821\u58D8\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u58EB\u6C23\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|40"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u58EB\u6C23\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5C04\u624B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|32"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5C04\u624B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5DEB\u5E7B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|57"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5DEB\u5E7B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5F37\u5316\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|41"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5F37\u5316\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u5F71\u97FF\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|38"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u5F71\u97FF\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u61C7\u6C42\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|20"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u61C7\u6C42\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6295\u64F2\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|48"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6295\u64F2\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6536\u5272\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|33"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6536\u5272\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u653B\u57CE\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|47"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u653B\u57CE\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u654F\u6377\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|35"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u654F\u6377\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6839\u6E90\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|16"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6839\u6E90\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6975\u5730\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|5"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6975\u5730\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6BC0\u6EC5\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|58"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6BC0\u6EC5\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6D3B\u529B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|39"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6D3B\u529B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6D41\u52D5\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|44"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6D41\u52D5\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6D88\u6563\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|51"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6D88\u6563\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6E34\u671B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|22"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6E34\u671B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6E67\u52D5\u89AA\u548C",
     "lines": 1,
     "tradeIds": [
       "explicit.stat_3850797892|26"
     ],
-    "pattern": "^\u8CE6\u4E88Moderate\\ Welling\\ Affinity$"
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6E67\u52D5\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u6F5B\u884C\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|34"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u6F5B\u884C\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u707C\u71B1\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|2"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u707C\u71B1\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u7149\u7344\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|3"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u7149\u7344\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u7194\u706B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|1"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u7194\u706B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u71B5\u6EC5\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|10"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u71B5\u6EC5\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u72C2\u66B4\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|43"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u72C2\u66B4\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u751F\u547D\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|21"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u751F\u547D\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u795E\u76FE\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|30"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u795E\u76FE\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u79AE\u5100\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|59"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u79AE\u5100\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u79E9\u5E8F\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|54"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u79E9\u5E8F\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u7C89\u788E\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|14"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u7C89\u788E\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u7D55\u7DE3\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|52"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u7D55\u7DE3\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u7F88\u7D46\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|19"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u7F88\u7D46\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u7FA4\u9AD4\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|18"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u7FA4\u9AD4\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u7FFB\u6EFE\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|36"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u7FFB\u6EFE\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u8840\u8853\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|24"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u8840\u8853\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u8A87\u8000\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|45"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u8A87\u8000\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u8C50\u7891\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|46"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u8C50\u7891\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u8CA7\u8840\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|56"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u8CA7\u8840\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u8CAB\u7A7F\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|12"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u8CAB\u7A7F\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u8FC5\u6377\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|37"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u8FC5\u6377\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u9583\u907F\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|29"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u9583\u907F\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u96F7\u9CF4\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|7"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u96F7\u9CF4\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u9748\u9B42\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|25"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u9748\u9B42\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u975C\u96FB\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|8"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u975C\u96FB\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u97CC\u6027\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|28"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u97CC\u6027\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u9818\u5C0E\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|17"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u9818\u5C0E\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u98E2\u9913\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|23"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u98E2\u9913\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u98FD\u8DB3\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|27"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u98FD\u8DB3\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4E2D\u968E\u9AA8\u8853\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|15"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4E2D\u968E\u9AA8\u8853\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u4E0D\u5C48\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|17"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u4E0D\u5C48\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u51B0\u5DDD\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|2"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u51B0\u5DDD\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u51CB\u96F6\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|18"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u51CB\u96F6\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u5967\u8853\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|16"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u5967\u8853\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u5A01\u8105\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|12"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u5A01\u8105\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u5DEB\u5E7B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|19"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u5DEB\u5E7B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u5F71\u97FF\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|14"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u5F71\u97FF\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u654F\u6377\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|13"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u654F\u6377\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u7194\u706B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|1"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u7194\u706B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u71B5\u6EC5\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|4"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u71B5\u6EC5\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u751F\u547D\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|7"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u751F\u547D\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u795E\u76FE\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|11"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u795E\u76FE\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u7A81\u8972\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|15"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u7A81\u8972\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u885D\u64CA\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|5"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u885D\u64CA\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u9583\u907F\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|10"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u9583\u907F\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u96F7\u9CF4\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|3"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u96F7\u9CF4\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u9748\u9B42\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|8"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u9748\u9B42\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u97CC\u6027\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|9"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u97CC\u6027\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u4F4E\u968E\u9818\u5C0E\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|6"
+    ],
+    "pattern": "^\u8CE6\u4E88\u4F4E\u968E\u9818\u5C0E\u89AA\u548C$"
   },
   {
     "text": "\u8CE6\u4E88\u4F60\u548C\u9644\u8FD1\u53CB\u65B9\u7B49\u540C\u65BC\u4F60\u6240\u4FDD\u7559\u751F\u547D#%\u7684\u8B77\u7532\u503C",
@@ -114614,6 +114758,14 @@
       "skill.power_siphon"
     ],
     "pattern": "^\u8CE6\u4E88\u6280\u80FD:\\ \u7B49\u7D1A\\ (\\\u002B?[-0-9,.]\u002B)\\ \u529B\u91CF\u62BD\u53D6$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u6280\u80FD: \u7B49\u7D1A # \u52D5\u80FD\u904E\u8F09",
+    "lines": 1,
+    "tradeIds": [
+      "skill.kinetic_overload"
+    ],
+    "pattern": "^\u8CE6\u4E88\u6280\u80FD:\\ \u7B49\u7D1A\\ (\\\u002B?[-0-9,.]\u002B)\\ \u52D5\u80FD\u904E\u8F09$"
   },
   {
     "text": "\u8CE6\u4E88\u6280\u80FD: \u7B49\u7D1A # \u5348\u591C\u5929\u9802",
@@ -115971,6 +116123,14 @@
     "pattern": "^\u8CE6\u4E88\u6280\u80FD:\\ \u7B49\u7D1A\\ (\\\u002B?[-0-9,.]\u002B)\\ \u98A8\u66B4\u65BD\u6CD5$"
   },
   {
+    "text": "\u8CE6\u4E88\u6280\u80FD: \u7B49\u7D1A # \u98A8\u66B4\u72E9\u7375",
+    "lines": 1,
+    "tradeIds": [
+      "skill.stormhunt"
+    ],
+    "pattern": "^\u8CE6\u4E88\u6280\u80FD:\\ \u7B49\u7D1A\\ (\\\u002B?[-0-9,.]\u002B)\\ \u98A8\u66B4\u72E9\u7375$"
+  },
+  {
     "text": "\u8CE6\u4E88\u6280\u80FD: \u7B49\u7D1A # \u98A8\u9B54\u821E\u8005",
     "lines": 1,
     "tradeIds": [
@@ -116251,6 +116411,158 @@
       "implicit.stat_1415421363"
     ],
     "pattern": "^\u8CE6\u4E88\u8655\u65BC\u4F60\u5B58\u5728\u7BC4\u570D\u4E2D\u7684\u53CB\u65B9\u6B64\u7269\u54C1(\\\u002B?[-0-9,.]\u002B)%\u7684\u8B77\u7532\u503C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u4E0D\u5C48\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|17"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u4E0D\u5C48\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u51B0\u5DDD\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|2"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u51B0\u5DDD\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u51CB\u96F6\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|18"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u51CB\u96F6\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u5967\u8853\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|16"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u5967\u8853\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u5A01\u8105\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|12"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u5A01\u8105\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u5DEB\u5E7B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|19"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u5DEB\u5E7B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u5F71\u97FF\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|14"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u5F71\u97FF\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u654F\u6377\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|13"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u654F\u6377\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u7194\u706B\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|1"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u7194\u706B\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u71B5\u6EC5\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|4"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u71B5\u6EC5\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u751F\u547D\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|7"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u751F\u547D\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u795E\u76FE\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|11"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u795E\u76FE\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u7A81\u8972\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|15"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u7A81\u8972\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u885D\u64CA\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|5"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u885D\u64CA\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u9583\u907F\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|10"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u9583\u907F\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u96F7\u9CF4\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|3"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u96F7\u9CF4\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u9748\u9B42\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|8"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u9748\u9B42\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u97CC\u6027\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|9"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u97CC\u6027\u89AA\u548C$"
+  },
+  {
+    "text": "\u8CE6\u4E88\u9AD8\u968E\u9818\u5C0E\u89AA\u548C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|6"
+    ],
+    "pattern": "^\u8CE6\u4E88\u9AD8\u968E\u9818\u5C0E\u89AA\u548C$"
   },
   {
     "text": "\u8CE6\u80FD\u653B\u64CA\u7684\u6280\u80FD\u6709#%\u6A5F\u7387\u4E0D\u8A08\u8A72\u6B21\u653B\u64CA",
@@ -118556,7 +118868,8 @@
     "tradeIds": [
       "desecrated.stat_3292710273",
       "explicit.stat_3292710273",
-      "fractured.stat_3292710273"
+      "fractured.stat_3292710273",
+      "rune.stat_3292710273"
     ],
     "pattern": "^\u906D\u6575\u4EBA\u64CA\u4E2D\u6642\uFF0C\u7372\u5F97(\\\u002B?[-0-9,.]\u002B)\u5C64\u76DB\u6012$"
   },
@@ -119122,7 +119435,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52803"
+      "crafted.stat_2954116742|52803",
+      "enchant.stat_2954116742|52803",
+      "explicit.stat_2954116742|52803"
     ],
     "pattern": "^\u914D\u7F6E\u5065\u58EF\u65C5\u4EBA$"
   },
@@ -119232,6 +119547,19 @@
       "explicit.stat_2954116742|7847"
     ],
     "pattern": "^\u914D\u7F6E\u50B3\u8AAA\u516C\u9E7F$"
+  },
+  {
+    "text": "\u914D\u7F6E\u5143\u7D20\u548C\u8AE7",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion2",
+      "Metadata/Items/Currency/DistilledEmotion4"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|16395"
+    ],
+    "pattern": "^\u914D\u7F6E\u5143\u7D20\u548C\u8AE7$"
   },
   {
     "text": "\u914D\u7F6E\u5143\u7D20\u5C0D\u6297",
@@ -121888,7 +122216,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|35220"
+      "crafted.stat_2954116742|35220",
+      "enchant.stat_2954116742|35220",
+      "explicit.stat_2954116742|35220"
     ],
     "pattern": "^\u914D\u7F6E\u5D29\u58DE$"
   },
@@ -123154,6 +123484,7 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|27950",
       "enchant.stat_2954116742|27950",
       "explicit.stat_2954116742|27950"
     ],
@@ -123769,7 +124100,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|50362"
+      "crafted.stat_2954116742|50362",
+      "enchant.stat_2954116742|50362",
+      "explicit.stat_2954116742|50362"
     ],
     "pattern": "^\u914D\u7F6E\u6625\u4E4B\u4E95$"
   },
@@ -123893,12 +124226,12 @@
     "text": "\u914D\u7F6E\u666E\u6D1B\u65AF\u5F7C\u7F85\u7684\u5354\u8B70",
     "lines": 1,
     "recipe": [
-      "Metadata/Items/Currency/DistilledEmotion10",
-      "Metadata/Items/Currency/DistilledEmotion5",
-      "Metadata/Items/Currency/DistilledEmotion5"
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|27417"
+      "enchant.stat_2954116742|9609"
     ],
     "pattern": "^\u914D\u7F6E\u666E\u6D1B\u65AF\u5F7C\u7F85\u7684\u5354\u8B70$"
   },
@@ -124417,7 +124750,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|36776"
+      "crafted.stat_2954116742|36776",
+      "enchant.stat_2954116742|36776",
+      "explicit.stat_2954116742|36776"
     ],
     "pattern": "^\u914D\u7F6E\u6B7B\u4EA1\u5F7C\u7AEF\u4E4B\u5E55$"
   },
@@ -125783,7 +126118,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55180"
+      "crafted.stat_2954116742|55180",
+      "enchant.stat_2954116742|55180",
+      "explicit.stat_2954116742|55180"
     ],
     "pattern": "^\u914D\u7F6E\u7121\u60C5\u6B9E\u843D\u8005$"
   },
@@ -125827,6 +126164,19 @@
       "enchant.stat_2954116742|62210"
     ],
     "pattern": "^\u914D\u7F6E\u7121\u76E1\u4E4B\u821E$"
+  },
+  {
+    "text": "\u914D\u7F6E\u7121\u76E1\u5492\u8A9E",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion1",
+      "Metadata/Items/Currency/DistilledEmotion2"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|64037"
+    ],
+    "pattern": "^\u914D\u7F6E\u7121\u76E1\u5492\u8A9E$"
   },
   {
     "text": "\u914D\u7F6E\u7121\u76E1\u66B4\u96EA",
@@ -126192,6 +126542,19 @@
       "enchant.stat_2954116742|62310"
     ],
     "pattern": "^\u914D\u7F6E\u7206\u71C3$"
+  },
+  {
+    "text": "\u914D\u7F6E\u7206\u7834\u5C08\u5BB6",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion10",
+      "Metadata/Items/Currency/DistilledEmotion5",
+      "Metadata/Items/Currency/DistilledEmotion5"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|27417"
+    ],
+    "pattern": "^\u914D\u7F6E\u7206\u7834\u5C08\u5BB6$"
   },
   {
     "text": "\u914D\u7F6E\u7206\u88C2\u7269\u5F37\u5316",
@@ -127169,7 +127532,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|12661"
+      "crafted.stat_2954116742|12661",
+      "enchant.stat_2954116742|12661",
+      "explicit.stat_2954116742|12661"
     ],
     "pattern": "^\u914D\u7F6E\u7981\u617E\u4E3B\u7FA9$"
   },
@@ -127195,7 +127560,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|31955"
+      "crafted.stat_2954116742|31955",
+      "enchant.stat_2954116742|31955",
+      "explicit.stat_2954116742|31955"
     ],
     "pattern": "^\u914D\u7F6E\u798F\u723E\u7684\u5B88\u8B77$"
   },
@@ -127221,6 +127588,7 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|16618",
       "enchant.stat_2954116742|16618",
       "explicit.stat_2954116742|16618"
     ],
@@ -127834,6 +128202,19 @@
     "pattern": "^\u914D\u7F6E\u7D42\u7D50$"
   },
   {
+    "text": "\u914D\u7F6E\u7D44\u7E54\u5207\u9664",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion8",
+      "Metadata/Items/Currency/DistilledEmotion9",
+      "Metadata/Items/Currency/DistilledEmotion9"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|55982"
+    ],
+    "pattern": "^\u914D\u7F6E\u7D44\u7E54\u5207\u9664$"
+  },
+  {
     "text": "\u914D\u7F6E\u7D50\u6676\u6297\u6027",
     "lines": 1,
     "recipe": [
@@ -128069,7 +128450,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|31326"
+      "crafted.stat_2954116742|31326",
+      "enchant.stat_2954116742|31326",
+      "explicit.stat_2954116742|31326"
     ],
     "pattern": "^\u914D\u7F6E\u7DE9\u6162\u71C3\u71D2$"
   },
@@ -129960,6 +130343,7 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|27491",
       "enchant.stat_2954116742|27491",
       "explicit.stat_2954116742|27491"
     ],
@@ -130446,7 +130830,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|31356"
+      "crafted.stat_2954116742|31356",
+      "enchant.stat_2954116742|31356",
+      "explicit.stat_2954116742|31356"
     ],
     "pattern": "^\u914D\u7F6E\u96EA\u5D29$"
   },
@@ -130712,6 +131098,7 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|51169",
       "enchant.stat_2954116742|51169",
       "explicit.stat_2954116742|51169"
     ],
@@ -131255,6 +131642,19 @@
     "pattern": "^\u914D\u7F6E\u9BAE\u5473\u4E4B\u8840$"
   },
   {
+    "text": "\u914D\u7F6E\u9BAE\u8840\u4E4B\u74F6",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion4",
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion3"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|6475"
+    ],
+    "pattern": "^\u914D\u7F6E\u9BAE\u8840\u4E4B\u74F6$"
+  },
+  {
     "text": "\u914D\u7F6E\u9BAE\u8840\u50B3\u8F38",
     "lines": 1,
     "recipe": [
@@ -131276,6 +131676,7 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|39083",
       "enchant.stat_2954116742|39083",
       "explicit.stat_2954116742|39083"
     ],
@@ -131345,7 +131746,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47569"
+      "crafted.stat_2954116742|47569",
+      "enchant.stat_2954116742|47569",
+      "explicit.stat_2954116742|47569"
     ],
     "pattern": "^\u914D\u7F6E\u9ED1\u6697\u4E4B\u50B5$"
   },
@@ -132630,7 +133033,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^\u9583\u96FB\u6280\u80FD\u64CA\u4E2D\u6642\u6709(\\\u002B?[-0-9,.]\u002B)%\u6A5F\u7387\u9020\u6210\u9583\u96FB\u66DD\u66EC$"
   },
@@ -133609,7 +134013,8 @@
     "lines": 1,
     "tradeIds": [
       "crafted.stat_2101383955",
-      "explicit.stat_2101383955"
+      "explicit.stat_2101383955",
+      "fractured.stat_2101383955"
     ],
     "pattern": "^\u9677\u9631\u50B7\u5BB3\u7A7F\u900F(\\\u002B?[-0-9,.]\u002B)%\u5143\u7D20\u6297\u6027$"
   },
@@ -133727,6 +134132,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\u96A8\u6A5F\u6389\u843D\u7684\u9B54\u6CD5\u7269\u54C1\u88AB\u666E\u901A\u7269\u54C1\u66FF\u4EE3$"
+  },
+  {
+    "text": "\u96C6\u7D50#%\u6B66\u5668\u50B7\u5BB3",
+    "lines": 1,
+    "tradeIds": [
+      "implicit.stat_4196525409"
+    ],
+    "pattern": "^\u96C6\u7D50(\\\u002B?[-0-9,.]\u002B)%\u6B66\u5668\u50B7\u5BB3$"
   },
   {
     "text": "\u96D9\u624B\u8FD1\u6230\u6B66\u5668\u589E\u52A0#%\u51B0\u51B7\u50B7\u5BB3",
@@ -135045,6 +135458,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\u975E\u5F15\u5C0E\u6CD5\u8853\u9020\u6210(\\\u002B?[-0-9,.]\u002B)%\u66F4\u5C11\u50B7\u5BB3$"
+  },
+  {
+    "text": "\u975E\u5F15\u5C0E\u6CD5\u8853\u984D\u5916\u6D88\u8017\u4F60\u6700\u5927\u9B54\u529B\u7684#%",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
+    "pattern": "^\u975E\u5F15\u5C0E\u6CD5\u8853\u984D\u5916\u6D88\u8017\u4F60\u6700\u5927\u9B54\u529B\u7684(\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "\u975E\u5F15\u5C0E\u6CD5\u8853\u984D\u5916\u6D88\u8017\u4F60\u7684#%\u6700\u5927\u751F\u547D",
