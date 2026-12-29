@@ -2371,7 +2371,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ \u00E0\\ quantidade\\ m\u00E1xima\\ de\\ golens\\ invocados$"
   },
@@ -2423,7 +2424,8 @@
     "text": "\u002B# \u00E0 quantidade m\u00E1xima de totens criados",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)\\ \u00E0\\ quantidade\\ m\u00E1xima\\ de\\ totens\\ criados$"
   },
@@ -5968,7 +5970,10 @@
   {
     "text": "Aliados em sua presen\u00E7a regeneram # de f\u00FAria por segundo, se voc\u00EA ganhou f\u00FAria recentemente",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_678416802",
+      "fractured.stat_678416802"
+    ],
     "pattern": "^Aliados\\ em\\ sua\\ presen\u00E7a\\ regeneram\\ (\\\u002B?[-0-9,.]\u002B)\\ de\\ f\u00FAria\\ por\\ segundo,\\ se\\ voc\u00EA\\ ganhou\\ f\u00FAria\\ recentemente$"
   },
   {
@@ -6262,6 +6267,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Aljavas\\ absorvem\\ (\\\u002B?[-0-9,.]\u002B)%\\ mais\\ corrup\u00E7\u00E3o$"
+  },
+  {
+    "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4103496559"
+    ],
+    "pattern": "^All\\ Extra\\ Content\\ in\\ Map\\ has\\ a\\ chance\\ to\\ be\\ infuenced\\ by\\ the\\ Sanguar$"
   },
   {
     "text": "Altares concedem 1 moeda b\u00E1sica quando usados",
@@ -12322,15 +12335,21 @@
   },
   {
     "text": "\u00C1rea de efeito do acerto de aparar aumentada em #%",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
     "pattern": "^\u00C1rea\\ de\\ efeito\\ do\\ acerto\\ de\\ aparar\\ aumentada\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "\u00C1rea de efeito do acerto de aparar reduzida em #%",
     "negate": true,
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
     "pattern": "^\u00C1rea\\ de\\ efeito\\ do\\ acerto\\ de\\ aparar\\ reduzida\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
@@ -16728,19 +16747,19 @@
   },
   {
     "text": "Ataques ganham #% do dano como dano de caos adicional",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1049080093",
-      "explicit.stat_1484500028",
-      "explicit.stat_261503687"
+      "explicit.stat_1288439911"
     ],
     "pattern": "^Ataques\\ ganham\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ como\\ dano\\ de\\ caos\\ adicional$"
   },
   {
     "text": "Ataques ganham #% do dano como dano de caos adicional, se desarmado",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_1288439911"
+    ],
     "pattern": "^Ataques\\ ganham\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ como\\ dano\\ de\\ caos\\ adicional,\\ se\\ desarmado$"
   },
   {
@@ -16782,7 +16801,9 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1484500028"
+      "explicit.stat_1288439911",
+      "explicit.stat_1484500028",
+      "explicit.stat_2707870225"
     ],
     "pattern": "^Ataques\\ ganham\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ como\\ dano\\ el\u00E9trico\\ adicional$"
   },
@@ -16794,11 +16815,9 @@
   },
   {
     "text": "Ataques ganham #% do dano como dano f\u00EDsico adicional",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1049080093",
-      "explicit.stat_1484500028"
+      "explicit.stat_2707870225"
     ],
     "pattern": "^Ataques\\ ganham\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ como\\ dano\\ f\u00EDsico\\ adicional$"
   },
@@ -16985,8 +17004,11 @@
   },
   {
     "text": "Ataques n\u00E3o canalizadores custam um adicional de #% de seu mana m\u00E1ximo",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
     "pattern": "^Ataques\\ n\u00E3o\\ canalizadores\\ custam\\ um\\ adicional\\ de\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ seu\\ mana\\ m\u00E1ximo$"
   },
   {
@@ -18511,7 +18533,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|49467"
+      "crafted.stat_2954116742|49467",
+      "enchant.stat_2954116742|49467",
+      "explicit.stat_2954116742|49467"
     ],
     "pattern": "^Atribui\\ Abra\u00E7o\\ Vamp\u00EDrico$"
   },
@@ -18633,7 +18657,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|7706"
+      "crafted.stat_2954116742|7706",
+      "enchant.stat_2954116742|7706",
+      "explicit.stat_2954116742|7706"
     ],
     "pattern": "^Atribui\\ Ac\u00F3lito\\ da\\ Cripta$"
   },
@@ -18788,7 +18814,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|2967"
+      "crafted.stat_2954116742|2967",
+      "enchant.stat_2954116742|2967",
+      "explicit.stat_2954116742|2967"
     ],
     "pattern": "^Atribui\\ Agonia\\ Eterna$"
   },
@@ -19225,7 +19253,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|2226"
+      "crafted.stat_2954116742|2226",
+      "enchant.stat_2954116742|2226",
+      "explicit.stat_2954116742|2226"
     ],
     "pattern": "^Atribui\\ Ap\u00F3stolo\\ da\\ Podrid\u00E3o$"
   },
@@ -20089,7 +20119,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29274"
+      "crafted.stat_2954116742|29274",
+      "enchant.stat_2954116742|29274",
+      "explicit.stat_2954116742|29274"
     ],
     "pattern": "^Atribui\\ Bebida\\ Forte$"
   },
@@ -20132,7 +20164,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|27049"
+      "crafted.stat_2954116742|27049",
+      "enchant.stat_2954116742|27049",
+      "explicit.stat_2954116742|27049"
     ],
     "pattern": "^Atribui\\ Benesse\\ Ancestral$"
   },
@@ -20161,7 +20195,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|6681"
+      "crafted.stat_2954116742|6681",
+      "enchant.stat_2954116742|6681",
+      "explicit.stat_2954116742|6681"
     ],
     "pattern": "^Atribui\\ Bloqueio\\ Ancestral$"
   },
@@ -20478,7 +20514,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|19195"
+      "crafted.stat_2954116742|19195",
+      "enchant.stat_2954116742|19195",
+      "explicit.stat_2954116742|19195"
     ],
     "pattern": "^Atribui\\ C\u00E1lice\\ Assentado$"
   },
@@ -20599,7 +20637,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|23537"
+      "crafted.stat_2954116742|23537",
+      "enchant.stat_2954116742|23537",
+      "explicit.stat_2954116742|23537"
     ],
     "pattern": "^Atribui\\ Campe\u00E3o\\ de\\ Te\u00F3polis$"
   },
@@ -20673,7 +20713,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|21816"
+      "crafted.stat_2954116742|21816",
+      "enchant.stat_2954116742|21816",
+      "explicit.stat_2954116742|21816"
     ],
     "pattern": "^Atribui\\ Capacitor\\ de\\ L\u00E2mina$"
   },
@@ -20890,7 +20932,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|54603"
+      "crafted.stat_2954116742|54603",
+      "enchant.stat_2954116742|54603",
+      "explicit.stat_2954116742|54603"
     ],
     "pattern": "^Atribui\\ Cataclismo$"
   },
@@ -21124,7 +21168,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|19391"
+      "crafted.stat_2954116742|19391",
+      "enchant.stat_2954116742|19391",
+      "explicit.stat_2954116742|19391"
     ],
     "pattern": "^Atribui\\ Chama\\ Varredora$"
   },
@@ -21203,7 +21249,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|35324",
       "enchant.stat_2954116742|35324",
-      "explicit.stat_2954116742|35324"
+      "explicit.stat_2954116742|35324",
+      "fractured.stat_2954116742|35324"
     ],
     "pattern": "^Atribui\\ Chamuscado$"
   },
@@ -21309,7 +21356,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|54425"
+      "crafted.stat_2954116742|54425",
+      "enchant.stat_2954116742|54425",
+      "explicit.stat_2954116742|54425"
     ],
     "pattern": "^Atribui\\ Composto\\ Celestial$"
   },
@@ -21448,7 +21497,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|32094"
+      "crafted.stat_2954116742|32094",
+      "enchant.stat_2954116742|32094",
+      "explicit.stat_2954116742|32094"
     ],
     "pattern": "^Atribui\\ Congela\u00E7\u00E3o$"
   },
@@ -21727,7 +21778,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15740"
+      "crafted.stat_2954116742|15740",
+      "enchant.stat_2954116742|15740",
+      "explicit.stat_2954116742|15740"
     ],
     "pattern": "^Atribui\\ Coquetel\\ de\\ Conjurador$"
   },
@@ -21740,7 +21793,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16820"
+      "crafted.stat_2954116742|16820",
+      "enchant.stat_2954116742|16820",
+      "explicit.stat_2954116742|16820"
     ],
     "pattern": "^Atribui\\ Cora\u00E7\u00E3o\\ dos\\ Bravos$"
   },
@@ -22062,7 +22117,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|3608"
+      "crafted.stat_2954116742|3608",
+      "enchant.stat_2954116742|3608",
+      "explicit.stat_2954116742|3608"
     ],
     "pattern": "^Atribui\\ Dan\u00E7a\\ de\\ Batalha$"
   },
@@ -22148,7 +22205,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|33922",
       "enchant.stat_2954116742|33922",
-      "explicit.stat_2954116742|33922"
+      "explicit.stat_2954116742|33922",
+      "fractured.stat_2954116742|33922"
     ],
     "pattern": "^Atribui\\ Defesas\\ Desmanteladas$"
   },
@@ -22334,7 +22392,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|7128",
       "enchant.stat_2954116742|7128",
-      "explicit.stat_2954116742|7128"
+      "explicit.stat_2954116742|7128",
+      "fractured.stat_2954116742|7128"
     ],
     "pattern": "^Atribui\\ Desabrochar\\ Perigoso$"
   },
@@ -22426,7 +22485,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|53835"
+      "crafted.stat_2954116742|53835",
+      "enchant.stat_2954116742|53835",
+      "explicit.stat_2954116742|53835"
     ],
     "pattern": "^Atribui\\ Desespero\\ de\\ Lunaris$"
   },
@@ -22645,9 +22706,11 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|1155",
       "crafted.stat_2954116742|48006",
       "enchant.stat_2954116742|1155",
       "enchant.stat_2954116742|48006",
+      "explicit.stat_2954116742|1155",
       "explicit.stat_2954116742|48006",
       "fractured.stat_2954116742|48006"
     ],
@@ -22927,7 +22990,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|5207"
+      "crafted.stat_2954116742|5207",
+      "enchant.stat_2954116742|5207",
+      "explicit.stat_2954116742|5207"
     ],
     "pattern": "^Atribui\\ Dissimula\u00E7\u00E3o$"
   },
@@ -23262,6 +23327,21 @@
       "explicit.stat_3929993388"
     ],
     "pattern": "^Atribui\\ (\\\u002B?[-0-9,.]\u002B)\\ Encaixes\\ Sinistros\\ de\\ Joias$"
+  },
+  {
+    "text": "Atribui Encantamento Infinito",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion1",
+      "Metadata/Items/Currency/DistilledEmotion2"
+    ],
+    "tradeIds": [
+      "crafted.stat_2954116742|64037",
+      "enchant.stat_2954116742|64037",
+      "explicit.stat_2954116742|64037"
+    ],
+    "pattern": "^Atribui\\ Encantamento\\ Infinito$"
   },
   {
     "text": "Atribui Encantamento Potente",
@@ -23714,7 +23794,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|10048"
+      "crafted.stat_2954116742|10048",
+      "enchant.stat_2954116742|10048",
+      "explicit.stat_2954116742|10048"
     ],
     "pattern": "^Atribui\\ Espada\\ Grande$"
   },
@@ -23748,6 +23830,21 @@
       "explicit.stat_2954116742|37244"
     ],
     "pattern": "^Atribui\\ Especialista\\ em\\ Escudos$"
+  },
+  {
+    "text": "Atribui Especialista em Explosivos",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion10",
+      "Metadata/Items/Currency/DistilledEmotion5",
+      "Metadata/Items/Currency/DistilledEmotion5"
+    ],
+    "tradeIds": [
+      "crafted.stat_2954116742|27417",
+      "enchant.stat_2954116742|27417",
+      "explicit.stat_2954116742|27417"
+    ],
+    "pattern": "^Atribui\\ Especialista\\ em\\ Explosivos$"
   },
   {
     "text": "Atribui Esp\u00EDrito da Serpe",
@@ -24081,7 +24178,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52977"
+      "crafted.stat_2954116742|52977",
+      "enchant.stat_2954116742|52977",
+      "explicit.stat_2954116742|52977"
     ],
     "pattern": "^Atribui\\ Excrucia\u00E7\u00E3o$"
   },
@@ -24204,7 +24303,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|18357"
+      "crafted.stat_2954116742|18357",
+      "enchant.stat_2954116742|18357",
+      "explicit.stat_2954116742|18357"
     ],
     "pattern": "^Atribui\\ \u00CAxtase\\ do\\ Torturador$"
   },
@@ -24374,7 +24475,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|41601"
+      "crafted.stat_2954116742|41601",
+      "enchant.stat_2954116742|41601",
+      "explicit.stat_2954116742|41601"
     ],
     "pattern": "^Atribui\\ Feridas\\ Purulentas$"
   },
@@ -24895,7 +24998,10 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29875"
+      "crafted.stat_2954116742|29875",
+      "enchant.stat_2954116742|29875",
+      "explicit.stat_2954116742|29875",
+      "fractured.stat_2954116742|29875"
     ],
     "pattern": "^Atribui\\ Frasco\\ Fortificado$"
   },
@@ -25443,7 +25549,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|1403"
+      "crafted.stat_2954116742|1403",
+      "enchant.stat_2954116742|1403",
+      "explicit.stat_2954116742|1403"
     ],
     "pattern": "^Atribui\\ G\u00EAnio\\ da\\ Mec\u00E2nica$"
   },
@@ -25614,9 +25722,11 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|19183",
       "crafted.stat_2954116742|45177",
       "enchant.stat_2954116742|19183",
       "enchant.stat_2954116742|45177",
+      "explicit.stat_2954116742|19183",
       "explicit.stat_2954116742|45177"
     ],
     "pattern": "^Atribui\\ Golpe\\ Certeiro$"
@@ -25837,7 +25947,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|44974",
       "enchant.stat_2954116742|44974",
-      "explicit.stat_2954116742|44974"
+      "explicit.stat_2954116742|44974",
+      "fractured.stat_2954116742|44974"
     ],
     "pattern": "^Atribui\\ Granizo$"
   },
@@ -25937,6 +26048,19 @@
     "pattern": "^Atribui\\ Guerreiro\\ Solit\u00E1rio$"
   },
   {
+    "text": "Atribui Harmonia de Elementos",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion2",
+      "Metadata/Items/Currency/DistilledEmotion4"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|16395"
+    ],
+    "pattern": "^Atribui\\ Harmonia\\ de\\ Elementos$"
+  },
+  {
     "text": "Atribui Heran\u00E7a Canalizada",
     "lines": 1,
     "recipe": [
@@ -25961,6 +26085,7 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|56366",
       "enchant.stat_2954116742|56366",
       "explicit.stat_2954116742|56366"
     ],
@@ -26041,7 +26166,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|43791",
       "enchant.stat_2954116742|43791",
-      "explicit.stat_2954116742|43791"
+      "explicit.stat_2954116742|43791",
+      "fractured.stat_2954116742|43791"
     ],
     "pattern": "^Atribui\\ \u00CDcone\\ Inspirador$"
   },
@@ -26550,7 +26676,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|143"
+      "crafted.stat_2954116742|143",
+      "enchant.stat_2954116742|143",
+      "explicit.stat_2954116742|143"
     ],
     "pattern": "^Atribui\\ Infus\u00E3o\\ de\\ Fogo\\ Negro$"
   },
@@ -26782,7 +26910,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29530"
+      "crafted.stat_2954116742|29530",
+      "enchant.stat_2954116742|29530",
+      "explicit.stat_2954116742|29530"
     ],
     "pattern": "^Atribui\\ Ira\\ de\\ Solaris$"
   },
@@ -27597,7 +27727,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|32979"
+      "crafted.stat_2954116742|32979",
+      "enchant.stat_2954116742|32979",
+      "explicit.stat_2954116742|32979"
     ],
     "pattern": "^Atribui\\ Mestre\\ das\\ L\u00E2minas$"
   },
@@ -27909,7 +28041,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15435"
+      "crafted.stat_2954116742|15435",
+      "enchant.stat_2954116742|15435",
+      "explicit.stat_2954116742|15435"
     ],
     "pattern": "^Atribui\\ Movimento\\ Perp\u00E9tuo$"
   },
@@ -28146,7 +28280,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|14799"
+      "crafted.stat_2954116742|14799",
+      "enchant.stat_2954116742|14799",
+      "explicit.stat_2954116742|14799"
     ],
     "pattern": "^Atribui\\ Necr\u00F3lito$"
   },
@@ -28576,13 +28712,14 @@
     "text": "Atribui Pacto de Prospero",
     "lines": 1,
     "recipe": [
-      "Metadata/Items/Currency/DistilledEmotion10",
-      "Metadata/Items/Currency/DistilledEmotion5",
-      "Metadata/Items/Currency/DistilledEmotion5"
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|27417",
-      "explicit.stat_2954116742|27417"
+      "crafted.stat_2954116742|9609",
+      "enchant.stat_2954116742|9609",
+      "explicit.stat_2954116742|9609"
     ],
     "pattern": "^Atribui\\ Pacto\\ de\\ Prospero$"
   },
@@ -28883,7 +29020,10 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|44424"
+      "crafted.stat_2954116742|44424",
+      "enchant.stat_2954116742|44424",
+      "explicit.stat_2954116742|44424",
+      "fractured.stat_2954116742|44424"
     ],
     "pattern": "^Atribui\\ Pela\\ Batalha$"
   },
@@ -28896,7 +29036,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47490"
+      "crafted.stat_2954116742|47490",
+      "enchant.stat_2954116742|47490",
+      "explicit.stat_2954116742|47490"
     ],
     "pattern": "^Atribui\\ Pela\\ Honra$"
   },
@@ -28909,7 +29051,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16981"
+      "crafted.stat_2954116742|16981",
+      "enchant.stat_2954116742|16981",
+      "explicit.stat_2954116742|16981"
     ],
     "pattern": "^Atribui\\ Pela\\ Justi\u00E7a$"
   },
@@ -29141,7 +29285,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|64326"
+      "crafted.stat_2954116742|64326",
+      "enchant.stat_2954116742|64326",
+      "explicit.stat_2954116742|64326"
     ],
     "pattern": "^Atribui\\ Perigo\\ Pr\u00F3ximo$"
   },
@@ -29217,7 +29363,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|64321"
+      "crafted.stat_2954116742|64321",
+      "enchant.stat_2954116742|64321",
+      "explicit.stat_2954116742|64321"
     ],
     "pattern": "^Atribui\\ Pisoteado$"
   },
@@ -29324,7 +29472,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55449"
+      "crafted.stat_2954116742|55449",
+      "enchant.stat_2954116742|55449",
+      "explicit.stat_2954116742|55449"
     ],
     "pattern": "^Atribui\\ Poder\\ de\\ Parada$"
   },
@@ -29384,7 +29534,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15287"
+      "crafted.stat_2954116742|15287",
+      "enchant.stat_2954116742|15287",
+      "explicit.stat_2954116742|15287"
     ],
     "pattern": "^Atribui\\ Poderio\\ do\\ Ossu\u00E1rio$"
   },
@@ -29822,7 +29974,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52308"
+      "crafted.stat_2954116742|52308",
+      "enchant.stat_2954116742|52308",
+      "explicit.stat_2954116742|52308"
     ],
     "pattern": "^Atribui\\ Pronto\\ para\\ Golpear$"
   },
@@ -30696,7 +30850,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|13693",
       "enchant.stat_2954116742|13693",
-      "explicit.stat_2954116742|13693"
+      "explicit.stat_2954116742|13693",
+      "fractured.stat_2954116742|13693"
     ],
     "pattern": "^Atribui\\ Ritmo\\ do\\ Frio$"
   },
@@ -30709,7 +30864,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|61197"
+      "crafted.stat_2954116742|61197",
+      "enchant.stat_2954116742|61197",
+      "explicit.stat_2954116742|61197"
     ],
     "pattern": "^Atribui\\ Rito\\ Sangu\u00EDneo$"
   },
@@ -30798,7 +30955,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|60955"
+      "crafted.stat_2954116742|60955",
+      "enchant.stat_2954116742|60955",
+      "explicit.stat_2954116742|60955"
     ],
     "pattern": "^Atribui\\ Rugido\\ de\\ Kaom$"
   },
@@ -30857,9 +31016,11 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|35220",
       "crafted.stat_2954116742|8483",
       "enchant.stat_2954116742|35220",
       "enchant.stat_2954116742|8483",
+      "explicit.stat_2954116742|35220",
       "explicit.stat_2954116742|8483"
     ],
     "pattern": "^Atribui\\ Ru\u00EDna$"
@@ -31125,7 +31286,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55114"
+      "crafted.stat_2954116742|55114",
+      "enchant.stat_2954116742|55114",
+      "explicit.stat_2954116742|55114"
     ],
     "pattern": "^Atribui\\ Sapador\\ Especialista$"
   },
@@ -31151,7 +31314,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16330"
+      "crafted.stat_2954116742|16330",
+      "enchant.stat_2954116742|16330",
+      "explicit.stat_2954116742|16330"
     ],
     "pattern": "^Atribui\\ Sede\\ de\\ (?:menos|Menos)$"
   },
@@ -31164,7 +31329,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16330"
+      "crafted.stat_2954116742|16330",
+      "enchant.stat_2954116742|16330",
+      "explicit.stat_2954116742|16330"
     ],
     "pattern": "^Atribui\\ Sede\\ de\\ Mais$"
   },
@@ -31779,7 +31946,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|21877"
+      "crafted.stat_2954116742|21877",
+      "enchant.stat_2954116742|21877",
+      "explicit.stat_2954116742|21877"
     ],
     "pattern": "^Atribui\\ Sussurros\\ da\\ Escurid\u00E3o$"
   },
@@ -32405,7 +32574,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52880"
+      "crafted.stat_2954116742|52880",
+      "enchant.stat_2954116742|52880",
+      "explicit.stat_2954116742|52880"
     ],
     "pattern": "^Atribui\\ Transfus\u00E3o\\ Vamp\u00EDrica$"
   },
@@ -32418,7 +32589,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|49770"
+      "crafted.stat_2954116742|49770",
+      "enchant.stat_2954116742|49770",
+      "explicit.stat_2954116742|49770"
     ],
     "pattern": "^Atribui\\ Transistor\\ de\\ L\u00E2mina$"
   },
@@ -32681,7 +32854,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|24387"
+      "crafted.stat_2954116742|24387",
+      "enchant.stat_2954116742|24387",
+      "explicit.stat_2954116742|24387"
     ],
     "pattern": "^Atribui\\ Velocidade\\ de\\ Dekhara$"
   },
@@ -32834,7 +33009,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|36776"
+      "crafted.stat_2954116742|36776",
+      "enchant.stat_2954116742|36776",
+      "explicit.stat_2954116742|36776"
     ],
     "pattern": "^Atribui\\ V\u00E9u\\ Al\u00E9m\\ da\\ Morte$"
   },
@@ -32847,7 +33024,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|26363"
+      "crafted.stat_2954116742|26363",
+      "enchant.stat_2954116742|26363",
+      "explicit.stat_2954116742|26363"
     ],
     "pattern": "^Atribui\\ Viajante\\ Cansado$"
   },
@@ -35814,6 +35993,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Campo\\ Galv\u00E2nico\\ tem\\ a\\ velocidade\\ de\\ conjura\u00E7\u00E3o\\ aumentada\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Cannot be applied to Hunting Grounds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3674114622"
+    ],
+    "pattern": "^Cannot\\ be\\ applied\\ to\\ Hunting\\ Grounds$"
   },
   {
     "text": "C\u00E3o Infernal invocado \u00E9 reinvocado # segundos ap\u00F3s ser morto",
@@ -41601,6 +41788,7 @@
     "tradeIds": [
       "crafted.stat_555706343",
       "desecrated.stat_555706343",
+      "explicit.stat_1288439911",
       "explicit.stat_555706343",
       "fractured.stat_555706343"
     ],
@@ -42483,6 +42671,782 @@
     "pattern": "^Concede\\ \\\u002B([-0-9,.]\u002B)%\\ \u00E0\\ resist\u00EAncia\\ a\\ dano\\ el\u00E9trico\\ por\\ 2%\\ de\\ qualidade$"
   },
   {
+    "text": "Concede Afinidade Arcana Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|16"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Arcana\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade Arcana Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|16"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Arcana\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade \u00C1rtica Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|5"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ \u00C1rtica\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade Calcinante Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|2"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Calcinante\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade Carregada Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|9"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Carregada\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade Crescente Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|26"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Crescente\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Adjura\u00E7\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|20"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Adjura\u00E7\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Agilidade Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|13"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Agilidade\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Agilidade Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|13"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Agilidade\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Agilidade Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|35"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Agilidade\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Alma Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|8"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Alma\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Alma Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|8"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Alma\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Alma Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|25"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Alma\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Amea\u00E7a Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|12"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Amea\u00E7a\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Amea\u00E7a Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|12"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Amea\u00E7a\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Anemia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|56"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Anemia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Assolamento Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|18"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Assolamento\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Assolamento Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|18"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Assolamento\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Ataque Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|15"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Ataque\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Ataque Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|15"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Ataque\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Atirador Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|32"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Atirador\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Basti\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|42"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Basti\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Bruxaria Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|19"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Bruxaria\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Bruxaria Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|19"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Bruxaria\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Bruxaria Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|57"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Bruxaria\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Ceifador Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|33"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Ceifador\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Cerco Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|47"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Cerco\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Condu\u00E7\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|53"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Condu\u00E7\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Desafio Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|17"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Desafio\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Desafio Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|17"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Desafio\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Devasta\u00E7\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|14"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Devasta\u00E7\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Dilig\u00EAncia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|37"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Dilig\u00EAncia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Dispers\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|51"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Dispers\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de \u00C9gide Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|11"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ \u00C9gide\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de \u00C9gide Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|11"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ \u00C9gide\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de \u00C9gide Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|30"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ \u00C9gide\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Entropia Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|4"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Entropia\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Entropia Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|4"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Entropia\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Entropia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|10"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Entropia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Evas\u00E3o Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|10"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Evas\u00E3o\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Evas\u00E3o Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|10"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Evas\u00E3o\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Evas\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|29"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Evas\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Fluxo Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|44"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Fluxo\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Fome Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|23"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Fome\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Fulmina\u00E7\u00E3o Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|3"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Fulmina\u00E7\u00E3o\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Fulmina\u00E7\u00E3o Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|3"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Fulmina\u00E7\u00E3o\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Fulmina\u00E7\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|7"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Fulmina\u00E7\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Fundeiro Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|48"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Fundeiro\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Horda Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|18"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Horda\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Idolatria Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|49"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Idolatria\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Impacto Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|5"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Impacto\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Impacto Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|5"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Impacto\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Influ\u00EAncia Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|14"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Influ\u00EAncia\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Influ\u00EAncia Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|14"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Influ\u00EAncia\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Influ\u00EAncia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|38"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Influ\u00EAncia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Iniciativa Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|31"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Iniciativa\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Isolamento Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|52"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Isolamento\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Lancetagem Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|12"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Lancetagem\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Lideran\u00E7a Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|6"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Lideran\u00E7a\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Lideran\u00E7a Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|6"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Lideran\u00E7a\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Lideran\u00E7a Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|17"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Lideran\u00E7a\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Liturgia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|59"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Liturgia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Loucura Furiosa Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|43"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Loucura\\ Furiosa\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Melhoria Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|41"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Melhoria\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Monumento Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|46"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Monumento\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Moral Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|40"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Moral\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Ordem Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|54"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Ordem\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Ostenta\u00E7\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|45"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Ostenta\u00E7\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Osteomancia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|15"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Osteomancia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Princ\u00EDpio Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|50"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Princ\u00EDpio\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Raiz Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|16"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Raiz\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Resili\u00EAncia Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|9"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Resili\u00EAncia\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Resili\u00EAncia Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|9"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Resili\u00EAncia\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Resili\u00EAncia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|28"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Resili\u00EAncia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Ru\u00EDna Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|58"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Ru\u00EDna\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Saciedade Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|27"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Saciedade\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Sanguimancia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|24"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Sanguimancia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Sede Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|22"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Sede\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Sujei\u00E7\u00E3o Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|13"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Sujei\u00E7\u00E3o\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Tombo Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|36"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Tombo\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Vida Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|7"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Vida\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade de Vida Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|7"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Vida\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade de Vida Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|21"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Vida\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Vigor Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|39"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Vigor\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de V\u00EDnculo Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|19"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ V\u00EDnculo\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de Virul\u00EAncia Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|55"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ Virul\u00EAncia\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade de V\u00EDsceras Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|11"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ de\\ V\u00EDsceras\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade Est\u00E1tica Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|8"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Est\u00E1tica\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade G\u00E9lida Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|6"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ G\u00E9lida\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade Glacial Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|2"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Glacial\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade Glacial Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|2"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Glacial\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade Glacial Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|4"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Glacial\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade \u00CDgnea Maior",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|1"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ \u00CDgnea\\ Maior$"
+  },
+  {
+    "text": "Concede Afinidade \u00CDgnea Menor",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|1"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ \u00CDgnea\\ Menor$"
+  },
+  {
+    "text": "Concede Afinidade \u00CDgnea Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|1"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ \u00CDgnea\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade Infernal Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|3"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Infernal\\ Moderada$"
+  },
+  {
+    "text": "Concede Afinidade Sorrateira Moderada",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|34"
+    ],
+    "pattern": "^Concede\\ Afinidade\\ Sorrateira\\ Moderada$"
+  },
+  {
     "text": "Concede Agressividade aos inimigos pr\u00F3ximos ao matar",
     "lines": 1,
     "tradeIds": [],
@@ -42636,158 +43600,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Concede\\ Frenesi,\\ Poder\\ e\\ Toler\u00E2ncia\\ de\\ Malachai\\ por\\ 6\\ segundos\\ cada,\\ em\\ sequ\u00EAncia$"
-  },
-  {
-    "text": "Concede Greater Aegis Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|11"
-    ],
-    "pattern": "^Concede\\ Greater\\ Aegis\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Agility Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|13"
-    ],
-    "pattern": "^Concede\\ Greater\\ Agility\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Anima Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|8"
-    ],
-    "pattern": "^Concede\\ Greater\\ Anima\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Arcana Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|16"
-    ],
-    "pattern": "^Concede\\ Greater\\ Arcana\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Assault Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|15"
-    ],
-    "pattern": "^Concede\\ Greater\\ Assault\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Bewitchment Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|19"
-    ],
-    "pattern": "^Concede\\ Greater\\ Bewitchment\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Defiance Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|17"
-    ],
-    "pattern": "^Concede\\ Greater\\ Defiance\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Elusion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|10"
-    ],
-    "pattern": "^Concede\\ Greater\\ Elusion\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Entropy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|4"
-    ],
-    "pattern": "^Concede\\ Greater\\ Entropy\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Fulmination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|3"
-    ],
-    "pattern": "^Concede\\ Greater\\ Fulmination\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Glacial Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|2"
-    ],
-    "pattern": "^Concede\\ Greater\\ Glacial\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Impact Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|5"
-    ],
-    "pattern": "^Concede\\ Greater\\ Impact\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Influence Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|14"
-    ],
-    "pattern": "^Concede\\ Greater\\ Influence\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Leadership Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|6"
-    ],
-    "pattern": "^Concede\\ Greater\\ Leadership\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Menace Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|12"
-    ],
-    "pattern": "^Concede\\ Greater\\ Menace\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Molten Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|1"
-    ],
-    "pattern": "^Concede\\ Greater\\ Molten\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Resilience Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|9"
-    ],
-    "pattern": "^Concede\\ Greater\\ Resilience\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Vitae Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|7"
-    ],
-    "pattern": "^Concede\\ Greater\\ Vitae\\ Affinity$"
-  },
-  {
-    "text": "Concede Greater Wasting Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|18"
-    ],
-    "pattern": "^Concede\\ Greater\\ Wasting\\ Affinity$"
   },
   {
     "text": "Concede Habilidade: A Cat\u00E1strofe Dispersora n\u00EDvel #",
@@ -43052,6 +43864,14 @@
       "skill.batwing_brume"
     ],
     "pattern": "^Concede\\ Habilidade:\\ Bruma\\ de\\ Asas\\ de\\ Morcego\\ n\u00EDvel\\ (\\\u002B?[-0-9,.]\u002B)$"
+  },
+  {
+    "text": "Concede Habilidade: Ca\u00E7a \u00E0 Tempestade n\u00EDvel #",
+    "lines": 1,
+    "tradeIds": [
+      "skill.stormhunt"
+    ],
+    "pattern": "^Concede\\ Habilidade:\\ Ca\u00E7a\\ \u00E0\\ Tempestade\\ n\u00EDvel\\ (\\\u002B?[-0-9,.]\u002B)$"
   },
   {
     "text": "Concede Habilidade: Cad\u00E1ver Vol\u00E1til n\u00EDvel #",
@@ -44409,6 +45229,14 @@
     "pattern": "^Concede\\ Habilidade:\\ Signo\\ do\\ Poder\\ n\u00EDvel\\ (\\\u002B?[-0-9,.]\u002B)$"
   },
   {
+    "text": "Concede Habilidade: Sobrecarga Cin\u00E9tica n\u00EDvel #",
+    "lines": 1,
+    "tradeIds": [
+      "skill.kinetic_overload"
+    ],
+    "pattern": "^Concede\\ Habilidade:\\ Sobrecarga\\ Cin\u00E9tica\\ n\u00EDvel\\ (\\\u002B?[-0-9,.]\u002B)$"
+  },
+  {
     "text": "Concede Habilidade: Suspender no Tempo n\u00EDvel #",
     "lines": 1,
     "tradeIds": [
@@ -44598,630 +45426,6 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Concede\\ imunidade\\ a\\ veneno\\ por\\ (\\\u002B?[-0-9,.]\u002B)\\ segundos,\\ se\\ usado\\ com\\ a\\ condi\u00E7\u00E3o\\ Envenenado$"
-  },
-  {
-    "text": "Concede Lesser Aegis Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|11"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Aegis\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Agility Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|13"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Agility\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Anima Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|8"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Anima\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Arcana Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|16"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Arcana\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Assault Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|15"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Assault\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Bewitchment Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|19"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Bewitchment\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Defiance Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|17"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Defiance\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Elusion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|10"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Elusion\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Entropy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|4"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Entropy\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Fulmination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|3"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Fulmination\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Glacial Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|2"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Glacial\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Impact Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|5"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Impact\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Influence Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|14"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Influence\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Leadership Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|6"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Leadership\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Menace Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|12"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Menace\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Molten Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|1"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Molten\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Resilience Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|9"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Resilience\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Vitae Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|7"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Vitae\\ Affinity$"
-  },
-  {
-    "text": "Concede Lesser Wasting Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|18"
-    ],
-    "pattern": "^Concede\\ Lesser\\ Wasting\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Adjuration Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|20"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Adjuration\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Aegis Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|30"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Aegis\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Agility Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|35"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Agility\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Alacrity Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|37"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Alacrity\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Anemia Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|56"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Anemia\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Anima Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|25"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Anima\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Arctic Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|5"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Arctic\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Bastion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|42"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Bastion\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Berserk Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|43"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Berserk\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Bewitchment Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|57"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Bewitchment\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Boast Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|45"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Boast\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Bond Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|19"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Bond\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Charged Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|9"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Charged\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Conduction Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|53"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Conduction\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Crushing Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|14"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Crushing\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Dispersion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|51"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Dispersion\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Elusion Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|29"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Elusion\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Enhancement Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|41"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Enhancement\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Entropy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|10"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Entropy\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Flow Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|44"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Flow\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Fulmination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|7"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Fulmination\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Gelid Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|6"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Gelid\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Glacial Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|4"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Glacial\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Horde Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|18"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Horde\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Hunger Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|23"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Hunger\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Idolatry Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|49"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Idolatry\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Infernal Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|3"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Infernal\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Influence Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|38"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Influence\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Initiative Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|31"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Initiative\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Insulation Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|52"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Insulation\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Lancing Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|12"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Lancing\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Leadership Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|17"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Leadership\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Liturgy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|59"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Liturgy\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Marksman Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|32"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Marksman\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Molten Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|1"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Molten\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Monument Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|46"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Monument\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Morale Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|40"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Morale\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Order Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|54"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Order\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Osteomancy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|15"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Osteomancy\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Principle Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|50"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Principle\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Reaper Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|33"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Reaper\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Resilience Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|28"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Resilience\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Root Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|16"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Root\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Ruination Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|58"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Ruination\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Sanguimancy Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|24"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Sanguimancy\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Satiety Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|27"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Satiety\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Scorching Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|2"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Scorching\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Siege Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|47"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Siege\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Skulking Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|34"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Skulking\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Slinger Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|48"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Slinger\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Static Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|8"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Static\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Subdual Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|13"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Subdual\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Thirst Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|22"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Thirst\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Tumble Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|36"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Tumble\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Vigour Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|39"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Vigour\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Virulence Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|55"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Virulence\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Viscera Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|11"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Viscera\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Vitae Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|21"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Vitae\\ Affinity$"
-  },
-  {
-    "text": "Concede Moderate Welling Affinity",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|26"
-    ],
-    "pattern": "^Concede\\ Moderate\\ Welling\\ Affinity$"
   },
   {
     "text": "Concede o efeito do Altar Congelante Guiado",
@@ -45627,6 +45831,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Conta\\ como\\ usar\\ duas\\ armas$"
+  },
+  {
+    "text": "Contains an additional Shrine to Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_900830418"
+    ],
+    "pattern": "^Contains\\ an\\ additional\\ Shrine\\ to\\ Romira$"
   },
   {
     "text": "Cont\u00E9m 1 encontro da Expedi\u00E7\u00E3o adicional",
@@ -47288,7 +47500,8 @@
     "negate": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1482170859"
+      "explicit.stat_1482170859",
+      "rune.stat_1482170859"
     ],
     "pattern": "^Dano\\ (?:reduzido|Reduzido|reduzida|Reduzida|reduzidos|Reduzidos|reduzidas|Reduzidas)\\ em\\ (\\\u002B?[-0-9,.]\u002B)%,\\ se\\ em\\ mana\\ baixo$"
   },
@@ -47296,7 +47509,8 @@
     "text": "Dano aumentado em #%, se em mana baixo",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1482170859"
+      "explicit.stat_1482170859",
+      "rune.stat_1482170859"
     ],
     "pattern": "^Dano\\ aumentado\\ em\\ (\\\u002B?[-0-9,.]\u002B)%,\\ se\\ em\\ mana\\ baixo$"
   },
@@ -59971,7 +60185,8 @@
     "tradeIds": [
       "desecrated.stat_480796730",
       "enchant.stat_480796730",
-      "explicit.stat_480796730"
+      "explicit.stat_480796730",
+      "fractured.stat_480796730"
     ],
     "pattern": "^\\\u002B([-0-9,.]\u002B)%\\ de\\ chance\\ de\\ bloqueio\\ m\u00E1xima$"
   },
@@ -62443,7 +62658,8 @@
     "text": "#% de chance de infligir Exposi\u00E7\u00E3o ao atingir",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ de\\ chance\\ de\\ infligir\\ Exposi\u00E7\u00E3o\\ ao\\ atingir$"
   },
@@ -65971,6 +66187,14 @@
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ bloqueado\\ \u00E9\\ recuperado\\ como\\ mana$"
   },
   {
+    "text": "#% do dano com habilidades de lobisomem e de fragmento de gelo convertido em dano el\u00E9trico",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4158776678"
+    ],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ com\\ habilidades\\ de\\ lobisomem\\ e\\ de\\ fragmento\\ de\\ gelo\\ convertido\\ em\\ dano\\ el\u00E9trico$"
+  },
+  {
     "text": "#% do dano de ataques contra os aliados em sua presen\u00E7a \u00E9 subtra\u00EDdo do seu escudo de energia primeiro",
     "lines": 1,
     "tradeIds": [],
@@ -66322,6 +66546,23 @@
       "explicit.stat_3918757604"
     ],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ dos\\ ataques\\ defletidos\\ \u00E9\\ subtra\u00EDdo\\ da\\ vida\\ do\\ companheiro\\ que\\ pode\\ sofrer\\ danos\\ antes\\ de\\ atingir\\ voc\u00EA$"
+  },
+  {
+    "text": "#% do dano dos ataques \u00E9 subtra\u00EDdo da vida da sua Penumbra mais pr\u00F3xima antes de atingir voc\u00EA",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_240994661"
+    ],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ dos\\ ataques\\ \u00E9\\ subtra\u00EDdo\\ da\\ vida\\ da\\ sua\\ Penumbra\\ (?:menos|Menos)\\ pr\u00F3xima\\ antes\\ de\\ atingir\\ voc\u00EA$"
+  },
+  {
+    "text": "#% do dano dos ataques \u00E9 subtra\u00EDdo da vida da sua Penumbra mais pr\u00F3xima antes de atingir voc\u00EA",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_240994661"
+    ],
+    "pattern": "^(\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ dos\\ ataques\\ \u00E9\\ subtra\u00EDdo\\ da\\ vida\\ da\\ sua\\ Penumbra\\ mais\\ pr\u00F3xima\\ antes\\ de\\ atingir\\ voc\u00EA$"
   },
   {
     "text": "#% do dano dos ataques \u00E9 subtra\u00EDdo da vida do seu companheiro antes de atingir voc\u00EA",
@@ -67250,6 +67491,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Dreno\\ de\\ Ess\u00EAncia\\ e\\ Rasgar\\ Alma\\ disparam\\ (\\\u002B?[-0-9,.]\u002B)\\ proj\u00E9teis\\ adicionais$"
+  },
+  {
+    "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+    "lines": 2,
+    "tradeIds": [
+      "rune.stat_1931730620"
+    ],
+    "pattern": "^Drop\\ Blood\\ Ground\\ while\\ moving,\\ dealing\\ 25%\\ of\\ your\\nmaximum\\ Life\\ per\\ second\\ as\\ Physical\\ Damage$"
   },
   {
     "text": "Duplica at\u00E9 # monstros raros sintetizados",
@@ -71838,14 +72087,20 @@
   {
     "text": "Efeito de Mestre das Marionetes aumentado em #%",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
+    ],
     "pattern": "^Efeito\\ de\\ Mestre\\ das\\ Marionetes\\ aumentado\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
     "text": "Efeito de Mestre das Marionetes reduzido em #%",
     "negate": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
+    ],
     "pattern": "^Efeito\\ de\\ Mestre\\ das\\ Marionetes\\ reduzido\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
@@ -73662,6 +73917,15 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Empalamentos\\ infligidos\\ por\\ voc\u00EA\\ duram\\ mais\\ (\\\u002B?[-0-9,.]\u002B)\\ ataques\\ ao\\ usar\\ Orgulho$"
+  },
+  {
+    "text": "Empowered Spells are Corrupting",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_1027907703",
+      "explicit.stat_1027907703"
+    ],
+    "pattern": "^Empowered\\ Spells\\ are\\ Corrupting$"
   },
   {
     "text": "Empunhadura de Ferro",
@@ -75483,6 +75747,14 @@
     "lines": 2,
     "tradeIds": [],
     "pattern": "^Esquivar-se\\ pode\\ gastar\\ at\u00E9\\ (\\\u002B?[-0-9,.]\u002B)\\ Penas\\ de\\ Coruja,\\ concedendo\\ \u00E0\\ Recompensa\\ Primal\\ \\\u002B100%\\nde\\ efeito\\ de\\ fortalecimento\\ por\\ pena\\ adicional\\ gasta$"
+  },
+  {
+    "text": "Essence Monsters in Map are Bloodbound",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1987995822"
+    ],
+    "pattern": "^Essence\\ Monsters\\ in\\ Map\\ are\\ Bloodbound$"
   },
   {
     "text": "Ess\u00EAncias aprisionam um Exilado Renegado",
@@ -81433,6 +81705,14 @@
     "pattern": "^Ganha\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ como\\ dano\\ de\\ caos\\ por\\ lacaio\\ morto-vivo$"
   },
   {
+    "text": "Ganha #% do dano como dano de el\u00E9trico adicional contra alvos congelados",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1629698196"
+    ],
+    "pattern": "^Ganha\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ como\\ dano\\ de\\ el\u00E9trico\\ adicional\\ contra\\ alvos\\ congelados$"
+  },
+  {
     "text": "Ganha #% do dano como dano de fogo adicional",
     "lines": 1,
     "tradeIds": [
@@ -85109,6 +85389,16 @@
     "pattern": "^Golpes\\ cr\u00EDticos\\ com\\ arcos\\ t\u00EAm\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ chance\\ de\\ envenenar\\ o\\ inimigo$"
   },
   {
+    "text": "Golpes cr\u00EDticos com esta arma corrompem",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3731939127",
+      "explicit.stat_3731939127",
+      "fractured.stat_3731939127"
+    ],
+    "pattern": "^Golpes\\ cr\u00EDticos\\ com\\ esta\\ arma\\ corrompem$"
+  },
+  {
     "text": "Golpes cr\u00EDticos com esta arma t\u00EAm Golpe Aniquilador",
     "lines": 1,
     "tradeIds": [],
@@ -87473,6 +87763,14 @@
       "explicit.stat_1555892157"
     ],
     "pattern": "^Habilidades\\ de\\ vento\\ que\\ podem\\ ser\\ potencializadas\\ por\\ superf\u00EDcies\\ de\\ ch\u00E3o\\ elemental\\ t\u00EAm\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ chance\\nde\\ serem\\ consideradas\\ como\\ sendo\\ potencializadas\\ por\\ ch\u00E3o\\ incendiado$"
+  },
+  {
+    "text": "Habilidades detonadas por detonadores causam \u002B#% de dano",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_7517087"
+    ],
+    "pattern": "^Habilidades\\ detonadas\\ por\\ detonadores\\ causam\\ \\\u002B([-0-9,.]\u002B)%\\ de\\ dano$"
   },
   {
     "text": "Habilidades disparam 1 proj\u00E9til adicional",
@@ -93322,6 +93620,14 @@
     "pattern": "^Honra\\ m\u00E1xima\\ reduzida\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Hulking Form",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3444701933"
+    ],
+    "pattern": "^Hulking\\ Form$"
+  },
+  {
     "text": "\u00CDdolos encaixados neste item ganham os benef\u00EDcios de seus modificadores vinculados",
     "matchedFuzzily": true,
     "lines": 1,
@@ -94304,7 +94610,8 @@
     "text": "Inflige Exposi\u00E7\u00E3o ao atingir",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^Inflige\\ Exposi\u00E7\u00E3o\\ ao\\ atingir$"
   },
@@ -94426,6 +94733,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Inflige\\ Fraqueza\\ a\\ Cr\u00EDticos\\ ao\\ atingir$"
+  },
+  {
+    "text": "Inflige Ouro Derretido ao atingir, se voc\u00EA atordoou totalmente um alvo nos \u00FAltimos 10 segundos",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1095321948"
+    ],
+    "pattern": "^Inflige\\ Ouro\\ Derretido\\ ao\\ atingir,\\ se\\ voc\u00EA\\ atordoou\\ totalmente\\ um\\ alvo\\ nos\\ \u00FAltimos\\ 10\\ segundos$"
   },
   {
     "text": "Inflige # penalidades de Sangue Corrompido por # segundo ao bloquear, causando #% da\nsua vida m\u00E1xima como dano f\u00EDsico por segundo",
@@ -98764,18 +99079,18 @@
     "pattern": "^Intimida\\ inimigos\\ por\\ 4\\ segundos\\ ao\\ bloquear\\ usando\\ um\\ escudo$"
   },
   {
-    "text": "Intimida inimigos por # s ao ser atingido por eles",
-    "lines": 1,
-    "tradeIds": [
-      "implicit.stat_2163604775"
-    ],
-    "pattern": "^Intimida\\ inimigos\\ por\\ (\\\u002B?[-0-9,.]\u002B)\\ s\\ ao\\ ser\\ atingido\\ por\\ eles$"
-  },
-  {
     "text": "Intimida inimigos pr\u00F3ximos por # segundos",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Intimida\\ inimigos\\ pr\u00F3ximos\\ por\\ (\\\u002B?[-0-9,.]\u002B)\\ segundos$"
+  },
+  {
+    "text": "Intimida os inimigos ao ser atingido",
+    "lines": 1,
+    "tradeIds": [
+      "implicit.stat_2163604775"
+    ],
+    "pattern": "^Intimida\\ os\\ inimigos\\ ao\\ ser\\ atingido$"
   },
   {
     "text": "Inveja n\u00E3o tem reserva",
@@ -103696,13 +104011,30 @@
     "pattern": "^Magias\\ n\u00E3o\\ canalizadoras\\ custam\\ um\\ adicional\\ de\\ (\\\u002B?[-0-9,.]\u002B)%\\ da\\ sua\\ vida\\ m\u00E1xima$"
   },
   {
+    "text": "Magias n\u00E3o canalizadoras custam um adicional de #% de seu mana m\u00E1ximo",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
+    "pattern": "^Magias\\ n\u00E3o\\ canalizadoras\\ custam\\ um\\ adicional\\ de\\ (\\\u002B?[-0-9,.]\u002B)%\\ de\\ seu\\ mana\\ m\u00E1ximo$"
+  },
+  {
     "text": "Magias n\u00E3o canalizadoras custam um adicional de #% do escudo de energia m\u00E1ximo",
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1920747151"
+      "explicit.stat_1920747151",
+      "explicit.stat_772107001"
     ],
     "pattern": "^Magias\\ n\u00E3o\\ canalizadoras\\ custam\\ um\\ adicional\\ de\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ escudo\\ de\\ energia\\ m\u00E1ximo$"
+  },
+  {
+    "text": "Magias n\u00E3o canalizadoras ganham #% do dano como dano de fogo adicional por 100 de mana que voc\u00EA tiver no momento",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2095463804"
+    ],
+    "pattern": "^Magias\\ n\u00E3o\\ canalizadoras\\ ganham\\ (\\\u002B?[-0-9,.]\u002B)%\\ do\\ dano\\ como\\ dano\\ de\\ fogo\\ adicional\\ por\\ 100\\ de\\ mana\\ que\\ voc\u00EA\\ tiver\\ no\\ momento$"
   },
   {
     "text": "Magias n\u00E3o canalizadoras t\u00EAm a chance de golpe cr\u00EDtico aumentada em #% por 100 de vida m\u00E1xima",
@@ -104405,6 +104737,94 @@
     "pattern": "^M\u00E3os\\ da\\ Fenda\\ s\u00E3o\\ pequenas$"
   },
   {
+    "text": "Map contains a Bloodbound Feeder",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_856054164"
+    ],
+    "pattern": "^Map\\ contains\\ a\\ Bloodbound\\ Feeder$"
+  },
+  {
+    "text": "Map contains an additional Bloodbound Rogue Exile",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3289741000"
+    ],
+    "pattern": "^Map\\ contains\\ an\\ additional\\ Bloodbound\\ Rogue\\ Exile$"
+  },
+  {
+    "text": "Map contains Caedron, the Hyena Lord and many packs of lesser beasts",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1869653754"
+    ],
+    "pattern": "^Map\\ contains\\ Caedron,\\ the\\ Hyena\\ Lord\\ and\\ many\\ packs\\ of\\ lesser\\ beasts$"
+  },
+  {
+    "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2389318376"
+    ],
+    "pattern": "^Map\\ contains\\ Chetza,\\ the\\ Feathered\\ Plague\\ and\\ many\\ packs\\ of\\ mutated\\ wildlife$"
+  },
+  {
+    "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_286272493"
+    ],
+    "pattern": "^Map\\ contains\\ Gorian,\\ the\\ Moving\\ Earth\\ and\\ many\\ packs\\ of\\ their\\ brood\\ of\\ vermin$"
+  },
+  {
+    "text": "Map contains Karash, The Dune Dweller and many packs of arachnoids",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3289135505"
+    ],
+    "pattern": "^Map\\ contains\\ Karash,\\ The\\ Dune\\ Dweller\\ and\\ many\\ packs\\ of\\ arachnoids$"
+  },
+  {
+    "text": "Map contains The Black Crow and many packs of bramble beasts",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1592393706"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Black\\ Crow\\ and\\ many\\ packs\\ of\\ bramble\\ beasts$"
+  },
+  {
+    "text": "Map contains The Crimson Wildwood",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2862642443"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Crimson\\ Wildwood$"
+  },
+  {
+    "text": "Map contains The Sandstrider and many packs aquatic mutations",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2331158889"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Sandstrider\\ and\\ many\\ packs\\ aquatic\\ mutations$"
+  },
+  {
+    "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2771409108"
+    ],
+    "pattern": "^Map\\ contains\\ Xilozoma,\\ the\\ Maw-Beast\\ and\\ many\\ packs\\ of\\ beasts\\ infused\\ with\\ the\\ elements$"
+  },
+  {
+    "text": "Map contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1269385073"
+    ],
+    "pattern": "^Map\\ contains\\ Zekoa,\\ the\\ Headcrusher\\ and\\ many\\ packs\\ of\\ brutish\\ quadrapeds$"
+  },
+  {
     "text": "Mapa cont\u00E9m 1 Abismo adicional",
     "value": 1,
     "lines": 1,
@@ -104896,6 +105316,7 @@
       "explicit.forgemarked|7",
       "fractured.forgemarked|1",
       "fractured.forgemarked|10",
+      "fractured.forgemarked|4",
       "fractured.forgemarked|7"
     ],
     "pattern": "^Marca\\ da\\ Forja$"
@@ -105678,6 +106099,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Minimapa\\ revelado$"
+  },
+  {
+    "text": "Minions Leech #% of Physical Attack Damage as Life",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3097991065"
+    ],
+    "pattern": "^Minions\\ Leech\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ Physical\\ Attack\\ Damage\\ as\\ Life$"
   },
   {
     "text": "Mitiga\u00E7\u00E3o da Determina\u00E7\u00E3o contra ataques inimigos usa \u002B#% da armadura",
@@ -113306,7 +113735,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1156833964",
-      "implicit.stat_1156833964"
+      "implicit.stat_1156833964",
+      "rune.stat_1156833964"
     ],
     "pattern": "^Penalidade\\ de\\ Aparo\\ dura\\ (\\\u002B?[-0-9,.]\u002B)\\ segundo\\ adicional$"
   },
@@ -126233,6 +126663,14 @@
     "pattern": "^Spend\\ an\\ Endurance\\ Charge\\ if\\ able\\ when\\ you\\ Slam\\ to\\ Trigger\\ Crater$"
   },
   {
+    "text": "Strongboxes in Map summon Bloodbound Rare monsters",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2392272770"
+    ],
+    "pattern": "^Strongboxes\\ in\\ Map\\ summon\\ Bloodbound\\ Rare\\ monsters$"
+  },
+  {
     "text": "Sua armadura, evas\u00E3o e escudo de energia s\u00E3o zerados",
     "lines": 1,
     "tradeIds": [
@@ -126438,6 +126876,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Suas\\ habilidades\\ podem\\ ter\\ (\\\u002B?[-0-9,.]\u002B)\\ glifos\\ adicionais\\ aderidos\\ a\\ um\\ inimigo$"
+  },
+  {
+    "text": "Suas habilidades tratam alvos eletrocutados como se tamb\u00E9m estivessem congelados\nPodem consumir a eletrocuss\u00E3o de alvos como se fosse congelamento",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_1956823238"
+    ],
+    "pattern": "^Suas\\ habilidades\\ tratam\\ alvos\\ eletrocutados\\ como\\ se\\ tamb\u00E9m\\ estivessem\\ congelados\\nPodem\\ consumir\\ a\\ eletrocuss\u00E3o\\ de\\ alvos\\ como\\ se\\ fosse\\ congelamento$"
   },
   {
     "text": "Suas magias s\u00E3o desabilitadas",
@@ -127427,6 +127873,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Sufixos\\ n\u00E3o\\ podem\\ ser\\ alterados$"
+  },
+  {
+    "text": "Summoning Circles are bent to the will of Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4095432077"
+    ],
+    "pattern": "^Summoning\\ Circles\\ are\\ bent\\ to\\ the\\ will\\ of\\ Romira$"
   },
   {
     "text": "#% Surpassing chance to Pierce a target",
@@ -137876,6 +138330,23 @@
     "pattern": "^Vinculado:\\ \u00C1rea\\ de\\ efeito\\ de\\ presen\u00E7a\\ aumentada\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Vinculado: \u00C1rea de efeito do acerto de aparar aumentada em #%",
+    "negate": true,
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
+    "pattern": "^Vinculado:\\ \u00C1rea\\ de\\ efeito\\ do\\ acerto\\ de\\ aparar\\ (?:reduzido|Reduzido|reduzida|Reduzida|reduzidos|Reduzidos|reduzidas|Reduzidas)\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Vinculado: \u00C1rea de efeito do acerto de aparar aumentada em #%",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
+    "pattern": "^Vinculado:\\ \u00C1rea\\ de\\ efeito\\ do\\ acerto\\ de\\ aparar\\ aumentada\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
     "text": "Vinculado: Armadura aumentada em #% durante a transforma\u00E7\u00E3o",
     "negate": true,
     "lines": 1,
@@ -139600,6 +140071,14 @@
     "pattern": "^Vinculado:\\ Mana\\ m\u00E1ximo\\ aumentado\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "Vinculado: Minions Leeching Life from their Hits also causes\nyou to Leech #% of that much Life",
+    "lines": 2,
+    "tradeIds": [
+      "rune.stat_3555293444"
+    ],
+    "pattern": "^Vinculado:\\ Minions\\ Leeching\\ Life\\ from\\ their\\ Hits\\ also\\ causes\\nyou\\ to\\ Leech\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ that\\ much\\ Life$"
+  },
+  {
     "text": "Vinculado: Patu\u00E1s ganham # cargas por segundo",
     "lines": 1,
     "tradeIds": [
@@ -139857,6 +140336,14 @@
       "rune.stat_2051864330"
     ],
     "pattern": "^Vinculado:\\ Regenera\u00E7\u00E3o\\ de\\ vida\\ aumentada\\ em\\ (\\\u002B?[-0-9,.]\u002B)%$"
+  },
+  {
+    "text": "Vinculado: Regenerate #% of maximum Life per second while Sprinting",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_839196018"
+    ],
+    "pattern": "^Vinculado:\\ Regenerate\\ (\\\u002B?[-0-9,.]\u002B)%\\ of\\ maximum\\ Life\\ per\\ second\\ while\\ Sprinting$"
   },
   {
     "text": "Vinculado: Resist\u00EAncia-limite a afec\u00E7\u00F5es elementais aumentada em #%",
@@ -141158,6 +141645,22 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^Voc\u00EA\\ n\u00E3o\\ causa\\ nenhum\\ dano\\ que\\ n\u00E3o\\ seja\\ de\\ frio$"
+  },
+  {
+    "text": "Voc\u00EA n\u00E3o \u00E9 afetado por envenenamento",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1953432004"
+    ],
+    "pattern": "^Voc\u00EA\\ n\u00E3o\\ \u00E9\\ afetado\\ por\\ envenenamento$"
+  },
+  {
+    "text": "Voc\u00EA n\u00E3o \u00E9 afetado por inc\u00EAndio",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2635869389"
+    ],
+    "pattern": "^Voc\u00EA\\ n\u00E3o\\ \u00E9\\ afetado\\ por\\ inc\u00EAndio$"
   },
   {
     "text": "Voc\u00EA n\u00E3o pode causar dano com suas habilidades diretamente",
@@ -142753,7 +143256,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\u3164\\\u002B([-0-9,.]\u002B)\\ \u00E0\\ quantidade\\ m\u00E1xima\\ de\\ estandartes\\ criados$"
   },

@@ -7832,7 +7832,12 @@
     "ninjaExchange": [
       "panther-idol"
     ],
+    "scout": [
+      16367
+    ],
+    "tradeStaticId": "panther-idol",
     "name": "\u00CDdolo da Pantera",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVBhbnRoZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/81e28aeb30/AzmeriSocketablePanther.png",
     "tradeItems": [
       {
         "type": "\u00CDdolo da Pantera",
@@ -7848,7 +7853,12 @@
     "ninjaExchange": [
       "hawk-idol"
     ],
+    "scout": [
+      16369
+    ],
+    "tradeStaticId": "hawk-idol",
     "name": "\u00CDdolo do Falc\u00E3o",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZUhhd2siLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/da82362302/AzmeriSocketableHawk.png",
     "tradeItems": [
       {
         "type": "\u00CDdolo do Falc\u00E3o",
@@ -7864,7 +7874,12 @@
     "ninjaExchange": [
       "stoat-idol"
     ],
+    "scout": [
+      16371
+    ],
+    "tradeStaticId": "stoat-idol",
     "name": "\u00CDdolo da Fuinha",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvQXptZXJpU29ja2V0YWJsZVN0b2F0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ce6512360f/AzmeriSocketableStoat.png",
     "tradeItems": [
       {
         "type": "\u00CDdolo da Fuinha",
@@ -8548,6 +8563,9 @@
   {
     "baseItemIds": [
       "Metadata/Items/SoulCores/SoulCoreVision"
+    ],
+    "ninjaExchange": [
+      "soul-core-of-vizoma"
     ],
     "name": "N\u00FAcleo d\u0027Alma de Vizoma",
     "tradeItems": [
@@ -15760,6 +15778,9 @@
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8"
     ],
+    "scout": [
+      16350
+    ],
     "name": "Martelo Construto",
     "tradeItems": [
       {
@@ -17845,6 +17866,9 @@
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3"
     ],
+    "scout": [
+      16349
+    ],
     "name": "Besta Firme",
     "tradeItems": [
       {
@@ -18212,12 +18236,7 @@
       "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2"
     ],
     "name": "Armadilha de Grampos",
-    "tradeItems": [
-      {
-        "type": "Armadilha de Grampos",
-        "cat": "weapon"
-      }
-    ],
+    "tradeItems": [],
     "typePattern": "(?\u003C!\\p{L})Armadilha\\ de\\ Grampos(?!\\p{L})"
   },
   {
@@ -18533,6 +18552,9 @@
   {
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman13"
+    ],
+    "scout": [
+      16351
     ],
     "name": "Talism\u00E3 Condenado",
     "tradeItems": [
@@ -19323,6 +19345,7 @@
     "ninjaStash": [
       "silks-of-veneration-arcane-raiment",
       "silks-of-veneration-enlightened-robe",
+      "silks-of-veneration-runemastered-arcane-raiment",
       "silks-of-veneration-runemastered-enlightened-robe"
     ],
     "scout": [
@@ -19429,7 +19452,8 @@
       "belly-of-the-beast-runemastered-explorer-armour",
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
-      "pragmatism-runemastered-explorer-armour"
+      "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail"
     ],
     "scout": [
       73,
@@ -19520,7 +19544,8 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9"
     ],
     "ninjaStash": [
-      "the-fallen-formation-lamellar-mail"
+      "the-fallen-formation-lamellar-mail",
+      "the-fallen-formation-runemastered-lamellar-mail"
     ],
     "scout": [
       509
@@ -19977,6 +20002,7 @@
     ],
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
+      "zerphis-serape-runemastered-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
       "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
@@ -21892,6 +21918,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -21935,6 +21962,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -25758,7 +25786,8 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDexInt1"
     ],
     "ninjaStash": [
-      "ab-aeterno-grand-cuisses"
+      "ab-aeterno-grand-cuisses",
+      "ab-aeterno-runemastered-grand-cuisses"
     ],
     "scout": [
       59
@@ -36906,8 +36935,16 @@
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3"
     ],
+    "scout": [
+      16349
+    ],
     "name": "Besta Firme Runiforjada",
-    "tradeItems": [],
+    "tradeItems": [
+      {
+        "type": "Besta Firme Runiforjada",
+        "cat": "weapon"
+      }
+    ],
     "typePattern": "(?\u003C!\\p{L})Besta\\ Firme\\ Runiforjada(?!\\p{L})"
   },
   {
@@ -38796,7 +38833,12 @@
     "ninjaExchange": [
       "ravens-reflection"
     ],
+    "scout": [
+      16355
+    ],
+    "tradeStaticId": "ravens-reflection",
     "name": "Reflex\u00E3o do Corvo",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UYW5nYW1henVLZXkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cbef895b25/TangamazuKey.png",
     "tradeItems": [
       {
         "type": "Reflex\u00E3o do Corvo",
@@ -38813,7 +38855,12 @@
     "ninjaExchange": [
       "the-triskelion-reforged"
     ],
+    "scout": [
+      16359
+    ],
+    "tradeStaticId": "the-triskelion-reforged",
     "name": "A Triskelion Reforjada",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9LYWxndXVyYW5Ucmlza2VsbGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8a2221960b/KalguuranTriskellion.png",
     "tradeItems": [
       {
         "type": "A Triskelion Reforjada",
@@ -38830,7 +38877,12 @@
     "ninjaExchange": [
       "shattered-triskelion"
     ],
+    "scout": [
+      16357
+    ],
+    "tradeStaticId": "shattered-triskelion",
     "name": "Triskelion Destru\u00EDda",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9EYW1hZ2VkS2FsZ3V1cmFuVHJpc2tlbGxpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1acf3960cf/DamagedKalguuranTriskellion.png",
     "tradeItems": [
       {
         "type": "Triskelion Destru\u00EDda",
@@ -43157,6 +43209,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -43176,6 +43229,7 @@
     ],
     "ninjaStash": [
       "overseer-tablet-overseer-tablet-magic",
+      "overseer-tablet-overseer-tablet-normal",
       "overseer-tablet-overseer-tablet-rare"
     ],
     "scout": [
@@ -53775,7 +53829,8 @@
       "bristleboar-runemastered-leather-vest"
     ],
     "scout": [
-      86
+      86,
+      16145
     ],
     "name": "Colete de Couro Runimor",
     "tradeItems": [
@@ -54304,7 +54359,8 @@
       "belly-of-the-beast-runemastered-explorer-armour",
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
-      "pragmatism-runemastered-explorer-armour"
+      "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail"
     ],
     "scout": [
       73,
@@ -54754,6 +54810,7 @@
     ],
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
+      "zerphis-serape-runemastered-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
       "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
@@ -55892,7 +55949,8 @@
       "empires-grasp-titan-mitts"
     ],
     "scout": [
-      497
+      497,
+      16021
     ],
     "name": "Luvas de Tit\u00E3 Runimor",
     "tradeItems": [
@@ -56346,6 +56404,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -56369,7 +56428,8 @@
       "hand-of-wisdom-and-action-spiral-wraps"
     ],
     "scout": [
-      130
+      130,
+      15913
     ],
     "name": "Ataduras Espiraladas Runimor",
     "tradeItems": [
@@ -57048,7 +57108,8 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDexInt1VerisiumUnique1"
     ],
     "ninjaStash": [
-      "ab-aeterno-grand-cuisses"
+      "ab-aeterno-grand-cuisses",
+      "ab-aeterno-runemastered-grand-cuisses"
     ],
     "scout": [
       59
@@ -65804,7 +65865,8 @@
       "belly-of-the-beast-runemastered-explorer-armour",
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
-      "pragmatism-runemastered-explorer-armour"
+      "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail"
     ],
     "scout": [
       73,
@@ -68188,6 +68250,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -71442,8 +71505,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a"
     ],
     "ninjaStash": [
       "hoghunt-felled-greatclub",
@@ -71464,22 +71527,22 @@
         "isUnique": true
       },
       {
-        "text": "Ca\u00E7ada ao Javali Clava Grande Abatedora Runiforjada",
-        "name": "Ca\u00E7ada ao Javali",
-        "type": "Clava Grande Abatedora Runiforjada",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Ca\u00E7ada ao Javali Clava Grande Abatedora Runimor",
         "name": "Ca\u00E7ada ao Javali",
         "type": "Clava Grande Abatedora Runimor",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Ca\u00E7ada ao Javali Clava Grande Abatedora Runiforjada",
+        "name": "Ca\u00E7ada ao Javali",
+        "type": "Clava Grande Abatedora Runiforjada",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Ca\u00E7ada\\ ao\\ Javali$",
-    "typePattern": "(?\u003C!\\p{L})Clava\\ Grande\\ Abatedora|Clava\\ Grande\\ Abatedora\\ Runiforjada|Clava\\ Grande\\ Abatedora\\ Runimor(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Clava\\ Grande\\ Abatedora|Clava\\ Grande\\ Abatedora\\ Runimor|Clava\\ Grande\\ Abatedora\\ Runiforjada(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -71568,8 +71631,8 @@
     ],
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b",
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a",
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b"
     ],
     "ninjaStash": [
       "brain-rattler-runeforged-studded-greatclub",
@@ -71590,22 +71653,22 @@
         "isUnique": true
       },
       {
-        "text": "Sacode-c\u00E9rebros Clava Grande Refor\u00E7ada Runimor",
-        "name": "Sacode-c\u00E9rebros",
-        "type": "Clava Grande Refor\u00E7ada Runimor",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Sacode-c\u00E9rebros Clava Grande Refor\u00E7ada Runiforjada",
         "name": "Sacode-c\u00E9rebros",
         "type": "Clava Grande Refor\u00E7ada Runiforjada",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Sacode-c\u00E9rebros Clava Grande Refor\u00E7ada Runimor",
+        "name": "Sacode-c\u00E9rebros",
+        "type": "Clava Grande Refor\u00E7ada Runimor",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Sacode-c\u00E9rebros$",
-    "typePattern": "(?\u003C!\\p{L})Clava\\ Grande\\ Refor\u00E7ada|Clava\\ Grande\\ Refor\u00E7ada\\ Runimor|Clava\\ Grande\\ Refor\u00E7ada\\ Runiforjada(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Clava\\ Grande\\ Refor\u00E7ada|Clava\\ Grande\\ Refor\u00E7ada\\ Runiforjada|Clava\\ Grande\\ Refor\u00E7ada\\ Runimor(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -72577,7 +72640,8 @@
       "Metadata/Items/Armours/Boots/FourBootsStrDexInt1VerisiumUnique1"
     ],
     "ninjaStash": [
-      "ab-aeterno-grand-cuisses"
+      "ab-aeterno-grand-cuisses",
+      "ab-aeterno-runemastered-grand-cuisses"
     ],
     "scout": [
       59
@@ -72726,6 +72790,7 @@
     "ninjaStash": [
       "killjoy-buckled-wraps",
       "killjoy-linen-wraps",
+      "killjoy-runemastered-buckled-wraps",
       "killjoy-runemastered-linen-wraps"
     ],
     "scout": [
@@ -73387,13 +73452,14 @@
       "FourUniqueRitual4"
     ],
     "baseItemIds": [
-      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5VerisiumUnique1",
-      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5"
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5",
+      "Metadata/Items/Armours/BodyArmours/FourBodyStrDex5VerisiumUnique1"
     ],
     "ninjaStash": [
       "pragmatism-explorer-armour",
       "pragmatism-maji-platemail",
       "pragmatism-runemastered-explorer-armour",
+      "pragmatism-runemastered-maji-platemail",
       "belly-of-the-beast-explorer-armour",
       "belly-of-the-beast-runemastered-explorer-armour"
     ],
@@ -73412,9 +73478,9 @@
         "isUnique": true
       },
       {
-        "text": "Pragmatismo Armadura do Explorador Runimor",
+        "text": "Pragmatismo Armadura de Placas Maji Runimor",
         "name": "Pragmatismo",
-        "type": "Armadura do Explorador Runimor",
+        "type": "Armadura de Placas Maji Runimor",
         "cat": "armour",
         "isUnique": true
       },
@@ -73425,10 +73491,18 @@
         "cat": "armour",
         "disc": "legacy",
         "isUnique": true
+      },
+      {
+        "text": "Pragmatismo Armadura do Explorador Runimor (Legado)",
+        "name": "Pragmatismo",
+        "type": "Armadura do Explorador Runimor",
+        "cat": "armour",
+        "disc": "legacy",
+        "isUnique": true
       }
     ],
     "namePattern": "^Pragmatismo$",
-    "typePattern": "(?\u003C!\\p{L})Armadura\\ do\\ Explorador\\ Runimor|Armadura\\ do\\ Explorador(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Armadura\\ do\\ Explorador|Armadura\\ do\\ Explorador\\ Runimor(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -74413,6 +74487,7 @@
     ],
     "ninjaStash": [
       "zerphis-serape-reckoner-jacket",
+      "zerphis-serape-runemastered-reckoner-jacket",
       "zerphis-serape-runemastered-scalpers-jacket",
       "zerphis-serape-runemastered-torment-jacket",
       "zerphis-serape-scalpers-jacket"
@@ -74431,9 +74506,9 @@
         "isUnique": true
       },
       {
-        "text": "Serape de Zerphi Jaqueta do Tormento Runimor",
+        "text": "Serape de Zerphi Jaqueta do Justiceiro Runimor",
         "name": "Serape de Zerphi",
-        "type": "Jaqueta do Tormento Runimor",
+        "type": "Jaqueta do Justiceiro Runimor",
         "cat": "armour",
         "isUnique": true
       },
@@ -74501,7 +74576,8 @@
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9"
     ],
     "ninjaStash": [
-      "the-fallen-formation-lamellar-mail"
+      "the-fallen-formation-lamellar-mail",
+      "the-fallen-formation-runemastered-lamellar-mail"
     ],
     "scout": [
       509
@@ -74513,6 +74589,13 @@
         "text": "A Forma\u00E7\u00E3o Ca\u00EDda Malha Lamelar",
         "name": "A Forma\u00E7\u00E3o Ca\u00EDda",
         "type": "Malha Lamelar",
+        "cat": "armour",
+        "isUnique": true
+      },
+      {
+        "text": "A Forma\u00E7\u00E3o Ca\u00EDda Malha Lamelar Runimor",
+        "name": "A Forma\u00E7\u00E3o Ca\u00EDda",
+        "type": "Malha Lamelar Runimor",
         "cat": "armour",
         "isUnique": true
       }
@@ -74866,6 +74949,7 @@
     "ninjaStash": [
       "silks-of-veneration-arcane-raiment",
       "silks-of-veneration-enlightened-robe",
+      "silks-of-veneration-runemastered-arcane-raiment",
       "silks-of-veneration-runemastered-enlightened-robe"
     ],
     "scout": [
@@ -74900,6 +74984,7 @@
     "ninjaStash": [
       "vis-mortis-plated-raiment",
       "vis-mortis-runemastered-plated-raiment",
+      "vis-mortis-runemastered-scholars-raiment",
       "vis-mortis-scholars-raiment"
     ],
     "scout": [
@@ -79459,10 +79544,10 @@
       "FourUniqueWand16_"
     ],
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique1",
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique2",
-      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3"
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3",
+      "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2"
     ],
     "ninjaStash": [
       "runeseekers-call-runemastered-runic-fork",
@@ -79475,22 +79560,22 @@
     "image": "Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/RunicDiviner.png",
     "tradeItems": [
       {
-        "text": "Voca\u00E7\u00E3o do Ca\u00E7a-runas Forcado R\u00FAnico",
-        "name": "Voca\u00E7\u00E3o do Ca\u00E7a-runas",
-        "type": "Forcado R\u00FAnico",
-        "cat": "weapon",
-        "isUnique": true
-      },
-      {
         "text": "Voca\u00E7\u00E3o do Ca\u00E7a-runas Forcado R\u00FAnico Runimor",
         "name": "Voca\u00E7\u00E3o do Ca\u00E7a-runas",
         "type": "Forcado R\u00FAnico Runimor",
         "cat": "weapon",
         "isUnique": true
+      },
+      {
+        "text": "Voca\u00E7\u00E3o do Ca\u00E7a-runas Forcado R\u00FAnico",
+        "name": "Voca\u00E7\u00E3o do Ca\u00E7a-runas",
+        "type": "Forcado R\u00FAnico",
+        "cat": "weapon",
+        "isUnique": true
       }
     ],
     "namePattern": "^Voca\u00E7\u00E3o\\ do\\ Ca\u00E7a-runas$",
-    "typePattern": "(?\u003C!\\p{L})Forcado\\ R\u00FAnico|Forcado\\ R\u00FAnico\\ Runimor(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Forcado\\ R\u00FAnico\\ Runimor|Forcado\\ R\u00FAnico(?!\\p{L})"
   },
   {
     "uniqueIds": [
@@ -79809,6 +79894,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Pingente\\ Escarlate(?!\\p{L})"
+  },
+  {
+    "name": "Amuleto Carmesim Enriquecido",
+    "tradeItems": [
+      {
+        "type": "Amuleto Carmesim Enriquecido",
+        "cat": "accessory"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Amuleto\\ Carmesim\\ Enriquecido(?!\\p{L})"
+  },
+  {
+    "name": "Amuleto de Heliotr\u00F3pio Enriquecido",
+    "tradeItems": [
+      {
+        "type": "Amuleto de Heliotr\u00F3pio Enriquecido",
+        "cat": "accessory"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Amuleto\\ de\\ Heliotr\u00F3pio\\ Enriquecido(?!\\p{L})"
   },
   {
     "name": "Moeda de Prospero",
@@ -80147,14 +80252,14 @@
     "typePattern": "(?\u003C!\\p{L})Jaqueta\\ do\\ Justiceiro\\ Runiforjada(?!\\p{L})"
   },
   {
-    "name": "Jaqueta do Tormento Runimor",
+    "name": "Jaqueta do Justiceiro Runimor",
     "tradeItems": [
       {
-        "type": "Jaqueta do Tormento Runimor",
+        "type": "Jaqueta do Justiceiro Runimor",
         "cat": "armour"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Jaqueta\\ do\\ Tormento\\ Runimor(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Jaqueta\\ do\\ Justiceiro\\ Runimor(?!\\p{L})"
   },
   {
     "name": "Veste Umbral",
@@ -80175,6 +80280,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Veste\\ Umbral\\ Runiforjada(?!\\p{L})"
+  },
+  {
+    "name": "Veste Asc\u00E9tica Runimor",
+    "tradeItems": [
+      {
+        "type": "Veste Asc\u00E9tica Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Veste\\ Asc\u00E9tica\\ Runimor(?!\\p{L})"
   },
   {
     "name": "Indument\u00E1ria do Erudito",
@@ -80217,6 +80332,26 @@
     "typePattern": "(?\u003C!\\p{L})Indument\u00E1ria\\ Arcana\\ Runimor(?!\\p{L})"
   },
   {
+    "name": "Coura\u00E7a do Caudilho Runimor",
+    "tradeItems": [
+      {
+        "type": "Coura\u00E7a do Caudilho Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Coura\u00E7a\\ do\\ Caudilho\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Armadura do Gladiador Runimor",
+    "tradeItems": [
+      {
+        "type": "Armadura do Gladiador Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Armadura\\ do\\ Gladiador\\ Runimor(?!\\p{L})"
+  },
+  {
     "name": "Armadura de Revestimento",
     "tradeItems": [
       {
@@ -80237,6 +80372,16 @@
     "typePattern": "(?\u003C!\\p{L})Armadura\\ de\\ Revestimento\\ Runiforjada(?!\\p{L})"
   },
   {
+    "name": "Malha Lamelar Runimor",
+    "tradeItems": [
+      {
+        "type": "Malha Lamelar Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Malha\\ Lamelar\\ Runimor(?!\\p{L})"
+  },
+  {
     "name": "Armadura de Placas Maji",
     "tradeItems": [
       {
@@ -80245,6 +80390,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Armadura\\ de\\ Placas\\ Maji(?!\\p{L})"
+  },
+  {
+    "name": "Armadura de Placas Maji Runimor",
+    "tradeItems": [
+      {
+        "type": "Armadura de Placas Maji Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Armadura\\ de\\ Placas\\ Maji\\ Runimor(?!\\p{L})"
   },
   {
     "name": "Botas Cravejadas Runimor",
@@ -80257,6 +80412,16 @@
     "typePattern": "(?\u003C!\\p{L})Botas\\ Cravejadas\\ Runimor(?!\\p{L})"
   },
   {
+    "name": "Sapatos Desgastados Runimor",
+    "tradeItems": [
+      {
+        "type": "Sapatos Desgastados Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Sapatos\\ Desgastados\\ Runimor(?!\\p{L})"
+  },
+  {
     "name": "Botas Superleves",
     "tradeItems": [
       {
@@ -80265,6 +80430,46 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Botas\\ Superleves(?!\\p{L})"
+  },
+  {
+    "name": "Botas Superleves Runimor",
+    "tradeItems": [
+      {
+        "type": "Botas Superleves Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Botas\\ Superleves\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Grevas de A\u00E7o do Recife Runimor",
+    "tradeItems": [
+      {
+        "type": "Grevas de A\u00E7o do Recife Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Grevas\\ de\\ A\u00E7o\\ do\\ Recife\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Grevas do Monumento Runimor",
+    "tradeItems": [
+      {
+        "type": "Grevas do Monumento Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Grevas\\ do\\ Monumento\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Sabat\u00F5es Ousados Runimor",
+    "tradeItems": [
+      {
+        "type": "Sabat\u00F5es Ousados Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Sabat\u00F5es\\ Ousados\\ Runimor(?!\\p{L})"
   },
   {
     "name": "Foco Radiante",
@@ -80317,6 +80522,16 @@
     "typePattern": "(?\u003C!\\p{L})Luvas\\ do\\ Destruidor\\ Runiforjadas(?!\\p{L})"
   },
   {
+    "name": "Luvas do Destruidor Runimor",
+    "tradeItems": [
+      {
+        "type": "Luvas do Destruidor Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Luvas\\ do\\ Destruidor\\ Runimor(?!\\p{L})"
+  },
+  {
     "name": "Gorro Emplumado",
     "tradeItems": [
       {
@@ -80357,6 +80572,66 @@
     "typePattern": "(?\u003C!\\p{L})Capuz\\ de\\ Renda\\ Runimor(?!\\p{L})"
   },
   {
+    "name": "M\u00E1scara Sombreada Runimor",
+    "tradeItems": [
+      {
+        "type": "M\u00E1scara Sombreada Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})M\u00E1scara\\ Sombreada\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Elmo Grande do Gigante Runimor",
+    "tradeItems": [
+      {
+        "type": "Elmo Grande do Gigante Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Elmo\\ Grande\\ do\\ Gigante\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Elmo Fechado Runimor",
+    "tradeItems": [
+      {
+        "type": "Elmo Fechado Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Elmo\\ Fechado\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Coroa Luxuosa Runimor",
+    "tradeItems": [
+      {
+        "type": "Coroa Luxuosa Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Coroa\\ Luxuosa\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Broquel Laminado Runimor",
+    "tradeItems": [
+      {
+        "type": "Broquel Laminado Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Broquel\\ Laminado\\ Runimor(?!\\p{L})"
+  },
+  {
+    "name": "Escudo-bras\u00E3o Deificado Runimor",
+    "tradeItems": [
+      {
+        "type": "Escudo-bras\u00E3o Deificado Runimor",
+        "cat": "armour"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Escudo-bras\u00E3o\\ Deificado\\ Runimor(?!\\p{L})"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetStr10"
     ],
@@ -80375,6 +80650,18 @@
     "namePattern": "^Abyssus$"
   },
   {
+    "name": "Abyssus",
+    "tradeItems": [
+      {
+        "text": "Abyssus Elmo Grande do Gigante Runimor",
+        "name": "Abyssus",
+        "type": "Elmo Grande do Gigante Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Abyssus$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Shields/FourShieldStrInt11"
     ],
@@ -80387,6 +80674,18 @@
         "text": "\u00C9gide Aurora Escudo-bras\u00E3o Deificado",
         "name": "\u00C9gide Aurora",
         "type": "Escudo-bras\u00E3o Deificado",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^\u00C9gide\\ Aurora$"
+  },
+  {
+    "name": "\u00C9gide Aurora",
+    "tradeItems": [
+      {
+        "text": "\u00C9gide Aurora Escudo-bras\u00E3o Deificado Runimor",
+        "name": "\u00C9gide Aurora",
+        "type": "Escudo-bras\u00E3o Deificado Runimor",
         "cat": "armour"
       }
     ],
@@ -80453,6 +80752,29 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesStr7VerisiumUnique1"
+    ],
+    "ninjaStash": [
+      "empires-grasp-runemastered-titan-mitts",
+      "empires-grasp-titan-mitts"
+    ],
+    "scout": [
+      497,
+      16021
+    ],
+    "name": "Mamute Enjaulado",
+    "tradeItems": [
+      {
+        "text": "Mamute Enjaulado Luvas de Tit\u00E3 Runimor",
+        "name": "Mamute Enjaulado",
+        "type": "Luvas de Tit\u00E3 Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Mamute\\ Enjaulado$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10"
     ],
     "scout": [
@@ -80464,6 +80786,18 @@
         "text": "Desafio de Daresso Armadura do Gladiador",
         "name": "Desafio de Daresso",
         "type": "Armadura do Gladiador",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Desafio\\ de\\ Daresso$"
+  },
+  {
+    "name": "Desafio de Daresso",
+    "tradeItems": [
+      {
+        "text": "Desafio de Daresso Armadura do Gladiador Runimor",
+        "name": "Desafio de Daresso",
+        "type": "Armadura do Gladiador Runimor",
         "cat": "armour"
       }
     ],
@@ -80513,6 +80847,29 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique1"
+    ],
+    "ninjaStash": [
+      "hand-of-wisdom-and-action-runemastered-spiral-wraps",
+      "hand-of-wisdom-and-action-spiral-wraps"
+    ],
+    "scout": [
+      130,
+      15913
+    ],
+    "name": "B\u00EAn\u00E7\u00E3o do Sonhador",
+    "tradeItems": [
+      {
+        "text": "B\u00EAn\u00E7\u00E3o do Sonhador Ataduras Espiraladas Runimor",
+        "name": "B\u00EAn\u00E7\u00E3o do Sonhador",
+        "type": "Ataduras Espiraladas Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^B\u00EAn\u00E7\u00E3o\\ do\\ Sonhador$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Armours/Boots/FourBootsStrDex6"
     ],
     "scout": [
@@ -80524,6 +80881,18 @@
         "text": "Ru\u00EDna Crepuscular Sabat\u00F5es Ousados",
         "name": "Ru\u00EDna Crepuscular",
         "type": "Sabat\u00F5es Ousados",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Ru\u00EDna\\ Crepuscular$"
+  },
+  {
+    "name": "Ru\u00EDna Crepuscular",
+    "tradeItems": [
+      {
+        "text": "Ru\u00EDna Crepuscular Sabat\u00F5es Ousados Runimor",
+        "name": "Ru\u00EDna Crepuscular",
+        "type": "Sabat\u00F5es Ousados Runimor",
         "cat": "armour"
       }
     ],
@@ -80542,6 +80911,18 @@
         "text": "Fidelio M\u00E1scara Sombreada",
         "name": "Fidelio",
         "type": "M\u00E1scara Sombreada",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Fidelio$"
+  },
+  {
+    "name": "Fidelio",
+    "tradeItems": [
+      {
+        "text": "Fidelio M\u00E1scara Sombreada Runimor",
+        "name": "Fidelio",
+        "type": "M\u00E1scara Sombreada Runimor",
         "cat": "armour"
       }
     ],
@@ -80612,6 +80993,18 @@
     "namePattern": "^Ra\u00EDzes\\ de\\ Kaom$"
   },
   {
+    "name": "Ra\u00EDzes de Kaom",
+    "tradeItems": [
+      {
+        "text": "Ra\u00EDzes de Kaom Grevas do Monumento Runimor",
+        "name": "Ra\u00EDzes de Kaom",
+        "type": "Grevas do Monumento Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Ra\u00EDzes\\ de\\ Kaom$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStr7"
     ],
@@ -80660,6 +81053,18 @@
         "text": "Andarilho da Noite Sapatos Desgastados",
         "name": "Andarilho da Noite",
         "type": "Sapatos Desgastados",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Andarilho\\ da\\ Noite$"
+  },
+  {
+    "name": "Andarilho da Noite",
+    "tradeItems": [
+      {
+        "text": "Andarilho da Noite Sapatos Desgastados Runimor",
+        "name": "Andarilho da Noite",
+        "type": "Sapatos Desgastados Runimor",
         "cat": "armour"
       }
     ],
@@ -80722,6 +81127,18 @@
     "namePattern": "^Passo\\ das\\ Sete\\ L\u00E9guas$"
   },
   {
+    "name": "Passo das Sete L\u00E9guas",
+    "tradeItems": [
+      {
+        "text": "Passo das Sete L\u00E9guas Botas Superleves Runimor",
+        "name": "Passo das Sete L\u00E9guas",
+        "type": "Botas Superleves Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Passo\\ das\\ Sete\\ L\u00E9guas$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8",
       "Metadata/Items/Armours/BodyArmours/FourBodyDexInt1Cruel"
@@ -80735,6 +81152,18 @@
         "text": "Pesarv\u00E9u Veste Asc\u00E9tica",
         "name": "Pesarv\u00E9u",
         "type": "Veste Asc\u00E9tica",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Pesarv\u00E9u$"
+  },
+  {
+    "name": "Pesarv\u00E9u",
+    "tradeItems": [
+      {
+        "text": "Pesarv\u00E9u Veste Asc\u00E9tica Runimor",
+        "name": "Pesarv\u00E9u",
+        "type": "Veste Asc\u00E9tica Runimor",
         "cat": "armour"
       }
     ],
@@ -80781,12 +81210,36 @@
     "namePattern": "^Ode\\ Inabal\u00E1vel$"
   },
   {
+    "name": "Ode Inabal\u00E1vel",
+    "tradeItems": [
+      {
+        "text": "Ode Inabal\u00E1vel Broquel Laminado Runimor",
+        "name": "Ode Inabal\u00E1vel",
+        "type": "Broquel Laminado Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Ode\\ Inabal\u00E1vel$"
+  },
+  {
     "name": "A Bra\u00E7adeira Celestial",
     "tradeItems": [
       {
         "text": "A Bra\u00E7adeira Celestial Luvas do Destruidor",
         "name": "A Bra\u00E7adeira Celestial",
         "type": "Luvas do Destruidor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^A\\ Bra\u00E7adeira\\ Celestial$"
+  },
+  {
+    "name": "A Bra\u00E7adeira Celestial",
+    "tradeItems": [
+      {
+        "text": "A Bra\u00E7adeira Celestial Luvas do Destruidor Runimor",
+        "name": "A Bra\u00E7adeira Celestial",
+        "type": "Luvas do Destruidor Runimor",
         "cat": "armour"
       }
     ],
@@ -80847,6 +81300,18 @@
     "namePattern": "^O\\ Monarca\\ Santificado$"
   },
   {
+    "name": "O Monarca Santificado",
+    "tradeItems": [
+      {
+        "text": "O Monarca Santificado Coroa Luxuosa Runimor",
+        "name": "O Monarca Santificado",
+        "type": "Coroa Luxuosa Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^O\\ Monarca\\ Santificado$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/Helmets/FourHelmetStrDex6"
     ],
@@ -80869,6 +81334,18 @@
     "namePattern": "^Os\\ Mortos\\ Honrados$"
   },
   {
+    "name": "Os Mortos Honrados",
+    "tradeItems": [
+      {
+        "text": "Os Mortos Honrados Elmo Fechado Runimor",
+        "name": "Os Mortos Honrados",
+        "type": "Elmo Fechado Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Os\\ Mortos\\ Honrados$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Armours/BodyArmours/FourBodyStr10"
     ],
@@ -80881,6 +81358,18 @@
         "text": "O Leviat\u00E3 Coura\u00E7a do Caudilho",
         "name": "O Leviat\u00E3",
         "type": "Coura\u00E7a do Caudilho",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^O\\ Leviat\u00E3$"
+  },
+  {
+    "name": "O Leviat\u00E3",
+    "tradeItems": [
+      {
+        "text": "O Leviat\u00E3 Coura\u00E7a do Caudilho Runimor",
+        "name": "O Leviat\u00E3",
+        "type": "Coura\u00E7a do Caudilho Runimor",
         "cat": "armour"
       }
     ],
@@ -80940,6 +81429,29 @@
         "text": "O Andarilho Colete de Couro",
         "name": "O Andarilho",
         "type": "Colete de Couro",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^O\\ Andarilho$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Armours/BodyArmours/FourBodyDex1VerisiumUnique1"
+    ],
+    "ninjaStash": [
+      "bristleboar-leather-vest",
+      "bristleboar-runemastered-leather-vest"
+    ],
+    "scout": [
+      86,
+      16145
+    ],
+    "name": "O Andarilho",
+    "tradeItems": [
+      {
+        "text": "O Andarilho Colete de Couro Runimor",
+        "name": "O Andarilho",
+        "type": "Colete de Couro Runimor",
         "cat": "armour"
       }
     ],
@@ -81008,6 +81520,18 @@
     "namePattern": "^Passo\\ Carvalh\u00EDgneo$"
   },
   {
+    "name": "Passo Carvalh\u00EDgneo",
+    "tradeItems": [
+      {
+        "text": "Passo Carvalh\u00EDgneo Grevas de A\u00E7o do Recife Runimor",
+        "name": "Passo Carvalh\u00EDgneo",
+        "type": "Grevas de A\u00E7o do Recife Runimor",
+        "cat": "armour"
+      }
+    ],
+    "namePattern": "^Passo\\ Carvalh\u00EDgneo$"
+  },
+  {
     "tradeStaticId": "incurable-hide",
     "name": "Couro Incur\u00E1vel",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRTY2FybGV0SGlkZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f1448df906/RefinedScarletHide.png",
@@ -81044,16 +81568,16 @@
     "typePattern": "(?\u003C!\\p{L})Couro\\ Escarlate(?!\\p{L})"
   },
   {
-    "tradeStaticId": "crimson-leather",
-    "name": "Couro Carmesim",
+    "tradeStaticId": "sanguar-thread",
+    "name": "Segmento Sanguar",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJUaHJlYWQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/0238cb87ab/SanguarThread.png",
     "tradeItems": [
       {
-        "type": "Couro Carmesim",
+        "type": "Segmento Sanguar",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Couro\\ Carmesim(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Segmento\\ Sanguar(?!\\p{L})"
   },
   {
     "tradeStaticId": "bloodvial-of-eldra",
@@ -81116,16 +81640,16 @@
     "typePattern": "(?\u003C!\\p{L})Ouro\\ Cin\u00E1brio(?!\\p{L})"
   },
   {
-    "tradeStaticId": "crimson-silver",
-    "name": "Prata Carmesim",
+    "tradeStaticId": "sanguar-oil",
+    "name": "\u00D3leo Sanguar",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJPaWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65eb5ac9e4/SanguarOil.png",
     "tradeItems": [
       {
-        "type": "Prata Carmesim",
+        "type": "\u00D3leo Sanguar",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Prata\\ Carmesim(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})\u00D3leo\\ Sanguar(?!\\p{L})"
   },
   {
     "tradeStaticId": "bloodvial-of-komaki",
@@ -81200,16 +81724,40 @@
     "typePattern": "(?\u003C!\\p{L})Ferro\\ Carmesim(?!\\p{L})"
   },
   {
-    "tradeStaticId": "crimson-copper",
-    "name": "Cobre Carmesim",
+    "tradeStaticId": "sanguar-resin",
+    "name": "Resina Sanguar",
     "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Nhbmd1YXJSZXNpbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/28a9d4b76a/SanguarResin.png",
     "tradeItems": [
       {
-        "type": "Cobre Carmesim",
+        "type": "Resina Sanguar",
         "cat": "currency"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})Cobre\\ Carmesim(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Resina\\ Sanguar(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "bloodbound-essence",
+    "name": "Ess\u00EAncia Impelida pelo Sangue",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9CbG9vZGJvdW5kRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1d6fae9eaf/BloodboundEssence.png",
+    "tradeItems": [
+      {
+        "type": "Ess\u00EAncia Impelida pelo Sangue",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Ess\u00EAncia\\ Impelida\\ pelo\\ Sangue(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "essence-of-the-sanguar",
+    "name": "Ess\u00EAncia dos Sanguar",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TYW5ndWFyRXNzZW5jZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/779e8bde71/SanguarEssence.png",
+    "tradeItems": [
+      {
+        "type": "Ess\u00EAncia dos Sanguar",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Ess\u00EAncia\\ dos\\ Sanguar(?!\\p{L})"
   },
   {
     "name": "[DNT] Incursion Gemcutter\u0027s Prism (not visible to players)",
@@ -81230,6 +81778,18 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})\\[DNT]\\ Not\\ Shown\\ To\\ Players(?!\\p{L})"
+  },
+  {
+    "tradeStaticId": "bat-idol",
+    "name": "\u00CDdolo do Morcego",
+    "image": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVG9ybWVudGVkU3Bpcml0U29ja2V0YWJsZXMvSWRvbG9mQmF0Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52d5209933/IdolofBat.png",
+    "tradeItems": [
+      {
+        "type": "\u00CDdolo do Morcego",
+        "cat": "currency"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})\u00CDdolo\\ do\\ Morcego(?!\\p{L})"
   },
   {
     "tradeStaticId": "rune-of-acrobatics",
@@ -82882,6 +83442,16 @@
     "typePattern": "(?\u003C!\\p{L})Tempestade\\ de\\ Areia(?!\\p{L})"
   },
   {
+    "name": "Fragmentos Espalhados",
+    "tradeItems": [
+      {
+        "type": "Fragmentos Espalhados",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Fragmentos\\ Espalhados(?!\\p{L})"
+  },
+  {
     "name": "Chama Calcinante III",
     "tradeItems": [
       {
@@ -83372,6 +83942,16 @@
     "typePattern": "(?\u003C!\\p{L})Afli\u00E7\u00E3o\\ Aguda(?!\\p{L})"
   },
   {
+    "name": "Res\u00EDduo T\u00F3xico",
+    "tradeItems": [
+      {
+        "type": "Res\u00EDduo T\u00F3xico",
+        "cat": "gem"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Res\u00EDduo\\ T\u00F3xico(?!\\p{L})"
+  },
+  {
     "name": "Turbul\u00EAncia",
     "tradeItems": [
       {
@@ -83665,6 +84245,32 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/TowerAugment/GenericAugment"
+    ],
+    "ninjaStash": [
+      "irradiated-tablet-irradiated-tablet-magic",
+      "irradiated-tablet-irradiated-tablet-normal",
+      "irradiated-tablet-irradiated-tablet-rare"
+    ],
+    "scout": [
+      16341,
+      14563,
+      522,
+      553
+    ],
+    "name": "Ungir com Sangue",
+    "tradeItems": [
+      {
+        "text": "Ungir com Sangue T\u00E1bua Irradiada",
+        "name": "Ungir com Sangue",
+        "type": "T\u00E1bua Irradiada",
+        "cat": "map"
+      }
+    ],
+    "namePattern": "^Ungir\\ com\\ Sangue$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/TowerAugment/DeliriumAugment"
     ],
     "ninjaStash": [
@@ -83692,6 +84298,7 @@
     ],
     "ninjaStash": [
       "overseer-tablet-overseer-tablet-magic",
+      "overseer-tablet-overseer-tablet-normal",
       "overseer-tablet-overseer-tablet-rare"
     ],
     "scout": [
@@ -83765,6 +84372,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -83786,6 +84394,7 @@
     ],
     "ninjaStash": [
       "overseer-tablet-overseer-tablet-magic",
+      "overseer-tablet-overseer-tablet-normal",
       "overseer-tablet-overseer-tablet-rare"
     ],
     "scout": [
@@ -83813,6 +84422,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -83861,6 +84471,7 @@
       "irradiated-tablet-irradiated-tablet-rare"
     ],
     "scout": [
+      16341,
       14563,
       522,
       553
@@ -84020,6 +84631,36 @@
     "typePattern": "(?\u003C!\\p{L})Adaga\\ Alada(?!\\p{L})"
   },
   {
+    "name": "Punhal de Vidro Runiforjado",
+    "tradeItems": [
+      {
+        "type": "Punhal de Vidro Runiforjado",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Punhal\\ de\\ Vidro\\ Runiforjado(?!\\p{L})"
+  },
+  {
+    "name": "Faca da Bruxa Velha Runiforjada",
+    "tradeItems": [
+      {
+        "type": "Faca da Bruxa Velha Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Faca\\ da\\ Bruxa\\ Velha\\ Runiforjada(?!\\p{L})"
+  },
+  {
+    "name": "Adaga Dessangradora Runiforjada",
+    "tradeItems": [
+      {
+        "type": "Adaga Dessangradora Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Adaga\\ Dessangradora\\ Runiforjada(?!\\p{L})"
+  },
+  {
     "name": "Lan\u00E7a Laminada",
     "tradeItems": [
       {
@@ -84090,14 +84731,14 @@
     "typePattern": "(?\u003C!\\p{L})Espada\\ Vamp\u00EDrica(?!\\p{L})"
   },
   {
-    "name": "L\u00E2mina do Santu\u00E1rio",
+    "name": "Espada do Santu\u00E1rio",
     "tradeItems": [
       {
-        "type": "L\u00E2mina do Santu\u00E1rio",
+        "type": "Espada do Santu\u00E1rio",
         "cat": "weapon"
       }
     ],
-    "typePattern": "(?\u003C!\\p{L})L\u00E2mina\\ do\\ Santu\u00E1rio(?!\\p{L})"
+    "typePattern": "(?\u003C!\\p{L})Espada\\ do\\ Santu\u00E1rio(?!\\p{L})"
   },
   {
     "name": "Espada Mortu\u00E1ria",
@@ -84148,6 +84789,26 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Machete(?!\\p{L})"
+  },
+  {
+    "name": "Espada Curta Runiforjada",
+    "tradeItems": [
+      {
+        "type": "Espada Curta Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Espada\\ Curta\\ Runiforjada(?!\\p{L})"
+  },
+  {
+    "name": "Espada do Santu\u00E1rio Runiforjada",
+    "tradeItems": [
+      {
+        "type": "Espada do Santu\u00E1rio Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Espada\\ do\\ Santu\u00E1rio\\ Runiforjada(?!\\p{L})"
   },
   {
     "name": "Cetro Cronal",
@@ -84240,6 +84901,16 @@
     "typePattern": "(?\u003C!\\p{L})Instrumento\\ Compuls\u00F3rio(?!\\p{L})"
   },
   {
+    "name": "Besta Perfurante Runiforjada",
+    "tradeItems": [
+      {
+        "type": "Besta Perfurante Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Besta\\ Perfurante\\ Runiforjada(?!\\p{L})"
+  },
+  {
     "name": "Bast\u00E3o Piedoso",
     "tradeItems": [
       {
@@ -84328,6 +84999,16 @@
       }
     ],
     "typePattern": "(?\u003C!\\p{L})Armadilha\\ Obra-prima(?!\\p{L})"
+  },
+  {
+    "name": "Armadilha de Trava",
+    "tradeItems": [
+      {
+        "type": "Armadilha de Trava",
+        "cat": "weapon"
+      }
+    ],
+    "typePattern": "(?\u003C!\\p{L})Armadilha\\ de\\ Trava(?!\\p{L})"
   },
   {
     "name": "Armadilha de Boca",
@@ -84760,6 +85441,18 @@
     "namePattern": "^Arbalesta\\ Ancestral$"
   },
   {
+    "name": "Arbalesta Ancestral",
+    "tradeItems": [
+      {
+        "text": "Arbalesta Ancestral Besta Perfurante Runiforjada",
+        "name": "Arbalesta Ancestral",
+        "type": "Besta Perfurante Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Arbalesta\\ Ancestral$"
+  },
+  {
     "name": "Despertar das Cinzas",
     "tradeItems": [
       {
@@ -84821,6 +85514,18 @@
     "namePattern": "^L\u00EDngua\\ Azul$"
   },
   {
+    "name": "L\u00EDngua Azul",
+    "tradeItems": [
+      {
+        "text": "L\u00EDngua Azul Espada Curta Runiforjada",
+        "name": "L\u00EDngua Azul",
+        "type": "Espada Curta Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^L\u00EDngua\\ Azul$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8"
     ],
@@ -84845,6 +85550,18 @@
         "text": "Gume de Conflu\u00EAncia L\u00E2mina Arqueada",
         "name": "Gume de Conflu\u00EAncia",
         "type": "L\u00E2mina Arqueada",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Gume\\ de\\ Conflu\u00EAncia$"
+  },
+  {
+    "name": "Gume de Conflu\u00EAncia",
+    "tradeItems": [
+      {
+        "text": "Gume de Conflu\u00EAncia L\u00E2mina Arqueada Runiforjada",
+        "name": "Gume de Conflu\u00EAncia",
+        "type": "L\u00E2mina Arqueada Runiforjada",
         "cat": "weapon"
       }
     ],
@@ -84882,6 +85599,60 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3"
+    ],
+    "scout": [
+      16349
+    ],
+    "name": "Quebra-port\u00F5es",
+    "tradeItems": [
+      {
+        "text": "Quebra-port\u00F5es Besta Firme",
+        "name": "Quebra-port\u00F5es",
+        "type": "Besta Firme",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Quebra-port\u00F5es$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3"
+    ],
+    "scout": [
+      16349
+    ],
+    "name": "Quebra-port\u00F5es",
+    "tradeItems": [
+      {
+        "text": "Quebra-port\u00F5es Besta Firme Runiforjada",
+        "name": "Quebra-port\u00F5es",
+        "type": "Besta Firme Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Quebra-port\u00F5es$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8"
+    ],
+    "scout": [
+      16350
+    ],
+    "name": "Aurimante",
+    "tradeItems": [
+      {
+        "text": "Aurimante Martelo Construto",
+        "name": "Aurimante",
+        "type": "Martelo Construto",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Aurimante$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6"
     ],
     "scout": [
@@ -84902,9 +85673,21 @@
     "name": "Presa Verde",
     "tradeItems": [
       {
-        "text": "Presa Verde L\u00E2mina do Santu\u00E1rio",
+        "text": "Presa Verde Espada do Santu\u00E1rio",
         "name": "Presa Verde",
-        "type": "L\u00E2mina do Santu\u00E1rio",
+        "type": "Espada do Santu\u00E1rio",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Presa\\ Verde$"
+  },
+  {
+    "name": "Presa Verde",
+    "tradeItems": [
+      {
+        "text": "Presa Verde Espada do Santu\u00E1rio Runiforjada",
+        "name": "Presa Verde",
+        "type": "Espada do Santu\u00E1rio Runiforjada",
         "cat": "weapon"
       }
     ],
@@ -84958,6 +85741,42 @@
   },
   {
     "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETO",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETO Machadinha Cega",
+        "name": "INCOMPLETO",
+        "type": "Machadinha Cega",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETO$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETO",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETO Machado com Gancho",
+        "name": "INCOMPLETO",
+        "type": "Machado com Gancho",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETO$"
+  },
+  {
+    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5"
     ],
     "scout": [
@@ -84987,24 +85806,6 @@
         "text": "INCOMPLETO Faca de Esfolar",
         "name": "INCOMPLETO",
         "type": "Faca de Esfolar",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETO$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETO",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETO Machadinha Cega",
-        "name": "INCOMPLETO",
-        "type": "Machadinha Cega",
         "cat": "weapon"
       }
     ],
@@ -85042,42 +85843,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETO",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETO Mangual com Corrente",
-        "name": "INCOMPLETO",
-        "type": "Mangual com Corrente",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETO$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETO",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETO Machado com Gancho",
-        "name": "INCOMPLETO",
-        "type": "Machado com Gancho",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETO$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1"
     ],
     "scout": [
@@ -85095,20 +85860,8 @@
     "namePattern": "^INCOMPLETO$"
   },
   {
-    "name": "INCOMPLETO",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETO Espada Ritual\u00EDstica",
-        "name": "INCOMPLETO",
-        "type": "Espada Ritual\u00EDstica",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETO$"
-  },
-  {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
+      "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2"
     ],
     "scout": [
       243
@@ -85116,39 +85869,9 @@
     "name": "INCOMPLETO",
     "tradeItems": [
       {
-        "text": "INCOMPLETO Espada Larga",
+        "text": "INCOMPLETO Mangual com Corrente",
         "name": "INCOMPLETO",
-        "type": "Espada Larga",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETO$"
-  },
-  {
-    "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETO",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETO Adaga Simples",
-        "name": "INCOMPLETO",
-        "type": "Adaga Simples",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETO$"
-  },
-  {
-    "name": "INCOMPLETO",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETO Espada Bastarda",
-        "name": "INCOMPLETO",
-        "type": "Espada Bastarda",
+        "type": "Mangual com Corrente",
         "cat": "weapon"
       }
     ],
@@ -85174,7 +85897,7 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4"
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1"
     ],
     "scout": [
       243
@@ -85182,9 +85905,39 @@
     "name": "INCOMPLETO",
     "tradeItems": [
       {
-        "text": "INCOMPLETO Machado Grande Arqueado",
+        "text": "INCOMPLETO Machado Grande Rompedor",
         "name": "INCOMPLETO",
-        "type": "Machado Grande Arqueado",
+        "type": "Machado Grande Rompedor",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETO$"
+  },
+  {
+    "name": "INCOMPLETO",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETO Espada Ritual\u00EDstica",
+        "name": "INCOMPLETO",
+        "type": "Espada Ritual\u00EDstica",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETO$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETO",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETO Adaga Simples",
+        "name": "INCOMPLETO",
+        "type": "Adaga Simples",
         "cat": "weapon"
       }
     ],
@@ -85210,24 +85963,6 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5"
-    ],
-    "scout": [
-      243
-    ],
-    "name": "INCOMPLETO",
-    "tradeItems": [
-      {
-        "text": "INCOMPLETO Adaga da Lua",
-        "name": "INCOMPLETO",
-        "type": "Adaga da Lua",
-        "cat": "weapon"
-      }
-    ],
-    "namePattern": "^INCOMPLETO$"
-  },
-  {
-    "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3"
     ],
     "scout": [
@@ -85246,7 +85981,7 @@
   },
   {
     "baseItemIds": [
-      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1"
+      "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2"
     ],
     "scout": [
       243
@@ -85254,9 +85989,57 @@
     "name": "INCOMPLETO",
     "tradeItems": [
       {
-        "text": "INCOMPLETO Machado Grande Rompedor",
+        "text": "INCOMPLETO Espada Larga",
         "name": "INCOMPLETO",
-        "type": "Machado Grande Rompedor",
+        "type": "Espada Larga",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETO$"
+  },
+  {
+    "name": "INCOMPLETO",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETO Espada Bastarda",
+        "name": "INCOMPLETO",
+        "type": "Espada Bastarda",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETO$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETO",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETO Machado Grande Arqueado",
+        "name": "INCOMPLETO",
+        "type": "Machado Grande Arqueado",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^INCOMPLETO$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5"
+    ],
+    "scout": [
+      243
+    ],
+    "name": "INCOMPLETO",
+    "tradeItems": [
+      {
+        "text": "INCOMPLETO Adaga da Lua",
+        "name": "INCOMPLETO",
+        "type": "Adaga da Lua",
         "cat": "weapon"
       }
     ],
@@ -85378,9 +86161,9 @@
     "name": "INCOMPLETO",
     "tradeItems": [
       {
-        "text": "INCOMPLETO L\u00E2mina do Santu\u00E1rio",
+        "text": "INCOMPLETO Espada do Santu\u00E1rio",
         "name": "INCOMPLETO",
-        "type": "L\u00E2mina do Santu\u00E1rio",
+        "type": "Espada do Santu\u00E1rio",
         "cat": "weapon"
       }
     ],
@@ -85523,6 +86306,18 @@
     "namePattern": "^Ponta\\ Vermelha$"
   },
   {
+    "name": "Ponta Vermelha",
+    "tradeItems": [
+      {
+        "text": "Ponta Vermelha Espada Curta Runiforjada",
+        "name": "Ponta Vermelha",
+        "type": "Espada Curta Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Ponta\\ Vermelha$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10"
     ],
@@ -85584,6 +86379,18 @@
         "text": "Colher de Seske Faca da Bruxa Velha",
         "name": "Colher de Seske",
         "type": "Faca da Bruxa Velha",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Colher\\ de\\ Seske$"
+  },
+  {
+    "name": "Colher de Seske",
+    "tradeItems": [
+      {
+        "text": "Colher de Seske Faca da Bruxa Velha Runiforjada",
+        "name": "Colher de Seske",
+        "type": "Faca da Bruxa Velha Runiforjada",
         "cat": "weapon"
       }
     ],
@@ -85710,6 +86517,18 @@
     "namePattern": "^Juramento\\ da\\ V\u00EDbora$"
   },
   {
+    "name": "Juramento da V\u00EDbora",
+    "tradeItems": [
+      {
+        "text": "Juramento da V\u00EDbora Adaga Dessangradora Runiforjada",
+        "name": "Juramento da V\u00EDbora",
+        "type": "Adaga Dessangradora Runiforjada",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Juramento\\ da\\ V\u00EDbora$"
+  },
+  {
     "baseItemIds": [
       "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11"
     ],
@@ -85744,6 +86563,36 @@
       }
     ],
     "namePattern": "^Mordida\\ do\\ Inverno$"
+  },
+  {
+    "name": "Mordida do Inverno",
+    "tradeItems": [
+      {
+        "text": "Mordida do Inverno Punhal de Vidro Runiforjado",
+        "name": "Mordida do Inverno",
+        "type": "Punhal de Vidro Runiforjado",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Mordida\\ do\\ Inverno$"
+  },
+  {
+    "baseItemIds": [
+      "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman13"
+    ],
+    "scout": [
+      16351
+    ],
+    "name": "Ira de Zalatl",
+    "tradeItems": [
+      {
+        "text": "Ira de Zalatl Talism\u00E3 Condenado",
+        "name": "Ira de Zalatl",
+        "type": "Talism\u00E3 Condenado",
+        "cat": "weapon"
+      }
+    ],
+    "namePattern": "^Ira\\ de\\ Zalatl$"
   },
   {
     "baseItemIds": [

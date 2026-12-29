@@ -870,9 +870,20 @@
     "pattern": "^4\uCD08\uB9C8\uB2E4\\ 2\uCD08\\ \uB3D9\uC548\\ \uB8EC\\ \uC218\uD638\\ \uCD5C\uB300\uCE58\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uC640\\ \uB3D9\uC77C\uD55C\\ \uAC00\uD638\\ \uD68D\uB4DD$"
   },
   {
-    "text": "4\uCD08\uB9C8\uB2E4 \uC7AC\uC0DD\uC73C\uB85C \uC778\uD55C \uCD08\uB2F9 \uC0DD\uBA85\uB825 \uD68C\uBCF5 #\uB2F9 \uC0DD\uBA85\uB825 1 \uD68C\uBCF5",
+    "text": "4\uCD08\uB9C8\uB2E4 \uC7AC\uC0DD\uC73C\uB85C \uC778\uD55C \uCD08\uB2F9 \uC0DD\uBA85\uB825 \uD68C\uBCF5 0.5\uB2F9 \uC0DD\uBA85\uB825 4 \uD68C\uBCF5",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2262081212"
+    ],
+    "pattern": "^4\uCD08\uB9C8\uB2E4\\ \uC7AC\uC0DD\uC73C\uB85C\\ \uC778\uD55C\\ \uCD08\uB2F9\\ \uC0DD\uBA85\uB825\\ \uD68C\uBCF5\\ 0\\.5\uB2F9\\ \uC0DD\uBA85\uB825\\ 4\\ \uD68C\uBCF5$"
+  },
+  {
+    "text": "4\uCD08\uB9C8\uB2E4 \uC7AC\uC0DD\uC73C\uB85C \uC778\uD55C \uCD08\uB2F9 \uC0DD\uBA85\uB825 \uD68C\uBCF5 #\uB2F9 \uC0DD\uBA85\uB825 1 \uD68C\uBCF5",
+    "matchedFuzzily": true,
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2262081212"
+    ],
     "pattern": "^4\uCD08\uB9C8\uB2E4\\ \uC7AC\uC0DD\uC73C\uB85C\\ \uC778\uD55C\\ \uCD08\uB2F9\\ \uC0DD\uBA85\uB825\\ \uD68C\uBCF5\\ (\\\u002B?[-0-9,.]\u002B)\uB2F9\\ \uC0DD\uBA85\uB825\\ 1\\ \uD68C\uBCF5$"
   },
   {
@@ -1483,6 +1494,14 @@
     "pattern": "^\uC544\uCF54\uC57C\\ \uD718\uD558\\ \uC804\uC0AC\\ (\\\u002B?[-0-9,.]\u002B)\uBA85\uC5D0\uAC8C\\ \uC9C0\uD718\uAD8C\\ \uD589\uC0AC\\n\uBC18\uACBD\\ \uB0B4\\ \uD328\uC2DC\uBE0C\\ \uC2A4\uD0AC\uC740\\ \uCE74\uB8E8\uC774\uC758\\ \uC9C0\uBC30\uB97C\\ \uBC1B\uC74C$"
   },
   {
+    "text": "All Extra Content in Map has a chance to be infuenced by the Sanguar",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4103496559"
+    ],
+    "pattern": "^All\\ Extra\\ Content\\ in\\ Map\\ has\\ a\\ chance\\ to\\ be\\ infuenced\\ by\\ the\\ Sanguar$"
+  },
+  {
     "text": "\uC544\uB9C8\uB098\uBB34\uC5D0\uAC8C \uBC14\uCE58\uB294 \uC601\uD63C #\uAC1C\uB97C \uB354\uB7FD\uD78C \uAC83\uC744 \uCC2C\uBBF8\uD568\n\uBC18\uACBD \uB0B4 \uD328\uC2DC\uBE0C \uC2A4\uD0AC\uC774 \uC2EC\uC5F0\uC758 \uC874\uC7AC\uB4E4\uC5D0\uAC8C \uC815\uBCF5\uB428\n\uD6FC\uC190 \uC2DC \uC774 \uC544\uC774\uD15C\uC774 \uBD88\uC548\uC815\uD574\uC9D0",
     "lines": 3,
     "tradeIds": [
@@ -1496,14 +1515,6 @@
       "explicit.stat_3418580811|28"
     ],
     "pattern": "^\uC544\uB9C8\uB098\uBB34\uC5D0\uAC8C\\ \uBC14\uCE58\uB294\\ \uC601\uD63C\\ (\\\u002B?[-0-9,.]\u002B)\uAC1C\uB97C\\ \uB354\uB7FD\uD78C\\ \uAC83\uC744\\ \uCC2C\uBBF8\uD568\\n\uBC18\uACBD\\ \uB0B4\\ \uD328\uC2DC\uBE0C\\ \uC2A4\uD0AC\uC774\\ \uC2EC\uC5F0\uC758\\ \uC874\uC7AC\uB4E4\uC5D0\uAC8C\\ \uC815\uBCF5\uB428\\n\uD6FC\uC190\\ \uC2DC\\ \uC774\\ \uC544\uC774\uD15C\uC774\\ \uBD88\uC548\uC815\uD574\uC9D0$"
-  },
-  {
-    "text": "Ambushing Hits inflict Poison",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2540310085"
-    ],
-    "pattern": "^Ambushing\\ Hits\\ inflict\\ Poison$"
   },
   {
     "text": "\uC554\uC0B4\uC790\uC758 \uCE7C\uB0A0 \uC801\uC6A9",
@@ -9629,7 +9640,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^\uBC88\uAC1C\\ \uD53C\uD574\\ \uBA85\uC911\\ \uC2DC\\ (\\\u002B?[-0-9,.]\u002B)%\uC758\\ \uD655\uB960\uB85C\\ \uBC88\uAC1C\\ \uB178\uCD9C\\ \uC720\uBC1C$"
   },
@@ -9704,6 +9716,7 @@
     "tradeIds": [
       "crafted.stat_4019237939",
       "desecrated.stat_4019237939",
+      "explicit.stat_2707870225",
       "explicit.stat_4019237939",
       "fractured.stat_4019237939"
     ],
@@ -10311,8 +10324,11 @@
   },
   {
     "text": "\uBE44-\uC9D1\uC911 \uC720\uC9C0 \uACF5\uACA9\uC774 \uCD5C\uB300 \uB9C8\uB098\uC758 #% \uCD94\uAC00 \uC18C\uBAA8",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
     "pattern": "^\uBE44-\uC9D1\uC911\\ \uC720\uC9C0\\ \uACF5\uACA9\uC774\\ \uCD5C\uB300\\ \uB9C8\uB098\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uCD94\uAC00\\ \uC18C\uBAA8$"
   },
   {
@@ -10336,9 +10352,20 @@
   },
   {
     "text": "\uBE44-\uC9D1\uC911 \uC720\uC9C0 \uC8FC\uBB38\uC774 \uCD5C\uB300 \uC5D0\uB108\uC9C0 \uBCF4\uD638\uB9C9\uC758 #% \uCD94\uAC00 \uC18C\uBAA8",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
     "pattern": "^\uBE44-\uC9D1\uC911\\ \uC720\uC9C0\\ \uC8FC\uBB38\uC774\\ \uCD5C\uB300\\ \uC5D0\uB108\uC9C0\\ \uBCF4\uD638\uB9C9\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uCD94\uAC00\\ \uC18C\uBAA8$"
+  },
+  {
+    "text": "\uBE44-\uC9D1\uC911 \uC720\uC9C0 \uC8FC\uBB38\uC774 \uCD5C\uB300 \uB9C8\uB098\uC758 #% \uCD94\uAC00 \uC18C\uBAA8",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_772107001"
+    ],
+    "pattern": "^\uBE44-\uC9D1\uC911\\ \uC720\uC9C0\\ \uC8FC\uBB38\uC774\\ \uCD5C\uB300\\ \uB9C8\uB098\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uCD94\uAC00\\ \uC18C\uBAA8$"
   },
   {
     "text": "\uBE44-\uC9D1\uC911 \uC720\uC9C0 \uC8FC\uBB38\uC774 \uCD5C\uB300 \uC0DD\uBA85\uB825\uC758 #% \uCD94\uAC00 \uC18C\uBAA8",
@@ -10353,6 +10380,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uBE44-\uC9D1\uC911\\ \uC720\uC9C0\\ \uC8FC\uBB38\uC774\\ \uB9C8\uB098\uB97C\\ 2\uBC30\\ \uC18C\uBAA8\uD558\uACE0\\ \uCE58\uBA85\uD0C0\\ \uBA85\uC911$"
+  },
+  {
+    "text": "\uBE44-\uC9D1\uC911 \uC720\uC9C0 \uC8FC\uBB38\uC774 \uD50C\uB808\uC774\uC5B4\uAC00 \uBCF4\uC720\uD55C \uD604\uC7AC \uB9C8\uB098 100\uB2F9 \uD53C\uD574\uC758 #%\uB97C \uCD94\uAC00 \uD654\uC5FC \uD53C\uD574\uB85C \uD68D\uB4DD",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2095463804"
+    ],
+    "pattern": "^\uBE44-\uC9D1\uC911\\ \uC720\uC9C0\\ \uC8FC\uBB38\uC774\\ \uD50C\uB808\uC774\uC5B4\uAC00\\ \uBCF4\uC720\uD55C\\ \uD604\uC7AC\\ \uB9C8\uB098\\ 100\uB2F9\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB97C\\ \uCD94\uAC00\\ \uD654\uC5FC\\ \uD53C\uD574\uB85C\\ \uD68D\uB4DD$"
   },
   {
     "text": "\uBE44-\uC9D1\uC911 \uC720\uC9C0 \uC8FC\uBB38\uC774 #%\uC758 \uD655\uB960\uB85C \uB9C8\uB098\uB97C 2\uBC30 \uC18C\uBAA8\uD558\uACE0 \uCE58\uBA85\uD0C0 \uBA85\uC911",
@@ -13211,6 +13246,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uBCC0\uD615\uCCB4\uC758\\ \uC0DD\uBA85\uB825\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uD3ED$"
+  },
+  {
+    "text": "Cannot be applied to Hunting Grounds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3674114622"
+    ],
+    "pattern": "^Cannot\\ be\\ applied\\ to\\ Hunting\\ Grounds$"
   },
   {
     "text": "\uCC44\uC6B4 \uD648 \uD558\uB098\uB2F9 \uBC1C\uACAC\uD558\uB294 \uC544\uC774\uD15C \uD76C\uADC0\uB3C4 #% \uAC10\uC18C",
@@ -17240,7 +17283,8 @@
     "tradeIds": [
       "desecrated.stat_480796730",
       "enchant.stat_480796730",
-      "explicit.stat_480796730"
+      "explicit.stat_480796730",
+      "fractured.stat_480796730"
     ],
     "pattern": "^\uCD5C\uB300\\ \uB9C9\uAE30\\ \uD655\uB960\\ \\\u002B([-0-9,.]\u002B)%$"
   },
@@ -17852,6 +17896,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uCD5C\uADFC\\ 10\uCD08\\ \uC774\uB0B4\\ \uCDE8\uC57D\uC131\uC744\\ \uC2DC\uC804\uD55C\\ \uACBD\uC6B0\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uD655\uB960\uB85C\\ 2\uBC30\uC758\\ \uD53C\uD574\uB97C\\ \uC90C$"
+  },
+  {
+    "text": "\uCD5C\uADFC 10\uCD08 \uC774\uB0B4 \uB300\uC0C1\uC744 \uAC15\uB825 \uAE30\uC808\uC2DC\uD0A8 \uACBD\uC6B0 \uBA85\uC911 \uC2DC \uB179\uC544\uB0B4\uB9B0 \uAE08 \uC720\uBC1C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1095321948"
+    ],
+    "pattern": "^\uCD5C\uADFC\\ 10\uCD08\\ \uC774\uB0B4\\ \uB300\uC0C1\uC744\\ \uAC15\uB825\\ \uAE30\uC808\uC2DC\uD0A8\\ \uACBD\uC6B0\\ \uBA85\uC911\\ \uC2DC\\ \uB179\uC544\uB0B4\uB9B0\\ \uAE08\\ \uC720\uBC1C$"
   },
   {
     "text": "\uCD5C\uADFC 10\uCD08 \uC774\uB0B4 \uB3D9\uC0C1\uC744 \uC2DC\uC804\uD55C \uACBD\uC6B0 \uBA85\uC911 \uC2DC \uB0C9\uAE30 \uB178\uCD9C \uC720\uBC1C",
@@ -18991,7 +19043,10 @@
   {
     "text": "\uCD5C\uADFC 4\uCD08 \uC774\uB0B4 \uACA9\uB178\uB97C \uD68D\uB4DD\uD55C \uACBD\uC6B0 \uC811\uADFC\uD574 \uC788\uB294 \uB3D9\uB8CC\uB4E4\uC774 1\uCD08\uB9C8\uB2E4 \uACA9\uB178 # \uC7AC\uC0DD",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_678416802",
+      "fractured.stat_678416802"
+    ],
     "pattern": "^\uCD5C\uADFC\\ 4\uCD08\\ \uC774\uB0B4\\ \uACA9\uB178\uB97C\\ \uD68D\uB4DD\uD55C\\ \uACBD\uC6B0\\ \uC811\uADFC\uD574\\ \uC788\uB294\\ \uB3D9\uB8CC\uB4E4\uC774\\ 1\uCD08\uB9C8\uB2E4\\ \uACA9\uB178\\ (\\\u002B?[-0-9,.]\u002B)\\ \uC7AC\uC0DD$"
   },
   {
@@ -22995,6 +23050,14 @@
     "pattern": "^\uCDE8\uC57D\uC131\uC774\\ \uC0AC\uC220\\ \uBC29\uC9C0\\ \uC801\uC5D0\uAC8C\\ \uC601\uD5A5\uC744\\ \uC90C$"
   },
   {
+    "text": "Contains an additional Shrine to Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_900830418"
+    ],
+    "pattern": "^Contains\\ an\\ additional\\ Shrine\\ to\\ Romira$"
+  },
+  {
     "text": "\uB2EB\uC740 \uAD6C\uB369\uC774 \uD558\uB098\uB2F9 \uC2EC\uC5F0 \uBAAC\uC2A4\uD130\uC758 \uD6A8\uC728 #% \uC99D\uAC00",
     "negate": true,
     "lines": 1,
@@ -25349,6 +25412,14 @@
     "pattern": "^\uB3D9\uACB0\uB420\\ \uD655\uB960\\ \\\u002B([-0-9,.]\u002B)%$"
   },
   {
+    "text": "\uB3D9\uACB0\uB41C \uB300\uC0C1\uC5D0\uAC8C \uC8FC\uB294 \uD53C\uD574\uC758 #%\uB97C \uCD94\uAC00 \uBC88\uAC1C \uD53C\uD574\uB85C \uD68D\uB4DD",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1629698196"
+    ],
+    "pattern": "^\uB3D9\uACB0\uB41C\\ \uB300\uC0C1\uC5D0\uAC8C\\ \uC8FC\uB294\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB97C\\ \uCD94\uAC00\\ \uBC88\uAC1C\\ \uD53C\uD574\uB85C\\ \uD68D\uB4DD$"
+  },
+  {
     "text": "\uB3D9\uACB0\uB41C \uB300\uC0C1\uC5D0\uAC8C \uC8FC\uB294 \uD53C\uD574\uC758 #%\uB97C \uCD94\uAC00 \uB0C9\uAE30 \uD53C\uD574\uB85C \uD68D\uB4DD",
     "lines": 1,
     "tradeIds": [
@@ -26202,6 +26273,15 @@
       "fractured.stat_541021467"
     ],
     "pattern": "^\uC5D0\uBA54\uB784\uB4DC\\ \uBC0F\\ \uC0AC\uD30C\uC774\uC5B4\uAC00\\ \uC7A5\uCC29\uB41C\\ \uB3D9\uC548\\ \uBA85\uC911\\ \uC2DC\\ \uC801\\ \uC1E0\uC794\\ \uC720\uBC1C$"
+  },
+  {
+    "text": "Empowered Spells are Corrupting",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_1027907703",
+      "explicit.stat_1027907703"
+    ],
+    "pattern": "^Empowered\\ Spells\\ are\\ Corrupting$"
   },
   {
     "text": "\uC5D0\uB108\uC9C0 \uBCF4\uD638\uB9C9\uC744 \uBCF4\uC720\uD55C \uC801\uC5D0\uAC8C \uC8FC\uB294 \uCE74\uC624\uC2A4 \uD53C\uD574 #% \uAC10\uD3ED",
@@ -27852,6 +27932,14 @@
     "pattern": "^\uC5D0\uC13C\uC2A4\uC5D0\\ \uD0C8\uC8FC\\ \uC720\uBC30\uC790\uAC00\\ \uAC07\uD600\\ \uC788\uC74C$"
   },
   {
+    "text": "Essence Monsters in Map are Bloodbound",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1987995822"
+    ],
+    "pattern": "^Essence\\ Monsters\\ in\\ Map\\ are\\ Bloodbound$"
+  },
+  {
     "text": "\uC5D0\uC26C\uC758 \uAE30\uD3ED\uC81C \uC0B0\uCD9C \uBD88\uAC00",
     "lines": 1,
     "tradeIds": [],
@@ -28121,14 +28209,6 @@
       "fractured.stat_264262054|11"
     ],
     "pattern": "^\uC740\uC758\\ \uC720\uC0B0$"
-  },
-  {
-    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2262081212"
-    ],
-    "pattern": "^Every\\ 4\\ seconds,\\ Recover\\ 4\\ Life\\ for\\ every\\ 0\\.5\\ Life\\ Recovery\\ per\\ second\\ from\\ Regeneration$"
   },
   {
     "text": "\uAC11\uC637\uC774 1\uCD08\uB9C8\uB2E4 \uC0DD\uBA85\uB825\uC758 #% \uC7AC\uC0DD \uD6A8\uACFC \uBD80\uC5EC",
@@ -28737,7 +28817,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1482170859"
+      "explicit.stat_1482170859",
+      "rune.stat_1482170859"
     ],
     "pattern": "^\uAC10\uC804\\ \uC0C1\uD0DC\uC77C\\ \uB54C\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uAC10\uC18C$"
   },
@@ -28746,7 +28827,8 @@
     "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1482170859"
+      "explicit.stat_1482170859",
+      "rune.stat_1482170859"
     ],
     "pattern": "^\uAC10\uC804\\ \uC0C1\uD0DC\uC77C\\ \uB54C\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
@@ -32726,6 +32808,14 @@
     "pattern": "^\uAE34\uAE09\\ \uAD6C\uD638$"
   },
   {
+    "text": "\uAE30\uD3ED \uC7A5\uCE58\uB85C \uAE30\uD3ED\uB41C \uC2A4\uD0AC\uB85C \uC8FC\uB294 \uD53C\uD574 #% \uC99D\uD3ED",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_7517087"
+    ],
+    "pattern": "^\uAE30\uD3ED\\ \uC7A5\uCE58\uB85C\\ \uAE30\uD3ED\uB41C\\ \uC2A4\uD0AC\uB85C\\ \uC8FC\uB294\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uD3ED$"
+  },
+  {
     "text": "\uAE30\uD3ED \uC2A4\uD0AC\uC758 \uD6A8\uACFC \uBC94\uC704 #% \uAC10\uC18C",
     "negate": true,
     "matchedFuzzily": true,
@@ -33961,11 +34051,9 @@
   },
   {
     "text": "\uACF5\uACA9\uC774 \uD53C\uD574\uC758 #%\uB97C \uCD94\uAC00 \uBB3C\uB9AC \uD53C\uD574\uB85C \uD68D\uB4DD",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1049080093",
-      "explicit.stat_1484500028"
+      "explicit.stat_2707870225"
     ],
     "pattern": "^\uACF5\uACA9\uC774\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB97C\\ \uCD94\uAC00\\ \uBB3C\uB9AC\\ \uD53C\uD574\uB85C\\ \uD68D\uB4DD$"
   },
@@ -33979,10 +34067,9 @@
   },
   {
     "text": "\uACF5\uACA9\uC774 \uD53C\uD574\uC758 #%\uB97C \uCE74\uC624\uC2A4 \uD53C\uD574\uB85C \uD68D\uB4DD",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_261503687"
+      "explicit.stat_1288439911"
     ],
     "pattern": "^\uACF5\uACA9\uC774\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB97C\\ \uCE74\uC624\uC2A4\\ \uD53C\uD574\uB85C\\ \uD68D\uB4DD$"
   },
@@ -37286,158 +37373,6 @@
     "pattern": "^\uACE0\uC720\\ \uC2EC\uC5F0\\ \uC8FC\uC5BC\uC758\\ \uC601\uD5A5\uC744\\ \uBC1B\uB294\\ \uB3D9\uC548\\ \uC2A4\uD0AC\uC758\\ \uC810\uC720\\ \uD6A8\uC728\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
   {
-    "text": "Greater Aegis Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|11"
-    ],
-    "pattern": "^Greater\\ Aegis\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Agility Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|13"
-    ],
-    "pattern": "^Greater\\ Agility\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Anima Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|8"
-    ],
-    "pattern": "^Greater\\ Anima\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Arcana Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|16"
-    ],
-    "pattern": "^Greater\\ Arcana\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Assault Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|15"
-    ],
-    "pattern": "^Greater\\ Assault\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Bewitchment Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|19"
-    ],
-    "pattern": "^Greater\\ Bewitchment\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Defiance Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|17"
-    ],
-    "pattern": "^Greater\\ Defiance\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Elusion Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|10"
-    ],
-    "pattern": "^Greater\\ Elusion\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Entropy Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|4"
-    ],
-    "pattern": "^Greater\\ Entropy\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Fulmination Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|3"
-    ],
-    "pattern": "^Greater\\ Fulmination\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Glacial Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|2"
-    ],
-    "pattern": "^Greater\\ Glacial\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Impact Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|5"
-    ],
-    "pattern": "^Greater\\ Impact\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Influence Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|14"
-    ],
-    "pattern": "^Greater\\ Influence\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Leadership Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|6"
-    ],
-    "pattern": "^Greater\\ Leadership\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Menace Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|12"
-    ],
-    "pattern": "^Greater\\ Menace\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Molten Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|1"
-    ],
-    "pattern": "^Greater\\ Molten\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Resilience Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|9"
-    ],
-    "pattern": "^Greater\\ Resilience\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Vitae Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|7"
-    ],
-    "pattern": "^Greater\\ Vitae\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Greater Wasting Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_2541588780|18"
-    ],
-    "pattern": "^Greater\\ Wasting\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
     "text": "\uAD6C\uD615 \uBC88\uAC1C \uD6A8\uACFC \uBC94\uC704 #% \uAC10\uC18C",
     "negate": true,
     "lines": 1,
@@ -39905,6 +39840,14 @@
     "pattern": "^\uACB0\uC18D\uB428:\\ \uCDA9\uC804\\ \uD68D\uB4DD\\ \uC2DC\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uD655\uB960\uB85C\\ \uCD94\uAC00\\ \uBB34\uC791\uC704\\ \uCDA9\uC804\\ \uD68D\uB4DD$"
   },
   {
+    "text": "\uACB0\uC18D\uB428: \uB2EC\uB9AC\uB294 \uB3D9\uC548 1\uCD08\uB9C8\uB2E4 \uC0DD\uBA85\uB825 \uCD5C\uB300\uCE58\uC758 #% \uC7AC\uC0DD",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_839196018"
+    ],
+    "pattern": "^\uACB0\uC18D\uB428:\\ \uB2EC\uB9AC\uB294\\ \uB3D9\uC548\\ 1\uCD08\uB9C8\uB2E4\\ \uC0DD\uBA85\uB825\\ \uCD5C\uB300\uCE58\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC7AC\uC0DD$"
+  },
+  {
     "text": "\uACB0\uC18D\uB428: \uB2EC\uB9AC\uB294 \uB3D9\uC548 \uC774\uB3D9 \uC18D\uB3C4 #% \uC99D\uAC00",
     "lines": 1,
     "tradeIds": [
@@ -40167,6 +40110,14 @@
       "rune.stat_3126632036"
     ],
     "pattern": "^\uACB0\uC18D\uB428:\\ \uD758\uB824\uBCF4\uB0B4\uAE30\\ \uBC94\uC704\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
+  },
+  {
+    "text": "\uACB0\uC18D\uB428: \uD758\uB824\uBCF4\uB0B4\uAE30 \uBA85\uC911 \uD6A8\uACFC \uBC94\uC704 #% \uC99D\uAC00",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
+    "pattern": "^\uACB0\uC18D\uB428:\\ \uD758\uB824\uBCF4\uB0B4\uAE30\\ \uBA85\uC911\\ \uD6A8\uACFC\\ \uBC94\uC704\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
   {
     "text": "\uACB0\uC18D\uB428: \uD758\uB824\uBCF4\uB0B4\uAE30 \uD53C\uD574 #% \uC99D\uAC00",
@@ -40767,6 +40718,14 @@
       "rune.stat_1512261731"
     ],
     "pattern": "^\uACB0\uC18D\uB428:\\ \uBA85\uC911\\ \uC2DC\\ \uC801\uC744\\ \uBC00\uC5B4\uB0C4$"
+  },
+  {
+    "text": "\uACB0\uC18D\uB428: \uBA85\uC911\uC5D0\uC11C \uC0DD\uBA85\uB825\uC744 \uD761\uC218\uD558\uB294 \uC18C\uD658\uC218\uAC00\n\uADF8 \uC0DD\uBA85\uB825\uC758 #%\uB9CC\uD07C \uD50C\uB808\uC774\uC5B4\uB3C4 \uC0DD\uBA85\uB825\uC744 \uD761\uC218\uD558\uAC8C \uD568",
+    "lines": 2,
+    "tradeIds": [
+      "rune.stat_3555293444"
+    ],
+    "pattern": "^\uACB0\uC18D\uB428:\\ \uBA85\uC911\uC5D0\uC11C\\ \uC0DD\uBA85\uB825\uC744\\ \uD761\uC218\uD558\uB294\\ \uC18C\uD658\uC218\uAC00\\n\uADF8\\ \uC0DD\uBA85\uB825\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB9CC\uD07C\\ \uD50C\uB808\uC774\uC5B4\uB3C4\\ \uC0DD\uBA85\uB825\uC744\\ \uD761\uC218\uD558\uAC8C\\ \uD568$"
   },
   {
     "text": "\uACB0\uC18D\uB428: \uB0C9\uAE30 \uC800\uD56D #%",
@@ -43016,7 +42975,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|64321"
+      "crafted.stat_2954116742|64321",
+      "enchant.stat_2954116742|64321",
+      "explicit.stat_2954116742|64321"
     ],
     "pattern": "^\uD560\uB2F9\\ \uBC1C\\ \uAD6C\uB984$"
   },
@@ -43141,7 +43102,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|33922",
       "enchant.stat_2954116742|33922",
-      "explicit.stat_2954116742|33922"
+      "explicit.stat_2954116742|33922",
+      "fractured.stat_2954116742|33922"
     ],
     "pattern": "^\uD560\uB2F9\\ \uBC29\uC5B4\\ \uBB34\uB825\uD654$"
   },
@@ -43764,9 +43726,9 @@
     "text": "\uD560\uB2F9 \uBCF5\uC218",
     "lines": 1,
     "recipe": [
-      "Metadata/Items/Currency/DistilledEmotion1",
-      "Metadata/Items/Currency/DistilledEmotion6",
-      "Metadata/Items/Currency/DistilledEmotion10"
+      "Metadata/Items/Currency/DistilledEmotion2",
+      "Metadata/Items/Currency/DistilledEmotion8",
+      "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
       "crafted.stat_2954116742|17762",
@@ -44150,7 +44112,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|2226"
+      "crafted.stat_2954116742|2226",
+      "enchant.stat_2954116742|2226",
+      "explicit.stat_2954116742|2226"
     ],
     "pattern": "^\uD560\uB2F9\\ \uBD80\uD328\uC758\\ \uC0AC\uB3C4$"
   },
@@ -44383,7 +44347,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|54425"
+      "crafted.stat_2954116742|54425",
+      "enchant.stat_2954116742|54425",
+      "explicit.stat_2954116742|54425"
     ],
     "pattern": "^\uD560\uB2F9\\ \uCC9C\uACF5\uC758\\ \uD63C\uD569\uBB3C$"
   },
@@ -44836,7 +44802,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|10048"
+      "crafted.stat_2954116742|10048",
+      "enchant.stat_2954116742|10048",
+      "explicit.stat_2954116742|10048"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB300\uAC80$"
   },
@@ -44880,7 +44848,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|54603"
+      "crafted.stat_2954116742|54603",
+      "enchant.stat_2954116742|54603",
+      "explicit.stat_2954116742|54603"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB300\uC7AC\uC559$"
   },
@@ -44925,7 +44895,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|19195"
+      "crafted.stat_2954116742|19195",
+      "enchant.stat_2954116742|19195",
+      "explicit.stat_2954116742|19195"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB300\uC9C0\uC758\\ \uC131\uBC30$"
   },
@@ -45002,7 +44974,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|64326"
+      "crafted.stat_2954116742|64326",
+      "enchant.stat_2954116742|64326",
+      "explicit.stat_2954116742|64326"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB2E5\uCE5C\\ \uC704\uD5D8$"
   },
@@ -45153,7 +45127,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|24387"
+      "crafted.stat_2954116742|24387",
+      "enchant.stat_2954116742|24387",
+      "explicit.stat_2954116742|24387"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB370\uCE74\uB77C\uC758\\ \uC7AC\uBE60\uB984$"
   },
@@ -45446,7 +45422,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|21877"
+      "crafted.stat_2954116742|21877",
+      "enchant.stat_2954116742|21877",
+      "explicit.stat_2954116742|21877"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC5B4\uB460\\ \uC18D\uC758\\ \uC18D\uC0AD\uC784$"
   },
@@ -45617,7 +45595,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|13693",
       "enchant.stat_2954116742|13693",
-      "explicit.stat_2954116742|13693"
+      "explicit.stat_2954116742|13693",
+      "fractured.stat_2954116742|13693"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC5BC\uC74C\uC758\\ \uB9AC\uB4EC$"
   },
@@ -45693,7 +45672,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|32094"
+      "crafted.stat_2954116742|32094",
+      "enchant.stat_2954116742|32094",
+      "explicit.stat_2954116742|32094"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC751\uACE0\uBB3C$"
   },
@@ -45990,7 +45971,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29274"
+      "crafted.stat_2954116742|29274",
+      "enchant.stat_2954116742|29274",
+      "explicit.stat_2954116742|29274"
     ],
     "pattern": "^\uD560\uB2F9\\ \uAC15\uD55C\\ \uC57D\uBB3C$"
   },
@@ -46144,7 +46127,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|14799"
+      "crafted.stat_2954116742|14799",
+      "enchant.stat_2954116742|14799",
+      "explicit.stat_2954116742|14799"
     ],
     "pattern": "^\uD560\uB2F9\\ \uAC15\uB839\uC2DC\uC885$"
   },
@@ -46408,7 +46393,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|143"
+      "crafted.stat_2954116742|143",
+      "enchant.stat_2954116742|143",
+      "explicit.stat_2954116742|143"
     ],
     "pattern": "^\uD560\uB2F9\\ \uAC80\uC740\uBD88\\ \uC57D\uBB3C$"
   },
@@ -46421,7 +46408,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|32979"
+      "crafted.stat_2954116742|32979",
+      "enchant.stat_2954116742|32979",
+      "explicit.stat_2954116742|32979"
     ],
     "pattern": "^\uD560\uB2F9\\ \uAC80\uADC0$"
   },
@@ -46498,7 +46487,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52977"
+      "crafted.stat_2954116742|52977",
+      "enchant.stat_2954116742|52977",
+      "explicit.stat_2954116742|52977"
     ],
     "pattern": "^\uD560\uB2F9\\ \uADF9\uD1B5$"
   },
@@ -46621,7 +46612,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|1403"
+      "crafted.stat_2954116742|1403",
+      "enchant.stat_2954116742|1403",
+      "explicit.stat_2954116742|1403"
     ],
     "pattern": "^\uD560\uB2F9\\ \uAE30\uACC4\uC758\\ \uCC9C\uC7AC$"
   },
@@ -47116,7 +47109,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|18357"
+      "crafted.stat_2954116742|18357",
+      "enchant.stat_2954116742|18357",
+      "explicit.stat_2954116742|18357"
     ],
     "pattern": "^\uD560\uB2F9\\ \uACE0\uBB38\uC790\uC758\\ \uC804\uC728$"
   },
@@ -47129,7 +47124,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55114"
+      "crafted.stat_2954116742|55114",
+      "enchant.stat_2954116742|55114",
+      "explicit.stat_2954116742|55114"
     ],
     "pattern": "^\uD560\uB2F9\\ \uACF5\uBCD1\\ \uD2B9\uAE30$"
   },
@@ -47879,7 +47876,10 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29875"
+      "crafted.stat_2954116742|29875",
+      "enchant.stat_2954116742|29875",
+      "explicit.stat_2954116742|29875",
+      "fractured.stat_2954116742|29875"
     ],
     "pattern": "^\uD560\uB2F9\\ \uACAC\uACE0\uD55C\\ \uD50C\uB77C\uC2A4\uD06C$"
   },
@@ -48269,7 +48269,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52880"
+      "crafted.stat_2954116742|52880",
+      "enchant.stat_2954116742|52880",
+      "explicit.stat_2954116742|52880"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD761\uD608\\ \uC218\uD608$"
   },
@@ -48282,7 +48284,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|49467"
+      "crafted.stat_2954116742|49467",
+      "enchant.stat_2954116742|49467",
+      "explicit.stat_2954116742|49467"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD761\uD608\uADC0\uC758\\ \uD3EC\uC639$"
   },
@@ -48795,7 +48799,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|19391"
+      "crafted.stat_2954116742|19391",
+      "enchant.stat_2954116742|19391",
+      "explicit.stat_2954116742|19391"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD729\uC4F0\uB294\\ \uD654\uC5FC$"
   },
@@ -49828,7 +49834,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|55449"
+      "crafted.stat_2954116742|55449",
+      "enchant.stat_2954116742|55449",
+      "explicit.stat_2954116742|55449"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC800\uC9C0\uB825$"
   },
@@ -50029,7 +50037,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16981"
+      "crafted.stat_2954116742|16981",
+      "enchant.stat_2954116742|16981",
+      "explicit.stat_2954116742|16981"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC815\uC758\uB97C\\ \uC704\uD558\uC5EC$"
   },
@@ -50042,9 +50052,11 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|19183",
       "crafted.stat_2954116742|45177",
       "enchant.stat_2954116742|19183",
       "enchant.stat_2954116742|45177",
+      "explicit.stat_2954116742|19183",
       "explicit.stat_2954116742|45177"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC815\uACE1\\ \uB178\uB9AC\uAE30$"
@@ -50266,7 +50278,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|35324",
       "enchant.stat_2954116742|35324",
-      "explicit.stat_2954116742|35324"
+      "explicit.stat_2954116742|35324",
+      "fractured.stat_2954116742|35324"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC804\uC18C$"
   },
@@ -50311,7 +50324,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|3608"
+      "crafted.stat_2954116742|3608",
+      "enchant.stat_2954116742|3608",
+      "explicit.stat_2954116742|3608"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC804\uD22C\\ \uCDA4$"
   },
@@ -50356,7 +50371,10 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|44424"
+      "crafted.stat_2954116742|44424",
+      "enchant.stat_2954116742|44424",
+      "explicit.stat_2954116742|44424",
+      "fractured.stat_2954116742|44424"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC804\uD22C\uB97C\\ \uC704\uD558\uC5EC$"
   },
@@ -50602,7 +50620,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|26363"
+      "crafted.stat_2954116742|26363",
+      "enchant.stat_2954116742|26363",
+      "explicit.stat_2954116742|26363"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC9C0\uCE5C\\ \uC5EC\uD589\uC790$"
   },
@@ -50631,7 +50651,9 @@
       "Metadata/Items/Currency/DistilledEmotion5"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|7706"
+      "crafted.stat_2954116742|7706",
+      "enchant.stat_2954116742|7706",
+      "explicit.stat_2954116742|7706"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC9C0\uD558\uC2E4\\ \uC870\uC218$"
   },
@@ -50866,7 +50888,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|43791",
       "enchant.stat_2954116742|43791",
-      "explicit.stat_2954116742|43791"
+      "explicit.stat_2954116742|43791",
+      "fractured.stat_2954116742|43791"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC9D1\uACB0\uC758\\ \uC6B0\uC0C1$"
   },
@@ -51240,7 +51263,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|36776"
+      "crafted.stat_2954116742|36776",
+      "enchant.stat_2954116742|36776",
+      "explicit.stat_2954116742|36776"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC8FD\uC74C\\ \uB108\uBA38\uC758\\ \uC7A5\uB9C9$"
   },
@@ -51459,7 +51484,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|21816"
+      "crafted.stat_2954116742|21816",
+      "enchant.stat_2954116742|21816",
+      "explicit.stat_2954116742|21816"
     ],
     "pattern": "^\uD560\uB2F9\\ \uCE7C\uB0A0\\ \uCD95\uC804\uAE30$"
   },
@@ -51501,7 +51528,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|49770"
+      "crafted.stat_2954116742|49770",
+      "enchant.stat_2954116742|49770",
+      "explicit.stat_2954116742|49770"
     ],
     "pattern": "^\uD560\uB2F9\\ \uCE7C\uB0A0\\ \uD2B8\uB79C\uC9C0\uC2A4\uD130$"
   },
@@ -51544,7 +51573,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|60955"
+      "crafted.stat_2954116742|60955",
+      "enchant.stat_2954116742|60955",
+      "explicit.stat_2954116742|60955"
     ],
     "pattern": "^\uD560\uB2F9\\ \uCE74\uC634\uC758\\ \uD3EC\uD6A8$"
   },
@@ -52198,6 +52229,21 @@
     "pattern": "^\uD560\uB2F9\\ \uBB34\uD55C\uD55C\\ \uC131\uC7A5$"
   },
   {
+    "text": "\uD560\uB2F9 \uBB34\uD55C\uC758 \uC8FC\uBB38",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion1",
+      "Metadata/Items/Currency/DistilledEmotion2"
+    ],
+    "tradeIds": [
+      "crafted.stat_2954116742|64037",
+      "enchant.stat_2954116742|64037",
+      "explicit.stat_2954116742|64037"
+    ],
+    "pattern": "^\uD560\uB2F9\\ \uBB34\uD55C\uC758\\ \uC8FC\uBB38$"
+  },
+  {
     "text": "\uD560\uB2F9 \uBB34\uD615",
     "lines": 1,
     "recipe": [
@@ -52470,7 +52516,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|47490"
+      "crafted.stat_2954116742|47490",
+      "enchant.stat_2954116742|47490",
+      "explicit.stat_2954116742|47490"
     ],
     "pattern": "^\uD560\uB2F9\\ \uBA85\uC608\uB97C\\ \uC704\uD558\uC5EC$"
   },
@@ -52722,7 +52770,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15287"
+      "crafted.stat_2954116742|15287",
+      "enchant.stat_2954116742|15287",
+      "explicit.stat_2954116742|15287"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB0A9\uACE8\uB2F9\uC758\\ \uD798$"
   },
@@ -53109,9 +53159,11 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|1155",
       "crafted.stat_2954116742|48006",
       "enchant.stat_2954116742|1155",
       "enchant.stat_2954116742|48006",
+      "explicit.stat_2954116742|1155",
       "explicit.stat_2954116742|48006",
       "fractured.stat_2954116742|48006"
     ],
@@ -53172,7 +53224,9 @@
       "Metadata/Items/Currency/DistilledEmotion3"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|35220"
+      "crafted.stat_2954116742|35220",
+      "enchant.stat_2954116742|35220",
+      "explicit.stat_2954116742|35220"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD30C\uBA78$"
   },
@@ -53235,6 +53289,7 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
+      "crafted.stat_2954116742|56366",
       "enchant.stat_2954116742|56366",
       "explicit.stat_2954116742|56366"
     ],
@@ -53259,13 +53314,14 @@
     "text": "\uD560\uB2F9 \uD504\uB85C\uC2A4\uD398\uB85C\uC758 \uACC4\uC57D",
     "lines": 1,
     "recipe": [
-      "Metadata/Items/Currency/DistilledEmotion10",
-      "Metadata/Items/Currency/DistilledEmotion5",
-      "Metadata/Items/Currency/DistilledEmotion5"
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion6",
+      "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|27417",
-      "explicit.stat_2954116742|27417"
+      "crafted.stat_2954116742|9609",
+      "enchant.stat_2954116742|9609",
+      "explicit.stat_2954116742|9609"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD504\uB85C\uC2A4\uD398\uB85C\uC758\\ \uACC4\uC57D$"
   },
@@ -53416,7 +53472,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|61197"
+      "crafted.stat_2954116742|61197",
+      "enchant.stat_2954116742|61197",
+      "explicit.stat_2954116742|61197"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD53C\uD22C\uC131\uC774\\ \uC758\uB840$"
   },
@@ -53575,6 +53633,21 @@
       "fractured.stat_2954116742|36333"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD3ED\uBC1C\uC801\uC778\\ \uAC15\uD654$"
+  },
+  {
+    "text": "\uD560\uB2F9 \uD3ED\uBC1C\uBB3C \uC804\uBB38\uAC00",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion10",
+      "Metadata/Items/Currency/DistilledEmotion5",
+      "Metadata/Items/Currency/DistilledEmotion5"
+    ],
+    "tradeIds": [
+      "crafted.stat_2954116742|27417",
+      "enchant.stat_2954116742|27417",
+      "explicit.stat_2954116742|27417"
+    ],
+    "pattern": "^\uD560\uB2F9\\ \uD3ED\uBC1C\uBB3C\\ \uC804\uBB38\uAC00$"
   },
   {
     "text": "\uD560\uB2F9 \uD3ED\uD30C \uC804\uBB38\uAC00",
@@ -54103,7 +54176,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|53835"
+      "crafted.stat_2954116742|53835",
+      "enchant.stat_2954116742|53835",
+      "explicit.stat_2954116742|53835"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB8E8\uB098\uB9AC\uC2A4\uC758\\ \uC808\uB9DD$"
   },
@@ -54656,7 +54731,9 @@
       "Metadata/Items/Currency/DistilledEmotion1"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|27049"
+      "crafted.stat_2954116742|27049",
+      "enchant.stat_2954116742|27049",
+      "explicit.stat_2954116742|27049"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC120\uB300\uC758\\ \uC740\uD61C$"
   },
@@ -54685,7 +54762,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|6681"
+      "crafted.stat_2954116742|6681",
+      "enchant.stat_2954116742|6681",
+      "explicit.stat_2954116742|6681"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC120\uB300\uC758\\ \uB9C9\uAE30$"
   },
@@ -55239,7 +55318,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|29530"
+      "crafted.stat_2954116742|29530",
+      "enchant.stat_2954116742|29530",
+      "explicit.stat_2954116742|29530"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC194\uB77C\uB9AC\uC2A4\uC758\\ \uC9C4\uB178$"
   },
@@ -55752,7 +55833,9 @@
       "Metadata/Items/Currency/DistilledEmotion2"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|52308"
+      "crafted.stat_2954116742|52308",
+      "enchant.stat_2954116742|52308",
+      "explicit.stat_2954116742|52308"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD0C0\uACA9\\ \uC900\uBE44\\ \uC0C1\uD0DC$"
   },
@@ -55970,7 +56053,9 @@
       "Metadata/Items/Currency/DistilledEmotion10"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|23537"
+      "crafted.stat_2954116742|23537",
+      "enchant.stat_2954116742|23537",
+      "explicit.stat_2954116742|23537"
     ],
     "pattern": "^\uD560\uB2F9\\ \uD14C\uC624\uD3F4\uB9AC\uC2A4\uC758\\ \uC6A9\uC0AC$"
   },
@@ -56218,7 +56303,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|44974",
       "enchant.stat_2954116742|44974",
-      "explicit.stat_2954116742|44974"
+      "explicit.stat_2954116742|44974",
+      "fractured.stat_2954116742|44974"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC6B0\uBC15$"
   },
@@ -56528,7 +56614,8 @@
     "tradeIds": [
       "crafted.stat_2954116742|7128",
       "enchant.stat_2954116742|7128",
-      "explicit.stat_2954116742|7128"
+      "explicit.stat_2954116742|7128",
+      "fractured.stat_2954116742|7128"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC704\uD5D8\uD55C\\ \uB9CC\uAC1C$"
   },
@@ -56541,7 +56628,9 @@
       "Metadata/Items/Currency/DistilledEmotion9"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|5207"
+      "crafted.stat_2954116742|5207",
+      "enchant.stat_2954116742|5207",
+      "explicit.stat_2954116742|5207"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC704\uC7A5$"
   },
@@ -56717,6 +56806,19 @@
       "fractured.stat_2954116742|63400"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC6D0\uC18C\uC758\\ \uCC28\uD06C\uB77C$"
+  },
+  {
+    "text": "\uD560\uB2F9 \uC6D0\uC18C\uC758 \uC870\uD654",
+    "lines": 1,
+    "recipe": [
+      "Metadata/Items/Currency/DistilledEmotion7",
+      "Metadata/Items/Currency/DistilledEmotion2",
+      "Metadata/Items/Currency/DistilledEmotion4"
+    ],
+    "tradeIds": [
+      "enchant.stat_2954116742|16395"
+    ],
+    "pattern": "^\uD560\uB2F9\\ \uC6D0\uC18C\uC758\\ \uC870\uD654$"
   },
   {
     "text": "\uD560\uB2F9 \uC57D\uD0C8",
@@ -56975,7 +57077,9 @@
       "Metadata/Items/Currency/DistilledEmotion6"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|2967"
+      "crafted.stat_2954116742|2967",
+      "enchant.stat_2954116742|2967",
+      "explicit.stat_2954116742|2967"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC601\uC6D0\uD55C\\ \uACE0\uB1CC$"
   },
@@ -57019,7 +57123,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15435"
+      "crafted.stat_2954116742|15435",
+      "enchant.stat_2954116742|15435",
+      "explicit.stat_2954116742|15435"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC601\uAD6C\\ \uC6B4\uB3D9$"
   },
@@ -57188,7 +57294,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16820"
+      "crafted.stat_2954116742|16820",
+      "enchant.stat_2954116742|16820",
+      "explicit.stat_2954116742|16820"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC6A9\uC790\uC758\\ \uC2EC\uC7A5$"
   },
@@ -57216,7 +57324,9 @@
       "Metadata/Items/Currency/DistilledEmotion7"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|15740"
+      "crafted.stat_2954116742|15740",
+      "enchant.stat_2954116742|15740",
+      "explicit.stat_2954116742|15740"
     ],
     "pattern": "^\uD560\uB2F9\\ \uC694\uC220\uC0AC\uC758\\ \uD63C\uD569\uBB3C$"
   },
@@ -58343,16 +58453,168 @@
     "pattern": "^\uD55C\uC190\\ \uBB34\uAE30\\ \uC0AC\uC6A9\\ \uC2DC\\ \uADFC\uC811\\ \uD0C0\uACA9\\ \uBC94\uC704\\ \\\u002B([-0-9,.]\u002B)\uBBF8\uD130$"
   },
   {
+    "text": "\uD558\uC704 \uC544\uB2C8\uBB34\uC2A4 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|8"
+    ],
+    "pattern": "^\uD558\uC704\\ \uC544\uB2C8\uBB34\uC2A4\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uBC18\uD56D \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|17"
+    ],
+    "pattern": "^\uD558\uC704\\ \uBC18\uD56D\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uBE44\uD638 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|11"
+    ],
+    "pattern": "^\uD558\uC704\\ \uBE44\uD638\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uBE44\uC804 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|16"
+    ],
+    "pattern": "^\uD558\uC704\\ \uBE44\uC804\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uBE59\uD558 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|2"
+    ],
+    "pattern": "^\uD558\uC704\\ \uBE59\uD558\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uCDA9\uACA9 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|5"
+    ],
+    "pattern": "^\uD558\uC704\\ \uCDA9\uACA9\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uB3C4\uD53C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|10"
+    ],
+    "pattern": "^\uD558\uC704\\ \uB3C4\uD53C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uC5D4\uD2B8\uB85C\uD53C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|4"
+    ],
+    "pattern": "^\uD558\uC704\\ \uC5D4\uD2B8\uB85C\uD53C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
     "text": "\uD558\uC704 \uAC70\uB300\uD654\uC758 \uC131\uC18C \uBC84\uD504 \uD68D\uB4DD",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uD558\uC704\\ \uAC70\uB300\uD654\uC758\\ \uC131\uC18C\\ \uBC84\uD504\\ \uD68D\uB4DD$"
   },
   {
+    "text": "\uD558\uC704 \uD65C\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|7"
+    ],
+    "pattern": "^\uD558\uC704\\ \uD65C\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uB9C8\uC220 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|19"
+    ],
+    "pattern": "^\uD558\uC704\\ \uB9C8\uC220\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uB0A0\uB835\uD568 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|13"
+    ],
+    "pattern": "^\uD558\uC704\\ \uB0A0\uB835\uD568\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
     "text": "\uD558\uC704 \uB09C\uD3ED\uC758 \uC131\uC18C \uBC84\uD504 \uD68D\uB4DD",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uD558\uC704\\ \uB09C\uD3ED\uC758\\ \uC131\uC18C\\ \uBC84\uD504\\ \uD68D\uB4DD$"
+  },
+  {
+    "text": "\uD558\uC704 \uB1CC\uC804 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|3"
+    ],
+    "pattern": "^\uD558\uC704\\ \uB1CC\uC804\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uD53C\uD3D0 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|18"
+    ],
+    "pattern": "^\uD558\uC704\\ \uD53C\uD3D0\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uC2B5\uACA9 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|15"
+    ],
+    "pattern": "^\uD558\uC704\\ \uC2B5\uACA9\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uD0C4\uB825\uC131 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|9"
+    ],
+    "pattern": "^\uD558\uC704\\ \uD0C4\uB825\uC131\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uD1B5\uC194\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|6"
+    ],
+    "pattern": "^\uD558\uC704\\ \uD1B5\uC194\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uC704\uD611 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|12"
+    ],
+    "pattern": "^\uD558\uC704\\ \uC704\uD611\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uC601\uD5A5\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|14"
+    ],
+    "pattern": "^\uD558\uC704\\ \uC601\uD5A5\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uD558\uC704 \uC6A9\uC554 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1867001943|1"
+    ],
+    "pattern": "^\uD558\uC704\\ \uC6A9\uC554\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
   },
   {
     "text": "\uD5D8\uC545\uD55C \uC8FC\uC5BC \uD648",
@@ -58772,7 +59034,8 @@
     "lines": 1,
     "tradeIds": [
       "explicit.stat_1156833964",
-      "implicit.stat_1156833964"
+      "implicit.stat_1156833964",
+      "rune.stat_1156833964"
     ],
     "pattern": "^\uD758\uB824\uBCF4\uB0B4\uAE30\\ \uB514\uBC84\uD504\uC758\\ \uCD94\uAC00\\ \uC9C0\uC18D\uC2DC\uAC04\\ (\\\u002B?[-0-9,.]\u002B)\uCD08$"
   },
@@ -58787,14 +59050,20 @@
   {
     "text": "\uD758\uB824\uBCF4\uB0B4\uAE30 \uBA85\uC911 \uD6A8\uACFC \uBC94\uC704 #% \uAC10\uC18C",
     "negate": true,
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
     "pattern": "^\uD758\uB824\uBCF4\uB0B4\uAE30\\ \uBA85\uC911\\ \uD6A8\uACFC\\ \uBC94\uC704\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uAC10\uC18C$"
   },
   {
     "text": "\uD758\uB824\uBCF4\uB0B4\uAE30 \uBA85\uC911 \uD6A8\uACFC \uBC94\uC704 #% \uC99D\uAC00",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_561862007"
+    ],
     "pattern": "^\uD758\uB824\uBCF4\uB0B4\uAE30\\ \uBA85\uC911\\ \uD6A8\uACFC\\ \uBC94\uC704\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
   {
@@ -61823,6 +62092,14 @@
     "pattern": "^\uD76C\uC0DD\uC758\\ \uBD88\uAE38\uC774\\ \uCD5C\uB300\uC77C\\ \uB54C\\ (\\\u002B?[-0-9,.]\u002B)\uCD08\uB9C8\uB2E4\\ \uACA9\uBD84\\ \uCDA9\uC804\\ 1\\ \uD68D\uB4DD$"
   },
   {
+    "text": "Hulking Form",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3444701933"
+    ],
+    "pattern": "^Hulking\\ Form$"
+  },
+  {
     "text": "\uD654\uAC15\uC554\uC758 \uC720\uC0B0",
     "lines": 1,
     "tradeIds": [
@@ -64027,6 +64304,7 @@
     "tradeIds": [
       "crafted.stat_4019237939",
       "desecrated.stat_4019237939",
+      "explicit.stat_2707870225",
       "explicit.stat_4019237939",
       "fractured.stat_4019237939"
     ],
@@ -67649,6 +67927,16 @@
     "pattern": "^\uC774\\ \uBB34\uAE30\uC758\\ \uCE58\uBA85\uD0C0\\ \uBA85\uC911\\ \uD655\uB960\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
+    "text": "\uC774 \uBB34\uAE30\uC758 \uCE58\uBA85\uD0C0 \uBA85\uC911\uC774 \uD0C0\uB77D\uC2DC\uD0B4",
+    "lines": 1,
+    "tradeIds": [
+      "crafted.stat_3731939127",
+      "explicit.stat_3731939127",
+      "fractured.stat_3731939127"
+    ],
+    "pattern": "^\uC774\\ \uBB34\uAE30\uC758\\ \uCE58\uBA85\uD0C0\\ \uBA85\uC911\uC774\\ \uD0C0\uB77D\uC2DC\uD0B4$"
+  },
+  {
     "text": "\uC774 \uBB34\uAE30\uC758 \uCD5C\uB300 \uD53C\uD574\uC758 #%\uC640 \uB3D9\uC77C\uD55C \uB8EC \uC218\uD638 \uD68D\uB4DD",
     "lines": 1,
     "tradeIds": [
@@ -68264,6 +68552,14 @@
       "rune.stat_2590797182"
     ],
     "pattern": "^\uC774\uB3D9\\ \uC911\\ \uB0C9\uAE30\\ \uC2A4\uD0AC\\ \uC0AC\uC6A9\\ \uC2DC\\ \uC801\uC6A9\uB418\uB294\\ \uC774\uB3D9\\ \uC18D\uB3C4\\ \uD398\uB110\uD2F0\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
+  },
+  {
+    "text": "\uC774\uB3D9 \uC911 \uD53C\uC758 \uC9C0\uB300\uB97C \uC0DD\uC131\uD558\uC5EC 1\uCD08\uB9C8\uB2E4\n\uCD5C\uB300 \uC0DD\uBA85\uB825\uC758 25%\uB97C \uBB3C\uB9AC \uD53C\uD574\uB85C \uC90C",
+    "lines": 2,
+    "tradeIds": [
+      "rune.stat_1931730620"
+    ],
+    "pattern": "^\uC774\uB3D9\\ \uC911\\ \uD53C\uC758\\ \uC9C0\uB300\uB97C\\ \uC0DD\uC131\uD558\uC5EC\\ 1\uCD08\uB9C8\uB2E4\\n\uCD5C\uB300\\ \uC0DD\uBA85\uB825\uC758\\ 25%\uB97C\\ \uBB3C\uB9AC\\ \uD53C\uD574\uB85C\\ \uC90C$"
   },
   {
     "text": "\uC774\uB3D9 \uC911 \uC0DD\uBA85\uB825 \uC7AC\uC0DD \uC18D\uB3C4 #% \uAC10\uC18C",
@@ -69155,23 +69451,19 @@
   {
     "text": "\uC778\uD615\uC0AC \uD6A8\uACFC #% \uAC10\uC18C",
     "negate": true,
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "desecrated.stat_1585769763",
-      "explicit.stat_1585769763",
-      "fractured.stat_1585769763"
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
     ],
     "pattern": "^\uC778\uD615\uC0AC\\ \uD6A8\uACFC\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uAC10\uC18C$"
   },
   {
     "text": "\uC778\uD615\uC0AC \uD6A8\uACFC #% \uC99D\uAC00",
-    "matchedFuzzily": true,
     "lines": 1,
     "tradeIds": [
-      "desecrated.stat_1585769763",
-      "explicit.stat_1585769763",
-      "fractured.stat_1585769763"
+      "explicit.stat_2692607668",
+      "fractured.stat_2692607668"
     ],
     "pattern": "^\uC778\uD615\uC0AC\\ \uD6A8\uACFC\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
@@ -80098,6 +80390,7 @@
       "explicit.forgemarked|7",
       "fractured.forgemarked|1",
       "fractured.forgemarked|10",
+      "fractured.forgemarked|4",
       "fractured.forgemarked|7"
     ],
     "pattern": "^\uC81C\uB828\uC758\\ \uC9D5\uD45C$"
@@ -91072,6 +91365,478 @@
     "pattern": "^\uC8FC\uB294\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uD3ED$"
   },
   {
+    "text": "\uC911\uC704 \uC544\uB2C8\uBB34\uC2A4 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|25"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC544\uB2C8\uBB34\uC2A4\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBE44\uD638 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|30"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBE44\uD638\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBE59\uD558 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|4"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBE59\uD558\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBE48\uD608 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|56"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBE48\uD608\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBCF4\uB8E8 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|42"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBCF4\uB8E8\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBD84\uC0B0 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|51"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBD84\uC0B0\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBCD1\uB3C5\uC131 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|55"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBCD1\uB3C5\uC131\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uCDA9\uC804 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|9"
+    ],
+    "pattern": "^\uC911\uC704\\ \uCDA9\uC804\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uB2E8\uC5F4 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|52"
+    ],
+    "pattern": "^\uC911\uC704\\ \uB2E8\uC5F4\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uB3C4\uD53C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|29"
+    ],
+    "pattern": "^\uC911\uC704\\ \uB3C4\uD53C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC5D4\uD2B8\uB85C\uD53C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|10"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC5D4\uD2B8\uB85C\uD53C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC740\uBC00\uD568 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|34"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC740\uBC00\uD568\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uAC08\uC99D \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|22"
+    ],
+    "pattern": "^\uC911\uC704\\ \uAC08\uC99D\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uADF9\uD55C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|6"
+    ],
+    "pattern": "^\uC911\uC704\\ \uADF9\uD55C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uAE30\uB3C4\uBB38 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|59"
+    ],
+    "pattern": "^\uC911\uC704\\ \uAE30\uB3C4\uBB38\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uAE30\uBBFC\uC131 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|37"
+    ],
+    "pattern": "^\uC911\uC704\\ \uAE30\uBBFC\uC131\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uAE30\uB150\uBB3C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|46"
+    ],
+    "pattern": "^\uC911\uC704\\ \uAE30\uB150\uBB3C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uAD6C\uB974\uAE30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|36"
+    ],
+    "pattern": "^\uC911\uC704\\ \uAD6C\uB974\uAE30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uAD11\uD3ED \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|43"
+    ],
+    "pattern": "^\uC911\uC704\\ \uAD11\uD3ED\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uACB0\uC18D \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|19"
+    ],
+    "pattern": "^\uC911\uC704\\ \uACB0\uC18D\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD55C\uAE30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|5"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD55C\uAE30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD5C8\uAE30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|23"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD5C8\uAE30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD750\uB984 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|44"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD750\uB984\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD638\uB839 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|45"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD638\uB839\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD65C\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|21"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD65C\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD5A5\uC0C1 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|41"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD5A5\uC0C1\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD608\uC561\uC220 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|24"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD608\uC561\uC220\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC790\uCC3D \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|12"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC790\uCC3D\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC791\uC5F4 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|2"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC791\uC5F4\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC804\uB3C4 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|53"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC804\uB3C4\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC815\uC804\uAE30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|8"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC815\uC804\uAE30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC9C0\uC815\uC0AC\uC218 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|32"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC9C0\uC815\uC0AC\uC218\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC9C8\uC11C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|54"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC9C8\uC11C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC9C4\uC555 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|13"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC9C4\uC555\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC9C0\uC625\uBD88 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|3"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC9C0\uC625\uBD88\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uB9C8\uC220 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|57"
+    ],
+    "pattern": "^\uC911\uC704\\ \uB9C8\uC220\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uB0A0\uB835\uD568 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|35"
+    ],
+    "pattern": "^\uC911\uC704\\ \uB0A0\uB835\uD568\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uB1CC\uC804 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|7"
+    ],
+    "pattern": "^\uC911\uC704\\ \uB1CC\uC804\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD314\uB9E4\uC9C8 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|48"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD314\uB9E4\uC9C8\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD30C\uBA78 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|58"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD30C\uBA78\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD3EC\uAE30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|20"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD3EC\uAE30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD3EC\uB9CC\uAC10 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|27"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD3EC\uB9CC\uAC10\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD3EC\uC704 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|47"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD3EC\uC704\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBFCC\uB9AC \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|16"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBFCC\uB9AC\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uBF08\uC810\uC220 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|15"
+    ],
+    "pattern": "^\uC911\uC704\\ \uBF08\uC810\uC220\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC0AC\uAE30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|40"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC0AC\uAE30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC0B4\uB369\uC774 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|11"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC0B4\uB369\uC774\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC120\uC81C\uACF5\uACA9 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|31"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC120\uC81C\uACF5\uACA9\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC218\uD655\uC790 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|33"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC218\uD655\uC790\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD0C4\uB825\uC131 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|28"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD0C4\uB825\uC131\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD0C0\uC1C4 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|14"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD0C0\uC1C4\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uD1B5\uC194\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|17"
+    ],
+    "pattern": "^\uC911\uC704\\ \uD1B5\uC194\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uB5BC \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|18"
+    ],
+    "pattern": "^\uC911\uC704\\ \uB5BC\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC6B0\uC0C1 \uC22D\uBC30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|49"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC6B0\uC0C1\\ \uC22D\uBC30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC6D0\uAE30 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|39"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC6D0\uAE30\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC6D0\uCE59 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|50"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC6D0\uCE59\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC601\uD5A5\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|38"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC601\uD5A5\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC6A9\uC554 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|1"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC6A9\uC554\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC911\uC704 \uC6A9\uCD9C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3850797892|26"
+    ],
+    "pattern": "^\uC911\uC704\\ \uC6A9\uCD9C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
     "text": "\uC911\uB3C5\uC5D0 \uBA74\uC5ED",
     "lines": 1,
     "tradeIds": [],
@@ -92677,158 +93442,6 @@
     "pattern": "^\uD004\uB9AC\uD2F0\\ \uC82C\uC744\\ \uBCF4\uC0C1\uC73C\uB85C\\ \uC8FC\uB294\\ \uC810\uC220\\ \uCE74\uB4DC\\ 1\uAC1C\uB97C\\ \uCD94\uAC00\uB85C\\ \uB5A8\uC5B4\uB728\uB9B4\\ \uD655\uB960\\ (\\\u002B?[-0-9,.]\u002B)%$"
   },
   {
-    "text": "Lesser Aegis Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|11"
-    ],
-    "pattern": "^Lesser\\ Aegis\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Agility Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|13"
-    ],
-    "pattern": "^Lesser\\ Agility\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Anima Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|8"
-    ],
-    "pattern": "^Lesser\\ Anima\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Arcana Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|16"
-    ],
-    "pattern": "^Lesser\\ Arcana\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Assault Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|15"
-    ],
-    "pattern": "^Lesser\\ Assault\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Bewitchment Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|19"
-    ],
-    "pattern": "^Lesser\\ Bewitchment\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Defiance Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|17"
-    ],
-    "pattern": "^Lesser\\ Defiance\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Elusion Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|10"
-    ],
-    "pattern": "^Lesser\\ Elusion\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Entropy Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|4"
-    ],
-    "pattern": "^Lesser\\ Entropy\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Fulmination Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|3"
-    ],
-    "pattern": "^Lesser\\ Fulmination\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Glacial Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|2"
-    ],
-    "pattern": "^Lesser\\ Glacial\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Impact Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|5"
-    ],
-    "pattern": "^Lesser\\ Impact\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Influence Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|14"
-    ],
-    "pattern": "^Lesser\\ Influence\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Leadership Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|6"
-    ],
-    "pattern": "^Lesser\\ Leadership\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Menace Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|12"
-    ],
-    "pattern": "^Lesser\\ Menace\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Molten Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|1"
-    ],
-    "pattern": "^Lesser\\ Molten\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Resilience Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|9"
-    ],
-    "pattern": "^Lesser\\ Resilience\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Vitae Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|7"
-    ],
-    "pattern": "^Lesser\\ Vitae\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Lesser Wasting Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_1867001943|18"
-    ],
-    "pattern": "^Lesser\\ Wasting\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
     "text": "\uB9C8\uBC95 \uC544\uC774\uD15C \uB300\uC2E0 \uC77C\uBC18 \uC544\uC774\uD15C\uC774 \uBB34\uC791\uC704\uB85C \uB5A8\uC5B4\uC9D0",
     "lines": 1,
     "tradeIds": [],
@@ -93304,6 +93917,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uB9E4\uBCF5\\ \uC911\uC778\\ \uBAAC\uC2A4\uD130\uAC00\\ \uAE08\uACE0\\ \uBC29\uC5B4$"
+  },
+  {
+    "text": "\uB9E4\uBCF5 \uBA85\uC911\uC774 \uC911\uB3C5 \uC720\uBC1C",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2540310085"
+    ],
+    "pattern": "^\uB9E4\uBCF5\\ \uBA85\uC911\uC774\\ \uC911\uB3C5\\ \uC720\uBC1C$"
   },
   {
     "text": "\uB9E4\uBCF5 \uBA85\uC911\uC774 \uD0C0\uB77D\uC2DC\uD0B4",
@@ -95070,6 +95691,94 @@
     "pattern": "^\uB9DD\uB839\uC758\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
   {
+    "text": "Map contains a Bloodbound Feeder",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_856054164"
+    ],
+    "pattern": "^Map\\ contains\\ a\\ Bloodbound\\ Feeder$"
+  },
+  {
+    "text": "Map contains an additional Bloodbound Rogue Exile",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3289741000"
+    ],
+    "pattern": "^Map\\ contains\\ an\\ additional\\ Bloodbound\\ Rogue\\ Exile$"
+  },
+  {
+    "text": "Map contains Caedron, the Hyena Lord and many packs of lesser beasts",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1869653754"
+    ],
+    "pattern": "^Map\\ contains\\ Caedron,\\ the\\ Hyena\\ Lord\\ and\\ many\\ packs\\ of\\ lesser\\ beasts$"
+  },
+  {
+    "text": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2389318376"
+    ],
+    "pattern": "^Map\\ contains\\ Chetza,\\ the\\ Feathered\\ Plague\\ and\\ many\\ packs\\ of\\ mutated\\ wildlife$"
+  },
+  {
+    "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_286272493"
+    ],
+    "pattern": "^Map\\ contains\\ Gorian,\\ the\\ Moving\\ Earth\\ and\\ many\\ packs\\ of\\ their\\ brood\\ of\\ vermin$"
+  },
+  {
+    "text": "Map contains Karash, The Dune Dweller and many packs of arachnoids",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_3289135505"
+    ],
+    "pattern": "^Map\\ contains\\ Karash,\\ The\\ Dune\\ Dweller\\ and\\ many\\ packs\\ of\\ arachnoids$"
+  },
+  {
+    "text": "Map contains The Black Crow and many packs of bramble beasts",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1592393706"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Black\\ Crow\\ and\\ many\\ packs\\ of\\ bramble\\ beasts$"
+  },
+  {
+    "text": "Map contains The Crimson Wildwood",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2862642443"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Crimson\\ Wildwood$"
+  },
+  {
+    "text": "Map contains The Sandstrider and many packs aquatic mutations",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2331158889"
+    ],
+    "pattern": "^Map\\ contains\\ The\\ Sandstrider\\ and\\ many\\ packs\\ aquatic\\ mutations$"
+  },
+  {
+    "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2771409108"
+    ],
+    "pattern": "^Map\\ contains\\ Xilozoma,\\ the\\ Maw-Beast\\ and\\ many\\ packs\\ of\\ beasts\\ infused\\ with\\ the\\ elements$"
+  },
+  {
+    "text": "Map contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_1269385073"
+    ],
+    "pattern": "^Map\\ contains\\ Zekoa,\\ the\\ Headcrusher\\ and\\ many\\ packs\\ of\\ brutish\\ quadrapeds$"
+  },
+  {
     "text": "\uB9C8\uB77C\uCF00\uC2A4 \uC131\uC18C \uC22D\uBC30 \uC2DC \uBA85\uC608 # \uD68C\uBCF5",
     "lines": 1,
     "tradeIds": [
@@ -95951,478 +96660,6 @@
     "lines": 2,
     "tradeIds": [],
     "pattern": "^(\\\u002B?[-0-9,.]\u002B)\uBBF8\uD130\\ \uC774\uB3D9\uD560\\ \uB54C\uB9C8\uB2E4\\ \uD608\uAE30\\ \uB3C4\uAE68\uBE44\uBD88\\ 1\uB9C8\uB9AC\uC529,\\ \uCD5C\uB300\\ (\\\u002B?[-0-9,.]\u002B)\uB9C8\uB9AC\\ \uD68D\uB4DD\\n\uACF5\uACA9\\ \uC2DC\\ \uBAA8\uB4E0\\ \uD608\uAE30\\ \uB3C4\uAE68\uBE44\uBD88\uC744\\ \uC18C\uC9C4\uD558\uC5EC\\ \uD608\uAE30\\ \uC1C4\uB3C4\\ \uBC1C\uB3D9$"
-  },
-  {
-    "text": "Moderate Adjuration Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|20"
-    ],
-    "pattern": "^Moderate\\ Adjuration\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Aegis Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|30"
-    ],
-    "pattern": "^Moderate\\ Aegis\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Agility Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|35"
-    ],
-    "pattern": "^Moderate\\ Agility\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Alacrity Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|37"
-    ],
-    "pattern": "^Moderate\\ Alacrity\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Anemia Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|56"
-    ],
-    "pattern": "^Moderate\\ Anemia\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Anima Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|25"
-    ],
-    "pattern": "^Moderate\\ Anima\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Arctic Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|5"
-    ],
-    "pattern": "^Moderate\\ Arctic\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Bastion Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|42"
-    ],
-    "pattern": "^Moderate\\ Bastion\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Berserk Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|43"
-    ],
-    "pattern": "^Moderate\\ Berserk\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Bewitchment Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|57"
-    ],
-    "pattern": "^Moderate\\ Bewitchment\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Boast Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|45"
-    ],
-    "pattern": "^Moderate\\ Boast\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Bond Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|19"
-    ],
-    "pattern": "^Moderate\\ Bond\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Charged Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|9"
-    ],
-    "pattern": "^Moderate\\ Charged\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Conduction Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|53"
-    ],
-    "pattern": "^Moderate\\ Conduction\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Crushing Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|14"
-    ],
-    "pattern": "^Moderate\\ Crushing\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Dispersion Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|51"
-    ],
-    "pattern": "^Moderate\\ Dispersion\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Elusion Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|29"
-    ],
-    "pattern": "^Moderate\\ Elusion\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Enhancement Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|41"
-    ],
-    "pattern": "^Moderate\\ Enhancement\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Entropy Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|10"
-    ],
-    "pattern": "^Moderate\\ Entropy\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Flow Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|44"
-    ],
-    "pattern": "^Moderate\\ Flow\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Fulmination Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|7"
-    ],
-    "pattern": "^Moderate\\ Fulmination\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Gelid Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|6"
-    ],
-    "pattern": "^Moderate\\ Gelid\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Glacial Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|4"
-    ],
-    "pattern": "^Moderate\\ Glacial\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Horde Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|18"
-    ],
-    "pattern": "^Moderate\\ Horde\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Hunger Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|23"
-    ],
-    "pattern": "^Moderate\\ Hunger\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Idolatry Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|49"
-    ],
-    "pattern": "^Moderate\\ Idolatry\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Infernal Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|3"
-    ],
-    "pattern": "^Moderate\\ Infernal\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Influence Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|38"
-    ],
-    "pattern": "^Moderate\\ Influence\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Initiative Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|31"
-    ],
-    "pattern": "^Moderate\\ Initiative\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Insulation Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|52"
-    ],
-    "pattern": "^Moderate\\ Insulation\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Lancing Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|12"
-    ],
-    "pattern": "^Moderate\\ Lancing\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Leadership Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|17"
-    ],
-    "pattern": "^Moderate\\ Leadership\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Liturgy Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|59"
-    ],
-    "pattern": "^Moderate\\ Liturgy\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Marksman Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|32"
-    ],
-    "pattern": "^Moderate\\ Marksman\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Molten Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|1"
-    ],
-    "pattern": "^Moderate\\ Molten\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Monument Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|46"
-    ],
-    "pattern": "^Moderate\\ Monument\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Morale Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|40"
-    ],
-    "pattern": "^Moderate\\ Morale\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Order Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|54"
-    ],
-    "pattern": "^Moderate\\ Order\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Osteomancy Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|15"
-    ],
-    "pattern": "^Moderate\\ Osteomancy\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Principle Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|50"
-    ],
-    "pattern": "^Moderate\\ Principle\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Reaper Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|33"
-    ],
-    "pattern": "^Moderate\\ Reaper\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Resilience Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|28"
-    ],
-    "pattern": "^Moderate\\ Resilience\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Root Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|16"
-    ],
-    "pattern": "^Moderate\\ Root\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Ruination Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|58"
-    ],
-    "pattern": "^Moderate\\ Ruination\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Sanguimancy Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|24"
-    ],
-    "pattern": "^Moderate\\ Sanguimancy\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Satiety Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|27"
-    ],
-    "pattern": "^Moderate\\ Satiety\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Scorching Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|2"
-    ],
-    "pattern": "^Moderate\\ Scorching\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Siege Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|47"
-    ],
-    "pattern": "^Moderate\\ Siege\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Skulking Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|34"
-    ],
-    "pattern": "^Moderate\\ Skulking\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Slinger Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|48"
-    ],
-    "pattern": "^Moderate\\ Slinger\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Static Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|8"
-    ],
-    "pattern": "^Moderate\\ Static\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Subdual Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|13"
-    ],
-    "pattern": "^Moderate\\ Subdual\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Thirst Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|22"
-    ],
-    "pattern": "^Moderate\\ Thirst\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Tumble Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|36"
-    ],
-    "pattern": "^Moderate\\ Tumble\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Vigour Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|39"
-    ],
-    "pattern": "^Moderate\\ Vigour\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Virulence Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|55"
-    ],
-    "pattern": "^Moderate\\ Virulence\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Viscera Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|11"
-    ],
-    "pattern": "^Moderate\\ Viscera\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Vitae Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|21"
-    ],
-    "pattern": "^Moderate\\ Vitae\\ Affinity\\ \uBD80\uC5EC$"
-  },
-  {
-    "text": "Moderate Welling Affinity \uBD80\uC5EC",
-    "lines": 1,
-    "tradeIds": [
-      "explicit.stat_3850797892|26"
-    ],
-    "pattern": "^Moderate\\ Welling\\ Affinity\\ \uBD80\uC5EC$"
   },
   {
     "text": "\uBAA8\uB4E0 \uC544\uC774\uD15C\uC774 \uACE8\uB4DC\uB85C \uC804\uD658",
@@ -102406,7 +102643,8 @@
     "text": "\uBA85\uC911 \uC2DC \uBC88\uAC1C \uB178\uCD9C \uC720\uBC1C",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^\uBA85\uC911\\ \uC2DC\\ \uBC88\uAC1C\\ \uB178\uCD9C\\ \uC720\uBC1C$"
   },
@@ -103238,7 +103476,8 @@
     "text": "\uBA85\uC911 \uC2DC #%\uC758 \uD655\uB960\uB85C \uBC88\uAC1C \uB178\uCD9C \uC720\uBC1C",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_3602667353"
+      "explicit.stat_3602667353",
+      "explicit.stat_4265906483"
     ],
     "pattern": "^\uBA85\uC911\\ \uC2DC\\ (\\\u002B?[-0-9,.]\u002B)%\uC758\\ \uD655\uB960\uB85C\\ \uBC88\uAC1C\\ \uB178\uCD9C\\ \uC720\uBC1C$"
   },
@@ -103674,6 +103913,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uBA85\uC911\uC73C\uB85C\\ \uBC1B\uB294\\ \uBB3C\uB9AC\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
+  },
+  {
+    "text": "\uBA85\uC911\uC73C\uB85C \uBC1B\uB294 \uD53C\uD574\uC758 #%\uAC00 \uC790\uC2E0\uBCF4\uB2E4 \uAC00\uC7A5 \uAC00\uAE4C\uC774 \uC788\uB294 \uC790\uC2E0\uC758 \uC74C\uC601\uC758 \uC0DD\uBA85\uB825\uC5D0 \uBA3C\uC800 \uC801\uC6A9",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_240994661"
+    ],
+    "pattern": "^\uBA85\uC911\uC73C\uB85C\\ \uBC1B\uB294\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uAC00\\ \uC790\uC2E0\uBCF4\uB2E4\\ \uAC00\uC7A5\\ \uAC00\uAE4C\uC774\\ \uC788\uB294\\ \uC790\uC2E0\uC758\\ \uC74C\uC601\uC758\\ \uC0DD\uBA85\uB825\uC5D0\\ \uBA3C\uC800\\ \uC801\uC6A9$"
   },
   {
     "text": "\uBA85\uC911\uC73C\uB85C \uBC88\uAC1C \uD53C\uD574\uB97C \uBC1B\uC744 \uB54C \uC0AC\uC6A9\uB428",
@@ -105173,6 +105420,7 @@
     "tradeIds": [
       "crafted.stat_4019237939",
       "desecrated.stat_4019237939",
+      "explicit.stat_2707870225",
       "explicit.stat_4019237939",
       "fractured.stat_4019237939"
     ],
@@ -105854,7 +106102,8 @@
     "text": "\uB0AE\uC740 \uB9C8\uB098 \uC0C1\uD0DC\uC77C \uB54C \uD53C\uD574 #% \uC99D\uAC00",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_1482170859"
+      "explicit.stat_1482170859",
+      "rune.stat_1482170859"
     ],
     "pattern": "^\uB0AE\uC740\\ \uB9C8\uB098\\ \uC0C1\uD0DC\uC77C\\ \uB54C\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
@@ -106746,6 +106995,14 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uB124\\ \uBC88\uC9F8\\ \uBC1C\uC0AC\\ \uC9C0\uC810\uC5D0\uC11C\\ \uBC1C\uC0AC\uD55C\\ \uD654\uC0B4\uC740\\ \\\u002B([-0-9,.]\u002B)\uD68C\\ \uC5F0\uC1C4$"
+  },
+  {
+    "text": "\uB291\uB300\uC778\uAC04 \uBC0F \uC5BC\uC74C \uD30C\uD3B8 \uC2A4\uD0AC\uB85C \uC8FC\uB294 \uD53C\uD574\uC758 #%\uB97C \uBC88\uAC1C \uD53C\uD574\uB85C \uC804\uD658",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4158776678"
+    ],
+    "pattern": "^\uB291\uB300\uC778\uAC04\\ \uBC0F\\ \uC5BC\uC74C\\ \uD30C\uD3B8\\ \uC2A4\uD0AC\uB85C\\ \uC8FC\uB294\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB97C\\ \uBC88\uAC1C\\ \uD53C\uD574\uB85C\\ \uC804\uD658$"
   },
   {
     "text": "\uB291\uB300\uC778\uAC04 \uBC0F \uC640\uC774\uBC88 \uD615\uC0C1\uC77C \uB54C \uAC78\uC5B4\uB2E4\uB2C8\uB294 \uB300\uC7AC\uB09C\uC774 \uD65C\uC131\uD654\uB41C \uC0C1\uD0DC\uB85C \uC720\uC9C0\uB428",
@@ -115347,8 +115604,11 @@
   },
   {
     "text": "\uBE68\uAC04 \uD648 \uD558\uB098\uB2F9 \uBB3C\uB9AC \uACF5\uACA9 \uD53C\uD574\uC758 #%\uB97C \uC0DD\uBA85\uB825\uC73C\uB85C \uD761\uC218",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "rune.stat_3097991065"
+    ],
     "pattern": "^\uBE68\uAC04\\ \uD648\\ \uD558\uB098\uB2F9\\ \uBB3C\uB9AC\\ \uACF5\uACA9\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB97C\\ \uC0DD\uBA85\uB825\uC73C\uB85C\\ \uD761\uC218$"
   },
   {
@@ -118498,10 +118758,82 @@
     "pattern": "^\uC0C1\uC778\uC774\\ \uC120\uD0DD\uC9C0\\ (\\\u002B?[-0-9,.]\u002B)\uAC1C\\ \uCD94\uAC00\\ \uBCF4\uC720$"
   },
   {
+    "text": "\uC0C1\uC704 \uC544\uB2C8\uBB34\uC2A4 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|8"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uC544\uB2C8\uBB34\uC2A4\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uBC18\uD56D \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|17"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uBC18\uD56D\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uBE44\uD638 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|11"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uBE44\uD638\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uBE44\uC804 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|16"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uBE44\uC804\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
     "text": "\uC0C1\uC704 \uBE44\uC804\uC758 \uC120\uAD6C\uC790 \uC18C\uD658 \uC2A4\uD0AC \uC0AC\uC6A9 \uAC00\uB2A5",
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uC0C1\uC704\\ \uBE44\uC804\uC758\\ \uC120\uAD6C\uC790\\ \uC18C\uD658\\ \uC2A4\uD0AC\\ \uC0AC\uC6A9\\ \uAC00\uB2A5$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uBE59\uD558 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|2"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uBE59\uD558\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uCDA9\uACA9 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|5"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uCDA9\uACA9\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uB3C4\uD53C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|10"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uB3C4\uD53C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uC5D4\uD2B8\uB85C\uD53C \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|4"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uC5D4\uD2B8\uB85C\uD53C\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uD65C\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|7"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uD65C\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
   },
   {
     "text": "\uC0C1\uC704 \uC794\uC778\uC131\uC758 \uC120\uAD6C\uC790 \uC18C\uD658 \uC2A4\uD0AC \uC0AC\uC6A9 \uAC00\uB2A5",
@@ -118535,6 +118867,46 @@
     "pattern": "^\uC0C1\uC704\\ \uC9C0\uC2DC\uC758\\ \uC120\uAD6C\uC790\\ \uC18C\uD658\\ \uC2A4\uD0AC\\ \uC0AC\uC6A9\\ \uAC00\uB2A5$"
   },
   {
+    "text": "\uC0C1\uC704 \uB9C8\uC220 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|19"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uB9C8\uC220\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uB0A0\uB835\uD568 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|13"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uB0A0\uB835\uD568\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uB1CC\uC804 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|3"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uB1CC\uC804\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uD53C\uD3D0 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|18"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uD53C\uD3D0\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uC2B5\uACA9 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|15"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uC2B5\uACA9\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
     "text": "\uC0C1\uC704 \uC2DC\uAC04\uC758 \uC120\uAD6C\uC790 \uC18C\uD658 \uC2A4\uD0AC \uC0AC\uC6A9 \uAC00\uB2A5",
     "lines": 1,
     "tradeIds": [],
@@ -118545,6 +118917,46 @@
     "lines": 1,
     "tradeIds": [],
     "pattern": "^\uC0C1\uC704\\ \uD0DC\uD48D\uC758\\ \uC120\uAD6C\uC790\\ \uC18C\uD658\\ \uC2A4\uD0AC\\ \uC0AC\uC6A9\\ \uAC00\uB2A5$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uD0C4\uB825\uC131 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|9"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uD0C4\uB825\uC131\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uD1B5\uC194\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|6"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uD1B5\uC194\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uC704\uD611 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|12"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uC704\uD611\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uC601\uD5A5\uB825 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|14"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uC601\uD5A5\uB825\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
+  },
+  {
+    "text": "\uC0C1\uC704 \uC6A9\uC554 \uCE5C\uD654\uB825 \uBD80\uC5EC",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2541588780|1"
+    ],
+    "pattern": "^\uC0C1\uC704\\ \uC6A9\uC554\\ \uCE5C\uD654\uB825\\ \uBD80\uC5EC$"
   },
   {
     "text": "\uC0C1\uCCB4 \uBC29\uC5B4\uAD6C \uC0AC\uC6A9 \uBD88\uAC00",
@@ -121860,6 +122272,14 @@
     "pattern": "^\uC2A4\uD0AC\\ \uBD80\uC5EC:\\ (\\\u002B?[-0-9,.]\u002B)\uB808\uBCA8\\ \uD3ED\uD48D\\ \uC2DC\uC804\uC790$"
   },
   {
+    "text": "\uC2A4\uD0AC \uBD80\uC5EC: #\uB808\uBCA8 \uD3ED\uD48D\uC0AC\uB0E5",
+    "lines": 1,
+    "tradeIds": [
+      "skill.stormhunt"
+    ],
+    "pattern": "^\uC2A4\uD0AC\\ \uBD80\uC5EC:\\ (\\\u002B?[-0-9,.]\u002B)\uB808\uBCA8\\ \uD3ED\uD48D\uC0AC\uB0E5$"
+  },
+  {
     "text": "\uC2A4\uD0AC \uBD80\uC5EC: #\uB808\uBCA8 \uC090\uC8FD\uC090\uC8FD\uD55C \uCE7C\uB0A0",
     "lines": 1,
     "tradeIds": [
@@ -122226,6 +122646,14 @@
       "skill.ancient_gifts"
     ],
     "pattern": "^\uC2A4\uD0AC\\ \uBD80\uC5EC:\\ (\\\u002B?[-0-9,.]\u002B)\uB808\uBCA8\\ \uC57C\uC0DD\uB9BC\uC758\\ \uC120\uBB3C$"
+  },
+  {
+    "text": "\uC2A4\uD0AC \uBD80\uC5EC: #\uB808\uBCA8 \uC5ED\uD559 \uACFC\uBD80\uD558",
+    "lines": 1,
+    "tradeIds": [
+      "skill.kinetic_overload"
+    ],
+    "pattern": "^\uC2A4\uD0AC\\ \uBD80\uC5EC:\\ (\\\u002B?[-0-9,.]\u002B)\uB808\uBCA8\\ \uC5ED\uD559\\ \uACFC\uBD80\uD558$"
   },
   {
     "text": "\uC2A4\uD0AC \uBD80\uC5EC: #\uB808\uBCA8 \uC5ED\uBCD1\uC758 \uC804\uB839",
@@ -122793,6 +123221,14 @@
       "explicit.stat_2838161567"
     ],
     "pattern": "^\uC2A4\uD0AC\uC774\\ \uC810\uC720\uD558\uB294\\ \uC815\uC2E0\uB825\\ 50%\\ \uAC10\uD3ED$"
+  },
+  {
+    "text": "\uC2A4\uD0AC\uC774 \uC804\uAE30 \uCC98\uD615\uB41C \uB300\uC0C1\uC744 \uB3D9\uACB0\uB41C \uAC83\uC73C\uB85C\uB3C4 \uCDE8\uAE09\n\uB300\uC0C1\uC5D0\uAC8C \uAC78\uB9B0 \uC804\uAE30 \uCC98\uD615\uC744 \uB3D9\uACB0\uC778 \uAC83\uCC98\uB7FC \uC18C\uBAA8 \uAC00\uB2A5",
+    "lines": 2,
+    "tradeIds": [
+      "explicit.stat_1956823238"
+    ],
+    "pattern": "^\uC2A4\uD0AC\uC774\\ \uC804\uAE30\\ \uCC98\uD615\uB41C\\ \uB300\uC0C1\uC744\\ \uB3D9\uACB0\uB41C\\ \uAC83\uC73C\uB85C\uB3C4\\ \uCDE8\uAE09\\n\uB300\uC0C1\uC5D0\uAC8C\\ \uAC78\uB9B0\\ \uC804\uAE30\\ \uCC98\uD615\uC744\\ \uB3D9\uACB0\uC778\\ \uAC83\uCC98\uB7FC\\ \uC18C\uBAA8\\ \uAC00\uB2A5$"
   },
   {
     "text": "\uC2A4\uD0AC\uC774 \uB9C8\uB098 \uC18C\uBAA8\uC758 #%\uB97C \uCD94\uAC00 \uC0DD\uBA85\uB825 \uC18C\uBAA8\uB85C \uD68D\uB4DD",
@@ -125261,7 +125697,8 @@
     "text": "\uC18C\uD658 \uAC00\uB2A5\uD55C \uD1A0\uD15C \uCD5C\uB300\uCE58 \u002B#",
     "lines": 1,
     "tradeIds": [
-      "explicit.stat_429867172"
+      "explicit.stat_429867172",
+      "fractured.stat_429867172"
     ],
     "pattern": "^\uC18C\uD658\\ \uAC00\uB2A5\uD55C\\ \uD1A0\uD15C\\ \uCD5C\uB300\uCE58\\ \\\u002B([-0-9,.]\u002B)$"
   },
@@ -127158,6 +127595,14 @@
     "pattern": "^\uC18C\uD658\uC218\uAC00\\ \uBBFC\uCCA9\\ 5\uB2F9\\ \uC8FC\uB294\\ \uD53C\uD574\\ (\\\u002B?[-0-9,.]\u002B)%\\ \uC99D\uAC00$"
   },
   {
+    "text": "\uC18C\uD658\uC218\uAC00 \uBB3C\uB9AC \uACF5\uACA9 \uD53C\uD574\uC758 #%\uB97C \uC0DD\uBA85\uB825\uC73C\uB85C \uD761\uC218",
+    "lines": 1,
+    "tradeIds": [
+      "rune.stat_3097991065"
+    ],
+    "pattern": "^\uC18C\uD658\uC218\uAC00\\ \uBB3C\uB9AC\\ \uACF5\uACA9\\ \uD53C\uD574\uC758\\ (\\\u002B?[-0-9,.]\u002B)%\uB97C\\ \uC0DD\uBA85\uB825\uC73C\uB85C\\ \uD761\uC218$"
+  },
+  {
     "text": "\uC18C\uD658\uC218\uAC00 \uBB3C\uB9AC \uD53C\uD574\uC758 #%\uB97C \uBC88\uAC1C \uD53C\uD574\uB85C \uBC1B\uC74C",
     "lines": 1,
     "tradeIds": [
@@ -128834,6 +129279,14 @@
     "pattern": "^\uC30D\uC218\uB85C\\ \uC801\uC6A9$"
   },
   {
+    "text": "Strongboxes in Map summon Bloodbound Rare monsters",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_2392272770"
+    ],
+    "pattern": "^Strongboxes\\ in\\ Map\\ summon\\ Bloodbound\\ Rare\\ monsters$"
+  },
+  {
     "text": "\uC218\uB3D9 \uC0AC\uC6A9 \uBD88\uAC00",
     "lines": 1,
     "tradeIds": [
@@ -128955,6 +129408,14 @@
       "sanctum.sanctum_effect_44243"
     ],
     "pattern": "^\uC218\uC815\uAD6C\\ \uC801\uC6A9$"
+  },
+  {
+    "text": "Summoning Circles are bent to the will of Romira",
+    "lines": 1,
+    "tradeIds": [
+      "explicit.stat_4095432077"
+    ],
+    "pattern": "^Summoning\\ Circles\\ are\\ bent\\ to\\ the\\ will\\ of\\ Romira$"
   },
   {
     "text": "\uC218\uB09C \uCDA9\uC804 \uCD5C\uB300\uCE58\uAC00 \uACA9\uBD84 \uCDA9\uC804 \uCD5C\uB300\uCE58\uC640 \uB3D9\uC77C",
@@ -140788,8 +141249,11 @@
   },
   {
     "text": "\uC810\uD654 \uC9C0\uB300\uC758 \uC601\uD5A5\uC744 \uBC1B\uC9C0 \uC54A\uC74C",
+    "matchedFuzzily": true,
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2635869389"
+    ],
     "pattern": "^\uC810\uD654\\ \uC9C0\uB300\uC758\\ \uC601\uD5A5\uC744\\ \uBC1B\uC9C0\\ \uC54A\uC74C$"
   },
   {
@@ -140804,7 +141268,9 @@
   {
     "text": "\uC810\uD654\uC758 \uC601\uD5A5\uC744 \uBC1B\uC9C0 \uC54A\uC74C",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_2635869389"
+    ],
     "pattern": "^\uC810\uD654\uC758\\ \uC601\uD5A5\uC744\\ \uBC1B\uC9C0\\ \uC54A\uC74C$"
   },
   {
@@ -141068,7 +141534,9 @@
   {
     "text": "\uC911\uB3C5\uC758 \uC601\uD5A5\uC744 \uBC1B\uC9C0 \uC54A\uC74C",
     "lines": 1,
-    "tradeIds": [],
+    "tradeIds": [
+      "explicit.stat_1953432004"
+    ],
     "pattern": "^\uC911\uB3C5\uC758\\ \uC601\uD5A5\uC744\\ \uBC1B\uC9C0\\ \uC54A\uC74C$"
   },
   {
@@ -142696,7 +143164,9 @@
       "Metadata/Items/Currency/DistilledEmotion8"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|41601"
+      "crafted.stat_2954116742|41601",
+      "enchant.stat_2954116742|41601",
+      "explicit.stat_2954116742|41601"
     ],
     "pattern": "^\uD560\uB2F9\\ \uACEA\uC544\\ \uD130\uC9C4\\ \uC0C1\uCC98$"
   },
@@ -142725,7 +143195,9 @@
       "Metadata/Items/Currency/DistilledEmotion4"
     ],
     "tradeIds": [
-      "enchant.stat_2954116742|16330"
+      "crafted.stat_2954116742|16330",
+      "enchant.stat_2954116742|16330",
+      "explicit.stat_2954116742|16330"
     ],
     "pattern": "^\uD560\uB2F9\\ \uB05D\uB098\uC9C0\\ \uC54A\uB294\\ \uAC08\uC99D$"
   },
