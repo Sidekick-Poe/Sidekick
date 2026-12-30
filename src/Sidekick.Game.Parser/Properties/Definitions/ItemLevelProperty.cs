@@ -31,7 +31,7 @@ public class ItemLevelProperty(
             Text = Label,
             Value = item.Properties.ItemLevel,
             AutoSelectSettingKey = $"Trade_Filter_{nameof(ItemLevelProperty)}_{game.GetValueAttribute()}",
-            NormalizeEnabled = true,
+            NormalizeEnabled = false,
         };
         return Task.FromResult<TradeFilter?>(filter);
     }
