@@ -106,7 +106,7 @@ fi
 
 webkit_libraries=()
 for library_name in libwebkit2gtk-4.1.so.0 libjavascriptcoregtk-4.1.so.0; do
-    library_path="$(ldconfig -p | awk -v library="$library_name" '$1 == library { print $NF; exit }')"
+    library_path="$(ldconfig -p | awk -v library="$library_name" '$1 == library && path == "" { path = $NF } END { print path }')"
     if [[ -z "$library_path" || ! -e "$library_path" ]]; then
         printf 'Could not locate required WebKitGTK library: %s\n' "$library_name" >&2
         exit 1
