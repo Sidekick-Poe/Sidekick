@@ -342,11 +342,11 @@ Elemental Damage: 14-21 (fire), 14-27 (cold), 1-46 (lightning)
 Critical Hit Chance: 10.00%
 Attacks per Second: 1.65 (augmented)
 --------
-Requires: Level 33, 60 Dex, 25 Int
---------
+        Requires: Level 33, 60 Dex, 25 Int
+        --------
 Sockets: S S 
---------
-Item Level: 35
+        --------
+        Item Level: 35
 --------
 7% increased Attack Speed (enchant)
 --------
@@ -490,6 +490,73 @@ Note: ~price 1 mirror");
         Assert.NotNull(desecratedFilter);
         Assert.False(desecratedFilter.UsePrimaryCategory);
         Assert.Equal(StatCategory.Desecrated, desecratedFilter.Stat.Category);
+    }
+
+    [Fact]
+    public void Gatecrasher()
+    {
+        var actual = parser.ParseItem(
+        @"Item Class: Crossbows
+Rarity: Unique
+Gatecrasher
+Sturdy Crossbow
+--------
+Physical Damage: 12-72 (augmented)
+Lightning Damage: 1-30 (lightning)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45
+Reload Time: 0.68 (augmented)
+--------
+        Requires: Level 30, 13 Str, 13 Dex
+        --------
+Sockets: S S
+        --------
+        Item Level: 72
+--------
+Adds 1 to 30 Lightning Damage (rune)
+Gain 30 Mana per enemy killed (rune)
+--------
+Grants Skill: Level 16 Kinetic Overload
+--------
+{ Unique Modifier — Damage, Physical, Attack }
+Adds 1 to 47(41-52) Physical Damage
+{ Unique Modifier — Attack, Speed }
+11(7-14)% increased Reload speed
+{ Unique Modifier — Attack }
+Loads an additional bolt
+{ Unique Modifier }
++25% to Block chance
+{ Unique Modifier — Elemental, Lightning, Ailment }
+Physical Damage from Hits also Contributes to Shock Chance — Unscalable Value
+--------
+""Diplomacy is a civilised art,"" Gaius shouted. His Eternal legion
+readied their weapons, aiming at the gate. Ezomytes gathered
+above it, eyes wide. ""But to savages, we show no mercy!""");
+
+        Assert.Equal(ItemClass.Crossbow, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Unique, actual.Properties.Rarity);
+        Assert.Equal("Gatecrasher", actual.TradeItem?.Name);
+        Assert.Equal("Sturdy Crossbow", actual.TradeItem?.Type);
+        Assert.Equal(72, actual.Properties.ItemLevel);
+        Assert.Equal(30, actual.Properties.RequiresLevel);
+        Assert.Equal(13, actual.Properties.RequiresStrength);
+        Assert.Equal(13, actual.Properties.RequiresDexterity);
+        Assert.Equal(5, actual.Properties.CriticalHitChance);
+        Assert.Equal(1.45, actual.Properties.AttacksPerSecond);
+        Assert.Equal(12, actual.Properties.PhysicalDamage?.Min);
+        Assert.Equal(72, actual.Properties.PhysicalDamage?.Max);
+        Assert.Equal(1, actual.Properties.LightningDamage?.Min);
+        Assert.Equal(30, actual.Properties.LightningDamage?.Max);
+        fixture.AssertSockets(actual, (0, SocketColour.PoE2), (1, SocketColour.PoE2));
+        Assert.Contains(nameof(ItemProperties.PhysicalDamage), actual.Properties.AugmentedProperties);
+
+        fixture.AssertHasStat(actual, StatCategory.Rune, "Adds # to # Lightning Damage", 1, 30);
+        fixture.AssertHasStat(actual, StatCategory.Rune, "Gain # Mana per enemy killed", 30);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Adds # to # Physical Damage", 1, 47);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Reload speed", 11);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Loads an additional bolt");
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% to Block chance", 25);
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "Physical Damage from Hits also Contributes to Shock Chance");
     }
 
     [Fact]
