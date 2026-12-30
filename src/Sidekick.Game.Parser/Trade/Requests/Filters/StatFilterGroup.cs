@@ -5,12 +5,12 @@ namespace Sidekick.Game.Parser.Trade.Requests.Filters;
 public class StatFilterGroup
 {
     [JsonIgnore]
-    public StatType Type { get; set; }
+    public StatType Type { get; set; } = StatType.And;
 
     [JsonPropertyName("type")]
-    public string? TypeAsString => Type.GetValueAttribute() ?? StatType.And.GetValueAttribute();
+    public string? TypeAsString => Type.GetValueAttribute();
 
-    public List<StatFilters> Filters { get; set; } = new();
+    public List<StatFilters> Filters { get; set; } = [];
 
     public StatFilterValue? Value { get; set; }
 }

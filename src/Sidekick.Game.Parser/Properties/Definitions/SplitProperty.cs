@@ -28,6 +28,8 @@ public class SplitProperty(
 
     public override Task<TradeFilter?> GetFilter(Item item)
     {
+        if (item.Game == GameType.Poe2) return Task.FromResult<TradeFilter?>(null);
+        
         if (item.Properties.Rarity != Rarity.Normal &&
             item.Properties.Rarity != Rarity.Magic &&
             item.Properties.Rarity != Rarity.Rare) return Task.FromResult<TradeFilter?>(null);
