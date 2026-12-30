@@ -7,9 +7,9 @@ public class TypeFilters
 
     public SearchFilterOption? Rarity { get; set; }
 
-    /// <remarks>
-    /// The item level filter for Path of Exile 2 is inside the type filters instead of the misc filters.
-    /// </remarks>
     [JsonPropertyName("ilvl")]
     public StatFilterValue? ItemLevel { get; set; }
+    
+    [JsonPropertyName("quality")]
+    public StatFilterValue? Quality { get; set; }
 }

@@ -109,6 +109,13 @@ public class QualityFilter : IntPropertyFilter
     {
         if (!Checked) return;
 
-        query.Filters.GetOrCreateMiscFilters().Filters.Quality = new StatFilterValue(this);
+        if (item.Game == GameType.Poe1)
+        {
+            query.Filters.GetOrCreateMiscFilters().Filters.Quality = new StatFilterValue(this);
+        }
+        else
+        {
+            query.Filters.GetOrCreateTypeFilters().Filters.Quality = new StatFilterValue(this);
+        }
     }
 }

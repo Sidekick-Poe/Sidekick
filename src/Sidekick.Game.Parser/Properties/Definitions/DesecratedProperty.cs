@@ -23,6 +23,7 @@ public class DesecratedProperty(
     {
         if (game == GameType.Poe1) return Task.FromResult<TradeFilter?>(null);
         if (tradeFilterProvider.Desecrated == null) return Task.FromResult<TradeFilter?>(null);
+        if (item.Properties.Rarity != Rarity.Rare || item.Properties.Rarity != Rarity.Magic) return Task.FromResult<TradeFilter?>(null);
 
         var filter = new DesecratedFilter
         {
