@@ -195,12 +195,25 @@ jobs:
       - name: AppDir - Bundle Linux runtime dependencies
         shell: bash
         run: |
-          docker build --file scripts/appimage/Dockerfile --tag sidekick-appimage-builder:22.04 .
+          mkdir -p artifacts/appimage
+          set -o pipefail
+          docker build --progress=plain --file scripts/appimage/Dockerfile --tag sidekick-appimage-builder:22.04 . 2>&1 | tee artifacts/appimage/build.log
           docker run --rm \
             --volume "$GITHUB_WORKSPACE:/work" \
             --workdir /work \
             sidekick-appimage-builder:22.04 \
-            ./scripts/build-appimage.sh --appdir-output artifacts/appimage/Sidekick.AppDir --skip-appimage
+            env 'PS4=+ [${EPOCHREALTIME} ${BASH_SOURCE[0]}:${LINENO}] ' \
+            bash -x ./scripts/build-appimage.sh --appdir-output artifacts/appimage/Sidekick.AppDir --skip-appimage \
+            2>&1 | tee -a artifacts/appimage/build.log
+
+      - name: AppDir - Upload build log
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: appimage-build-log
+          path: artifacts/appimage/build.log
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Velopack (Linux)
         shell: bash
