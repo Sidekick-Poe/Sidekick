@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Sidekick.Common.Settings;
 using Sidekick.Game.Enums;
+using Sidekick.Game.ItemClasses;
 using Sidekick.Game.Parser.Filters.AutoSelect;
 using Sidekick.Game.Parser.Items;
 using Sidekick.Game.Parser.Stats;
@@ -113,6 +114,11 @@ public sealed class StatFilter : TradeFilter, INormalizableFilter
             }))
             .DistinctBy(x => x.TradeStatId)
             .ToList();
+
+        if (item.ItemClass?.Type == ItemClass.SanctumRelic)
+        {
+            stats = stats.Where(x => x.TradeStatId.StartsWith(StatCategory.Sanctum.GetValueAttribute())).ToList();
+        }
 
         if (stats.Count > 1)
         {
