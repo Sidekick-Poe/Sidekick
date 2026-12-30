@@ -36,18 +36,28 @@ If you start the game with `PROTON_ENABLE_WAYLAND=1` (normally needed for HDR), 
 
 ## Running Sidekick on macOS
 
-There is no macOS release yet, so build the app yourself. Install the .NET 10 SDK and the Node.js version listed in `.node-version`, then run:
+Download the `.pkg` file for your Mac from the [latest release](https://github.com/Sidekick-Poe/Sidekick/releases/latest): `Sidekick-macos-arm64-Setup.pkg` for Apple Silicon or `Sidekick-macos-x64-Setup.pkg` for Intel.
+
+1. Open the file. macOS blocks it, because Sidekick isn't signed with an Apple developer account.
+2. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. Then follow the installer.
+3. When Sidekick starts, macOS asks whether it can control your Mac. Sidekick needs this for the hotkeys and to copy the item from the game. The setting is under **System Settings > Privacy & Security**, in **Accessibility** or, on newer versions, **System & App Protection Override**. If the hotkeys don't work after you allow it, quit Sidekick from the menu bar and open it again.
+
+Sidekick runs in the menu bar and has no Dock icon.
+
+Sidekick updates itself. If the hotkeys stop working after an update, macOS takes the new version for another app: remove Sidekick from the same permission list with the **−** button, allow it again and restart Sidekick. Turning the switch off and on isn't enough.
+
+#### Building the macOS app yourself
+Install the .NET 10 SDK and the Node.js version listed in `.node-version`, then run:
 
 ```sh
 ./scripts/build-macos-app.sh
 open publish/Sidekick.app
 ```
 
-macOS asks whether Sidekick can control your Mac. Sidekick needs this for the hotkeys and to copy the item from the game. The setting is under **System Settings > Privacy & Security**, in **Accessibility** or, on newer versions, **System & App Protection Override**. The hotkeys start working as soon as you allow it.
+Automatic updates don't work in this build. By default, macOS asks for the permission again after every build. To keep it, sign the app with a certificate from your keychain: `CODESIGN_IDENTITY="Apple Development: ..." ./scripts/build-macos-app.sh`.
 
-Sidekick runs in the menu bar and has no Dock icon. Automatic updates don't work in this build.
-
-By default, macOS asks for the permission again after every build. To keep it, sign the app with a certificate from your keychain: `CODESIGN_IDENTITY="Apple Development: ..." ./scripts/build-macos-app.sh`.
+#### Signing the macOS releases
+The release workflow signs the macOS app with a self-signed certificate, so that users keep the macOS permission after an update. To set it up, a maintainer runs `./scripts/create-macos-certificate.sh <folder>` once and adds the certificate to the repository secrets with the commands it prints. Keep a backup: with another certificate, everyone has to allow Sidekick again. Without the secrets, the release still works, but users have to allow Sidekick again after every update.
 
 ## Development
 We accept most PR and ideas. If you want a feature included, create an issue and we will discuss it. We are also available on [Discord](https://discord.gg/R9HyCpV).
