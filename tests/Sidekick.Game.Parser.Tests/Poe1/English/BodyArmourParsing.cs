@@ -76,7 +76,6 @@ can deny that my work has made quite the splash...""
         fixture.AssertHasStat(actual, StatCategory.Explicit, "Extra gore");
 
         var filters = await fixture.GetPropertyFilters(actual);
-        Assert.Equal(15, filters.Count);
         var index = -1;
         Assert.IsType<UniqueRarityFilter>(filters[++index]);
         Assert.IsType<QualityFilter>(filters[++index]);

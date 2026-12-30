@@ -91,6 +91,7 @@ public class PropertyParser
             new HeistBruteForceProperty(game, currentGameLanguage, tradeFilterProvider),
             new HeistDeceptionProperty(game, currentGameLanguage, tradeFilterProvider),
             new HeistEngineeringProperty(game, currentGameLanguage, tradeFilterProvider),
+            new SocketCountPoe2Property(game, gameTextProvider),
 
             new SeparatorProperty(),
 
@@ -100,7 +101,7 @@ public class PropertyParser
             new SeparatorProperty(),
 
             new ExpandableProperty(tradeFilterProvider.SocketCategory?.Title,
-                                   new SocketCountProperty(game, gameTextProvider),
+                                   new SocketCountPoe1Property(game, gameTextProvider),
                                    new SocketLinkProperty(game, resources)),
 
 

@@ -8,7 +8,7 @@ using Sidekick.Game.Parser.Trade.Requests.Filters;
 using Sidekick.Game.Providers;
 namespace Sidekick.Game.Parser.Properties.Definitions;
 
-public class SocketCountProperty(
+public class SocketCountPoe1Property(
     GameType game,
     GameTextProvider gameTextProvider) : PropertyDefinition
 {
@@ -18,6 +18,8 @@ public class SocketCountProperty(
 
     public override void Parse(Item item)
     {
+        if (item.Game == GameType.Poe2) return;
+
         if (!item.Text.TryParseRegex(Pattern, out var match))
         {
             return;
@@ -80,14 +82,6 @@ public class SocketCountProperty(
                             Colour = SocketColour.Abyss
                         });
                         break;
-
-                    case 'S':
-                        result.Add(new Socket()
-                        {
-                            Group = group.Index,
-                            Colour = SocketColour.PoE2
-                        });
-                        break;
                 }
 
                 groupValue = groupValue[1..];
@@ -99,41 +93,22 @@ public class SocketCountProperty(
 
     public override Task<TradeFilter?> GetFilter(Item item)
     {
+        if (game == GameType.Poe2) return Task.FromResult<TradeFilter?>(null);
+
         if (item.Properties.Sockets is not
             {
                 Count: > 0
             })
             return Task.FromResult<TradeFilter?>(null);
 
-        TradeFilter? filter = null;
-        switch (game)
+        var filter = new Poe1SocketCountFilter()
         {
-            case GameType.Poe1:
-            {
-                filter = new Poe1SocketCountFilter()
-                {
-                    Text = Label,
-                    Value = item.Properties.Sockets.Count,
-                    AutoSelectSettingKey = $"Trade_Filter_{nameof(SocketCountProperty)}_{game.GetValueAttribute()}",
-                    NormalizeEnabled = false,
-                };
-                break;
-            }
-
-            case GameType.Poe2:
-            {
-                filter = new Poe2SocketCountFilter()
-                {
-                    Text = Label,
-                    Value = item.Properties.Sockets.Count,
-                    AutoSelectSettingKey = $"Trade_Filter_{nameof(SocketCountProperty)}_{game.GetValueAttribute()}",
-                    NormalizeEnabled = false,
-                };
-                break;
-            }
-        }
-
-        return Task.FromResult(filter);
+            Text = Label,
+            Value = item.Properties.Sockets.Count,
+            AutoSelectSettingKey = $"Trade_Filter_{nameof(SocketCountPoe1Property)}_{game.GetValueAttribute()}",
+            NormalizeEnabled = false,
+        };
+        return Task.FromResult<TradeFilter?>(filter);
     }
 }
 
@@ -171,46 +146,5 @@ public class Poe1SocketCountFilter : SocketPropertyFilter
         if (!Checked) return;
 
         query.Filters.GetOrCreateSocketFilters().Filters.Sockets = new SocketFilterOption(this);
-    }
-}
-
-public class Poe2SocketCountFilter : IntPropertyFilter
-{
-    public Poe2SocketCountFilter()
-    {
-        DefaultAutoSelect = new AutoSelectPreferences()
-        {
-            Mode = AutoSelectMode.Default,
-            Rules =
-            [
-                new()
-                {
-                    Checked = true,
-                    NormalizeBy = 0,
-                    FillMinRange = true,
-                    FillMaxRange = false,
-                    Conditions =
-                    [
-                        new()
-                        {
-                            Type = AutoSelectConditionType.SocketCount,
-                            Comparison = AutoSelectComparisonType.GreaterThanOrEqual,
-                            Value = 3.ToString(),
-                        },
-                    ],
-                },
-            ],
-        };
-    }
-
-    public override void PrepareTradeRequest(Query query, Item item)
-    {
-        if (!Checked) return;
-
-        switch (item.Properties.Rarity)
-        {
-            case Rarity.Gem: query.Filters.GetOrCreateMiscFilters().Filters.GemSockets = new StatFilterValue(this); break;
-            default: query.Filters.GetOrCreateEquipmentFilters().Filters.RuneSockets = new StatFilterValue(this); break;
-        }
     }
 }

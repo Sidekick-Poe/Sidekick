@@ -58,7 +58,7 @@
                 AutoSelectConditionType.Unidentified => PropertyParser.GetDefinition<UnidentifiedProperty>().Label,
                 AutoSelectConditionType.Spirit => PropertyParser.GetDefinition<SpiritProperty>().Label,
                 AutoSelectConditionType.Foulborn => PropertyParser.GetDefinition<FoulbornProperty>().Label,
-                AutoSelectConditionType.SocketCount => PropertyParser.GetDefinition<SocketCountProperty>().Label,
+                AutoSelectConditionType.SocketCount => game == GameType.Poe1 ? PropertyParser.GetDefinition<SocketCountPoe1Property>().Label : PropertyParser.GetDefinition<SocketCountPoe2Property>().Label,
                 AutoSelectConditionType.SocketLink => PropertyParser.GetDefinition<SocketLinkProperty>().Label,
                 AutoSelectConditionType.Armour => PropertyParser.GetDefinition<ArmourProperty>().Label,
                 AutoSelectConditionType.EvasionRating => PropertyParser.GetDefinition<EvasionRatingProperty>().Label,
