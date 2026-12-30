@@ -247,3 +247,66 @@ jobs:
           gh release download "v$version" --pattern "releases.linux-web-x64.json" --clobber
           mv "releases.linux-web-x64.json" "releases.linux-web-stable.json"
           gh release upload "v$version" "releases.linux-web-stable.json" --clobber
+
+  build-macos:
+    needs:
+      - setup
+    runs-on: macos-latest
+    steps:
+      - name: Git - Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: .NET - Setup
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.x
+
+      - name: Certificate - Import
+        shell: bash
+        env:
+          CERTIFICATE: ${{ secrets.MACOS_CERTIFICATE }}
+          CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+        run: |
+          if [[ -z "$CERTIFICATE" ]]; then
+            echo "::warning::No MACOS_CERTIFICATE secret, so users have to allow Sidekick in the macOS settings again after this update."
+            # "-" is an ad-hoc signature, which needs no certificate.
+            echo "VPK_SIGN_APP_IDENTITY=-" >> "$GITHUB_ENV"
+            exit 0
+          fi
+
+          keychain="$RUNNER_TEMP/sidekick.keychain-db"
+          keychainPassword="$(openssl rand -hex 24)"
+          printf '%s' "$CERTIFICATE" | openssl base64 -d -A > "$RUNNER_TEMP/sidekick.p12"
+          security create-keychain -p "$keychainPassword" "$keychain"
+          security set-keychain-settings "$keychain"
+          security unlock-keychain -p "$keychainPassword" "$keychain"
+          security import "$RUNNER_TEMP/sidekick.p12" -k "$keychain" -P "$CERTIFICATE_PASSWORD" -x -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$keychainPassword" "$keychain" > /dev/null
+          rm "$RUNNER_TEMP/sidekick.p12"
+          echo "VPK_SIGN_APP_IDENTITY=Sidekick" >> "$GITHUB_ENV"
+          echo "VPK_KEYCHAIN=$keychain" >> "$GITHUB_ENV"
+
+      - name: Velopack (macOS)
+        shell: bash
+        env:
+          RELEASE_BODY: ${{ needs.setup.outputs.release_body }}
+          VERSION: ${{ needs.setup.outputs.version }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          releaseNotesPath="release-notes.md"
+          printf '%s\n' "$RELEASE_BODY" > "$releaseNotesPath"
+
+          dotnet tool install -g vpk --version 1.2.161
+          export PATH="$PATH:$HOME/.dotnet/tools"
+
+          for arch in arm64 x64; do
+            channel="macos-$arch"
+            RUNTIME="osx-$arch" ./scripts/build-macos-app.sh
+
+            vpk download github --repoUrl https://github.com/Sidekick-Poe/Sidekick --channel "$channel" || echo "First release for this channel, skipping download."
+            # Velopack adds files to the app, so it signs it again, with VPK_SIGN_APP_IDENTITY.
+            vpk pack --packId Sidekick --packVersion "$VERSION" --packDir publish/Sidekick.app --mainExe Sidekick --channel "$channel" --runtime "osx-$arch" --releaseNotes "$releaseNotesPath"
+            vpk upload github --repoUrl https://github.com/Sidekick-Poe/Sidekick --channel "$channel" --merge --releaseName "Sidekick v$VERSION" --tag "v$VERSION" --token "$GITHUB_TOKEN"
+          done

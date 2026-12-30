@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds publish/Sidekick.app for this Mac.
+# Builds publish/Sidekick.app for this Mac. Set RUNTIME to osx-arm64 or osx-x64 to build for another one.
 # Set CODESIGN_IDENTITY to a certificate to keep the macOS permissions between builds. The default is an ad-hoc signature,
 # which macOS treats as a new app after every build.
 set -euo pipefail
@@ -9,7 +9,7 @@ identity="${CODESIGN_IDENTITY:--}"
 # Sidekick compares its version to the latest release, so by default it is the release this checkout is based on.
 version="${VERSION:-$(git -C "$root" describe --tags --abbrev=0 --match 'v*' | sed 's/^v//')}"
 app="$root/publish/Sidekick.app"
-runtime="osx-$([[ "$(uname -m)" == arm64 ]] && echo arm64 || echo x64)"
+runtime="${RUNTIME:-osx-$([[ "$(uname -m)" == arm64 ]] && echo arm64 || echo x64)}"
 
 rm -rf "$app"
 mkdir -p "$app/Contents/Resources"
