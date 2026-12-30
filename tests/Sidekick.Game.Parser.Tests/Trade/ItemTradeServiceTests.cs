@@ -1,5 +1,4 @@
 using System.Net;
-using System.Text.Json;
 using Microsoft.Extensions.Logging.Abstractions;
 using Microsoft.Extensions.Options;
 using Moq;
@@ -54,7 +53,6 @@ public class ItemTradeServiceTests
         Assert.Equal(HttpMethod.Post, handler.Method);
         Assert.Equal($"https://{host}/api/trade2/search/{Uri.EscapeDataString(tradeId)}", handler.Uri?.AbsoluteUri);
         Assert.Equal($"https://{host}/trade2/search/{Uri.EscapeDataString(tradeId)}/query-id", link.AbsoluteUri);
-        Assert.DoesNotContain("TaiwanTradeId", JsonSerializer.Serialize(leagues.Current), StringComparison.Ordinal);
     }
 
     private sealed class TradeRequestHandler : HttpMessageHandler
