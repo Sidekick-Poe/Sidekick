@@ -20,5 +20,10 @@ public class WindowsOverlayProvider : IOverlayProvider
     }
 
     /// <inheritdoc/>
+    public void ReturnFocusToGame()
+    {
+    }
+
+    /// <inheritdoc/>
     public bool IsMousePositionKnown(int x, int y) => true;
 }

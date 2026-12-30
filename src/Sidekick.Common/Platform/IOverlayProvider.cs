@@ -28,6 +28,12 @@ public interface IOverlayProvider
     void StackNormally(nint handle, string? handleDescriptor);
 
     /// <summary>
+    /// Gives the focus back to the game. Called after a focused overlay closed, since macOS otherwise leaves the focus on
+    /// Sidekick without a window. Windows and the Linux window managers do it themselves.
+    /// </summary>
+    void ReturnFocusToGame();
+
+    /// <summary>
     /// Gets a value indicating whether the global hook knows where this click happened. A hook without the mouse position
     /// reports clicks at 0, 0.
     /// </summary>

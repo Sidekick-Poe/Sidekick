@@ -77,7 +77,7 @@ public abstract class BaseWindow : Window
         Dwmapi.DwmSetWindowAttribute(hWnd, Dwmapi.DwmwaTextColor, ref textColor, sizeof(int));
     }
 
-    public void CloseView()
+    public virtual void CloseView()
     {
         var scopedCache = ServiceProvider.GetRequiredService<IScopedCacheProvider>();
         scopedCache.Clear();

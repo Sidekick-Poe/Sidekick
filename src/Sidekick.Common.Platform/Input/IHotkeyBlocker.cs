@@ -1,7 +1,7 @@
 namespace Sidekick.Common.Platform.Input;
 
 /// <summary>
-/// Prepares simulated keys for the platform. On Windows they are sent unchanged; on Linux the modifiers the user still
+/// Prepares simulated keys for the platform. On Windows and macOS they are sent unchanged; on Linux the modifiers the user still
 /// holds are left out of them, and so are hotkeys the desktop blocks.
 /// </summary>
 public interface IHotkeyBlocker

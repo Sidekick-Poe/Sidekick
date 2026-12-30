@@ -7,7 +7,7 @@ public interface IFolderProvider
     ///
     /// <para>Windows: C:\Users\___\AppData\Roaming</para>
     /// <para>Linux: /home/___/.config</para>
-    /// <para>OSX: /Users/___/.config</para>
+    /// <para>macOS: /Users/___/Library/Application Support</para>
     /// </summary>
     void OpenDataFolderPath();
 
