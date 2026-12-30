@@ -10,6 +10,34 @@ public class SanctumParsing(Poe2EnglishFixture fixture)
     private readonly ItemParser parser = fixture.Parser;
 
     [Fact]
+    public void SwiftUrnRelicofLearning()
+    {
+        var actual = parser.ParseItem(
+            @"Item Class: Relics
+Rarity: Magic
+Swift Urn Relic of Learning
+--------
+Item Level: 77
+--------
+{ Prefix Modifier ""Swift"" (Tier: 2) }
+6(5-6)% increased Movement Speed
+{ Suffix Modifier ""of Learning"" (Tier: 2) }
+13(11-15)% increased quantity of Relics dropped by Monsters
+--------
+Place this item on the Relic Altar at the start of the Trial of the Sekhemas
+");
+
+        Assert.Equal(ItemClass.SanctumRelic, actual.ItemClass?.Type);
+        Assert.Equal(Rarity.Magic, actual.Properties.Rarity);
+        Assert.Equal("Urn Relic", actual.TradeItem?.Type);
+        Assert.Null(actual.TradeItem?.Name);
+        Assert.Equal(77, actual.Properties.ItemLevel);
+
+        fixture.AssertHasStat(actual, StatCategory.Explicit, "#% increased Movement Speed", 6);
+        fixture.AssertHasStat(actual, StatCategory.Sanctum, "#% increased quantity of Relics dropped by Monsters", 13);
+    }
+
+    [Fact]
     public void RevitalisingUrnRelicofFlowing()
     {
         var actual = parser.ParseItem(
