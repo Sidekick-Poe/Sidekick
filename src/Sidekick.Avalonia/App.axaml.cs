@@ -108,7 +108,8 @@ public partial class App : Application
             desktop.ShutdownRequested += (_, _) =>
             {
                 isShuttingDown = true;
-                RequiredServerAppHost.Dispose();
+                Task.Run(RequiredServerAppHost.Dispose).Wait();
+                Environment.Exit(0);
             };
 
             InitializeTray();
