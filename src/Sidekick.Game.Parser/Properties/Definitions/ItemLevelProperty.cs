@@ -42,92 +42,73 @@ public class ItemLevelFilter : IntPropertyFilter
     public ItemLevelFilter(GameType game)
     {
         Game = game;
-        if (game == GameType.Poe1)
+        // High item levels matter for every rarity, but normal items depend on their item level at any level,
+        // so they get auto-selected without the high item level threshold. Maps keep being excluded, as they are priced by tier.
+        DefaultAutoSelect = new AutoSelectPreferences()
         {
-            DefaultAutoSelect = new AutoSelectPreferences()
-            {
-                Mode = AutoSelectMode.Default,
-                Rules =
-                [
-                    new()
-                    {
-                        Checked = true,
-                        NormalizeBy = 0,
-                        FillMinRange = true,
-                        FillMaxRange = false,
-                        Conditions =
-                        [
-                            new()
+            Mode = AutoSelectMode.Default,
+            Rules =
+            [
+                new()
+                {
+                    Checked = true,
+                    NormalizeBy = 0,
+                    FillMinRange = true,
+                    FillMaxRange = false,
+                    Conditions =
+                    [
+                        new()
+                        {
+                            Type = AutoSelectConditionType.ItemLevel,
+                            Comparison = AutoSelectComparisonType.GreaterThanOrEqual,
+                            Value = (game == GameType.Poe1 ? 80 : 82).ToString(),
+                        },
+                        new()
+                        {
+                            Type = AutoSelectConditionType.MapTier,
+                            Comparison = AutoSelectComparisonType.Equals,
+                            Value = 0.ToString(),
+                        },
+                        new()
+                        {
+                            Type = AutoSelectConditionType.Rarity,
+                            Comparison = AutoSelectComparisonType.IsContainedIn,
+                            Value = JsonSerializer.Serialize(new List<Rarity>()
                             {
-                                Type = AutoSelectConditionType.ItemLevel,
-                                Comparison = AutoSelectComparisonType.GreaterThanOrEqual,
-                                Value = 80.ToString(),
-                            },
-                            new()
+                                Rarity.Normal,
+                                Rarity.Magic,
+                                Rarity.Rare,
+                            }, AutoSelectPreferences.JsonSerializerOptions),
+                        },
+                    ],
+                },
+                new()
+                {
+                    Checked = true,
+                    NormalizeBy = 0,
+                    FillMinRange = true,
+                    FillMaxRange = false,
+                    Conditions =
+                    [
+                        new()
+                        {
+                            Type = AutoSelectConditionType.Rarity,
+                            Comparison = AutoSelectComparisonType.IsContainedIn,
+                            Value = JsonSerializer.Serialize(new List<Rarity>()
                             {
-                                Type = AutoSelectConditionType.MapTier,
-                                Comparison = AutoSelectComparisonType.Equals,
-                                Value = 0.ToString(),
-                            },
-                            new()
-                            {
-                                Type = AutoSelectConditionType.Rarity,
-                                Comparison = AutoSelectComparisonType.IsContainedIn,
-                                Value = JsonSerializer.Serialize(new List<Rarity>()
-                                {
-                                    Rarity.Normal,
-                                    Rarity.Magic,
-                                    Rarity.Rare,
-                                }, AutoSelectPreferences.JsonSerializerOptions),
-                            },
-                        ],
-                    },
-                ],
-            };
-        }
-        else
-        {
-            DefaultAutoSelect = new AutoSelectPreferences()
-            {
-                Mode = AutoSelectMode.Default,
-                Rules =
-                [
-                    new()
-                    {
-                        Checked = true,
-                        NormalizeBy = 0,
-                        FillMinRange = true,
-                        FillMaxRange = false,
-                        Conditions =
-                        [
-                            new()
-                            {
-                                Type = AutoSelectConditionType.ItemLevel,
-                                Comparison = AutoSelectComparisonType.GreaterThanOrEqual,
-                                Value = 82.ToString(),
-                            },
-                            new()
-                            {
-                                Type = AutoSelectConditionType.MapTier,
-                                Comparison = AutoSelectComparisonType.Equals,
-                                Value = 0.ToString(),
-                            },
-                            new()
-                            {
-                                Type = AutoSelectConditionType.Rarity,
-                                Comparison = AutoSelectComparisonType.IsContainedIn,
-                                Value = JsonSerializer.Serialize(new List<Rarity>()
-                                {
-                                    Rarity.Normal,
-                                    Rarity.Magic,
-                                    Rarity.Rare,
-                                }, AutoSelectPreferences.JsonSerializerOptions),
-                            },
-                        ],
-                    },
-                ],
-            };
-        }
+                                Rarity.Normal,
+                            }, AutoSelectPreferences.JsonSerializerOptions),
+                        },
+                        new()
+                        {
+                            Type = AutoSelectConditionType.MapTier,
+                            Comparison = AutoSelectComparisonType.Equals,
+                            Value = 0.ToString(),
+                        },
+                    ],
+                },
+            ],
+        };
     }
 
     private GameType Game { get; }
